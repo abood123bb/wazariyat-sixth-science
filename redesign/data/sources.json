@@ -46,7 +46,9 @@
       "mlazemnaUrl": "https://mlazemna.com/allqos/",
       "answerArchiveUrl": "https://mlazemna.com/gallar/",
       "answerArchiveLabel": "أرشيف أجوبة مركز الفحص 2014–2021",
-      "answerArchiveNote": "تصف الصفحة الملف بأنه أجوبة نموذجية صادرة من مركز الفحص لجميع أدوار العربية 2014–2021؛ يلزم فحص ملف PDF نفسه قبل اعتماد أي نص منه داخل البنك."
+      "answerArchiveNote": "تصف الصفحة الملف بأنه أجوبة نموذجية صادرة من مركز الفحص لجميع أدوار العربية 2014–2021؛ يلزم فحص ملف PDF نفسه قبل اعتماد أي نص منه داخل البنك.",
+      "literatureSampleUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "literatureSampleLabel": "أسئلة الأدب والنصوص 2024"
     },
     {
       "id": "english",
@@ -63,7 +65,9 @@
       "repeatIndexUrl": "https://wahid.ai/q/english/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/english-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
-      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+      "mlazemnaUrl": "https://mlazemna.com/allqos/",
+      "readingSampleUrl": "https://www.amsebehm2017.com/2024/06/2024_12.html",
+      "readingSampleLabel": "قطعة الإنكليزي 2024 مع الأسئلة"
     },
     {
       "id": "math",
