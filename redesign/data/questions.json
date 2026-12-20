@@ -3700,6 +3700,1704 @@
         }
       ],
       "frequencyNote": "المصدر يعرض 10 ظهوراً تاريخياً؛ التطبيق يحتسب 9 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-b96cc8b6",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةالوظائف الاقتصادية للدولة",
+      "question": "ما الهدف الذي يصل اليه الاسلام من تحقيق التوازن في الدخول ؟ وكيف تحقق هذا الهدف؟ وما الامكانات اللازمة لتحقيق هذا التوازن؟",
+      "answer": "الهدف: توفير الغنى (الكفاية) لجميع الأفراد ورفع مستوى الفقراء.\n  \nيتحقق بـ: ضغط المعيشة من أعلى (تحريم الإسراف) ورفعها من أسفل.  \nالإمكانات: الضرائب، قطاعات الدولة (الفيء، المعادن)، الزكاة، تحريم الكسب الخبيث.\n\nيتحقق بـ: ضغط المعيشة من أعلى (تحريم الإسراف) ورفعها من أسفل.\n\nالإمكانات: الضرائب، قطاعات الدولة (الفيء، المعادن)، الزكاة، تحريم الكسب الخبيث.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/b96cc8b6",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/b96cc8b6",
+      "answerSource": "https://wahid.ai/q/islamic/b96cc8b6",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b96cc8b6"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b96cc8b6"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b96cc8b6"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول (أحيائي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b96cc8b6"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b96cc8b6"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث (تكميلي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b96cc8b6"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-37476b97",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةالتكبر",
+      "question": "ما هو التكبر ؟ وما هي أسبابه؟",
+      "answer": "التكبر: الإعجاب بالنفس والتعاظم على الآخرين بالقول أو الفعل.\n  \nأسبابه: العجب، الحقد، الحسد، الرياء، الشعور بالنقص.\n\nأسبابه: العجب، الحقد، الحسد، الرياء، الشعور بالنقص.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/37476b97",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/37476b97",
+      "answerSource": "https://wahid.ai/q/islamic/37476b97",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/37476b97"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/37476b97"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/37476b97"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/37476b97"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/37476b97"
+        },
+        {
+          "year": 2025,
+          "round": "أسئلة المناقشة",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/37476b97"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-839f8070",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةالنهي عن الغضب",
+      "question": "عرف (الغضب)؟ وما بواعثه (أسبابه/الأمور التي تنشئ الغضب)؟",
+      "answer": "- الغضب: حالة نفسية تبعث على هياج الإنسان، وثورته قولاً أو عملاً، وهو مفتاح الشرور ورأس الآثام ومفتاح الأزمات والاخطار.\n  \n- بواعثه (أسبابه):  \n1. إنحرافاً صحياً، كاعتلال الصحة العامة، أو ضعف الجهاز العصبي.  \n2. نفسياً، منبعثاً عن الاجهاد العقلي، أو الأنانية، أو الشعور بالإهانة.  \n3. أخلاقي، كتعود الشراسة، وسرعة التهيج.\n\n- بواعثه (أسبابه):\n\n1. إنحرافاً صحياً، كاعتلال الصحة العامة، أو ضعف الجهاز العصبي.\n\n2. نفسياً، منبعثاً عن الاجهاد العقلي، أو الأنانية، أو الشعور بالإهانة.\n\n3. أخلاقي، كتعود الشراسة، وسرعة التهيج.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/839f8070",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/839f8070",
+      "answerSource": "https://wahid.ai/q/islamic/839f8070",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/839f8070"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول (تطبيقي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/839f8070"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/839f8070"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني (المحاولات)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/839f8070"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول (تطبيقي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/839f8070"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-eb050d50",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةقصص وعبر - العدل",
+      "question": "العدل من اهم المفاهيم الالهية. اذكر قصة من المأثور الاسلامي في هذا المعنى؟ ثم بين ابرز ما يستنبط من القصة؟",
+      "answer": "القصة: مر الإمام علي (ع) برجل نصراني قد كبر وعجز ويتسول، فغضب الإمام وقال: \"استعملتموه، حتى إذا كبر وعجز منعتموه، أنفقوا عليه من بيت المال\".\n  \nما يستنبط:  \n1. وجوب تفقد المسؤول لرعيته.  \n2. عدالة الإسلام توجب العيش الكريم للجميع.  \n3. رحمة الإسلام تشمل غير المسلمين.  \n4. التعايش السلمي.  \n5. التأسيس لمبدأ التقاعد.\n\nما يستنبط:\n\n1. وجوب تفقد المسؤول لرعيته.\n\n2. عدالة الإسلام توجب العيش الكريم للجميع.\n\n3. رحمة الإسلام تشمل غير المسلمين.\n\n4. التعايش السلمي.\n\n5. التأسيس لمبدأ التقاعد.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/eb050d50",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/eb050d50",
+      "answerSource": "https://wahid.ai/q/islamic/eb050d50",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/eb050d50"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/eb050d50"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/eb050d50"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/eb050d50"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/eb050d50"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/eb050d50"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-56252188",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةحقوق الزوجين وواجباتهما",
+      "question": "الزواج عقد وثيق وشراكة مهمة يباركها الله لذلك فصل في حقوق الزوجين ، ما حقوق الزوجة ؟",
+      "answer": "حقوق الزوجة:\n  \n1. المهر: وهو حق خالص للمرأة لا يجوز لأحد ان يأخذه الا برضاها.  \n2. النفقة: على الزوج أن ينفق على زوجته وان كانت غنية.  \n3. حسن معاملة المرأة: أن يتلطف بها ويدخل السرور عليها.\n\n1. المهر: وهو حق خالص للمرأة لا يجوز لأحد ان يأخذه الا برضاها.\n\n2. النفقة: على الزوج أن ينفق على زوجته وان كانت غنية.\n\n3. حسن معاملة المرأة: أن يتلطف بها ويدخل السرور عليها.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/56252188",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/56252188",
+      "answerSource": "https://wahid.ai/q/islamic/56252188",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول (نازحين)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/56252188"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/56252188"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/56252188"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/56252188"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني (المحاولات)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/56252188"
+        },
+        {
+          "year": 2025,
+          "round": "أسئلة المناقشة",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/56252188"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-a4c56bca",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةنظام الأسرة في الإسلام",
+      "question": "ما التحريم المؤقت؟ وما أسبابة؟",
+      "answer": "التحريم المؤقت: وهو التحريم الذي يمنع تزويج الرجل بالمرأة ما دامت على حالة خاصة فإذا زالت هذه الموانع جاز الزواج.\n  \nأسبابه:  \n1. الجمع بين الأختين معاً في النكاح.  \n2. أن يتزوج زوجة غيره مادامت في عصمة زوجها أو معتدته.  \n3. من أحرم للحج: يحرم عليه أن يعقد لنفسه أو لغيره.  \n4. التزوج من المشركة (الوثنية أو الملحدة)، ويحرم على المسلمة أن تتزوج غير المسلم.  \n5. أن يجمع في عصمته أكثر من أربع زوجات في وقت واحد.\n\nأسبابه:\n\n1. الجمع بين الأختين معاً في النكاح.\n\n2. أن يتزوج زوجة غيره مادامت في عصمة زوجها أو معتدته.\n\n3. من أحرم للحج: يحرم عليه أن يعقد لنفسه أو لغيره.\n\n4. التزوج من المشركة (الوثنية أو الملحدة)، ويحرم على المسلمة أن تتزوج غير المسلم.\n\n5. أن يجمع في عصمته أكثر من أربع زوجات في وقت واحد.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2016–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/a4c56bca",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/a4c56bca",
+      "answerSource": "https://wahid.ai/q/islamic/a4c56bca",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/a4c56bca"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول (الموصل)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/a4c56bca"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/a4c56bca"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/a4c56bca"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/a4c56bca"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-b59bc554",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةتفسير سورة الأنبياء",
+      "question": "العبادة لمن تكون؟ وما اساس الدين؟ / ما المقصود بالآية: { وَمَا أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ ... }؟",
+      "answer": "العبادة تكون لله وحده.\n  \nأساس الدين: التوحيد (لا إله إلا الله).  \nالمقصود: أن الله ما أرسل رسولاً قبل محمد (ص) إلا وأوحى إليه بالتوحيد.\n\nأساس الدين: التوحيد (لا إله إلا الله).\n\nالمقصود: أن الله ما أرسل رسولاً قبل محمد (ص) إلا وأوحى إليه بالتوحيد.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/b59bc554",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/b59bc554",
+      "answerSource": "https://wahid.ai/q/islamic/b59bc554",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني (الموصل)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b59bc554"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b59bc554"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b59bc554"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b59bc554"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول (تطبيقي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b59bc554"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/b59bc554"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-f70d5313",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةالقناعة",
+      "question": "عدد فوائد (آثار) القناعة؟ واشرح واحدة / اثنتين.",
+      "answer": "1. امتلاء القلب بالإيمان: لأن القانع يرضى بقضاء الله وقدره.\n  \n2. شكر الله على نعمه: القانع يشكر القليل والكثير.  \n3. الفلاح والبشرى: كما في الحديث (قد أفلح من أسلم ورزق كفافاً).  \n4. الوقاية من الذنوب: كالحسد والكذب التي تنشأ عن الطمع.  \n5. العز: لأن القانع لا يذل نفسه للناس.\n\n2. شكر الله على نعمه: القانع يشكر القليل والكثير.\n\n3. الفلاح والبشرى: كما في الحديث (قد أفلح من أسلم ورزق كفافاً).\n\n4. الوقاية من الذنوب: كالحسد والكذب التي تنشأ عن الطمع.\n\n5. العز: لأن القانع لا يذل نفسه للناس.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/f70d5313",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/f70d5313",
+      "answerSource": "https://wahid.ai/q/islamic/f70d5313",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f70d5313"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f70d5313"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f70d5313"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f70d5313"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني (المحاولات)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f70d5313"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f70d5313"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-f91b5739",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةحقوق الزوجين وواجباتهما",
+      "question": "ما ضروب الحاجة إلى تعدد الزوجات ؟ وضح ذلك.",
+      "answer": "ضروب الحاجة إلى التعدد:\n  \n1. عقم الزوجة ورغبة الزوج في الذرية.  \n2. مرض الزوجة الذي يمنعها من أداء واجباتها.  \n3. الحروب التي تزيد عدد النساء وتقلل الرجال.  \n4. ضم أرملة أو يتيمة للإنفاق عليها وصيانتها (التكافل الاجتماعي).\n\n1. عقم الزوجة ورغبة الزوج في الذرية.\n\n2. مرض الزوجة الذي يمنعها من أداء واجباتها.\n\n3. الحروب التي تزيد عدد النساء وتقلل الرجال.\n\n4. ضم أرملة أو يتيمة للإنفاق عليها وصيانتها (التكافل الاجتماعي).",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/f91b5739",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/f91b5739",
+      "answerSource": "https://wahid.ai/q/islamic/f91b5739",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f91b5739"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f91b5739"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f91b5739"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f91b5739"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f91b5739"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/f91b5739"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-97c43ced",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةالوظائف الاقتصادية للدولة",
+      "question": "ما المقصود بالتكافل الاجتماعي؟ ومن يشمل ؟ ثم اذكر حديثا شريفاً فيه ثم توسع في معناه.",
+      "answer": "التكافل: نظام فطري يوجب رعاية القادر للمحتاج (الأب لأبنائه، القريب لقريبه، الجار لجاره). ويشمل المجتمع كله مسلمين وغير مسلمين.\n  \nالحديث: \"أيما أهل عرصة أصبح فيهم امرؤ جائعاً فقد برئت منهم ذمة الله تبارك وتعالى\".\n\nالحديث: \"أيما أهل عرصة أصبح فيهم امرؤ جائعاً فقد برئت منهم ذمة الله تبارك وتعالى\".",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 3,
+        "yearRange": "2019–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/97c43ced",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/97c43ced",
+      "answerSource": "https://wahid.ai/q/islamic/97c43ced",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/97c43ced"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول (أحيائي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/97c43ced"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث (تكميلي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/97c43ced"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/97c43ced"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 4 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-e8167fa4",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةتفسير سورة آل عمران",
+      "question": "قال تعالى : { لَن تَنَالُوا الْبِرَّ حَتَّى تُنفِقُوا مِمَّا تُحِبُّونَ وَمَا تُنفِقُوا مِن شَيْءٍ فَإِنَّ اللَّهَ بِهِ عَلِيمٌ } ما المقصود بـ (البر)؟ وما السبيل للحصول عليه ؟ وكيف يكون الانفاق؟",
+      "answer": "المقصود بـ (البر): الخير والجنة.\n  \nالسبيل للحصول عليه: الإنفاق في سبيل الله من أحب الأموال إليكم. والله يعلم كل شيء ينفقه العبد في سبيل مرضاة ربه.\n\nالسبيل للحصول عليه: الإنفاق في سبيل الله من أحب الأموال إليكم. والله يعلم كل شيء ينفقه العبد في سبيل مرضاة ربه.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/e8167fa4",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/e8167fa4",
+      "answerSource": "https://wahid.ai/q/islamic/e8167fa4",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني (الموصل)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/e8167fa4"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني (المحاولات)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/e8167fa4"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/e8167fa4"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/e8167fa4"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول (تطبيقي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/e8167fa4"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-islamic-51699806",
+      "subject": "islamic",
+      "concept": "التربية الإسلاميةسورة النساء",
+      "question": "اكتب من سورة النساء من قوله تعالى { يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ ... } الى قوله { ... قَوْلاً مَعْرُوفًا } واضبط أواخر ما تكتبه.",
+      "answer": "بسم الله الرحمن الرحيم\n  \n{ يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيرًا وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا \\* وَآتُواْ الْيَتَامَى أَمْوَالَهُمْ وَلَا تَتَبَدَّلُوا الْخَبِيثَ بِالطَّيِّبِ وَلَا تَأْكُلُوا أَمْوَالَهُمْ إِلَى أَمْوَالِكُمْ إِنَّهُ كَانَ حُوبًا كَبِيرًا \\* وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَى فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَى وَثُلَاثَ وَرُبَاعَ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً أَوْ مَا مَلَكَتْ أَيْمَانُكُمْ ذَلِكَ أَدْنَى أَلَّا تَعُولُوا \\* وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً فَإِن طِبْنَ لَكُمْ عَن شَيْءٍ مِّنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَّرِيئًا \\* وَلَا تُؤْتُوا السُّفَهَاءَ أَمْوَالَكُمُ الَّتِي جَعَلَ اللَّهُ لَكُمْ قِيَامًا وَارْزُقُوهُمْ فِيهَا وَاكْسُوهُمْ وَقُولُوا لَهُمْ قَوْلاً مَّعْرُوفًا }  \nصدق الله العظيم\n\n{ يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالاً كَثِيرًا وَنِسَاءً وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا \\* وَآتُواْ الْيَتَامَى أَمْوَالَهُمْ وَلَا تَتَبَدَّلُوا الْخَبِيثَ بِالطَّيِّبِ وَلَا تَأْكُلُوا أَمْوَالَهُمْ إِلَى أَمْوَالِكُمْ إِنَّهُ كَانَ حُوبًا كَبِيرًا \\* وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَى فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَى وَثُلَاثَ وَرُبَاعَ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً أَوْ مَا مَلَكَتْ أَيْمَانُكُمْ ذَلِكَ أَدْنَى أَلَّا تَعُولُوا \\* وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً فَإِن طِبْنَ لَكُمْ عَن شَيْءٍ مِّنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَّرِيئًا \\* وَلَا تُؤْتُوا السُّفَهَاءَ أَمْوَالَكُمُ الَّتِي جَعَلَ اللَّهُ لَكُمْ قِيَامًا وَارْزُقُوهُمْ فِيهَا وَاكْسُوهُمْ وَقُولُوا لَهُمْ قَوْلاً مَّعْرُوفًا }\n\nصدق الله العظيم",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/51699806",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/51699806",
+      "answerSource": "https://wahid.ai/q/islamic/51699806",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/51699806"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/51699806"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول (خارج القطر)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/51699806"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/51699806"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول (علمي)",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/51699806"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 5 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-english-472281c9",
+      "subject": "english",
+      "concept": "اللغة الانكليزيةReading - Police Officer's Duties",
+      "question": "Why do some officers direct traffic? لماذا ينظم بعض رجال الشرطة المرور؟",
+      "answer": "to make sure that the drivers can use the roads easily and without having accidents.  \nOr: to avoid accidents.  \nOr: to let the drivers drive safely.\n\nOr: to avoid accidents.\n\nOr: to let the drivers drive safely.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2015–2020",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/472281c9",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/472281c9",
+      "answerSource": "https://wahid.ai/q/english/472281c9",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول - نازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/472281c9"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول - خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/472281c9"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني - تكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/472281c9"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 3 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-english-24a79694",
+      "subject": "english",
+      "concept": "اللغة الانكليزيةGrammar - Suggestions",
+      "question": "Go to the shops before the plane leaves. (suggestion) نذهب للمتاجر قبل مغادرة الطائرة. (اقتراح)",
+      "answer": "We could go to the shops before the plane leaves.  \nOr) Shall we go to the shops before the plane leaves?  \nOr) Let's go to the shops before the plane leaves.\n\nOr) Shall we go to the shops before the plane leaves?\n\nOr) Let's go to the shops before the plane leaves.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2015–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/24a79694",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/24a79694",
+      "answerSource": "https://wahid.ai/q/english/24a79694",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/24a79694"
+        },
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/24a79694"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/24a79694"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/24a79694"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/24a79694"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 5 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-physics-789828bd",
+      "subject": "physics",
+      "concept": "الفيزياءاكتشاف فراداي",
+      "question": "وضح بنشاط ظاهرة الحث الكهرومغناطيسي ؟ ذاكرا الاستنتاج الذي توصلت اليه من خلال النشاط ؟ ( أو اشرح نشاطاً لتوضيح ظاهرة الحث الكهرومغناطيسي )",
+      "answer": "أدوات النشاط: ملفان سلكيان مجوفان، كلفانوميتر، ساق مغناطيسية، اسلاك توصيل، بطارية، مفتاح كهربائي.  \nخطوات النشاط: (1) نربط طرفي الملف بالكلفانوميتر. عند تحريك المغناطيس (تقريب/ابعاد) ينحرف المؤشر (تولد تيار محتث). عند السكون لا ينحرف. (2) استخدام ملفين (ابتدائي وثانوي). تحريك الابتدائي امام الثانوي يولد تيارا محتثا في الثانوي. (3) فتح وغلق المفتاح في دائرة الملف الابتدائي يولد تيارا محتثا لحظيا في الثانوي.  \nالاستنتاج: تستحث قوة دافعة كهربائية محتثة () وينساب تيار محتث () في دائرة كهربائية مقفلة فقط عند حصول تغير في الفيض المغناطيسي الذي يخترق تلك الدائرة لوحدة الزمن.\n\nخطوات النشاط: (1) نربط طرفي الملف بالكلفانوميتر. عند تحريك المغناطيس (تقريب/ابعاد) ينحرف المؤشر (تولد تيار محتث). عند السكون لا ينحرف. (2) استخدام ملفين (ابتدائي وثانوي). تحريك الابتدائي امام الثانوي يولد تيارا محتثا في الثانوي. (3) فتح وغلق المفتاح في دائرة الملف الابتدائي يولد تيارا محتثا لحظيا في الثانوي.\n\nالاستنتاج: تستحث قوة دافعة كهربائية محتثة () وينساب تيار محتث () في دائرة كهربائية مقفلة فقط عند حصول تغير في الفيض المغناطيسي الذي يخترق تلك الدائرة لوحدة الزمن.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 6,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/789828bd",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/789828bd",
+      "answerSource": "https://wahid.ai/q/physics/789828bd",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول - أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        },
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي - أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث - تكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/789828bd"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 7 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-physics-a0bcf20f",
+      "subject": "physics",
+      "concept": "الفيزياءالعازل الكهربائي",
+      "question": "اذكر فائدتين عمليتين تتحققان من ادخال مادة عازلة كهربائيا تملأ الحيز بين صفيحتي متسعة ذات الصفيحتين المتوازيتين بدلا من الهواء ؟",
+      "answer": "1. زيادة سعة المتسعة ().  \n2. منع الانهيار الكهربائي المبكر للعازل بين صفيحتيها عند تسليط فرق جهد كبير بين صفيحتيها.\n\n2. منع الانهيار الكهربائي المبكر للعازل بين صفيحتيها عند تسليط فرق جهد كبير بين صفيحتيها.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/a0bcf20f",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/a0bcf20f",
+      "answerSource": "https://wahid.ai/q/physics/a0bcf20f",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول - الأنبار",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a0bcf20f"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثالث - المؤجلين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a0bcf20f"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني - خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a0bcf20f"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a0bcf20f"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a0bcf20f"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-physics-854195a1",
+      "subject": "physics",
+      "concept": "الفيزياءالأطياف",
+      "question": "ما المقصود بـ ( خطوط فرانهوفر ) ؟ وما سبب ظهورها ؟",
+      "answer": "خطوط فرانهوفر : هي خطوط سوداء ( خطوط امتصاص ) تظهر في طيف الشمس المستمر ، عددها ما يقارب 600 خط .  \nسبب ظهورها : ان الغازات حول الشمس وفي جو الأرض ( الاقل توهجاً من باطن الشمس ) تمتص من الطيف المستمر للشمس الاطوال الموجية التي تبعثها هذه الغازات فيما لو كانت متوهجة ( وهذا ما يسمى بطيف الامتصاص الخطي للشمس ) .\n\nسبب ظهورها : ان الغازات حول الشمس وفي جو الأرض ( الاقل توهجاً من باطن الشمس ) تمتص من الطيف المستمر للشمس الاطوال الموجية التي تبعثها هذه الغازات فيما لو كانت متوهجة ( وهذا ما يسمى بطيف الامتصاص الخطي للشمس ) .",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2016–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/854195a1",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/854195a1",
+      "answerSource": "https://wahid.ai/q/physics/854195a1",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني - خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/854195a1"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/854195a1"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/854195a1"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/854195a1"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/854195a1"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/854195a1"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-physics-ed81d3a1",
+      "subject": "physics",
+      "concept": "الفيزياءالعازل الكهربائي",
+      "question": "اذكر نشاط يبين تأثير إدخال العازل الكهربائي بين صفيحتي متسعة مشحونة ومفصولة عن البطارية في مقدار فرق الجهد الكهربائي بينهما ( تجربة فراداي ) وما تأثيره في سعة المتسعة ؟",
+      "answer": "أدوات النشاط: متسعة ذات الصفيحتين المتوازيتين (العازل بينهما هواء) غير مشحونة، بطارية فولطيتها مناسبة، جهاز فولطميتر، أسلاك توصيل، لوح من مادة عازلة كهربائيا (ثابت عزلها K).  \nخطوات النشاط:  \n1. نربط احد قطبي البطارية بإحدى الصفيحتين ثم نربط القطب الآخر بالصفيحة الثانية ستنشحن إحدى الصفيحتين بالشحنة الموجبة والأخرى بالشحنة السالبة.  \n2. نفصل البطارية عن الصفيحتين.  \n3. نربط الطرف الموجب للفولطميتر بالصفيحة الموجبة ونربط طرفه السالب بالصفيحة السالبة نلاحظ انحراف مؤشر الفولطميتر عند قراءة معينة ويعني ذلك تولد فرق جهد كهربائي () بين صفيحتي المتسعة المشحونة في الحالة التي يكون فيها الهواء هو العازل بينهما.  \n4. ندخل اللوح العازل بين صفيحتي المتسعة المشحونة نلاحظ حصول نقصان في قراءة الفولطميتر ().  \nنستنتج من النشاط:  \nإدخال مادة عازلة كهربائيا ثابت عزلها (K) بين صفيحتي المتسعة المشحونة يتسبب في إنقاص فرق الجهد الكهربائي بينهما بنسبة مقدارها ثابت العزل (K) فتكون .  \nونتيجة لنقصان فرق الجهد بين الصفيحتين تزداد سعة المتسعة طبقا للمعادلة بثبوت مقدار الشحنة (Q) اي ان سعة المتسعة بوجود العازل الكهربائي تزداد بالعامل (K) فتكون .\n\nخطوات النشاط:\n\n1. نربط احد قطبي البطارية بإحدى الصفيحتين ثم نربط القطب الآخر بالصفيحة الثانية ستنشحن إحدى الصفيحتين بالشحنة الموجبة والأخرى بالشحنة السالبة.\n\n2. نفصل البطارية عن الصفيحتين.\n\n3. نربط الطرف الموجب للفولطميتر بالصفيحة الموجبة ونربط طرفه السالب بالصفيحة السالبة نلاحظ انحراف مؤشر الفولطميتر عند قراءة معينة ويعني ذلك تولد فرق جهد كهربائي () بين صفيحتي المتسعة المشحونة في الحالة التي يكون فيها الهواء هو العازل بينهما.\n\n4. ندخل اللوح العازل بين صفيحتي المتسعة المشحونة نلاحظ حصول نقصان في قراءة الفولطميتر ().\n\nنستنتج من النشاط:\n\nإدخال مادة عازلة كهربائيا ثابت عزلها (K) بين صفيحتي المتسعة المشحونة يتسبب في إنقاص فرق الجهد الكهربائي بينهما بنسبة مقدارها ثابت العزل (K) فتكون .\n\nونتيجة لنقصان فرق الجهد بين الصفيحتين تزداد سعة المتسعة طبقا للمعادلة بثبوت مقدار الشحنة (Q) اي ان سعة المتسعة بوجود العازل الكهربائي تزداد بالعامل (K) فتكون .",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/ed81d3a1",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/ed81d3a1",
+      "answerSource": "https://wahid.ai/q/physics/ed81d3a1",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/ed81d3a1"
+        },
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي - تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/ed81d3a1"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/ed81d3a1"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث - أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/ed81d3a1"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/ed81d3a1"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-physics-a19335bb",
+      "subject": "physics",
+      "concept": "الفيزياءخصائص الموجات الكهرومغناطيسية",
+      "question": "ما اهم خصائص الموجات الكهرومغناطيسية ؟",
+      "answer": "1. تنتشر بخطوط مستقيمة وتنعكس وتنكسر وتتداخل وتستقطب وتحيد.\n  \n2. تتألف من مجالين كهربائي ومغناطيسي متلازمين ومتغيرين مع الزمن وبمستويين متعامدين وعموديين على خط الانتشار.  \n3. موجات مستعرضة.  \n4. تنتشر في الفراغ بسرعة الضوء.  \n5. تتوزع طاقتها بالتساوي بين المجالين.\n\n2. تتألف من مجالين كهربائي ومغناطيسي متلازمين ومتغيرين مع الزمن وبمستويين متعامدين وعموديين على خط الانتشار.\n\n3. موجات مستعرضة.\n\n4. تنتشر في الفراغ بسرعة الضوء.\n\n5. تتوزع طاقتها بالتساوي بين المجالين.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/a19335bb",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/a19335bb",
+      "answerSource": "https://wahid.ai/q/physics/a19335bb",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني - خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a19335bb"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول - أحيائي - أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a19335bb"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a19335bb"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني - تكميلي تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a19335bb"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول - أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a19335bb"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني - محاولات تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a19335bb"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-chemistry-70f11100",
+      "subject": "chemistry",
+      "concept": "الكيمياءنظرية أصرة التكافؤ",
+      "question": "اعتمادا على نظرية اصرة التكافؤ ما نوع التهجين والشكل الهندسي والصفة المغناطيسية للمعقد ؟ علما ان العدد الذري للنيكل 28 .",
+      "answer": "(). الليكند ضاغط قوي.\n  \nيحدث ازدواج للالكترونات في اوربيتال d.  \nالتهجين: .  \nالشكل الهندسي: مربع مستوي.  \nالصفة المغناطيسية: دايا مغناطيسي (لعدم وجود الكترونات منفردة).\n\nيحدث ازدواج للالكترونات في اوربيتال d.\n\nالتهجين: .\n\nالشكل الهندسي: مربع مستوي.\n\nالصفة المغناطيسية: دايا مغناطيسي (لعدم وجود الكترونات منفردة).",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2015–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/70f11100",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/70f11100",
+      "answerSource": "https://wahid.ai/q/chemistry/70f11100",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/70f11100"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/70f11100"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/70f11100"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 4 ظهوراً تاريخياً؛ التطبيق يحتسب 3 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-chemistry-535eae46",
+      "subject": "chemistry",
+      "concept": "الكيمياءالمعقدات التناسقية",
+      "question": "ما الفرق بين الملح المزدوج والمركب التناسقي (المعقد) ؟ وضح ذلك مع المثال.",
+      "answer": "الملح المزدوج: هو مركب اضافة مستقر يعطي عند اذابته في الماء كافة الايونات المكونة له بحيث يحتفظ كل ايون بصفاته المستقلة، مثل ملح مور .\n  \nالمركب التناسقي (المعقد): هو مركب اضافة مستقر لكنه عند اذابته في الماء لا يعطي كافة الايونات المكونة له، حيث يختفي قسم منها ضمن الايون المعقد، مثل حيث لا يعطي كشف ايون الحديد ولا السيانيد.\n\nالمركب التناسقي (المعقد): هو مركب اضافة مستقر لكنه عند اذابته في الماء لا يعطي كافة الايونات المكونة له، حيث يختفي قسم منها ضمن الايون المعقد، مثل حيث لا يعطي كشف ايون الحديد ولا السيانيد.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/535eae46",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/535eae46",
+      "answerSource": "https://wahid.ai/q/chemistry/535eae46",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/535eae46"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/535eae46"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/535eae46"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 4 ظهوراً تاريخياً؛ التطبيق يحتسب 3 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-2c5d07a8",
+      "subject": "biology",
+      "concept": "الأحياءالنسيج الضام",
+      "question": "ما موقع واهمية (وظيفة) كل مما يأتي: 1. الخلية البدينة 2. الهستامين 3. الهيبارين",
+      "answer": "1- الخلية البدينة:\n  \n- الموقع: احدى خلايا النسيج الضام.  \n- الوظيفة: تحتوي على الهستامين الذي يلعب دوراً في تقلص العضلات الملساء ضمن القصيبات الرئوية كما يقوم بتوسيع الشعيرات الدموية من اجل زيادة قابليتها النضوحية، وتحتوي على الهيبارين الذي يمنع تخثر الدم.  \n  \n2- الهستامين:  \n- الموقع: الخلية البدينة.  \n- الوظيفة: يلعب دوراً في تقلص العضلات الملساء ضمن القصيبات الرئوية كما يقوم بتوسيع الشعيرات الدموية من اجل زيادة قابليتها النضوحية.  \n  \n3- الهيبارين:  \n- الموقع: الخلية البدينة.  \n- الوظيفة: يمنع تخثر الدم.\n\n- الموقع: احدى خلايا النسيج الضام.\n\n- الوظيفة: تحتوي على الهستامين الذي يلعب دوراً في تقلص العضلات الملساء ضمن القصيبات الرئوية كما يقوم بتوسيع الشعيرات الدموية من اجل زيادة قابليتها النضوحية، وتحتوي على الهيبارين الذي يمنع تخثر الدم.\n\n2- الهستامين:\n\n- الموقع: الخلية البدينة.\n\n- الوظيفة: يلعب دوراً في تقلص العضلات الملساء ضمن القصيبات الرئوية كما يقوم بتوسيع الشعيرات الدموية من اجل زيادة قابليتها النضوحية.\n\n3- الهيبارين:\n\n- الموقع: الخلية البدينة.\n\n- الوظيفة: يمنع تخثر الدم.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2c5d07a8",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2c5d07a8",
+      "answerSource": "https://wahid.ai/q/biology/2c5d07a8",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        },
+        {
+          "year": 2018,
+          "round": "خارج القطر - الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2c5d07a8"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 9 ظهوراً تاريخياً؛ التطبيق يحتسب 7 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-bf5690bc",
+      "subject": "biology",
+      "concept": "الأحياءالأنسجة العضلية",
+      "question": "قارن بين العضلات الهيكلية والقلبية والملساء (من حيث الحجم والخيوط)؟",
+      "answer": "العضلات الملساء:\n  \n- شكل الليف العضلي: مغزلي مدبب النهايتين سميك في الوسط ونحيف في الجانبين.  \n- حجم الليف العضلي: صغير وقصير.  \n- الخيوط العضلية: مبعثرة غير مخططة.  \n- النواة: مفردة مركزية الموقع.  \n- الفعل: لا ارادية.  \n- الموقع: توجد في جدران الأمعاء والمعدة والاوعية الدموية والأعضاء المجوفة.  \n  \nالعضلات الهيكلية:  \n- شكل الليف العضلي: أسطواني طويل غير متفرع.  \n- حجم الليف العضلي: كبير وطويل.  \n- الخيوط العضلية: منتظمة وذات خطوط مستعرضة.  \n- النواة: متعدد الانوية وتكون الانوية محيطية الموقع.  \n- الفعل: ارادية.  \n- الموقع: توجد مرتبطة مع العظم بواسطة الاوتار.  \n  \nالعضلات القلبية:  \n- شكل الليف العضلي: أسطواني متفرع أقصر من ليف العضلة الهيكلية.  \n- حجم الليف العضلي: أصغر من الليف العضلي الهيكلي.  \n- الخيوط العضلية: منتظمة وذات خطوط مستعرضة.  \n- النواة: مفردة مركزية الموقع.  \n- الفعل: لا ارادية.  \n- الموقع: توجد في جدران القلب فقط.\n\n- شكل الليف العضلي: مغزلي مدبب النهايتين سميك في الوسط ونحيف في الجانبين.\n\n- حجم الليف العضلي: صغير وقصير.\n\n- الخيوط العضلية: مبعثرة غير مخططة.\n\n- النواة: مفردة مركزية الموقع.\n\n- الفعل: لا ارادية.\n\n- الموقع: توجد في جدران الأمعاء والمعدة والاوعية الدموية والأعضاء المجوفة.\n\nالعضلات الهيكلية:\n\n- شكل الليف العضلي: أسطواني طويل غير متفرع.\n\n- حجم الليف العضلي: كبير وطويل.\n\n- الخيوط العضلية: منتظمة وذات خطوط مستعرضة.\n\n- النواة: متعدد الانوية وتكون الانوية محيطية الموقع.\n\n- الفعل: ارادية.\n\n- الموقع: توجد مرتبطة مع العظم بواسطة الاوتار.\n\nالعضلات القلبية:\n\n- شكل الليف العضلي: أسطواني متفرع أقصر من ليف العضلة الهيكلية.\n\n- حجم الليف العضلي: أصغر من الليف العضلي الهيكلي.\n\n- الخيوط العضلية: منتظمة وذات خطوط مستعرضة.\n\n- النواة: مفردة مركزية الموقع.\n\n- الفعل: لا ارادية.\n\n- الموقع: توجد في جدران القلب فقط.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/bf5690bc",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/bf5690bc",
+      "answerSource": "https://wahid.ai/q/biology/bf5690bc",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bf5690bc"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bf5690bc"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bf5690bc"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bf5690bc"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bf5690bc"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bf5690bc"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 9 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-638aa1ca",
+      "subject": "biology",
+      "concept": "الأحياءالنقل النشط أو الفعال",
+      "question": "ما موقع وأهمية (وظيفة) المادة الحاملة؟",
+      "answer": "الموقع: في غشاء الخلية.\n  \nالأهمية: تتحد مع مادة اخرى جزيء أو أيون تحتاجها الخلية وتتحرك باتجاه السطح الداخلي للغشاء حيث تنفصل المادة المنقولة داخل السايتوبلازم.\n\nالأهمية: تتحد مع مادة اخرى جزيء أو أيون تحتاجها الخلية وتتحرك باتجاه السطح الداخلي للغشاء حيث تنفصل المادة المنقولة داخل السايتوبلازم.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 6,
+        "yearRange": "2018–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/638aa1ca",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/638aa1ca",
+      "answerSource": "https://wahid.ai/q/biology/638aa1ca",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/638aa1ca"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 9 ظهوراً تاريخياً؛ التطبيق يحتسب 7 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-31b83207",
+      "subject": "biology",
+      "concept": "الأحياءالنسيج الضام",
+      "question": "ما موقع واهمية (وظيفة): 1. الصفيحات الدموية 2. الخلايا الخثرية",
+      "answer": "1- الصفيحات الدموية:\n  \n- الموقع: توجد في دم الثديات.  \n- الوظيفة: تحرر انزيم ثرومبو بلاستين الذي يلعب دوراً مهماً في عملية تخثر الدم. وكذلك تحتوي على السيروتونين الذي يساعد في تقلص الاوعية الدموية الصغيرة.  \n  \n2- الخلايا الخثرية:  \n- الموقع: توجد في الفقريات الاوطأ من الثديات في سلم التطور مثل الطيور والبرمائيات.  \n- الوظيفة: تشابه الصفيحات الدموية في الوظيفة (حيث انها تحرر انزيم ثرومبو بلاستين الذي يلعب دوراً مهماً في عملية تخثر الدم).\n\n- الموقع: توجد في دم الثديات.\n\n- الوظيفة: تحرر انزيم ثرومبو بلاستين الذي يلعب دوراً مهماً في عملية تخثر الدم. وكذلك تحتوي على السيروتونين الذي يساعد في تقلص الاوعية الدموية الصغيرة.\n\n2- الخلايا الخثرية:\n\n- الموقع: توجد في الفقريات الاوطأ من الثديات في سلم التطور مثل الطيور والبرمائيات.\n\n- الوظيفة: تشابه الصفيحات الدموية في الوظيفة (حيث انها تحرر انزيم ثرومبو بلاستين الذي يلعب دوراً مهماً في عملية تخثر الدم).",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 5,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/31b83207",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/31b83207",
+      "answerSource": "https://wahid.ai/q/biology/31b83207",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/31b83207"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 9 ظهوراً تاريخياً؛ التطبيق يحتسب 7 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-f3900b68",
+      "subject": "biology",
+      "concept": "الأحياءالنسيج الضام",
+      "question": "قارن بين البلازما واللمف",
+      "answer": "بلازما الدم:\n  \n1- سائل متجانس يمكن الحصول عليه بترشيح الدم ويكون بلون اصفر فاتح ويمثل المادة البينية لنسيج الدم.  \n2- يتركب من (90%) من الماء و (10%) يمثل مواد صلبة مثل البروتينات والهورمونات والانزيمات واملاح لا عضوية وكلوكوز.  \n3- عملية التخثر اسرع.  \n4- الخثرة تكون صلبة.  \n5- لا يحتوي على خلايا لمفية.  \n  \nاللمف:  \n1- سائل يتجمع من الانسجة ويرجع الى مجرى الدم بواسطة اوعية لمفاوية وهو نسيج ضام متخصص.  \n2- يشبه البلازما في التركيب الا ان محتواه البروتيني اقل.  \n3- عملية التخثر ابطأ.  \n4- الخثرة تكون لينة.  \n5- يحتوي على خلايا لمفية بالدرجة الرئيسية.\n\n1- سائل متجانس يمكن الحصول عليه بترشيح الدم ويكون بلون اصفر فاتح ويمثل المادة البينية لنسيج الدم.\n\n2- يتركب من (90%) من الماء و (10%) يمثل مواد صلبة مثل البروتينات والهورمونات والانزيمات واملاح لا عضوية وكلوكوز.\n\n3- عملية التخثر اسرع.\n\n4- الخثرة تكون صلبة.\n\n5- لا يحتوي على خلايا لمفية.\n\nاللمف:\n\n1- سائل يتجمع من الانسجة ويرجع الى مجرى الدم بواسطة اوعية لمفاوية وهو نسيج ضام متخصص.\n\n2- يشبه البلازما في التركيب الا ان محتواه البروتيني اقل.\n\n3- عملية التخثر ابطأ.\n\n4- الخثرة تكون لينة.\n\n5- يحتوي على خلايا لمفية بالدرجة الرئيسية.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f3900b68",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f3900b68",
+      "answerSource": "https://wahid.ai/q/biology/f3900b68",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3900b68"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3900b68"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3900b68"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3900b68"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3900b68"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-9eab4255",
+      "subject": "biology",
+      "concept": "الأحياءالانقسام الاختزالي",
+      "question": "قارن بين الانقسام الخيطي والانقسام الاختزالي؟",
+      "answer": "الانقسام الخيطي:\n  \n1- انقسام واحد.  \n2- تتكون خليتين متماثلتين من كل انقسام.  \n3- الخلية المتكونة متماثلة وراثياً.  \n4- عدد الكروموسومات في الخليتين المتكونتين يماثل عددها في الخلية الأم.  \n5- يحصل انقسام في الخلايا الجسمية.  \n6- يحصل الانقسام خلال دورة الحياة بشكل مستمر.  \n7- يشارك هذا الانقسام في النمو واصلاح التلف في الخلايا والتكاثر اللاجنسي.  \n  \nالانقسام الاختزالي:  \n1- انقسامين.  \n2- تتكون أربع خلايا غير متماثلة من كل انقسام.  \n3- الخلايا مختلفة وراثياً.  \n4- عدد الكروموسومات في الخلايا المتكونة نصف العدد الموجود في الخلية الأم.  \n5- يحصل الانقسام في الخلايا الجنسية (الامشاج).  \n6- يحصل بعد النضج الجنسي فقط.  \n7- يشارك في التكاثر الجنسي ونقل المادة الوراثية من الأباء الى الابناء.\n\n1- انقسام واحد.\n\n2- تتكون خليتين متماثلتين من كل انقسام.\n\n3- الخلية المتكونة متماثلة وراثياً.\n\n4- عدد الكروموسومات في الخليتين المتكونتين يماثل عددها في الخلية الأم.\n\n5- يحصل انقسام في الخلايا الجسمية.\n\n6- يحصل الانقسام خلال دورة الحياة بشكل مستمر.\n\n7- يشارك هذا الانقسام في النمو واصلاح التلف في الخلايا والتكاثر اللاجنسي.\n\nالانقسام الاختزالي:\n\n1- انقسامين.\n\n2- تتكون أربع خلايا غير متماثلة من كل انقسام.\n\n3- الخلايا مختلفة وراثياً.\n\n4- عدد الكروموسومات في الخلايا المتكونة نصف العدد الموجود في الخلية الأم.\n\n5- يحصل الانقسام في الخلايا الجنسية (الامشاج).\n\n6- يحصل بعد النضج الجنسي فقط.\n\n7- يشارك في التكاثر الجنسي ونقل المادة الوراثية من الأباء الى الابناء.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2019–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/9eab4255",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/9eab4255",
+      "answerSource": "https://wahid.ai/q/biology/9eab4255",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9eab4255"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9eab4255"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9eab4255"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9eab4255"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9eab4255"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-030a16fb",
+      "subject": "biology",
+      "concept": "الأحياءالأنسجة الضامة المتخصصة",
+      "question": "قارن بين البلازما (بلازما الدم) واللمف؟",
+      "answer": "بلازما الدم:\n  \n1- سائل متجانس يمكن الحصول عليه بترشيح الدم ويكون بلون اصفر فاتح ويمثل المادة البينية لنسيج الدم.  \n2- يتركب من (90%) من الماء و (10%) يمثل مواد صلبة مثل البروتينات والهورمونات والانزيمات واملاح الاعضوية وكلوكوز.  \n3- عملية التخثر اسرع.  \n4- الخثرة تكون صلبة.  \n5- لا يحتوي على خلايا لمفية.  \n  \nاللمف:  \n1- سائل يتجمع من الانسجة ويرجع الى مجرى الدم بواسطة اوعية لمفاوية وهو نسيج ضام متخصص.  \n2- يشبه البلازما في التركيب الا ان محتواه البروتيني اقل.  \n3- عملية التخثر ابطأ.  \n4- الخثرة تكون لينة.  \n5- يحتوي على خلايا لمفية بالدرجة الرئيسية.\n\n1- سائل متجانس يمكن الحصول عليه بترشيح الدم ويكون بلون اصفر فاتح ويمثل المادة البينية لنسيج الدم.\n\n2- يتركب من (90%) من الماء و (10%) يمثل مواد صلبة مثل البروتينات والهورمونات والانزيمات واملاح الاعضوية وكلوكوز.\n\n3- عملية التخثر اسرع.\n\n4- الخثرة تكون صلبة.\n\n5- لا يحتوي على خلايا لمفية.\n\nاللمف:\n\n1- سائل يتجمع من الانسجة ويرجع الى مجرى الدم بواسطة اوعية لمفاوية وهو نسيج ضام متخصص.\n\n2- يشبه البلازما في التركيب الا ان محتواه البروتيني اقل.\n\n3- عملية التخثر ابطأ.\n\n4- الخثرة تكون لينة.\n\n5- يحتوي على خلايا لمفية بالدرجة الرئيسية.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/030a16fb",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/030a16fb",
+      "answerSource": "https://wahid.ai/q/biology/030a16fb",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/030a16fb"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/030a16fb"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/030a16fb"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/030a16fb"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/030a16fb"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-cfa9aef0",
+      "subject": "biology",
+      "concept": "الأحياءالبلاستيدات",
+      "question": "اذكر أنواع وأهمية البلاستيدات؟",
+      "answer": "1. البلاستيدات الملونة: تحتوي صبغات مختلفة تعطي الوان الازهار والثمار.\n  \n2. البلاستيدات عديمة اللون: تشكل مراكز لتحويل سكر الكلوكوز الى سكريات متعددة مثل النشاء او الى شحوم وبروتينات.  \n3. البلاستيدات الخضر: تساهم في عملية البناء الضوئي.\n\n2. البلاستيدات عديمة اللون: تشكل مراكز لتحويل سكر الكلوكوز الى سكريات متعددة مثل النشاء او الى شحوم وبروتينات.\n\n3. البلاستيدات الخضر: تساهم في عملية البناء الضوئي.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/cfa9aef0",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/cfa9aef0",
+      "answerSource": "https://wahid.ai/q/biology/cfa9aef0",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cfa9aef0"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cfa9aef0"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cfa9aef0"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cfa9aef0"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cfa9aef0"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cfa9aef0"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
+    },
+    {
+      "id": "wahid-biology-6b4395f8",
+      "subject": "biology",
+      "concept": "الأحياءالنسيج العضلي",
+      "question": "بماذا تمتاز العضلات الملساء ؟ / ما مميزات العضلات الملساء ؟ / اذكر ميزتين فقط : العضلات الملساء ؟",
+      "answer": "ج/ 1. خلاياها او اليافها مغزلية الشكل بنهايتين مستدقتين وتكون سميكة عند الوسط ورقيقة في النهايات.\n  \n2. يحاط الليف العضلي بغشاء عضلي.  \n3. النواة فيها مركزية الموقع.  \n4. فعل العضلة يكون لا ارادياً.  \n5. توجد العضلات الملساء في جدران الامعاء والمعدة والاوعية الدموية وغير ذلك من الاعضاء الداخلية المجوفة.\n\n2. يحاط الليف العضلي بغشاء عضلي.\n\n3. النواة فيها مركزية الموقع.\n\n4. فعل العضلة يكون لا ارادياً.\n\n5. توجد العضلات الملساء في جدران الامعاء والمعدة والاوعية الدموية وغير ذلك من الاعضاء الداخلية المجوفة.",
+      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/6b4395f8",
+        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/6b4395f8",
+      "answerSource": "https://wahid.ai/q/biology/6b4395f8",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "اسئلة النازحين - الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6b4395f8"
+        },
+        {
+          "year": 2018,
+          "round": "خارج القطر - الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6b4395f8"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6b4395f8"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6b4395f8"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6b4395f8"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6b4395f8"
+        }
+      ],
+      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
     }
   ]
 }
