@@ -22,6 +22,10 @@ function card(q,n,global){
  if(kind==="reading_passage"&&Array.isArray(q.subQuestions)){
    const sub=q.subQuestions.map((item,i)=>'<div class="subqa"><div class="subq">'+esc(item.question)+'</div><div class="suba"><b>Answer:</b> '+esc(item.answer)+'</div></div>').join('');
    answerMarkup='<section class="passage-panel"><div class="passage-heading">Passage • مضمون القطعة</div><p>'+esc(q.passageSummary||"")+'</p><small>هذا ملخص للقطعة المنشورة، وليس بديلاً عن نص الورقة الأصلي.</small></section><section class="answer-block"><div class="answer-heading"><b>أسئلة القطعة وأجوبتها</b><small>Reading Comprehension</small></div><div class="subqa-list">'+sub+'</div>'+sourceLine+'</section>';
+ }else if(kind==="fill_blank"&&Array.isArray(q.blankItems)){
+   const blanks=q.blankItems.map((item,i)=>'<div class="blank-item"><div class="blank-prompt"><span>'+(i+1)+'.</span> '+esc(item.prompt)+'</div><div class="blank-answer"><b>الجواب:</b> <u>'+esc(item.answer)+'</u></div></div>').join('');
+   const bank=Array.isArray(q.wordBank)?'<div class="word-bank"><b>Word Bank:</b> '+q.wordBank.map(esc).join(' • ')+'</div>':'';
+   answerMarkup='<section class="answer-block"><div class="answer-heading"><b>حل الفراغات</b><small>'+esc(q.answerType||"")+'</small></div>'+bank+'<div class="blank-list">'+blanks+'</div>'+sourceLine+'</section>';
  }else{
    const heading=kind==="fill_blank"?"مفاتيح الفراغات":kind==="literature"?"جواب الأدب والنصوص":kind==="writing"?"نموذج الكتابة":kind==="grammar"?"الحل والتحويل":"الجواب";
    answerMarkup='<section class="answer-block"><div class="answer-heading"><b>'+heading+'</b><small>'+esc(q.answerType||"نوع الجواب غير محدد")+'</small></div><div class="answer-body">'+esc(q.answer)+'</div>'+(q.questionFormatNote?'<div class="format-note">'+esc(q.questionFormatNote)+'</div>':'')+sourceLine+'</section>';
