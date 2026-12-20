@@ -7322,6 +7322,124 @@
       ],
       "frequencyNote": "سؤال أدب وزاري واحد موثق في 2024 الدور الأول. الجواب والأبيات من حل مدرّسي المراجع، وليست ورقة جواب رسمية من الوزارة.",
       "questionType": "literature"
+    },
+    {
+      "id": "biology-fill-blanks-2024-round1",
+      "subject": "biology",
+      "concept": "الفراغات — أسئلة الأحياء الوزارية 2024",
+      "question": "املأ الفراغات لأربع من العبارات الآتية — س3/أ، الدور الأول 2024.",
+      "answer": "",
+      "answerType": "حل مدرّسي مراجع من ملازم تعليمية؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "نسخة امتحان 2024 وملازم أحياء تعليمية",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2024/06/blog-post_23.html",
+        "basis": "ورود فقرة الفراغات في ورقة 2024 الدور الأول، مع مطابقة المفاتيح بمراجع تعليمية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2024/06/blog-post_23.html",
+      "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "supportingSources": [
+        "https://www.stadiraq.com/PDF/1743978561.pdf",
+        "https://www.scribd.com/document/782592748/الذهبية-في-الاحياء-للسادس-الاحائي-للاستاذ-احمد-اللامي-2024"
+      ],
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2024/06/blog-post_23.html"
+        }
+      ],
+      "frequencyNote": "هذه بطاقة فراغات من نسخة واحدة (2024 الدور الأول)، وليست تكراراً. الأجوبة مراجعة من ملازم تعليمية وليست مفتاح الوزارة الرسمي.",
+      "questionType": "fill_blank",
+      "blankItems": [
+        {
+          "prompt": "الطفرات الجينية (المورثية) تضم نوعين هما ______ و ______.",
+          "answer": "الطفرات النقطية (الموضعية) والطفرات المضاعفة."
+        },
+        {
+          "prompt": "يمثل البوغ الفعال ______ ويسمى في مغطاة البذور ______.",
+          "answer": "الطور المشيجي الأنثوي غير الناضج؛ الكيس الجنيني."
+        },
+        {
+          "prompt": "من العوامل التي تؤدي إلى حدوث التشوهات الجنينية ______ و ______.",
+          "answer": "العوامل الوراثية والعوامل البيئية (الخارجية)."
+        },
+        {
+          "prompt": "في الدورة المبيضية تنتج هرمونات أنثوية هي ______ و ______.",
+          "answer": "الإستروجين (المودق) والبروجسترون."
+        },
+        {
+          "prompt": "يشمل النسيج المرستيمي الجانبي ______ و ______.",
+          "answer": "الكامبيوم الوعائي والكامبيوم الفليني."
+        }
+      ]
+    },
+    {
+      "id": "english-vocabulary-blanks-2024-round1",
+      "subject": "english",
+      "concept": "Vocabulary and Spelling — Fill in the blanks",
+      "question": "Complete each sentence with the suitable word from the box — 2024 First Round.",
+      "answer": "",
+      "answerType": "حل مباشر من بنك الكلمات في نص ورقة الامتحان المنشورة؛ غير منسوب إلى مفتاح رسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "نسخة أسئلة الإنكليزي 2024",
+        "sourceUrl": "https://www.amsebehm2017.com/2024/06/2024_12.html",
+        "basis": "س3/أ، بنك الكلمات وفراغاته في الدور الأول 2024."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.amsebehm2017.com/2024/06/2024_12.html",
+      "answerSource": "https://www.amsebehm2017.com/2024/06/2024_12.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://www.amsebehm2017.com/2024/06/2024_12.html"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ يعرض السؤال كفراغات فعلية مع الإجابة تحت كل جملة.",
+      "questionType": "fill_blank",
+      "wordBank": [
+        "tour guide",
+        "sick",
+        "reserve",
+        "skin",
+        "burnt",
+        "enrol"
+      ],
+      "blankItems": [
+        {
+          "prompt": "Shaumari is a nature ______ in Jordan.",
+          "answer": "reserve"
+        },
+        {
+          "prompt": "Waste is often ______ or buried.",
+          "answer": "burnt"
+        },
+        {
+          "prompt": "The ______ on my leg is very dry.",
+          "answer": "skin"
+        },
+        {
+          "prompt": "My sister is a ______. She takes tourists sightseeing in London every day.",
+          "answer": "tour guide"
+        },
+        {
+          "prompt": "Next year I plan to ______ on a course to improve my English.",
+          "answer": "enrol"
+        }
+      ]
     }
   ]
 }
