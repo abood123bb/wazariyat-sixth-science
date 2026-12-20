@@ -266,7 +266,7 @@
         "sourceUrl": "https://wahid.ai/q/english/7c0fbceb",
         "basis": "تكرار موضوع الكتابة 17 مرة حسب سجل المصدر"
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/english/7c0fbceb",
       "answerSource": "https://wahid.ai/pdf/english-repeated.pdf#page=1",
@@ -286,7 +286,8 @@
           "sourceTrackLabel": "السادس الإعدادي"
         }
       ],
-      "frequencyNote": "المصدر يذكر 17 تكراراً بين 2014 و2024. لم يقدّم ملخص الصفحة قائمة مفصلة بكل سنة ودور؛ لذلك لا نختلقها."
+      "frequencyNote": "المصدر يذكر 17 تكراراً بين 2014 و2024. لم يقدّم ملخص الصفحة قائمة مفصلة بكل سنة ودور؛ لذلك لا نختلقها.",
+      "frequencyReviewNote": "مخفي من عدد التكرار والعرض الوزاري لأن المصدر لا يقدّم قائمة ظهورات دقيقة لكل نسخة/دور؛ يلزم توثيق ورقة الامتحان قبل اعتماده."
     },
     {
       "id": "math-indefinite-integral",
@@ -336,7 +337,7 @@
         "sourceUrl": "https://wahid.ai/q/math/repeated",
         "basis": "السؤال نفسه مدرج ×5 في قائمة المتكرر؛ صفحة 2021 وصفحة 2024 تعرضانه ضمن أسئلة السنة"
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/math/repeated",
       "answerSource": "https://wahid.ai/q/math/repeated",
@@ -354,7 +355,8 @@
           "source": "https://wahid.ai/q/math/year/2024"
         }
       ],
-      "frequencyNote": "السؤال مدرج خمس مرات في بنك التكرار. لم ينشر المصدر في هذه الصفحة قائمة مفصلة بكل النسخ الخمس، لذلك لا نضع تواريخ غير متاحة."
+      "frequencyNote": "السؤال مدرج خمس مرات في بنك التكرار. لم ينشر المصدر في هذه الصفحة قائمة مفصلة بكل النسخ الخمس، لذلك لا نضع تواريخ غير متاحة.",
+      "frequencyReviewNote": "مخفي من عدد التكرار والعرض الوزاري لأن المصدر لا يقدّم قائمة ظهورات دقيقة لكل نسخة/دور؛ يلزم توثيق ورقة الامتحان قبل اعتماده."
     },
     {
       "id": "physics-photoelectric-quartz",
@@ -2576,12 +2578,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 7,
-        "yearRange": "2016–2025",
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2016–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/b1c9e2d2",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -2623,12 +2625,6 @@
           "round": "الدور الأول (أحيائي - المحاولات)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/b1c9e2d2"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/b1c9e2d2"
         }
       ],
       "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 7 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
@@ -2642,12 +2638,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
-        "yearRange": "2016–2025",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/eb98afd0",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -2675,12 +2671,6 @@
         {
           "year": 2024,
           "round": "الدور الأول (علمي)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/eb98afd0"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/eb98afd0"
         }
@@ -3770,12 +3760,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 6,
-        "yearsPresent": 5,
-        "yearRange": "2016–2025",
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2016–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/37476b97",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -3809,12 +3799,6 @@
         {
           "year": 2023,
           "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/37476b97"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/37476b97"
         }
@@ -3944,12 +3928,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 6,
-        "yearsPresent": 5,
-        "yearRange": "2016–2025",
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2016–2020",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/56252188",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -3983,12 +3967,6 @@
         {
           "year": 2020,
           "round": "الدور الثاني (المحاولات)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/56252188"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/56252188"
         }
@@ -5408,12 +5386,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 3,
-        "yearRange": "2016–2018",
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/dd88aa14",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -5429,12 +5407,6 @@
         {
           "year": 2017,
           "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/dd88aa14"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول (الامتحان الملغى)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/dd88aa14"
         },
@@ -5456,12 +5428,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 3,
-        "yearRange": "2016–2025",
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/0ab257ae",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -5482,19 +5454,7 @@
         },
         {
           "year": 2018,
-          "round": "الدور الأول (الامتحان الملغى)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/0ab257ae"
-        },
-        {
-          "year": 2018,
           "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/0ab257ae"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/0ab257ae"
         }
@@ -5510,12 +5470,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 4,
-        "yearRange": "2022–2025",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2022–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/cafbf64a",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -5539,12 +5499,6 @@
           "round": "الدور الثاني (المحاولات)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/cafbf64a"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/cafbf64a"
         }
       ],
       "frequencyNote": "المصدر يعرض 5 ظهوراً تاريخياً؛ التطبيق يحتسب 4 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات."
@@ -5558,12 +5512,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 3,
-        "yearRange": "2016–2025",
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/743996e0",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -5585,12 +5539,6 @@
         {
           "year": 2017,
           "round": "الدور الأول (خارج القطر)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/743996e0"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/743996e0"
         }
@@ -5660,12 +5608,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2016–2025",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/795d7519",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -5681,12 +5629,6 @@
         {
           "year": 2018,
           "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/795d7519"
-        },
-        {
-          "year": 2025,
-          "round": "أسئلة المناقشة",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/795d7519"
         }
@@ -6176,12 +6118,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 7,
-        "yearRange": "2015–2026",
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2025",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/7166631c",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -6221,12 +6163,6 @@
         {
           "year": 2025,
           "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/7166631c"
-        },
-        {
-          "year": 2026,
-          "round": "أسئلة الفصل",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/7166631c"
         }
@@ -6506,12 +6442,12 @@
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 4,
+        "questionCount": 3,
+        "yearsPresent": 3,
         "yearRange": "2016–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/14b277f2",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "عدد الظهورات الوزارية المفصلة بعد استبعاد أسئلة المناقشة/الفصل والامتحانات الملغاة؛ قد يختلف عن ملخص الفهرس الأصلي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -6521,12 +6457,6 @@
         {
           "year": 2016,
           "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/14b277f2"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول (الامتحان الملغى)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/14b277f2"
         },
