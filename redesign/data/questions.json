@@ -7267,28 +7267,28 @@
       "passageSummary": "The writer explains that online shopping saves time and effort. He orders a computer as a birthday present for his daughter, but the first delivery does not work. The company replaces it, and the writer advises buyers to use trusted sellers and read reviews.",
       "subQuestions": [
         {
-          "question": "1. What does the underlined pronoun “it” refer to?",
+          "question": "1. What does the pronoun “it” point to?",
           "answer": "The computer."
         },
         {
-          "question": "2. Why was the writer’s daughter happy?",
-          "answer": "Because the replacement computer arrived and it was great."
+          "question": "2. What made the writer’s daughter happy?",
+          "answer": "The replacement computer arrived and it worked well."
         },
         {
-          "question": "3. When the writer opened the box, he found some pens and books. (True / False)",
-          "answer": "False. He found a keyboard, a mouse, a screen and wires."
+          "question": "3. The box contained pens and books. (True / False)",
+          "answer": "False. It contained computer accessories and wires."
         },
         {
-          "question": "4. What is the main advantage of shopping online?",
-          "answer": "It saves time and effort, and people can shop at any time."
+          "question": "4. State the main benefit of shopping online.",
+          "answer": "It saves time and effort and is available at any time."
         },
         {
-          "question": "5. Why did the company send him a new computer?",
-          "answer": "Because the first computer did not work and he asked to send it back."
+          "question": "5. Why was the first computer replaced?",
+          "answer": "It did not work, so the writer asked the company to take it back."
         },
         {
-          "question": "6. The main idea of the passage is: (a) shopping in the mall (b) shopping online.",
-          "answer": "(b) shopping online."
+          "question": "6. Choose the main topic: shopping in malls or shopping online.",
+          "answer": "Shopping online."
         }
       ]
     },
@@ -7359,23 +7359,23 @@
       "questionType": "fill_blank",
       "blankItems": [
         {
-          "prompt": "الطفرات الجينية (المورثية) تضم نوعين هما ______ و ______.",
+          "prompt": "تنقسم الطفرات الجينية (المورثية) إلى نوعين هما ______ و ______.",
           "answer": "الطفرات النقطية (الموضعية) والطفرات المضاعفة."
         },
         {
-          "prompt": "يمثل البوغ الفعال ______ ويسمى في مغطاة البذور ______.",
+          "prompt": "يمثل البوغ الفعال ______، ويُسمّى في مغطاة البذور ______.",
           "answer": "الطور المشيجي الأنثوي غير الناضج؛ الكيس الجنيني."
         },
         {
-          "prompt": "من العوامل التي تؤدي إلى حدوث التشوهات الجنينية ______ و ______.",
+          "prompt": "من أسباب حدوث التشوهات الجنينية ______ و ______.",
           "answer": "العوامل الوراثية والعوامل البيئية (الخارجية)."
         },
         {
-          "prompt": "في الدورة المبيضية تنتج هرمونات أنثوية هي ______ و ______.",
+          "prompt": "الهرمونات الأنثوية الناتجة في الدورة المبيضية هي ______ و ______.",
           "answer": "الإستروجين (المودق) والبروجسترون."
         },
         {
-          "prompt": "يشمل النسيج المرستيمي الجانبي ______ و ______.",
+          "prompt": "يتكوّن النسيج المرستيمي الجانبي من ______ و ______.",
           "answer": "الكامبيوم الوعائي والكامبيوم الفليني."
         }
       ]
@@ -7420,11 +7420,11 @@
       ],
       "blankItems": [
         {
-          "prompt": "Shaumari is a nature ______ in Jordan.",
+          "prompt": "Shaumari is a nature ______ located in Jordan.",
           "answer": "reserve"
         },
         {
-          "prompt": "Waste is often ______ or buried.",
+          "prompt": "Waste is frequently ______ or buried.",
           "answer": "burnt"
         },
         {
@@ -7432,14 +7432,200 @@
           "answer": "skin"
         },
         {
-          "prompt": "My sister is a ______. She takes tourists sightseeing in London every day.",
+          "prompt": "My sister works as a ______ and guides tourists around London.",
           "answer": "tour guide"
         },
         {
-          "prompt": "Next year I plan to ______ on a course to improve my English.",
+          "prompt": "I intend to ______ in a course to improve my English next year.",
           "answer": "enrol"
         }
       ]
+    },
+    {
+      "id": "arabic-literature-mikhail-repetition-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — وزاريات 2024",
+      "question": "كرر ميخائيل نعيمة عبارة «أغمض جفونك تبصر» في قصيدته. ما الغاية من التكرار؟",
+      "answer": "كرّر الشاعر الصور المتوازية لتقريب المعنى إلى القارئ وتأكيد رؤيته لمدينة فاضلة يتطلع إليها، في مقابل الواقع المأساوي؛ وهذا ينسجم مع النزعة الرومانسية في شعره.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي / مصادر تعليمية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://www.albyatii.com/2024/06/20232024.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-autobiography-biography-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — وزاريات 2024",
+      "question": "ما الفرق بين السيرة والترجمة؟",
+      "answer": "السيرة تعرض حياة الشخص بإسهاب وتفصيل، أما الترجمة فتقدم عادةً نظرة موجزة إلى جانب معين من حياة الشخص المترجَم له.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي / مصادر تعليمية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://www.albyatii.com/2024/06/20232024.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-sayyab-rain-song-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — وزاريات 2024",
+      "question": "ما عنوان قصيدة السياب؟ وما الصورة التي يرسمها فيها؟",
+      "answer": "عنوان القصيدة «أنشودة المطر». يرسم فيها صورة للمجتمع العراقي بطبقاته وفئاته، ويبرز التفاوت الطبقي بنبرة من الحزن والأسى.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي / مصادر تعليمية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://www.albyatii.com/2024/06/20232024.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-jawahiri-hussein-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — وزاريات 2024",
+      "question": "ما منزلة قصيدة الجواهري «آمنت بالحسين»؟ وبم بدأها؟",
+      "answer": "تُعد من أروع ما قيل في الإمام الحسين على الطريقة الفكرية الحديثة، وتعرض فلسفة النهضة الحسينية وأهدافها وأبعادها. بدأها بتساؤل عمّن افتدى الضريح الذي تنوّر بنور الحسين وتعطّر بطيبه.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي / مصادر تعليمية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://www.albyatii.com/2024/06/20232024.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-modern-oratory-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — وزاريات 2024",
+      "question": "كيف تطور فن الخطابة في العصر الحديث؟",
+      "answer": "نهض فن الخطابة مع نهضة الأمة في أواخر القرن التاسع عشر ومطلع القرن العشرين، ولا سيما بعد الثورات ضد المحتلين، فبرز خطباء مؤثرون في الساحة العربية.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي / مصادر تعليمية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://www.scribd.com/document/1052265743/الاسئله-الوزاريه-للأدب",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-fouad-other-door-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — وزاريات 2024",
+      "question": "هل نجح فؤاد التكرلي في توظيف عنوان قصته «الباب الآخر»؟ وماذا يمثّل الباب في نظر الطفل؟",
+      "answer": "نعم؛ يوحي الباب الآخر برحيل الطفل إلى عالم جديد، ويكشف تعلقه به وإصراره على طرقه يوماً، بينما لا يدرك الأبوان ما يراه الطفل. هذا تفسير تعليمي من مصدر ثانوي ويحتاج مطابقة مع شرح الكتاب.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي / مصادر تعليمية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://quizlet.com/901899895/فؤاد-التكرلي-flash-cards/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "questionType": "literature"
     }
   ]
 }
