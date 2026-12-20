@@ -7239,7 +7239,7 @@
       "subject": "english",
       "concept": "Reading Comprehension — Online Shopping",
       "question": "Read the passage about online shopping, then answer the six comprehension questions.",
-      "answer": "",
+      "answer": "تظهر إجابة كل سؤال فرعي مباشرة أسفل السؤال ضمن بطاقة القطعة.",
       "answerType": "حل مستنبط من نص القطعة المنشور؛ ليس جواباً رسمياً من وزارة التربية، ويحتاج مطابقة نهائية مع نسخة الأجوبة النموذجية.",
       "matchType": "verbatim",
       "reportedStats": {
@@ -7328,7 +7328,7 @@
       "subject": "biology",
       "concept": "الفراغات — أسئلة الأحياء الوزارية 2024",
       "question": "املأ الفراغات لأربع من العبارات الآتية — س3/أ، الدور الأول 2024.",
-      "answer": "",
+      "answer": "تظهر إجابة كل فراغ تحت عبارته في قائمة الفراغات.",
       "answerType": "حل مدرّسي مراجع من ملازم تعليمية؛ ليس جواباً رسمياً من وزارة التربية.",
       "matchType": "verbatim",
       "reportedStats": {
@@ -7385,7 +7385,7 @@
       "subject": "english",
       "concept": "Vocabulary and Spelling — Fill in the blanks",
       "question": "Complete each sentence with the suitable word from the box — 2024 First Round.",
-      "answer": "",
+      "answer": "تظهر إجابة كل فراغ تحت الجملة الإنكليزية.",
       "answerType": "حل مباشر من بنك الكلمات في نص ورقة الامتحان المنشورة؛ غير منسوب إلى مفتاح رسمي.",
       "matchType": "verbatim",
       "reportedStats": {
