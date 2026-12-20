@@ -1,0 +1,350 @@
+{
+  "lastChecked": "2026-12-19",
+  "archiveYearsTarget": [
+    2014,
+    2026
+  ],
+  "subjects": [
+    {
+      "id": "islamic",
+      "name": "التربية الإسلامية",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-الاسلامية-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ الإسلامية مع الأجوبة النموذجية للصف السادس الإعدادي",
+      "listedYears": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "coverageNote": "فهرس التكرارات يعرض 147 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "repeatIndexUrl": "https://wahid.ai/q/islamic/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/islamic-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    },
+    {
+      "id": "arabic",
+      "name": "اللغة العربية",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-العربي-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ العربي مع الأجوبة النموذجية للصف السادس الإعدادي",
+      "listedYears": [
+        2014,
+        2026
+      ],
+      "listedRange": true,
+      "coverageNote": "فهرس التكرارات يعرض 94 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "repeatIndexUrl": "https://wahid.ai/q/arabic/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/arabic-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    },
+    {
+      "id": "english",
+      "name": "اللغة الإنكليزية",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-الانكليزي-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ الإنكليزي مع الأجوبة النموذجية للصف السادس الإعدادي",
+      "listedYears": [
+        2014,
+        2026
+      ],
+      "listedRange": true,
+      "coverageNote": "فهرس التكرارات يعرض 75 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "repeatIndexUrl": "https://wahid.ai/q/english/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/english-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    },
+    {
+      "id": "math",
+      "name": "الرياضيات",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-الرياضيات-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ الرياضيات مع الأجوبة النموذجية للصف السادس الإعدادي",
+      "listedYears": [
+        2011,
+        2026
+      ],
+      "listedRange": true,
+      "coverageNote": "فهرس التكرارات يعرض 391 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "repeatIndexUrl": "https://wahid.ai/q/math/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/math-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    },
+    {
+      "id": "physics",
+      "name": "الفيزياء",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-الفيزياء-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ الفيزياء مع الأجوبة النموذجية للصف السادس العلمي",
+      "listedYears": [
+        2013,
+        2026
+      ],
+      "listedRange": true,
+      "coverageNote": "فهرس التكرارات يعرض 287 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "repeatIndexUrl": "https://wahid.ai/q/physics/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/physics-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    },
+    {
+      "id": "chemistry",
+      "name": "الكيمياء",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-الكيمياء-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ الكيمياء مع الأجوبة النموذجية للصف السادس العلمي",
+      "listedYears": [
+        2013,
+        2026
+      ],
+      "listedRange": true,
+      "coverageNote": "فهرس التكرارات يعرض 231 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "answerProofUrl": "https://questions.shr4.com/questions/%D8%A7%D9%84%D8%A7%D8%AC%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A/2025/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%202025/%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%202025%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%88%D9%84/%D8%A7%D9%84%D8%A7%D8%AC%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%202025%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84.pdf",
+      "answerProofLabel": "عينة جواب مركز الفحص — 2024/2025، الدور الأول",
+      "repeatIndexUrl": "https://wahid.ai/q/chemistry/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/chemistry-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    },
+    {
+      "id": "biology",
+      "name": "الأحياء",
+      "indexUrl": "https://iraqedu.net/نسخ-الاسئلة-الوزارية-مع-الحلول/نسخ-الاحياء-مع-الاجوبة-النموذجية/",
+      "indexTitle": "نسخ الأحياء مع الأجوبة النموذجية للصف السادس العلمي",
+      "listedYears": [
+        2013,
+        2026
+      ],
+      "listedRange": true,
+      "coverageNote": "فهرس التكرارات يعرض 331 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "repeatIndexUrl": "https://wahid.ai/q/biology/repeated",
+      "repeatPdfUrl": "https://wahid.ai/pdf/biology-repeated.pdf",
+      "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
+      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+    }
+  ],
+  "crossChecks": [
+    {
+      "title": "الأجوبة النموذجية للكيمياء — السادس العلمي — الدور الأول 2024/2025",
+      "url": "https://questions.shr4.com/questions/%D8%A7%D9%84%D8%A7%D8%AC%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A/2025/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%202025/%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%202025%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%88%D9%84/%D8%A7%D9%84%D8%A7%D8%AC%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%202025%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84.pdf",
+      "authority": "مركز فحص الدراسة الإعدادية — وزارة التربية العراقية (كما يظهر في رأس صفحات PDF)",
+      "verifiedMetadata": [
+        "العام الدراسي 2024/2025",
+        "الدور الأول",
+        "الفرع العلمي الأول",
+        "المادة الكيمياء"
+      ],
+      "verificationStatus": "document-opened-and-text-inspected",
+      "notes": "تمت معاينة نص الأسئلة ومقاطع الأجوبة في PDF؛ يُستخدم هذا كعينة تدقيق للمصدر وليس كدليل على اكتمال بقية المواد والسنوات."
+    },
+    {
+      "title": "أرشيف داروين — السادس العلمي",
+      "url": "https://darwinedu.net/questions/sixth_sci/",
+      "verificationStatus": "index-inspected",
+      "notes": "الفهرس يعلن 358 امتحاناً من 2013 إلى 2026، لكن المعاينة المباشرة أظهرت تفاوتاً كبيراً في توفر المواد بين السنوات والأدوار."
+    },
+    {
+      "title": "قناة نسخ الأسئلة الوزارية مع الأجوبة النموذجية",
+      "url": "https://t.me/s/IraqEduExams",
+      "verificationStatus": "channel-index-inspected",
+      "notes": "تجمع روابط وملفات منسوبة إلى نسخ مركز فحص الكونترول؛ كل ملف يحتاج تحققاً منفرداً قبل اعتماده."
+    },
+    {
+      "title": "مدرّسي — بنك أسئلة مع حلول مدرسين",
+      "url": "https://mudarsi.com/ministerial",
+      "verificationStatus": "methodology-inspected",
+      "notes": "يصرح الموقع بأن الأسئلة من امتحانات الوزارة وأن الحلول من فريق مدرّسي وليست أجوبة رسمية من الوزارة؛ يستخدم كمصدر مساعد فقط ولا يوسم حله كحل وزاري رسمي."
+    },
+    {
+      "title": "مدرّسي — بنك الأسئلة الوزارية للسادس العلمي حسب المادة والدرس والسنة والدور",
+      "url": "https://mudarsi.com/ministerial",
+      "verificationStatus": "topic-pages-inspected",
+      "notes": "مصدر ثانوي لاستخراج أمثلة الأسئلة وتجميع تكرار الدروس؛ يصرح أن الحلول من فريق مدرّسي وليست أجوبة رسمية من الوزارة."
+    },
+    {
+      "title": "واحد Wahid.AI — بنك الأسئلة الوزارية المتكررة مع الإجابات",
+      "url": "https://wahid.ai/",
+      "verificationStatus": "subject-indexes-and-repeated-question-pages-inspected",
+      "notes": "مصدر مستقل للمقارنة؛ ينشر عدّاً للأسئلة المتكررة وإجابات نموذجية مرتبطة بالكتاب. قد تختلف تغطيته الزمنية وتعريفاته عن مدرّسي، فلا تدمج الأرقام آلياً."
+    },
+    {
+      "title": "Darwin — كيمياء السادس العلمي 2025 الدور الأول",
+      "url": "https://darwinedu.net/exam/357/",
+      "verificationStatus": "question-image-and-version-metadata-inspected",
+      "notes": "صورة ورقة السؤال متاحة، وتربطها صفحة الأرشيف بصفحة نسخة السؤال والأجوبة النموذجية."
+    },
+    {
+      "title": "Wahid.AI — إجابة سؤال نافذة الكوارتز في الخلية الكهروضوئية",
+      "url": "https://wahid.ai/q/physics/64ae46a8",
+      "verificationStatus": "answer-page-inspected",
+      "notes": "يذكر أن السؤال تكرر 9 مرات ويعطي جواب مرور الأشعة فوق البنفسجية عبر الكوارتز."
+    },
+    {
+      "title": "Wahid.AI — سؤال الجهاد وكرامة المجاهد، 14 ظهوراً مفصلاً",
+      "url": "https://wahid.ai/q/islamic/77d7d6b6",
+      "verificationStatus": "question-answer-and-14-appearance-list-inspected",
+      "notes": "يتضمن نسخ التمهيدي وخارج القطر والموصل والمحاولات، وكل نسخة مذكورة منفصلة."
+    },
+    {
+      "title": "Wahid.AI — لام الجحود، ثلاثة ظهورات",
+      "url": "https://wahid.ai/q/arabic/c254cba5",
+      "verificationStatus": "question-answer-and-years-inspected",
+      "notes": "ثلاثة ظهورات بين 2011 و2017؛ التطبيق يحتسب فقط نسختي 2015 و2017 ضمن نطاقه 2014–2026."
+    },
+    {
+      "title": "Wahid.AI — منطقة الاستنزاف في الثنائي PN، 11 ظهوراً",
+      "url": "https://wahid.ai/q/physics/3d7778a6",
+      "verificationStatus": "question-answer-and-11-appearance-list-inspected",
+      "notes": "قائمة تفصيلية تشمل التمهيدي والتطبيقي وخارج القطر وأسئلة النازحين."
+    },
+    {
+      "title": "Wahid.AI — محلول كبريتات النحاس في إناء النيكل، 4 ظهورات",
+      "url": "https://wahid.ai/q/chemistry/c91ed2f6",
+      "verificationStatus": "question-answer-and-4-appearance-list-inspected",
+      "notes": "يذكر سنوات 2014 و2017 و2019 و2021 مع الأدوار، والحل يحسب Ecell=+0.58V."
+    },
+    {
+      "title": "Wahid.AI — تكامل (x³+27)/(x+3)، 5 تكرارات",
+      "url": "https://wahid.ai/q/math/repeated",
+      "verificationStatus": "repeated-question-index-inspected",
+      "notes": "السؤال مدرج ×5، وتظهره صفحات امتحانات 2021 و2024؛ لا توجد قائمة منشورة بكل النسخ الخمس في الملخص."
+    },
+    {
+      "title": "Wahid.AI — موضوع كتابة cigarette advertising، 17 تكراراً",
+      "url": "https://wahid.ai/q/english/7c0fbceb",
+      "verificationStatus": "question-answer-and-repeat-count-inspected",
+      "notes": "المنصة تذكر 17 تكراراً بين 2014 و2024 وتعرض نموذج إجابة."
+    },
+    {
+      "title": "Wahid.AI — أنواع الغضاريف ومواقعها، 10 ظهورات منذ 2014",
+      "url": "https://wahid.ai/q/biology/5a81dc71",
+      "verificationStatus": "answer-and-16-appearance-list-inspected; 10 within 2014-2026",
+      "notes": "السجل يذكر 16 ظهوراً بين 2000 و2025؛ استُبعدت ستة قبل 2014، وبقيت 10 في النطاق المطلوب مع تواريخ وأدوار مفصلة."
+    },
+    {
+      "title": "Wahid.AI — أسئلة العربية المتكررة",
+      "url": "https://wahid.ai/q/arabic/repeated",
+      "verificationStatus": "repeated-question-index-inspected",
+      "notes": "يعرض 94 سؤالاً متكرراً، منها أسئلة الاستفهام والتقديم والتأخير ولام الجحود؛ أرقام الفهرس مصدر ثانوي."
+    },
+    {
+      "title": "Wahid.AI — ملف الرياضيات المتكررة",
+      "url": "https://wahid.ai/pdf/math-repeated.pdf",
+      "verificationStatus": "pdf-search-snippet-inspected",
+      "notes": "تمت معاينة نص السؤال والحل للنقطة الحرجة (1,4) ويذكر 9 مرات تاريخياً 2012–2023؛ لا توجد قائمة ظهور مفصلة في المقتطف."
+    },
+    {
+      "title": "Wahid.AI — ملف الفيزياء المتكررة",
+      "url": "https://wahid.ai/pdf/physics-repeated.pdf",
+      "verificationStatus": "pdf-search-snippet-inspected",
+      "notes": "تمت معاينة سؤال تجربة يونك تحت الماء وجوابه وقائمة الظهور التسعة من 2016 إلى 2022."
+    },
+    {
+      "title": "Wahid.AI — ملف الكيمياء المتكررة",
+      "url": "https://wahid.ai/pdf/chemistry-repeated.pdf",
+      "verificationStatus": "pdf-search-snippet-inspected",
+      "notes": "تمت معاينة سؤال عدم تحلل الماء وفق معادلة كبس وجوابه؛ يذكر المصدر 11 مرة بين 2013 و2024."
+    },
+    {
+      "title": "Wahid.AI — ملف الأحياء المتكررة",
+      "url": "https://wahid.ai/pdf/biology-repeated.pdf",
+      "verificationStatus": "pdf-search-snippet-inspected",
+      "notes": "تمت معاينة سؤال النفوذية الاختيارية للغشاء البلازمي وجوابه؛ العدد التاريخي 16 بين 1988 و2024 ويشمل سنوات خارج نطاق التطبيق."
+    },
+    {
+      "title": "Wahid.AI — ملف الإسلامية المتكررة",
+      "url": "https://wahid.ai/pdf/islamic-repeated.pdf",
+      "verificationStatus": "pdf-search-snippet-inspected",
+      "notes": "تمت معاينة سؤال مساوئ التكبر وجوابه، ويذكر المصدر 13 مرة بين 2016 و2025."
+    },
+    {
+      "title": "Wahid.AI — ملف الإنكليزية المتكررة",
+      "url": "https://wahid.ai/pdf/english-repeated.pdf",
+      "verificationStatus": "pdf-search-snippet-inspected",
+      "notes": "يعرض موضوع كتابة رسالة شكوى للمصرف 16 مرة بين 2014 و2024؛ نص الإجابة الظاهر في المعاينة مقتطف، لذا لا يُعتمد كنموذج كامل بعد."
+    }
+  ],
+  "examVersionModel": {
+    "archiveIndexUrl": "https://darwinedu.net/questions/sixth_sci/",
+    "scope": "كل نسخة امتحانية مستقلة، وليس مجرد سنة واحدة.",
+    "sessionTypes": [
+      {
+        "id": "preliminary",
+        "label": "التمهيدي / الخارجي",
+        "note": "امتحان المتقدمين الخارجيين قبل الأدوار العامة."
+      },
+      {
+        "id": "first",
+        "label": "الدور الأول"
+      },
+      {
+        "id": "second",
+        "label": "الدور الثاني"
+      },
+      {
+        "id": "third",
+        "label": "الدور الثالث / التكميلي"
+      },
+      {
+        "id": "fourth",
+        "label": "الدور الرابع إذا ورد بهذه التسمية في المصدر"
+      },
+      {
+        "id": "special",
+        "label": "الدور الخاص / الدخول الشامل / المؤجل"
+      },
+      {
+        "id": "outside_iraq",
+        "label": "خارج العراق / خارج القطر"
+      },
+      {
+        "id": "mosul",
+        "label": "نسخ طلبة الموصل أو المحافظات/المناطق الخاصة"
+      },
+      {
+        "id": "attempts",
+        "label": "المحاولات"
+      },
+      {
+        "id": "other",
+        "label": "نسخة خاصة أخرى كما يسميها المصدر"
+      }
+    ],
+    "tracks": [
+      "العلمي"
+    ],
+    "countingRules": [
+      "كل ورقة امتحانية مختلفة = ظهور مستقل، حتى لو كانت من السنة نفسها.",
+      "التمهيدي (الخارجي) لا يساوي خارج العراق/خارج القطر؛ يسجلان كنوعين منفصلين.",
+      "الدور الثالث والرابع والخاص والتكميلي والمحاولات والمؤجلون والنسخ المحلية تسجل منفصلة حسب عنوان الورقة.",
+      "نفس الفكرة مع اختلاف الصياغة أو الأرقام ترتبط بمفهوم واحد، لكن تحفظ كل صيغة أصلية وظهورها وحلها.",
+      "لا يحتسب ظهور بالتكرار ما لم يتوفر رابط/صورة ورقة السؤال وتوثيق جوابها أو وسم واضح لمصدر حل بديل.",
+      "الأحيائي والتطبيقي مدمجان في واجهة التطبيق تحت مسمى العلمي؛ تحفظ تسمية الورقة الأصلية في سجل المصدر عند الحاجة ولا تظهر كأقسام مستقلة."
+    ],
+    "archiveCaveat": "فهرس داروين يعلن 358 امتحاناً من 2013 إلى 2026، لكنه يعرض تفاوتاً بين المواد والسنوات والأدوار. نطاق التطبيق هو السادس العلمي فقط؛ الأحيائي والتطبيقي مدمجان تحت مسمى العلمي، والنسخ غير التابعة للسادس العلمي خارج النطاق."
+  },
+  "frequencyMethod": {
+    "primaryTopicIndex": "https://mudarsi.com/ministerial",
+    "independentCrossCheck": "https://wahid.ai/",
+    "rule": "أرقام مدرّسي غالباً عدد أسئلة الدرس عبر السنوات، وليست تكرار النص نفسه. أرقام Wahid.AI قد تجمع نطاقاً تاريخياً أوسع. يعرض التطبيق نوع الإحصاء ومصدره ولا يدمج الأرقام المتعارضة في رقم واحد.",
+    "exactRepeatVsConcept": "التكرار الحرفي أو القريب يُسجل منفصلاً عن تكرار الفكرة/الدرس؛ كل نسخة امتحانية لها ظهور مستقل إذا توفر مصدرها."
+  },
+  "archiveVersionNotes": [
+    {
+      "source": "Darwin 2014 chemistry index",
+      "url": "https://darwinedu.net/exam/160/",
+      "note": "تظهر نسخ التمهيدي والأول والثاني والثالث وخارج العراق/المؤجلين للكيمياء 2014."
+    }
+  ],
+  "scopeDecision": "السادس العلمي فقط؛ الأحيائي والتطبيقي تحت مسمى العلمي الواحد."
+}
