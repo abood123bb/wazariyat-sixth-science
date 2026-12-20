@@ -43,7 +43,10 @@
       "repeatIndexUrl": "https://wahid.ai/q/arabic/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/arabic-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
-      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+      "mlazemnaUrl": "https://mlazemna.com/allqos/",
+      "answerArchiveUrl": "https://mlazemna.com/gallar/",
+      "answerArchiveLabel": "أرشيف أجوبة مركز الفحص 2014–2021",
+      "answerArchiveNote": "تصف الصفحة الملف بأنه أجوبة نموذجية صادرة من مركز الفحص لجميع أدوار العربية 2014–2021؛ يلزم فحص ملف PDF نفسه قبل اعتماد أي نص منه داخل البنك."
     },
     {
       "id": "english",
