@@ -29,7 +29,9 @@ jobs:
           mkdir -p site extracted
           unzip -q 'wazariyat-sixth-science-final(2).zip' -d extracted
           cp -R extracted/wazariyat-sixth-science/. site/
+          cp -R redesign/. site/
           test -f site/index.html
+          test -f site/icons/logo.svg
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
