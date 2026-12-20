@@ -1,0 +1,27 @@
+name: Restore app source archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'archive-parts/part-12.b64'
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and extract source
+        run: |
+          mkdir -p /tmp/waz
+          cat archive-parts/part-*.b64 | base64 --decode > /tmp/waz/source.zip
+          unzip -t /tmp/waz/source.zip
+          cp /tmp/waz/source.zip wazariyat-sixth-science-final.zip
+          unzip -q /tmp/waz/source.zip -d /tmp/waz/extracted
+          cp -a /tmp/waz/extracted/wazariyat-sixth-science/. .
+          rm -rf archive-parts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Upload sixth scientific exam app source archive"
+          git push
