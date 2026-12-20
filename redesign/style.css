@@ -21,3 +21,18 @@ body.booklet-mode .source-card{background:#fbf8f0;border-color:#e9dfcb}
 body.booklet-mode .appearances{padding:11px 10px;background:#fff;border:1px solid #eee7da;border-radius:8px}
 body.booklet-mode .back{background:#f7f3e9;border-color:#e7dcc6;font-weight:800}
 @media(max-width:560px){body.booklet-mode main{padding:8px 7px 28px}body.booklet-mode #questionsPanel{padding:12px 11px 22px}body.booklet-mode .booklet-title h2{font-size:18px}body.booklet-mode .q-title{font-size:13px}body.booklet-mode .answer-body{font-size:12px}}
+
+/* Subject-specific ministerial question formats */
+.q-type{display:inline-flex;align-items:center;border:1px solid #d8e2ee;background:#edf3f9;color:#24476c;border-radius:999px;padding:5px 9px;font-size:9px;font-weight:800;white-space:nowrap}
+.passage-panel{margin-top:11px;border:1px solid #d8e2ee;border-radius:11px;background:#f5f8fc;padding:12px}
+.passage-heading{font-size:11px;font-weight:900;color:#183d68;margin-bottom:7px}
+.passage-panel p{margin:0;color:#34465c;font-size:12px;line-height:1.9}
+.passage-panel small{display:block;margin-top:8px;color:#7b8796;font-size:9px}
+.subqa-list{padding:4px 11px}
+.subqa{padding:10px 0;border-bottom:1px dashed #e2e7ee}
+.subqa:last-child{border-bottom:0}
+.subq{font-size:12px;font-weight:800;line-height:1.8;color:#1e3553}
+.suba{margin-top:6px;background:#f0f5f1;border-right:3px solid #7da68e;padding:8px 10px;color:#245b45;font-size:12px;line-height:1.8;border-radius:5px}
+.suba b{font-size:10px}
+.format-note{padding:8px 11px;background:#fff8e9;color:#7a5a22;border-top:1px dashed #ead9b6;font-size:10px;line-height:1.8}
+@media(max-width:520px){.q-type{font-size:8px;padding:4px 7px}.q-top{gap:6px}.repeat-badge{max-width:48%;}.subq{font-size:11px}}
