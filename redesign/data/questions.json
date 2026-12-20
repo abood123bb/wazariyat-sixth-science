@@ -227,7 +227,7 @@
         "basis": "أسئلة هذا الدرس من الامتحانات عبر السنوات والأدوار",
         "statKind": "lesson_volume"
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://mudarsi.com/lessons/s6-english/3-4",
       "answerSource": "https://mudarsi.com/lessons/s6-english/3-4",
@@ -248,7 +248,8 @@
           "sourceType": "another reported-question form from the same lesson"
         }
       ],
-      "frequencyNote": "19 سؤالاً ضمن الدرس خلال 7 سنوات بحسب مدرّسي؛ ليست 19 إعادة حرفية للجملة نفسها. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه."
+      "frequencyNote": "19 سؤالاً ضمن الدرس خلال 7 سنوات بحسب مدرّسي؛ ليست 19 إعادة حرفية للجملة نفسها. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
+      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ."
     },
     {
       "id": "english-cigarette-advertising",
@@ -306,7 +307,7 @@
         "basis": "أسئلة درس التكامل غير المحدد بصيغ متنوعة",
         "statKind": "lesson_volume"
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://mudarsi.com/lessons/s6-math-sci/4-6",
       "answerSource": "https://mudarsi.com/lessons/s6-math-sci/4-6",
@@ -319,7 +320,8 @@
           "sourceType": "question indexed by Mudarsi; answer checked by differentiation"
         }
       ],
-      "frequencyNote": "48 سؤالاً من هذا الدرس عبر 7 سنوات بحسب مدرّسي. الصيغ والأعداد تتغير؛ لذلك عُرض سؤال واحد مثالاً ولم تُجمع كل الأسئلة في نص واحد. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه."
+      "frequencyNote": "48 سؤالاً من هذا الدرس عبر 7 سنوات بحسب مدرّسي. الصيغ والأعداد تتغير؛ لذلك عُرض سؤال واحد مثالاً ولم تُجمع كل الأسئلة في نص واحد. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
+      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ."
     },
     {
       "id": "math-cubic-integral",
@@ -381,7 +383,7 @@
         "sourceUrl": "https://wahid.ai/q/physics/64ae46a8",
         "note": "المنصة الأخرى تحصي هذا السؤال نفسه 9 مرات؛ نطاقها التاريخي أوسع من نطاق التطبيق."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://mudarsi.com/lessons/s6-physics/6-3",
       "answerSource": "https://wahid.ai/q/physics/64ae46a8",
@@ -403,7 +405,8 @@
           "sourceType": "older scan/transcription; same question and answer wording"
         }
       ],
-      "frequencyNote": "15 سؤالاً في درس الظاهرة الكهروضوئية عبر 6 سنوات بحسب مدرّسي؛ وواحد Wahid.AI يذكر أن هذا السؤال بعينه تكرر 9 مرات في أرشيفه. لا نخلط إحصاء الدرس مع عدّ النص الحرفي. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه."
+      "frequencyNote": "15 سؤالاً في درس الظاهرة الكهروضوئية عبر 6 سنوات بحسب مدرّسي؛ وواحد Wahid.AI يذكر أن هذا السؤال بعينه تكرر 9 مرات في أرشيفه. لا نخلط إحصاء الدرس مع عدّ النص الحرفي. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
+      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ."
     },
     {
       "id": "physics-pn-depletion-region",
@@ -523,7 +526,7 @@
         "sourceUrl": "https://wahid.ai/q/chemistry",
         "note": "المنصة تعرض 29 سؤالاً ضمن موضوع جهد الخلية القياسي؛ تعريف حدود الموضوع قد يختلف عن تجميع مدرّسي."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://mudarsi.com/lessons/s6-chemistry/4-7",
       "answerSource": "https://mudarsi.com/lessons/s6-chemistry/4-7",
@@ -537,7 +540,8 @@
           "sourceType": "teacher-reviewed solution"
         }
       ],
-      "frequencyNote": "مدرّسي يحصي 28 سؤالاً في الدرس خلال 8 سنوات؛ وواحد يعرض 29 سؤالاً في موضوع قريب. الأعداد متقاربة لكنها ليست سجلاً رسمياً موحداً، لذلك نعرض مصدر كل رقم. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه."
+      "frequencyNote": "مدرّسي يحصي 28 سؤالاً في الدرس خلال 8 سنوات؛ وواحد يعرض 29 سؤالاً في موضوع قريب. الأعداد متقاربة لكنها ليست سجلاً رسمياً موحداً، لذلك نعرض مصدر كل رقم. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
+      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ."
     },
     {
       "id": "chemistry-copper-sulfate-nickel",
@@ -604,7 +608,7 @@
         "basis": "أسئلة درس الأنسجة الحيوانية عبر السنوات والأدوار",
         "statKind": "lesson_volume"
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://mudarsi.com/lessons/s6-biology/2-3",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/year/2025",
@@ -618,7 +622,8 @@
           "sourceType": "question and teacher-reviewed answer"
         }
       ],
-      "frequencyNote": "44 سؤالاً من درس الأنسجة الحيوانية عبر 7 سنوات بحسب مدرّسي؛ هذا عدد أسئلة الدرس وليس تكرار سؤال الثرومبوبلاستين نفسه. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه."
+      "frequencyNote": "44 سؤالاً من درس الأنسجة الحيوانية عبر 7 سنوات بحسب مدرّسي؛ هذا عدد أسئلة الدرس وليس تكرار سؤال الثرومبوبلاستين نفسه. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
+      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ."
     },
     {
       "id": "biology-cartilage-types",
