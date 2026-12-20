@@ -39,7 +39,7 @@ function renderCategoryFilters(){
  host.innerHTML=categoryDefs.map(([type,label])=>{
    const count=type==='all'?list.length:list.filter(q=>(q.questionType||'short_answer')===type).length;
    return '<button type="button" class="category-chip'+(activeType===type?' active':'')+'" data-type="'+type+'"><span>'+label+'</span><b>'+count+'</b></button>';
- }).filter((html,i)=>i===0||Number(html.match(/<b>(\\d+)<\\/b>/)?.[1]||0)>0).join('');
+ }).join('');
  host.querySelectorAll('[data-type]').forEach(btn=>btn.addEventListener('click',()=>{activeType=btn.dataset.type;renderCategoryFilters();renderQuestions();}));
 }
 function renderQuestions(){const term=$('#search').value.trim().toLowerCase(),list=items(active).filter(q=>(activeType==='all'||(q.questionType||'short_answer')===activeType)&&(!term||text(q).includes(term))).sort(order);$('#subjectCount').textContent=list.length+' سؤالاً';$('#questions').innerHTML=list.length?list.map((q,i)=>card(q,i+1,false)).join(''):'<div class="empty">ماكو سؤال بهذا القسم حالياً. راح يظهر هنا من نضيف أسئلة موثقة من النسخ الوزارية.</div>';}
