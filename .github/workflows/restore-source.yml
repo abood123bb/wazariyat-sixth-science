@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'archive-parts/part-12.b64'
+      - 'archive-parts/part-11.b64'
 permissions:
   contents: write
 jobs:
