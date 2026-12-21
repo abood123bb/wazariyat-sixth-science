@@ -7626,6 +7626,542 @@
       ],
       "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
       "questionType": "literature"
+    },
+    {
+      "id": "math-critical-point-parameters-2023",
+      "subject": "math",
+      "concept": "التفاضل — إيجاد الثوابت ونوع النقطة الحرجة",
+      "question": "إذا كانت النقطة (1,4) نقطة حرجة للدالة f(x)=3+ax+bx²، فجد قيمة a وb الحقيقيتين، وما نوع النقطة الحرجة؟",
+      "answer": "بما أن (1,4) نقطة حرجة: 4=3+a+b، إذن a+b=1. كذلك f′(x)=a+2bx، ومن f′(1)=0 نحصل على a+2b=0، أي a=−2b. بالتعويض: −2b+b=1، فيكون b=−1 وa=2. إذن f(x)=3+2x−x²، ومشتقتها f′(x)=2−2x؛ تتغير إشارة المشتقة عند x=1 من موجبة إلى سالبة، لذلك النقطة (1,4) نهاية عظمى محلية.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2014–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/2337c766",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/2337c766",
+      "answerSource": "https://wahid.ai/q/math/2337c766",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهورا 2012 لأن نطاق التطبيق يبدأ من 2014.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-area-cos2x-2022",
+      "subject": "math",
+      "concept": "التكامل — المساحة بين المنحنى ومحور السينات",
+      "question": "جد المساحة المحددة بالمنحنى f(x)=2cos²x−1 ومحور السينات على الفترة [0, π/2].",
+      "answer": "نستخدم الهوية 2cos²x−1=cos(2x). يقطع المنحنى محور السينات عندما cos(2x)=0، أي x=π/4. المساحة تساوي مجموع المساحتين على [0,π/4] و[π/4,π/2]: A=∫₀^(π/4)cos(2x)dx−∫_(π/4)^(π/2)cos(2x)dx=1/2+1/2=1 وحدة مربعة.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2016–2022",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/6869d682",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/6869d682",
+      "answerSource": "https://wahid.ai/q/math/6869d682",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/6869d682"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/6869d682"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/6869d682"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/6869d682"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/6869d682"
+        }
+      ],
+      "frequencyNote": "عدد الظهورات المدرجة داخل 2014–2026 هو خمسة؛ الظهورات الأحيائي والتطبيقي مدمجة تحت العلمي.",
+      "questionType": "problem"
+    },
+    {
+      "id": "english-literature-canary-ending",
+      "subject": "english",
+      "concept": "Literature — The Canary",
+      "question": "How does the story of “The Canary” end?",
+      "answer": "The story ends by the death of the Canary.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 13,
+        "yearsPresent": 9,
+        "yearRange": "2014–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/533e246d",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/533e246d",
+      "answerSource": "https://wahid.ai/q/english/533e246d",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/533e246d"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور واحد في 2021 الدور الثاني لأنه خاص بالسادس الأدبي، وليس العلمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "chemistry-thermal-equation-state",
+      "subject": "chemistry",
+      "concept": "الثرموداينمك — المعادلة الكيميائية الحرارية",
+      "question": "علّل: يجب بيان الحالة الفيزيائية عند كتابة التفاعلات الحرارية.",
+      "answer": "لأن كمية الحرارة الممتصة أو المتحررة تتغير بتغير الحالة الفيزيائية (الطور) لمواد التفاعل؛ لذلك يجب تحديد حالة كل مادة في المعادلة الحرارية.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 4,
+        "yearRange": "2018–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/e73f1b93",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/e73f1b93",
+      "answerSource": "https://wahid.ai/q/chemistry/e73f1b93",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e73f1b93"
+        }
+      ],
+      "frequencyNote": "أُدرجت الظهورات التي تقع ضمن 2014–2026 فقط؛ لا تُنسب الإجابة إلى وزارة التربية.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "physics-lorentz-force",
+      "subject": "physics",
+      "concept": "المجالان الكهربائي والمغناطيسي — قوة لورنتز",
+      "question": "ما المقصود بقوة لورنتز؟ وأين تُستثمر؟",
+      "answer": "قوة لورنتز هي محصلة القوة الكهربائية والقوة المغناطيسية المؤثرتين في جسيم مشحون يتحرك داخل مجالين كهربائي ومغناطيسي منتظمين ومتعامدين. ومن تطبيقاتها أنبوبة الأشعة الكاثودية للتحكم في مسار الحزمة الإلكترونية الساقطة على الشاشة.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2015–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/dafaa400",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/dafaa400",
+      "answerSource": "https://wahid.ai/q/physics/dafaa400",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التكميلي التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/dafaa400"
+        }
+      ],
+      "frequencyNote": "أُدرجت الظهورات التي تقع ضمن 2014–2026 فقط؛ لا تُنسب الإجابة إلى وزارة التربية.",
+      "questionType": "definition"
+    },
+    {
+      "id": "physics-capacitor-max-voltage",
+      "subject": "physics",
+      "concept": "المتسعات — أقصى فرق جهد",
+      "question": "علّل: لماذا يُحدَّد مقدار أقصى فرق جهد كهربائي يمكن أن تعمل عنده المتسعة؟",
+      "answer": "لمنع الانهيار الكهربائي المبكر للعازل بين الصفيحتين؛ فإذا تجاوز فرق الجهد الحد المسموح يزداد المجال الكهربائي إلى حد قد يسبب عبور شرارة خلال العازل، فتفرغ المتسعة من شحنتها وقد تتلف.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/e7a2ba42",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/e7a2ba42",
+      "answerSource": "https://wahid.ai/q/physics/e7a2ba42",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثالث — المؤجلين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e7a2ba42"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e7a2ba42"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e7a2ba42"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e7a2ba42"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e7a2ba42"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e7a2ba42"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "physics-camera-flash-capacitor",
+      "subject": "physics",
+      "concept": "المتسعات — التطبيقات العملية",
+      "question": "ما الفائدة العملية من المتسعة الموضوعة في منظومة المصباح الومضي في آلة التصوير (الكاميرا)؟",
+      "answer": "تُجهّز المصباح بطاقة تكفي لتوهجه بصورة مفاجئة بضوء ساطع عند تفريغ المتسعة من شحنتها.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 3,
+        "yearRange": "2017–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/a95319ce",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/a95319ce",
+      "answerSource": "https://wahid.ai/q/physics/a95319ce",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a95319ce"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — التطبيقي — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a95319ce"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a95319ce"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a95319ce"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a95319ce"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/a95319ce"
+        }
+      ],
+      "frequencyNote": "أُدرجت الظهورات التي تقع ضمن 2014–2026 فقط؛ لا تُنسب الإجابة إلى وزارة التربية.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "physics-power-factor",
+      "subject": "physics",
+      "concept": "التيار المتناوب — عامل القدرة",
+      "question": "ما المقصود بعامل القدرة؟ وعلام يعتمد؟",
+      "answer": "عامل القدرة هو النسبة بين القدرة الحقيقية والقدرة الظاهرية في دائرة التيار المتناوب، ويساوي cos φ حيث φ زاوية فرق الطور بين الفولتية الكلية والتيار الكلي. ويعتمد على زاوية فرق الطور، أو على نسبة مقاومة الدائرة إلى ممانعتها.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/3efddb81",
+        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/3efddb81",
+      "answerSource": "https://wahid.ai/q/physics/3efddb81",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/3efddb81"
+        },
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/3efddb81"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/3efddb81"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/3efddb81"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/3efddb81"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "definition"
     }
   ]
 }
