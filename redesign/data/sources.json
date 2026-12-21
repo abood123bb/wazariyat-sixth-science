@@ -142,7 +142,32 @@
       ],
       "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026"
+      "year2026Url": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026",
+      "currentSyllabusEdition": "2026–2027",
+      "currentStudentBookUrl": "https://mlazemna.com/bk6aen/",
+      "currentLiteratureBookUrl": "https://mlazemna.com/bk6enad/",
+      "currentLiteratureExercisesUrl": "https://mlazemna.com/bk6enad/",
+      "currentSyllabusNote": "المنهج الحالي 2026–2027: الأدب المقرر Pride and Prejudice وAs You Like It. أزيلت من بنك المنهج الحالي بطاقات The Canary وKatherine Mansfield وThe Shark Attack وقطعة Mustafa القديمة بعد استبدال القطع/الأدب. بطاقات الأدب الجديدة موسومة تدريباً غير وزاري إلى أن تتوفر أسئلة وزارية من المنهج الجديد.",
+      "currentSyllabusChanges": [
+        "قطعة زيد طارق استبدلت بقطعة عمار",
+        "قطعة مصطفى ووالدته استبدلت بقطعة نجلاء",
+        "إضافة أدب Pride and Prejudice وAs You Like It",
+        "الإبقاء على القواعد الأساسية مع مراعاة التحديثات والتمارين الجديدة"
+      ],
+      "currentSyllabusLinks": [
+        {
+          "label": "كتاب الطالب الحالي 2026–2027",
+          "url": "https://mlazemna.com/bk6aen/"
+        },
+        {
+          "label": "كتاب الأدب الحالي 2026–2027",
+          "url": "https://mlazemna.com/bk6enad/"
+        },
+        {
+          "label": "تمارين الأدب",
+          "url": "https://up.mlazemna.com/bksden4/"
+        }
+      ]
     },
     {
       "id": "math",
@@ -606,5 +631,12 @@
       "لم تُعثر في صفحات 2015 المفحوصة على رابط واضح لأسئلة الإسلامية؛ لا يُحسم غياب الورقة دون مراجعة كل روابط الامتحانات.",
       "ملازم مدرّسي توفر صفحات عربية 2021 و2022 و2023 مع نصوص الأسئلة والأجوبة التعليمية؛ استُخدمت لإضافة بطاقات محددة فقط، لا لإعلان اكتمال نسخ السنوات."
     ]
-  }
+  },
+  "auditNotes": [
+    {
+      "date": "2026-12-21",
+      "subject": "English",
+      "note": "أضيفت ترجمة عربية مستقلة لكل سؤال وجواب إنكليزي ظاهر، بما في ذلك أسئلة القطع والفراغات. أزيلت 12 بطاقة مرتبطة بموضوعات/قصص قديمة لم تعد ضمن المنهج الحالي: The Canary (6)، Katherine Mansfield (1)، The Shark Attack/Zaid Tariq (3)، Mustafa (2? count actually 3). بطاقات Pride and Prejudice وAs You Like It الجديدة تدريب منهجي غير وزاري، ولا تُحتسب ضمن التكرار."
+    }
+  ]
 }
