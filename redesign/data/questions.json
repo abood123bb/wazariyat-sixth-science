@@ -8222,12 +8222,12 @@
       "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 8,
-        "yearsPresent": 7,
+        "questionCount": 7,
+        "yearsPresent": 6,
         "yearRange": "2014–2023",
         "sourceName": "واحد Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/english/9d6d4c22",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+        "basis": "احتساب الظهورات التي يثبت دخولها في العلمي فقط؛ استُبعد ظهور 2020 الموصوف في المصدر بأنه أدبي/تطبيقي لأنه لا يثبت انتماءه إلى العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -8265,12 +8265,6 @@
           "source": "https://wahid.ai/q/english/9d6d4c22"
         },
         {
-          "year": 2020,
-          "round": "الدور الثاني — الأدبي/التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9d6d4c22"
-        },
-        {
           "year": 2021,
           "round": "الدور الأول — التطبيقي",
           "track": "العلمي",
@@ -8283,7 +8277,7 @@
           "source": "https://wahid.ai/q/english/9d6d4c22"
         }
       ],
-      "frequencyNote": "في ظهور 2020 يذكر المصدر الأدبي/التطبيقي معاً؛ أُبقيت التسمية كما وردت لوجود نسخة تطبيقي ضمن العلمي.",
+      "frequencyNote": "7 ظهورات موثقة ضمن العلمي بين 2014 و2023. استُبعد ظهور 2020 المسمّى «أدبي/تطبيقي» في المصدر لعدم وضوح دخوله ضمن العلمي.",
       "questionType": "reading",
       "questionArabic": "ما كاشف الرادار؟ / كاشف الرادار هو ........",
       "answerArabic": "جهاز يكشف أجهزة رادار قياس السرعة.",
