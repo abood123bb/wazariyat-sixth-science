@@ -33,7 +33,7 @@ function card(q,n,global){
  return '<article class="q-card"><div class="q-top"><span class="q-number">'+String(n).padStart(2,'0')+'</span><span class="q-type">'+esc(kindLabel)+'</span><span class="repeat-badge"><b>'+esc(f[0])+'</b><small>'+esc(f[1])+' • بحسب المصدر</small></span></div>'+(global?'<div class="q-meta subject-chip">'+esc(sub)+'</div>':'')+'<h3 class="q-title">'+esc(q.question)+'</h3><div class="q-meta"><span class="tag">'+esc(s.yearRange||"السنوات غير مفصلة")+'</span><span class="tag">'+esc(s.sourceName||"مصدر غير محدد")+'</span></div>'+answerMarkup+'<div class="frequency-note">'+esc(f[2])+' '+(s.sourceUrl?'<a href="'+esc(s.sourceUrl)+'" target="_blank" rel="noopener">مصدر العدد ↗</a>':'')+'</div><details class="appearances"><summary>تفاصيل السنوات والنسخ ('+apps.length+')</summary><div class="appearances-body">'+(ap||'<p>المصدر لا يسرد تفاصيل كل ورقة على حدة.</p>')+'</div></details><div class="question-separator"><span>✦</span><i></i><span>✦</span></div></article>';
 }
 const categoryLabels={
- islamic:{quran:"القرآن والحفظ",tafsir:"التفسير",hadith:"الحديث الشريف",fiqh:"الأحكام الفقهية",ethics:"التهذيب والسلوك",economy:"الاقتصاد الإسلامي",direct:"أسئلة مباشرة"},
+ islamic:{quran:"القرآن والحفظ",tafsir:"التفسير",tajweed:"أحكام التلاوة",hadith:"الحديث الشريف",fiqh:"الأحكام الفقهية",ethics:"التهذيب والسلوك",economy:"الاقتصاد الإسلامي",direct:"أسئلة مباشرة"},
  arabic:{literature:"الأدب والنصوص",grammar:"القواعد",reading:"المطالعة والفهم",writing:"الإنشاء",fill_blank:"الفراغات",direct:"أسئلة مباشرة"},
  english:{grammar:"Grammar",fill_blank:"Vocabulary & Blanks",reading:"Reading",reading_passage:"Reading Passages",literature:"Literature",writing:"Writing",direct:"Other Questions"},
  math:{problem:"المسائل والحلول",proof:"البراهين والاشتقاق",direct:"أسئلة رياضية أخرى"},
@@ -45,7 +45,7 @@ function categoryFor(q){
  const t=q.questionType||"short_answer", c=(q.concept||"")+" "+(q.question||""), s=q.subject;
  if(s==="islamic"){
   if(/اكتب (?:من سورة|ما حفظت سورة)|اضبط أواخر/.test(c))return "quran";
-  if(/أحكام التلاوة/.test(c))return "hadith";
+  if(/أحكام التلاوة/.test(c))return "tajweed";
   if(/قال تعالى|تفسير سورة|ما تفسير الآية|المقصود بالآية/.test(c))return "tafsir";
   if(/حديثاً|حديثا|حديث شريف|اكتب حديث/.test(c))return "hadith";
   if(/حقوق الزوجين|التحريم المؤبد|التحريم المؤقت|تعدد الزوجات|النفقة|المحرمات|الزواج/.test(c))return "fiqh";
