@@ -12289,8 +12289,8 @@
         "sourceUrl": "https://wahid.ai/q/arabic/6d52f02e",
         "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
       },
-      "frequencyEligible": true,
-      "verified": true,
+      "frequencyEligible": false,
+      "verified": false,
       "questionSource": "https://wahid.ai/q/arabic/6d52f02e",
       "answerSource": "https://wahid.ai/q/arabic/6d52f02e",
       "appearances": [
@@ -12320,7 +12320,7 @@
         }
       ],
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 3 ظهورات ضمن 2014–2026.",
-      "verificationNote": "تم إدراجه مع تنبيه تعارض الشرح"
+      "verificationNote": "موقوف عن العرض: المصدر نفسه يعرض تقديرات نحوية مختلفة للمحذوف في (ولات حين مناص). لا يُعرض حتى مطابقة الجواب مع الكتاب/الحل الرسمي."
     },
     {
       "id": "wahid-english-39e9baf3",
