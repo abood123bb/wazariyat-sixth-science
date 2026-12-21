@@ -147,12 +147,15 @@
       "currentStudentBookUrl": "https://mlazemna.com/bk6aen/",
       "currentLiteratureBookUrl": "https://mlazemna.com/bk6enad/",
       "currentLiteratureExercisesUrl": "https://mlazemna.com/bk6enad/",
-      "currentSyllabusNote": "المنهج الحالي 2026–2027: الأدب المقرر Pride and Prejudice وAs You Like It. أزيلت من بنك المنهج الحالي بطاقات The Canary وKatherine Mansfield وThe Shark Attack وقطعة Mustafa القديمة بعد استبدال القطع/الأدب. بطاقات الأدب الجديدة موسومة تدريباً غير وزاري إلى أن تتوفر أسئلة وزارية من المنهج الجديد.",
+      "currentSyllabusNote": "المنهج الحالي 2026–2027: الأدب المقرر Pride and Prejudice وAs You Like It. أزيلت من بنك المنهج الحالي بطاقات The Canary وKatherine Mansfield وThe Shark Attack وقطعة Mustafa القديمة بعد استبدال القطع/الأدب. بطاقات الأدب الجديدة موسومة تدريباً غير وزاري إلى أن تتوفر أسئلة وزارية من المنهج الجديد. أضيفت قطع عمار ونجلا ودرس استخدام الهاتف خلف عجلة القيادة، مع تدريبات مترجمة وأسئلة النشاط، وأُضيف إنشاء تقليل حوادث السيارات. هذه بطاقات تدريب من الكتاب وليست ظهورات وزارية.",
       "currentSyllabusChanges": [
         "قطعة زيد طارق استبدلت بقطعة عمار",
         "قطعة مصطفى ووالدته استبدلت بقطعة نجلاء",
         "إضافة أدب Pride and Prejudice وAs You Like It",
-        "الإبقاء على القواعد الأساسية مع مراعاة التحديثات والتمارين الجديدة"
+        "الإبقاء على القواعد الأساسية مع مراعاة التحديثات والتمارين الجديدة",
+        "إضافة قطعة عمار (Unit 1 Lesson 3) وقطعة نجلا عماد (Unit 1 Lesson 9) مع أسئلة وأجوبة مترجمة",
+        "إضافة درس Using your phone behind the wheel (Unit 1 Lesson 8) مع مقارنة المقالين",
+        "إضافة إنشاء How to reduce the number of car accidents (100–120 words)"
       ],
       "currentSyllabusLinks": [
         {
@@ -166,6 +169,22 @@
         {
           "label": "تمارين الأدب",
           "url": "https://up.mlazemna.com/bksden4/"
+        },
+        {
+          "label": "قطعة عمار — الدرس 3",
+          "url": "https://new.sahl.info/iq/lesson/40939/سادس-اعدادي/th-Preparatory/Lesson-My-friends-were-all-watching-so-I-didn-t-want-to-give-up"
+        },
+        {
+          "label": "قطعة نجلا — الدرس 9",
+          "url": "https://new.sahl.info/iq/lesson/41015/سادس-اعدادي/th-Preparatory/Lesson-Against-all-odds"
+        },
+        {
+          "label": "استخدام الهاتف أثناء القيادة — الدرس 8",
+          "url": "https://new.sahl.info/iq/lesson/41014/سادس-اعدادي/th-Preparatory/Lesson-Using-your-phone-behind-the-wheel"
+        },
+        {
+          "label": "كتاب النشاط — تمارين Unit 1",
+          "url": "https://www.scribd.com/document/1103689014/كتاب-النشاط-السادس-الاعدادي-pdf"
         }
       ]
     },
@@ -637,6 +656,11 @@
       "date": "2026-12-21",
       "subject": "English",
       "note": "أضيفت ترجمة عربية مستقلة لكل سؤال وجواب إنكليزي ظاهر، بما في ذلك أسئلة القطع والفراغات. أزيلت 12 بطاقة مرتبطة بموضوعات/قصص قديمة لم تعد ضمن المنهج الحالي: The Canary (6)، Katherine Mansfield (1)، The Shark Attack/Zaid Tariq (3)، Mustafa (2? count actually 3). بطاقات Pride and Prejudice وAs You Like It الجديدة تدريب منهجي غير وزاري، ولا تُحتسب ضمن التكرار."
+    },
+    {
+      "date": "2026-12-21",
+      "subject": "English",
+      "note": "أضيفت ثلاث بطاقات قراءة من المنهج الحالي: Ammar (11 سؤالاً)، Najla/Against all odds (18 سؤالاً)، وUsing your phone behind the wheel (4 عبارات صح/خطأ)، مع ترجمة كل سؤال وجواب وملخص عربي. أضيف نموذج إنشاء 100–120 كلمة عن تقليل حوادث السيارات. جميعها تدريب منهجي غير وزاري وغير محتسب في إحصاءات التكرار. المصادر: Sahl.io لصفحات الدروس، وملفات كتاب الطالب/النشاط وملزمة تعليمية ثانوية."
     }
   ]
 }
