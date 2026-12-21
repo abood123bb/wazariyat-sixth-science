@@ -48,8 +48,13 @@
         2015,
         2021
       ],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026"
+      "coverageAuditNote": "سنة 2014: عُثر على ورقة الدور الأول في داروين مع صورة السؤال ورابط الأجوبة، لكن لم تُستخرج الأسئلة نصياً إلى البنك بعد. سنة 2015: لم يظهر لها فهرس أسئلة إسلامية في المصادر التي فُحصت، وما زالت بحاجة إلى تحقق مستقل. 2020–2021: يوجد تعارض بين قوائم الأرشيف وبعض سجلات التكرار التي تذكر نسخ محاولات؛ لا تُحسم حالة كل نسخة دون فتح الورقة الأصلية.",
+      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026",
+      "confirmedPaperYears": [
+        2014
+      ],
+      "year2014PaperUrl": "https://darwinedu.net/exam/369/",
+      "year2014PaperNote": "داروين يعرض ورقة التربية الإسلامية للسادس العلمي 2014 الدور الأول، مع رابط صورة ورقة الأسئلة وملف الأجوبة النموذجية. لم تُستخرج بعد نصوص أسئلة هذه الورقة إلى بنك التطبيق، لذلك تبقى 2014 سنة ورقة مؤكدة لكن بلا سؤال مستورد."
     },
     {
       "id": "arabic",
@@ -84,17 +89,19 @@
         2018,
         2019,
         2020,
+        2021,
+        "2022",
+        "2023",
         2024,
         2025,
         2026
       ],
-      "yearsWithoutAppearanceRecords": [
-        2021,
-        2022,
-        2023
-      ],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+      "yearsWithoutAppearanceRecords": [],
+      "coverageAuditNote": "توجد الآن سجلات سؤال/جواب من 2014–2026 مع إدخال أسئلة موثقة من أرشيف 2021 و2022 و2023. ما زالت هذه عينة تغطية وليست جرداً كاملاً لكل نسخ تلك السنوات؛ راجع روابط السنوات والأدوار في الأرشيف قبل إعلان اكتمالها. الظهور الواحد موسوم بوضوح ولا يُعرض كتكرار.",
+      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "year2021Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+      "year2022Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "year2023Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023"
     },
     {
       "id": "english",
