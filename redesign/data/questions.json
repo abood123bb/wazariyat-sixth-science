@@ -10747,6 +10747,102 @@
       ],
       "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem"
+    },
+    {
+      "id": "arabic-negation-ma-2026-r1",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب النفي",
+      "question": "قال رسول الله (ص): «ما آمن بي، مَن باتَ شبعانَ وجارهُ جائع». عيّن أداة النفي، وبيّن زمنها المنفي وأعربها.",
+      "answer": "أداة النفي: «ما». زمن النفي: الماضي؛ لأنها دخلت على الفعل الماضي «آمن». إعرابها: حرف نفي مبني لا محل له من الإعراب، ولا يعمل في الفعل. والفعل «آمن» فعل ماضٍ مبني على الفتح.",
+      "answerType": "نص السؤال من أرشيف 2026؛ الحل اللغوي أُعدّ وفق قاعدة النفي، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "مدرّسي / لغتي — أرشيف وزاريات 2026",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "السؤال معروض ضمن الدور الأول 2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+          "sourceType": "question text indexed; answer teacher-reviewed or independently derived"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "english-past-continuous-2026-r1",
+      "subject": "english",
+      "concept": "Grammar — Past continuous and past simple",
+      "question": "While Ali (have) a shower, somebody (knock) at the front door. Put one verb in the past continuous and one in the past simple.",
+      "answer": "While Ali was having a shower, somebody knocked at the front door.\n\nwas having: past continuous for the longer action.\nknocked: past simple for the shorter action.",
+      "answerType": "حل مدرّسي مراجع؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "مدرّسي / لغتي — أرشيف وزاريات 2026",
+        "sourceUrl": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026",
+        "basis": "السؤال معروض ضمن الدور الأول 2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026",
+      "answerSource": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026",
+          "sourceType": "question text indexed; answer teacher-reviewed or independently derived"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "math-complex-conjugates-2026-r1",
+      "subject": "math",
+      "concept": "الأعداد المركبة — المرافق",
+      "question": "إذا كان العددان (3 − 2i) / i و (x − yi) / (1 + 5i) مترافقين، جد x و y حيث x,y ∈ R.",
+      "answer": "أولاً: (3 − 2i) / i = −2 − 3i، لأن 1/i = −i.\nمرافقه هو −2 + 3i.\nإذن (x − yi)/(1 + 5i) = −2 + 3i.\nنضرب بالطرفين: x − yi = (−2 + 3i)(1 + 5i) = −17 − 7i.\nبمقارنة الأجزاء الحقيقية والتخيلية: x = −17، و −y = −7، إذن y = 7.",
+      "answerType": "نص السؤال من أرشيف 2026؛ الحل مشتق ومراجع حسابياً، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "مدرّسي / لغتي — أرشيف وزاريات 2026",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+        "basis": "السؤال معروض ضمن الدور الأول 2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "answerSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "question text indexed; answer teacher-reviewed or independently derived"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem"
     }
   ]
 }
