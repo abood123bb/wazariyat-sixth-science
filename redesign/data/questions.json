@@ -8706,6 +8706,409 @@
       ],
       "frequencyNote": "استُبعد ظهور 2021 الدور الأول لأنه خاص بالسادس الأدبي.",
       "questionType": "literature"
+    },
+    {
+      "id": "chemistry-fill-extensive-intensive",
+      "subject": "chemistry",
+      "concept": "الثرموداينمك — الخواص العامة للمواد",
+      "question": "أملأ الفراغات: 1) تقسم الخواص العامة للمواد إلى نوعين هما ........ و........ 2) الخواص المركزة تشمل ........",
+      "answer": "1) الخواص الشاملة والخواص المركزة. 2) جميع الخواص التي لا تعتمد على كمية المادة الموجودة في النظام، مثل الضغط ودرجة الحرارة والكثافة والحرارة النوعية.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2020",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/a2edf564",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/a2edf564",
+      "answerSource": "https://wahid.ai/q/chemistry/a2edf564",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/a2edf564"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/a2edf564"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/a2edf564"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "chemistry-fill-strong-electrolytes",
+      "subject": "chemistry",
+      "concept": "الاتزان الأيوني — المواد الإلكتروليتية",
+      "question": "أملأ الفراغ: ينتج عن ذوبان الإلكتروليتات القوية في الماء محاليل عالية التوصيل للكهربائية، وذلك بسبب ........",
+      "answer": "تأينها (أو تفككها) بشكل تام إلى أيونات موجبة وسالبة.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2022–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/e18dcc4f",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/e18dcc4f",
+      "answerSource": "https://wahid.ai/q/chemistry/e18dcc4f",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e18dcc4f"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e18dcc4f"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/e18dcc4f"
+        }
+      ],
+      "frequencyNote": "الظهورات مدرجة من صفحة السؤال؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "chemistry-fill-system-properties",
+      "subject": "chemistry",
+      "concept": "الثرموداينمك — بعض المصطلحات",
+      "question": "أملأ الفراغ: خواص النظام هي ........",
+      "answer": "هي المتغيرات الفيزيائية للنظام التي يمكن ملاحظتها أو قياسها، مثل عدد المولات أو المواد الموجودة في النظام، والحالة الفيزيائية للمواد، والحجم، والضغط، ودرجة الحرارة.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/c66dbbfe",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/c66dbbfe",
+      "answerSource": "https://wahid.ai/q/chemistry/c66dbbfe",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/c66dbbfe"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/c66dbbfe"
+        }
+      ],
+      "frequencyNote": "الظهورات مدرجة من صفحة السؤال؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "english-literature-katherine-famous",
+      "subject": "english",
+      "concept": "Literature — Katherine Mansfield",
+      "question": "Why does Katherine Mansfield remain famous?",
+      "answer": "She became famous for her collections of poems and short stories, especially “Bliss” and “The Garden Party”.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2016–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/16d7425e",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/16d7425e",
+      "answerSource": "https://wahid.ai/q/english/16d7425e",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/16d7425e"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/16d7425e"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/16d7425e"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/16d7425e"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/16d7425e"
+        }
+      ],
+      "frequencyNote": "الظهورات مدرجة من صفحة السؤال؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-reading-radar-gun",
+      "subject": "english",
+      "concept": "Reading — Radar Speed Gun",
+      "question": "How does the radar speed gun work? / Radar speed guns work by sending ........",
+      "answer": "The radar speed gun works by sending radio waves towards the car.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 9,
+        "yearsPresent": 7,
+        "yearRange": "2014–2020",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/8cc004d9",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/8cc004d9",
+      "answerSource": "https://wahid.ai/q/english/8cc004d9",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول — النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/8cc004d9"
+        }
+      ],
+      "frequencyNote": "الظهورات مدرجة من صفحة السؤال؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "reading"
+    },
+    {
+      "id": "english-reading-radar-detector",
+      "subject": "english",
+      "concept": "Reading — Radar Speed Gun",
+      "question": "What is a radar detector? / A radar detector is ........",
+      "answer": "A machine that detects radar speed guns.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 7,
+        "yearRange": "2014–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/9d6d4c22",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/9d6d4c22",
+      "answerSource": "https://wahid.ai/q/english/9d6d4c22",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأدبي/التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9d6d4c22"
+        }
+      ],
+      "frequencyNote": "في ظهور 2020 يذكر المصدر الأدبي/التطبيقي معاً؛ أُبقيت التسمية كما وردت لوجود نسخة تطبيقي ضمن العلمي.",
+      "questionType": "reading"
+    },
+    {
+      "id": "english-reading-mustafa-paramedics",
+      "subject": "english",
+      "concept": "Reading — Mustafa: I'll Always Be Proud of Him",
+      "question": "How did the paramedics know that Mustafa's mother was diabetic?",
+      "answer": "The paramedics knew that she was diabetic when they spotted her insulin user's identity card.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 7,
+        "yearRange": "2014–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/b7d0d475",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/b7d0d475",
+      "answerSource": "https://wahid.ai/q/english/b7d0d475",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأدبي/التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول — العلمي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/b7d0d475"
+        }
+      ],
+      "frequencyNote": "في ظهور 2021 يذكر المصدر الأدبي/التطبيقي معاً؛ أُبقيت التسمية كما وردت لوجود نسخة تطبيقي ضمن العلمي.",
+      "questionType": "reading"
     }
   ]
 }
