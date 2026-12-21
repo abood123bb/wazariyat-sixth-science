@@ -10619,6 +10619,134 @@
         "القنوات البروتينية"
       ],
       "diagramNote": "إعادة رسم تعليمية مبسطة. قائمة السنوات من منشور تعليمي يذكر تكرار الرسم؛ لم يحدد أدوار كل سنة."
+    },
+    {
+      "id": "arabic-allahumma-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النداء ولفظ اللهم",
+      "question": "ما أصل كلمة (اللهمّ)؟ وكيف توجّه إعرابها؟",
+      "answer": "الأصل الأشهر: «يا الله»، حُذفت ياء النداء وعُوّض عنها بالميم المشددة. الإعراب: «اللهمّ»: منادى لفظ الجلالة مبني على الضم في محل نصب، والميم المشددة عوض عن حرف النداء في التوجيه الأشهر. وقد ورد توجيه نحوي آخر، لذلك يُذكر هذا بوصفه الجواب المدرسي الشائع.",
+      "answerType": "الحل من مدرّسي ومراجع تعليمياً، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "السؤال معروض ضمن الدور المحدد في أرشيف 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "question and teacher-reviewed answer"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "english-imperative-water-2025-r1",
+      "subject": "english",
+      "concept": "Grammar — Imperative for advice",
+      "question": "Use an imperative to give the advice: “At least a litre and a half every day. Tea, coffee and soft drinks are NOT water.”",
+      "answer": "Drink at least a litre and a half of water every day. Don't drink tea, coffee or soft drinks instead of water.",
+      "answerType": "حل مدرّسي مراجع؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2025",
+        "sourceUrl": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2025",
+        "basis": "السؤال معروض ضمن الدور المحدد في أرشيف 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2025",
+      "answerSource": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2025",
+          "sourceType": "question and teacher-reviewed answer"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "chemistry-propanone-reduction-2025-r1",
+      "subject": "chemistry",
+      "concept": "الكيمياء العضوية — اختزال الكيتونات",
+      "question": "اكتب تفاعل اختزال البروبانون بالهيدروجين وبوجود النيكل (Ni) عاملاً مساعداً.",
+      "answer": "CH₃COCH₃ + H₂  —(Ni)→  CH₃CH(OH)CH₃\nالناتج هو 2-بروبانول (كحول ثانوي).",
+      "answerType": "الحل من مدرّسي ومراجع تعليمياً، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2025",
+        "basis": "السؤال معروض ضمن الدور المحدد في أرشيف 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2025",
+          "sourceType": "question and teacher-reviewed answer"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "equation"
+    },
+    {
+      "id": "math-definite-integral-a-2025-r3",
+      "subject": "math",
+      "concept": "التكامل المحدد — معادلة لإيجاد ثابت",
+      "question": "جد قيمة a ∈ R إذا علمت أن: ∫ من 1 إلى a (x + 1/2) dx = 2 × ∫ من 0 إلى π/4 sec²(x) dx.",
+      "answer": "الطرف الأيسر = [(x²/2) + (x/2)] من 1 إلى a = (a² + a)/2 − 1.\nالطرف الأيمن = 2[tan(x)] من 0 إلى π/4 = 2.\nإذن (a² + a)/2 − 1 = 2، ومنها a² + a − 6 = 0.\nبالتحليل: (a + 3)(a − 2) = 0.\nإذن a = −3 أو a = 2، وكلاهما مقبول لأن a عدد حقيقي.",
+      "answerType": "حل مدرّسي مراجع؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+        "basis": "السؤال معروض ضمن الدور المحدد في أرشيف 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "question and teacher-reviewed answer"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem"
     }
   ]
 }
