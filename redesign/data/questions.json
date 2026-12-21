@@ -12762,6 +12762,295 @@
       "appearances": [],
       "questionType": "literature",
       "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-reading-ammar-2026",
+      "concept": "Unit 1 — Lesson 3 — Ammar: My friends were all watching, so I didn’t want to give up",
+      "question": "Read Ammar’s story, “My friends were all watching, so I didn’t want to give up”, then answer the questions.",
+      "questionArabic": "اقرأ قصة عمار «كان أصدقائي جميعهم يشاهدون، لذلك لم أُرد الاستسلام»، ثم أجب عن الأسئلة.",
+      "answer": "The 11 textbook/activity-book questions and answers are listed below.",
+      "answerArabic": "تجد أدناه أسئلة الكتاب والنشاط الأحد عشر مع أجوبتها وترجمتها.",
+      "passageSummary": "Ammar describes how a diving accident when he was 16 injured his back and changed his life. After a difficult period of treatment, doctors introduced an exoskeleton that helped him stand and walk, giving him hope and motivation.",
+      "passageSummaryArabic": "يروي عمار كيف تسبب قفزه من جسر إلى نهر غير عميق بحادث غيّر حياته عندما كان في السادسة عشرة. وبعد فترة علاج صعبة، جرّب الهيكل الخارجي الذي ساعده على الوقوف والمشي ومنحه أملاً ودافعاً للاستمرار.",
+      "subQuestions": [
+        {
+          "question": "What was Ammar’s life like when he was 16? Why?",
+          "answer": "It was great because he was part of the school basketball team and had lots of friends.",
+          "questionArabic": "كيف كانت حياة عمار عندما كان في السادسة عشرة من عمره؟ ولماذا؟",
+          "answerArabic": "كانت حياته رائعة لأنه كان عضواً في فريق كرة السلة المدرسي ولديه أصدقاء كثيرون."
+        },
+        {
+          "question": "How did Ammar hurt himself?",
+          "answer": "He jumped off a bridge and hit the bottom because the river was not deep enough.",
+          "questionArabic": "كيف أصاب عمار نفسه؟",
+          "answerArabic": "قفز من الجسر واصطدم بقاع النهر لأن النهر لم يكن عميقاً بما يكفي."
+        },
+        {
+          "question": "How did Ammar feel about his progress in therapy? Why?",
+          "answer": "He felt very upset because he was not making enough progress.",
+          "questionArabic": "كيف شعر عمار تجاه تقدمه في العلاج؟ ولماذا؟",
+          "answerArabic": "شعر بالضيق لأنه لم يكن يحرز تقدماً كافياً."
+        },
+        {
+          "question": "What technology did the doctors want to try with Ammar?",
+          "answer": "An exoskeleton.",
+          "questionArabic": "ما التقنية التي أراد الأطباء تجربتها مع عمار؟",
+          "answerArabic": "الهيكل الخارجي؛ وهو جهاز يساعد على الوقوف والمشي."
+        },
+        {
+          "question": "Why did Ammar feel more motivated to continue his treatment?",
+          "answer": "Because he was making great progress.",
+          "questionArabic": "لماذا شعر عمار بدافع أكبر لمواصلة العلاج؟",
+          "answerArabic": "لأنه كان يحقق تقدماً كبيراً."
+        },
+        {
+          "question": "What do Ammar’s doctors think will happen in the future?",
+          "answer": "Exoskeletons will replace wheelchairs completely.",
+          "questionArabic": "ماذا يعتقد أطباء عمار أنه سيحدث في المستقبل؟",
+          "answerArabic": "يعتقدون أن الهياكل الخارجية ستحل محل الكراسي المتحركة تماماً."
+        },
+        {
+          "question": "Ammar decided to jump off the bridge because …",
+          "answer": "b. He didn’t want to feel embarrassed in front of his friends.",
+          "questionArabic": "قرر عمار القفز من الجسر لأنه…",
+          "answerArabic": "ب. لم يُرد أن يشعر بالإحراج أمام أصدقائه."
+        },
+        {
+          "question": "Ammar hurt his back because …",
+          "answer": "c. He hit the bottom of the river when he dived.",
+          "questionArabic": "أُصيب ظهر عمار لأنه…",
+          "answerArabic": "ج. اصطدم بقاع النهر عندما غاص."
+        },
+        {
+          "question": "On the day he woke up in hospital, Ammar …",
+          "answer": "c. Realized how one choice could change the rest of his life.",
+          "questionArabic": "في اليوم الذي استيقظ فيه عمار في المستشفى…",
+          "answerArabic": "ج. أدرك كيف يمكن لاختيار واحد أن يغيّر بقية حياته."
+        },
+        {
+          "question": "The thing Ammar most wanted to do was …",
+          "answer": "a. Play basketball again.",
+          "questionArabic": "أكثر شيء أراد عمار فعله هو…",
+          "answerArabic": "أ. لعب كرة السلة مرة أخرى."
+        },
+        {
+          "question": "On the day Ammar tried the exoskeleton, he was able to …",
+          "answer": "b. Stand up and walk.",
+          "questionArabic": "في اليوم الذي جرّب فيه عمار الهيكل الخارجي، استطاع أن…",
+          "answerArabic": "ب. يقف ويمشي."
+        }
+      ],
+      "questionType": "reading_passage",
+      "questionSource": "https://new.sahl.info/iq/lesson/40939/سادس-اعدادي/th-Preparatory/Lesson-My-friends-were-all-watching-so-I-didn-t-want-to-give-up",
+      "answerSource": "https://www.scribd.com/document/1040440483/سادس-اعدادي-ملزمة-قطع-الكتاب",
+      "answerType": "تدريب من كتاب الطالب والنشاط الحالي — ليس سؤالاً وزارياً",
+      "frequencyNote": "تدريب منهجي من قطعة الكتاب؛ لا يُحتسب ظهوراً وزارياً أو تكراراً.",
+      "subject": "english",
+      "recordKind": "curriculum-practice",
+      "matchType": "practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "appearances": [],
+      "translationSource": "ترجمة عربية تعليمية لمساعدة الطالب على فهم السؤال والإجابة؛ النص الإنكليزي محفوظ."
+    },
+    {
+      "id": "english-current-reading-najla-2026",
+      "concept": "Unit 1 — Lesson 9 — Against all odds (Najla Imad Lafta)",
+      "question": "Read “Against all odds”, the story of Najla Imad Lafta, then answer the questions.",
+      "questionArabic": "اقرأ قطعة «رغم كل الصعاب» عن نجلا عماد لفتة، ثم أجب عن الأسئلة.",
+      "answer": "The 18 textbook/activity-book questions and answers are listed below.",
+      "answerArabic": "تجد أدناه أسئلة الكتاب والنشاط الثمانية عشر مع أجوبتها وترجمتها.",
+      "passageSummary": "The passage tells the story of Najla, who survived a bomb attack as a young child, adapted to life with prostheses and a wheelchair, discovered table tennis, joined the Iraqi Paralympic team and won gold at the Paris 2024 Paralympics.",
+      "passageSummaryArabic": "تروي القطعة قصة نجلا التي نجت من انفجار وهي طفلة صغيرة، وتكيفت مع الحياة باستخدام الأطراف الاصطناعية والكرسي المتحرك. ثم اكتشفت تنس الطاولة، وانضمت إلى الفريق البارالمبي العراقي، وفازت بالذهب في بارالمبياد باريس 2024.",
+      "subQuestions": [
+        {
+          "question": "What did Najla like to do as a little girl?",
+          "answer": "Najla liked to wait patiently at her doorstep for her father to arrive from work.",
+          "questionArabic": "ماذا كانت نجلا تحب أن تفعل عندما كانت طفلة صغيرة؟",
+          "answerArabic": "كانت تحب الانتظار بصبر عند عتبة المنزل حتى يعود والدها من العمل."
+        },
+        {
+          "question": "What happened to Najla as a result of the bomb attack?",
+          "answer": "She lost much of her right arm and both legs.",
+          "questionArabic": "ماذا حدث لنجلا نتيجة الهجوم بالقنبلة؟",
+          "answerArabic": "فقدت جزءاً كبيراً من ذراعها اليمنى وكلتا ساقيها."
+        },
+        {
+          "question": "How did the Iraqi healthcare system help Najla?",
+          "answer": "It provided the necessary treatments and medication.",
+          "questionArabic": "كيف ساعدها نظام الرعاية الصحية العراقي؟",
+          "answerArabic": "وفّر لها العلاجات والأدوية اللازمة."
+        },
+        {
+          "question": "How did Najla’s life change a second time?",
+          "answer": "At the age of ten, she discovered table tennis.",
+          "questionArabic": "كيف تغيرت حياة نجلا للمرة الثانية؟",
+          "answerArabic": "اكتشفت تنس الطاولة عندما كان عمرها عشر سنوات."
+        },
+        {
+          "question": "Why did the prostheses help Najla play better?",
+          "answer": "Because she could play standing.",
+          "questionArabic": "لماذا ساعدت الأطراف الاصطناعية نجلا على اللعب بصورة أفضل؟",
+          "answerArabic": "لأنها أصبحت قادرة على اللعب وهي واقفة."
+        },
+        {
+          "question": "How did Najla win the Paralympic gold medal?",
+          "answer": "She beat the Tokyo 2020 champion 3–1.",
+          "questionArabic": "كيف فازت نجلا بالميدالية الذهبية البارالمبية؟",
+          "answerArabic": "هزمت بطلة طوكيو 2020 بنتيجة 3–1."
+        },
+        {
+          "question": "What did Najla say in an interview before the Paralympics?",
+          "answer": "She said that we can do anything with determination and resolve.",
+          "questionArabic": "ماذا قالت نجلا في مقابلة قبل الألعاب البارالمبية؟",
+          "answerArabic": "قالت إننا نستطيع فعل أي شيء بالعزيمة والإصرار."
+        },
+        {
+          "question": "What did Najla want to do but couldn’t anymore?",
+          "answer": "b. Run around.",
+          "questionArabic": "ماذا كانت نجلا تريد أن تفعل لكنها لم تعد قادرة عليه؟",
+          "answerArabic": "ب. الركض واللعب بحرية."
+        },
+        {
+          "question": "How old was Najla when she started playing table tennis?",
+          "answer": "a. Ten years old.",
+          "questionArabic": "كم كان عمر نجلا عندما بدأت لعب تنس الطاولة؟",
+          "answerArabic": "أ. عشر سنوات."
+        },
+        {
+          "question": "When Najla earned a place in the Iraqi Paralympic team, she started receiving …",
+          "answer": "a. Financial support.",
+          "questionArabic": "عندما حصلت نجلا على مكان في الفريق البارالمبي العراقي، بدأت تتلقى…",
+          "answerArabic": "أ. دعماً مالياً."
+        },
+        {
+          "question": "The prostheses allowed Najla to …",
+          "answer": "a. Play in a different position.",
+          "questionArabic": "سمحت الأطراف الاصطناعية لنجلا بأن…",
+          "answerArabic": "أ. تلعب في وضعية مختلفة."
+        },
+        {
+          "question": "Najla won the Paris Paralympic gold medal in …",
+          "answer": "c. 2024.",
+          "questionArabic": "فازت نجلا بالميدالية الذهبية في بارالمبياد باريس عام…",
+          "answerArabic": "ج. 2024."
+        },
+        {
+          "question": "Najla was only three years old when a bomb changed her life forever. (True or False)",
+          "answer": "True.",
+          "questionArabic": "كان عمر نجلا ثلاث سنوات فقط عندما غيّرت قنبلة حياتها إلى الأبد. (صح أم خطأ)",
+          "answerArabic": "صح."
+        },
+        {
+          "question": "Najla had to learn to live in a wheelchair. (True or False)",
+          "answer": "True.",
+          "questionArabic": "كان على نجلا أن تتعلم العيش على كرسي متحرك. (صح أم خطأ)",
+          "answerArabic": "صح."
+        },
+        {
+          "question": "When Najla started playing table tennis, she had to learn how to hold the racket in her left hand. (True or False)",
+          "answer": "True.",
+          "questionArabic": "عندما بدأت نجلا لعب تنس الطاولة، كان عليها أن تتعلم إمساك المضرب بيدها اليسرى. (صح أم خطأ)",
+          "answerArabic": "صح."
+        },
+        {
+          "question": "Najla joined the Iraqi Paralympic team when she was 12. (True or False)",
+          "answer": "True.",
+          "questionArabic": "انضمت نجلا إلى الفريق البارالمبي العراقي عندما كان عمرها 12 سنة. (صح أم خطأ)",
+          "answerArabic": "صح."
+        },
+        {
+          "question": "At 16, she won the gold medal in the 2022 Asian Para Games. (True or False)",
+          "answer": "True.",
+          "questionArabic": "في عمر 16 سنة، فازت بالميدالية الذهبية في دورة الألعاب الآسيوية البارالمبية 2022. (صح أم خطأ)",
+          "answerArabic": "صح."
+        },
+        {
+          "question": "Her opponent in the final match of the Paris Paralympics had won first place in the Tokyo 2020 Games. (True or False)",
+          "answer": "True.",
+          "questionArabic": "كانت منافسة نجلا في نهائي بارالمبياد باريس قد أحرزت المركز الأول في ألعاب طوكيو 2020. (صح أم خطأ)",
+          "answerArabic": "صح."
+        }
+      ],
+      "questionType": "reading_passage",
+      "questionSource": "https://new.sahl.info/iq/lesson/41015/سادس-اعدادي/th-Preparatory/Lesson-Against-all-odds",
+      "answerSource": "https://www.scribd.com/document/1001320708/قطعه-نجلة-الإنكليزي-الجديد-2026-المنقذ-في-الوزاري-084213",
+      "answerType": "تدريب من كتاب الطالب والنشاط الحالي — ليس سؤالاً وزارياً",
+      "frequencyNote": "تدريب منهجي من قطعة الكتاب؛ لا يُحتسب ظهوراً وزارياً أو تكراراً.",
+      "subject": "english",
+      "recordKind": "curriculum-practice",
+      "matchType": "practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "appearances": [],
+      "translationSource": "ترجمة عربية تعليمية لمساعدة الطالب على فهم السؤال والإجابة؛ النص الإنكليزي محفوظ."
+    },
+    {
+      "id": "english-current-reading-phone-driving-2026",
+      "concept": "Unit 1 — Lesson 8 — Using your phone behind the wheel",
+      "question": "Read the two essays about using phones while driving. Which statements are correct?",
+      "questionArabic": "اقرأ المقالين عن استخدام الهاتف أثناء القيادة، ثم حدد العبارات الصحيحة.",
+      "answer": "Only statement 2 is correct.",
+      "answerArabic": "العبارة الثانية فقط صحيحة.",
+      "passageSummary": "Essay A argues that phones can be useful when used safely: drivers must not text or look away from the road, but hands-free calls and navigation can help. Essay B argues that even hands-free calls and navigation can distract drivers, so phones should be put away before driving.",
+      "passageSummaryArabic": "يرى المقال الأول أن الهاتف قد يكون مفيداً إذا استُخدم بأمان؛ فلا يجوز إرسال الرسائل أو إبعاد النظر عن الطريق، لكن يمكن أن تفيد المكالمات دون استخدام اليد وتطبيقات الملاحة. أما المقال الثاني فيرى أن المكالمات وتطبيقات الملاحة قد تشتت السائق أيضاً، لذلك يجب إبعاد الهاتف قبل القيادة.",
+      "subQuestions": [
+        {
+          "question": "They agree on using hands-free phones while driving. (True or False)",
+          "answer": "False. Essay A supports hands-free use, but Essay B rejects it because it can still distract drivers.",
+          "questionArabic": "يتفق الكاتبان على استخدام الهاتف دون حمله باليد أثناء القيادة. (صح أم خطأ)",
+          "answerArabic": "خطأ. المقال الأول يؤيد استخدامه دون حمله، أما الثاني فيرفض ذلك لأنه قد يشتت السائق."
+        },
+        {
+          "question": "They both think that talking on the phone can be distracting. (True or False)",
+          "answer": "True.",
+          "questionArabic": "يعتقد الكاتبان أن التحدث بالهاتف قد يشتت الانتباه. (صح أم خطأ)",
+          "answerArabic": "صح."
+        },
+        {
+          "question": "They both believe navigation apps can help prevent accidents. (True or False)",
+          "answer": "False. Essay A sees them as useful, while Essay B considers looking at a map risky.",
+          "questionArabic": "يعتقد الكاتبان أن تطبيقات الملاحة تساعد على منع الحوادث. (صح أم خطأ)",
+          "answerArabic": "خطأ. المقال الأول يراها مفيدة، بينما يرى الثاني أن النظر إلى الخريطة خطر."
+        },
+        {
+          "question": "They agree on the penalty for using your phone while driving. (True or False)",
+          "answer": "False. They both support punishment, but suggest different penalties.",
+          "questionArabic": "يتفق الكاتبان على العقوبة المفروضة على استخدام الهاتف أثناء القيادة. (صح أم خطأ)",
+          "answerArabic": "خطأ. كلاهما يؤيد العقوبة، لكنهما يقترحان عقوبتين مختلفتين."
+        }
+      ],
+      "questionType": "reading_passage",
+      "questionSource": "https://bk3.shr4.com/books/bb6/2025-2026/السادس%20العلمي/الانكليزي/كتاب%20الطالب%20السادس%20الاعدادي.pdf#page=13",
+      "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+      "answerType": "حل تدريبي مستند إلى نص الكتاب — ليس سؤالاً وزارياً",
+      "frequencyNote": "تدريب منهجي من قراءة الكتاب؛ لا يُحتسب ظهوراً وزارياً أو تكراراً.",
+      "subject": "english",
+      "recordKind": "curriculum-practice",
+      "matchType": "practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "appearances": [],
+      "translationSource": "ترجمة عربية تعليمية لمساعدة الطالب على فهم السؤال والإجابة؛ النص الإنكليزي محفوظ."
+    },
+    {
+      "id": "english-current-writing-car-accidents-2026",
+      "subject": "english",
+      "concept": "Unit 1 — Lesson 8 — Writing: How to reduce the number of car accidents",
+      "question": "Write 100–120 words on: “How to reduce the number of car accidents.”",
+      "questionArabic": "اكتب من 100 إلى 120 كلمة عن الموضوع: «كيف نقلل عدد حوادث السيارات؟».",
+      "answer": "Thousands of car accidents happen every year, and many cause serious injuries or deaths. One major cause is speeding because drivers may not have enough time to stop. Another cause is distraction, especially when drivers use mobile phones or change music while driving. Some drivers also ignore road signs, such as stop signs and red lights. Poorly maintained cars, particularly those with bad brakes, are dangerous too. To reduce accidents, the government should increase traffic police and speed cameras, check cars regularly, and make driving tests stricter. It should also impose heavier fines on drivers who break the rules. Drivers must obey signs, avoid distractions and drive carefully.",
+      "answerArabic": "تحدث آلاف حوادث السيارات كل عام، ويتسبب كثير منها بإصابات خطيرة أو وفيات. ومن أهم أسبابها السرعة الزائدة لأن السائق قد لا يمتلك وقتاً كافياً للتوقف. وسبب آخر هو التشتت، ولا سيما عند استخدام الهاتف أو تغيير الموسيقى أثناء القيادة. كما يتجاهل بعض السائقين إشارات المرور مثل علامة التوقف والإشارة الحمراء. وتُعد السيارات التي لا تُصان جيداً، وخصوصاً ذات المكابح التالفة، خطرة أيضاً. ولتقليل الحوادث، ينبغي للحكومة زيادة عدد شرطة المرور وكاميرات السرعة، وفحص السيارات بانتظام، وجعل اختبارات القيادة أكثر صرامة. كما ينبغي فرض غرامات أكبر على المخالفين. وعلى السائقين الالتزام بالإشارات وتجنب المشتتات والقيادة بحذر.",
+      "answerType": "نموذج إنشاء تدريبي 100–120 كلمة — ليس جواباً وزارياً",
+      "questionType": "writing",
+      "recordKind": "curriculum-practice",
+      "matchType": "practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://new.sahl.info/iq/lesson/41014/سادس-اعدادي/th-Preparatory/Lesson-Using-your-phone-behind-the-wheel",
+      "answerSource": "https://www.scribd.com/document/1103689014/كتاب-النشاط-السادس-الاعدادي-pdf",
+      "appearances": [],
+      "frequencyNote": "إنشاء تدريبي مرتبط بدرس الكتاب الحالي؛ لا يُحتسب ظهوراً وزارياً أو تكراراً."
     }
   ],
   "syllabusUpdate": {
