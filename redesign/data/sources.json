@@ -40,16 +40,16 @@
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "yearsWithoutAppearanceRecords": [
         2014,
         2015,
-        2021,
-        2026
+        2021
       ],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/islamic"
+      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026"
     },
     {
       "id": "arabic",
@@ -208,11 +208,10 @@
         2022,
         2023,
         2024,
-        2025
-      ],
-      "yearsWithoutAppearanceRecords": [
+        2025,
         2026
       ],
+      "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
       "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/physics/year/2026"
     },
@@ -250,11 +249,10 @@
         2022,
         2023,
         2024,
-        2025
-      ],
-      "yearsWithoutAppearanceRecords": [
+        2025,
         2026
       ],
+      "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
       "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2026"
     },
@@ -295,11 +293,10 @@
         2022,
         2023,
         2024,
-        2025
-      ],
-      "yearsWithoutAppearanceRecords": [
+        2025,
         2026
       ],
+      "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
       "year2026Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2026"
     }
