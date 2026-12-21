@@ -10339,16 +10339,16 @@
       "id": "biology-diagram-pinocytosis",
       "subject": "biology",
       "concept": "الخلية — الشرب الخلوي",
-      "question": "ارسم مع التأشير: الشرب الخلوي.",
+      "question": "ارسم مع التأشير: عملية الشرب الخلوي (Pinocytosis).",
       "answer": "التسميات المطلوبة: 1) الغشاء البلازمي. 2) قطرة أو مادة سائلة خارج الخلية. 3) انغلاف الغشاء. 4) الحويصلة المتكوّنة داخل السايتوبلازم. الفكرة: يحيط الغشاء بالمادة السائلة ثم تنفصل حويصلة إلى داخل الخلية.",
       "answerType": "رسم تعليمي مبسّط مع التسميات — مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة",
       "matchType": "concept",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2014–2020",
-        "sourceName": "ملزمة وزاريات الأحياء 2024 — علي أبو السود خضير",
-        "sourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2026",
+        "sourceName": "ملزمة وزاريات الأحياء + أرشيف مدرّسي 2026",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
         "basis": "قائمة الظهورات المكتوبة تحت الرسم في الملزمة",
         "statKind": "diagram_appearance"
       },
@@ -10368,9 +10368,16 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س6/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
+          "sourceType": "question listed in subject archive"
         }
       ],
-      "frequencyNote": "عدد الظهورات المنقولة من قائمة النسخ المكتوبة تحت الرسم في الملزمة التعليمية؛ ليس توثيقاً رسمياً من مركز الفحص.",
+      "frequencyNote": "ظهوران سابقان مدونان في ملزمة تعليمية، وظهور 2026 الدور الأول موثق في أرشيف مدرّسي. هذه مصادر ثانوية وليست سجلاً رسمياً من مركز الفحص.",
       "questionType": "diagram",
       "diagramImage": "./diagrams/biology-pinocytosis.svg",
       "diagramLabels": [
@@ -10843,6 +10850,102 @@
       ],
       "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem"
+    },
+    {
+      "id": "chemistry-quantitative-measurements-2026-r1",
+      "subject": "chemistry",
+      "concept": "طرائق التحليل الكيميائي — التحليل الكمي",
+      "question": "يمكن إنجاز عملية التحليل الكمي من خلال إجراء عمليتي قياس، فما هما؟",
+      "answer": "1) قياس الكتلة للمادة المراد تقديرها أو للراسب الناتج منها (التحليل الوزني).\n2) قياس الحجم لمحلول قياسي معلوم التركيز يتفاعل مع المادة المراد تقديرها (التحليل الحجمي).",
+      "answerType": "حل مدرّسي مراجع؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2026",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "السؤال معروض ضمن النسخة المحددة من 2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س2/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "question text indexed; answer teacher-reviewed"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "direct"
+    },
+    {
+      "id": "physics-capacitor-energy-voltage-2026-special",
+      "subject": "physics",
+      "concept": "المتسعات — الطاقة المختزنة",
+      "question": "متسعة سعتها 20 μF لكي تختزن طاقة في مجالها الكهربائي مقدارها 2.5 J، ما فرق الجهد المستمر اللازم لربطها به؟",
+      "answer": "القانون: U = ½ C V².\nإذن V² = 2U/C = (2 × 2.5) / (20 × 10⁻⁶) = 250000.\nV = √250000 = 500 V.\nالإجابة الصحيحة: 500 فولت.",
+      "answerType": "حل مدرّسي مراجع؛ نسخة الدور الخاص وليست نسخة المتميزين.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2026",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-1",
+        "basis": "السؤال معروض ضمن النسخة المحددة من 2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص — س6/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-1",
+          "sourceType": "question text indexed; answer teacher-reviewed"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem"
+    },
+    {
+      "id": "islamic-jihad-hadith-2026-special",
+      "subject": "islamic",
+      "concept": "الحديث الشريف — الجهاد وكرامة المجاهد",
+      "question": "اكتب حديثاً نبوياً شريفاً في الجهاد وكرامة المجاهد.",
+      "answer": "قال رسول الله (ص): «ما من مكلوم يُكلم في سبيل الله إلا جاء يوم القيامة وكلمه يدمي، اللون لون دم، والريح ريح مسك».",
+      "answerType": "نص السؤال من أرشيف مدرّسي؛ الحديث من بنك تعليمي مرتبط بالمنهج، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "مدرّسي — أرشيف وزاريات 2026",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026",
+        "basis": "السؤال معروض ضمن النسخة المحددة من 2026"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص — س4/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/islamic/year/2026",
+          "sourceType": "question text indexed; answer teacher-reviewed"
+        }
+      ],
+      "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "hadith"
     }
   ]
 }
