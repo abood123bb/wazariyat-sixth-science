@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastAudited": "2026-12-20",
+  "lastAudited": "2026-12-21",
   "frequencyMethod": "verified-source-appearance-list",
   "frequencyDisclaimer": "تُعرض الأسئلة التي لها إجابة منشورة وقائمة ظهورات مفصلة فقط. حلول Wahid.AI ومدرّسي مصادر تعليمية ثانوية وليست أجوبة رسمية من وزارة التربية. تُستبعد الظهورات قبل 2014 والمتميزين والتركماني والمهني/الصناعي/الأدبي. الأحيائي والتطبيقي ضمن العلمي.",
   "questions": [
@@ -175,7 +175,7 @@
         }
       ],
       "frequencyNote": "50 سؤالاً للدرس خلال 7 سنوات بحسب مدرّسي؛ هذا إحصاء موضوع/درس، وليس تكراراً حرفياً لنص «غير مشوب». تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
-      "questionType": "literature"
+      "questionType": "grammar"
     },
     {
       "id": "arabic-lam-juhud",
@@ -1346,7 +1346,7 @@
         }
       ],
       "frequencyNote": "استُبعد ظهور 2014 لأن المصدر يصفه صراحة بأنه أسئلة الأدبي. بقي ظهوران ضمن العلمي.",
-      "questionType": "writing"
+      "questionType": "grammar"
     },
     {
       "id": "arabic-who-best-with-allah",
@@ -1382,7 +1382,7 @@
         }
       ],
       "frequencyNote": "ثلاث مرات تاريخياً؛ احتُسبت مرتان فقط داخل نطاق التطبيق 2014–2026.",
-      "questionType": "short_answer"
+      "questionType": "grammar"
     },
     {
       "id": "arabic-quran-hearts-locks-fronting",
@@ -1418,7 +1418,7 @@
         }
       ],
       "frequencyNote": "ثلاث مرات تاريخياً؛ احتُسبت مرتان فقط داخل نطاق التطبيق.",
-      "questionType": "short_answer"
+      "questionType": "grammar"
     },
     {
       "id": "arabic-amma-everything-question",
@@ -1454,7 +1454,7 @@
         }
       ],
       "frequencyNote": "ثلاث مرات تاريخياً؛ احتُسبت مرتان فقط داخل نطاق التطبيق.",
-      "questionType": "literature"
+      "questionType": "grammar"
     },
     {
       "id": "biology-nuptial-pad",
@@ -2766,7 +2766,7 @@
         }
       ],
       "frequencyNote": "المصدر يعرض 3 ظهوراً تاريخياً؛ التطبيق يحتسب 2 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "short_answer"
+      "questionType": "grammar"
     },
     {
       "id": "wahid-english-7c0fcbeb",
