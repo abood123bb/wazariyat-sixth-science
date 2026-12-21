@@ -10946,6 +10946,105 @@
       ],
       "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "hadith"
+    },
+    {
+      "id": "arabic-interrogatives-eyes-2021",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام وإعراب أسماء الاستفهام",
+      "question": "أجب عن أولاً أو ثانياً: قال الشاعر: «ما للعيون تحدّرت عبراتها / وعلامَ هذا الحزن يا ذات البها». ورد اسما استفهام، أعربهما موضحاً السبب.",
+      "answer": "ورد اسما الاستفهام «ما» و«ما» في «علامَ».\n1. «ما» في «ما للعيون تحدّرت عبراتها»: اسم استفهام مبني على السكون في محل رفع مبتدأ؛ لأن بعده شبه جملة جار ومجرور «للعيون» يقع خبراً له.\n2. «ما» في «علامَ»: اسم استفهام مبني على السكون في محل جر بحرف الجر «على». أصل «علامَ» هو «على ما»، وحُذفت ألف «ما» لدخول حرف الجر عليها، وبقيت الفتحة دالة على الألف المحذوفة.",
+      "answerType": "حل مدرسي مراجع من مدرّسي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+        "basis": "ظهور واحد موثق في 2021 الدور الثالث — س3/ب/ثانياً؛ حل تعليمي ثانوي مراجع وليس جواباً رسمياً من الوزارة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — س3/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+          "sourceType": "نص السؤال من الأرشيف الوزاري؛ حل مدرسي مراجع من مدرّسي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة في 2021 الدور الثالث — س3/ب/ثانياً. لا يُعد السؤال متكرراً؛ أُضيف لإكمال تغطية السنة مع توضيح مصدر الحل.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-negation-ma-mutannabi-2022",
+      "subject": "arabic",
+      "concept": "القواعد — أنواع (ما) النافية وإعمالها",
+      "question": "أولاً: ما نوع «ما» في قول المتنبي: «وما ماضي الشباب بمستردٍّ / ولا يوم يمرُّ بمُستعادِ»؟",
+      "answer": "«ما» في قوله «وما ماضي الشباب بمستردّ» نافية، والوجه التعليمي المقصود أنها حجازية تعمل عمل «ليس».\n- «ما»: حرف نفي يعمل عمل ليس.\n- «ماضي»: اسم «ما» مرفوع، وعلامة رفعه الضمة المقدرة على الياء للثقل، وهو مضاف.\n- «الشباب»: مضاف إليه مجرور.\n- الباء: حرف جر زائد لتوكيد النفي.\n- «مستردّ»: خبر «ما» منصوب محلاً، مجرور لفظاً بالباء الزائدة.\nأما الشطر الثاني ففيه «لا» وليس فيه «ما».",
+      "answerType": "حل مدرسي مراجع من مدرّسي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الأول — الإحيائي، س3/ب/أولاً/1؛ حل تعليمي ثانوي مراجع وليس جواباً رسمياً من الوزارة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": "2022",
+          "round": "الدور الأول — الإحيائي، س3/ب/أولاً/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "نص السؤال من الأرشيف الوزاري؛ حل مدرسي مراجع من مدرّسي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة في 2022 الدور الأول — الإحيائي، س3/ب/أولاً/1. لا يُعد السؤال متكرراً؛ أُضيف لإكمال تغطية السنة مع توضيح مصدر الحل.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-writing-parents-2023",
+      "subject": "arabic",
+      "concept": "الإنشاء — مكانة الوالدين وحدود طاعتهما",
+      "question": "اكتب في أحد الموضوعين الآتيين: قال تعالى: «وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حُسْنًا وَإِن جَاهَدَاكَ لِتُشْرِكَ بِي مَا لَيْسَ لَكَ بِهِ عِلْمٌ فَلَا تُطِعْهُمَا». اكتب في مكانة الوالدين ووجوب طاعتهما إلا فيما حرّم الله تعالى.",
+      "answer": "للوالدين مكانة عظيمة؛ فقد أوصى الله تعالى بالإحسان إليهما، وقرن برّهما بعبادته. وقد حملا أبناءهما صغيرين، فالأم عانت مشقة الحمل والولادة والرضاع، والأب بذل جهده في الرعاية والإنفاق؛ لذلك يجب على الأبناء شكرهما والإحسان إليهما.\n\nأمرنا الله تعالى ببرّ الوالدين وصحبتهما بالمعروف، ومن حقهما علينا طاعتهما في المعروف، ومخاطبتهما بلطف، ورعايتهما عند الكبر. وقد بيّن النبي ﷺ حق الأم العظيم، فقال حين سُئل عن أحق الناس بحسن الصحبة: «أمك»، ثم «أمك»، ثم «أمك»، ثم «أبوك».\n\nلكن طاعة الوالدين لا تكون في معصية الله؛ فإذا أمرا بما حرّم الله فلا طاعة لهما في ذلك، مع بقاء البر والإحسان. قال تعالى: «فَلَا تُطِعْهُمَا» ثم أمر بمصاحبتهما في الدنيا معروفاً. فالابن لا يطيع في المعصية، لكنه لا يقابل والديه بالجفاء أو العقوق.\n\nوبرّ الوالدين يحفظ تماسك الأسرة وينشر المحبة والوفاء في المجتمع. لذلك نحفظ لهما حقهما، ونطيعهما في المعروف، ونبرّهما في حياتهما وبعد وفاتهما، إلا فيما حرّم الله تعالى.",
+      "answerType": "نموذج إنشاء تعليمي مراجع من مدرّسي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق في 2023 الدور الأول — التطبيقي، س7/1؛ حل تعليمي ثانوي مراجع وليس جواباً رسمياً من الوزارة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": "2023",
+          "round": "الدور الأول — التطبيقي، س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "نص السؤال من الأرشيف الوزاري؛ حل مدرسي مراجع من مدرّسي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة في 2023 الدور الأول — التطبيقي، س7/1. لا يُعد السؤال متكرراً؛ أُضيف لإكمال تغطية السنة مع توضيح مصدر الحل.",
+      "questionType": "writing"
     }
   ]
 }
