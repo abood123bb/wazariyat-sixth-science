@@ -26,7 +26,29 @@
       "repeatIndexUrl": "https://wahid.ai/q/islamic/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/islamic-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
-      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+      "mlazemnaUrl": "https://mlazemna.com/allqos/",
+      "year2025Url": "https://www.swiftllama.net/ministerial/s6-scientific/islamic/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2014,
+        2015,
+        2021,
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     },
     {
       "id": "arabic",
@@ -48,7 +70,29 @@
       "answerArchiveLabel": "أرشيف أجوبة مركز الفحص 2014–2021",
       "answerArchiveNote": "تصف الصفحة الملف بأنه أجوبة نموذجية صادرة من مركز الفحص لجميع أدوار العربية 2014–2021؛ يلزم فحص ملف PDF نفسه قبل اعتماد أي نص منه داخل البنك.",
       "literatureSampleUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
-      "literatureSampleLabel": "أسئلة الأدب والنصوص 2024"
+      "literatureSampleLabel": "أسئلة الأدب والنصوص 2024",
+      "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2021,
+        2022,
+        2023,
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     },
     {
       "id": "english",
@@ -67,7 +111,29 @@
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
       "mlazemnaUrl": "https://mlazemna.com/allqos/",
       "readingSampleUrl": "https://www.amsebehm2017.com/2024/06/2024_12.html",
-      "readingSampleLabel": "قطعة الإنكليزي 2024 مع الأسئلة"
+      "readingSampleLabel": "قطعة الإنكليزي 2024 مع الأسئلة",
+      "year2025Url": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     },
     {
       "id": "math",
@@ -84,7 +150,29 @@
       "repeatIndexUrl": "https://wahid.ai/q/math/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/math-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
-      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+      "mlazemnaUrl": "https://mlazemna.com/allqos/",
+      "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     },
     {
       "id": "physics",
@@ -101,7 +189,29 @@
       "repeatIndexUrl": "https://wahid.ai/q/physics/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/physics-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
-      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+      "mlazemnaUrl": "https://mlazemna.com/allqos/",
+      "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/physics/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     },
     {
       "id": "chemistry",
@@ -120,7 +230,29 @@
       "repeatIndexUrl": "https://wahid.ai/q/chemistry/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/chemistry-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
-      "mlazemnaUrl": "https://mlazemna.com/allqos/"
+      "mlazemnaUrl": "https://mlazemna.com/allqos/",
+      "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     },
     {
       "id": "biology",
@@ -142,7 +274,29 @@
       "blankAnswerSourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
       "diagramSampleUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
       "diagramSampleLabel": "رسومات الأحياء: الشرب الخلوي والنقل الفعال والإخراج الخلوي والالتقام",
-      "diagramNote": "الرسومات المعروضة داخل التطبيق إعادة رسم تعليمية مبسطة للتدريب على التأشير؛ قائمة الظهورات مأخوذة من ملزمة تعليمية ثانوية وليست سجلاً رسمياً من مركز الفحص."
+      "diagramNote": "الرسومات المعروضة داخل التطبيق إعادة رسم تعليمية مبسطة للتدريب على التأشير؛ قائمة الظهورات مأخوذة من ملزمة تعليمية ثانوية وليست سجلاً رسمياً من مركز الفحص.",
+      "year2025Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2025",
+      "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
+      "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
+      "coverageAuditDate": "2026-12-21",
+      "verifiedAppearanceYearsInApp": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearsWithoutAppearanceRecords": [
+        2026
+      ],
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة."
     }
   ],
   "crossChecks": [
