@@ -10537,6 +10537,88 @@
         "حويصلة داخلية"
       ],
       "diagramNote": "رسم تخطيطي مبسّط أُعيد رسمه للتدريب على التأشير. راجع ملف المصدر للتأكد من صيغة السؤال والنسخ المذكورة."
+    },
+    {
+      "id": "biology-diagram-plasma-membrane",
+      "subject": "biology",
+      "concept": "الخلية — تركيب الغشاء البلازمي",
+      "question": "ارسم مع التأشير: تركيب الغشاء البلازمي في الخلية حقيقية النواة.",
+      "answer": "التسميات الأساسية: 1) طبقتا الدهون المفسفرة. 2) الرؤوس المحبة للماء. 3) الذيول الكارهة للماء. 4) البروتينات الناقلة. 5) القنوات البروتينية. يحيط الغشاء بالخلية وينظم مرور المواد من خلالها وإليها.",
+      "answerType": "رسم تعليمي مبسّط — مصدر الظهورات منشور تعليمي ثانوي وليس جواباً رسمياً من الوزارة",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 8,
+        "yearRange": "2014–2024",
+        "sourceName": "منشور تعليمي يجمع ظهورات الرسم",
+        "sourceUrl": "https://t.me/s/kazem_alii/2962",
+        "basis": "السنوات المذكورة صراحة في المنشور"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://t.me/s/kazem_alii/2962",
+      "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2015,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2017,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2018,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2019,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2020,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2023,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        },
+        {
+          "year": 2024,
+          "round": "النسخة/الدور غير مفصل في المنشور",
+          "track": "العلمي",
+          "source": "https://t.me/s/kazem_alii/2962"
+        }
+      ],
+      "frequencyNote": "المنشور يذكر السنوات التي ظهر فيها الرسم ولا يفصل كل دور؛ لذلك لا نعرض رقماً لعدد الأدوار أو النسخ داخل السنة.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-plasma-membrane.svg",
+      "diagramLabels": [
+        "طبقتا الدهون المفسفرة",
+        "الرؤوس المحبة للماء",
+        "الذيول الكارهة للماء",
+        "البروتينات الناقلة",
+        "القنوات البروتينية"
+      ],
+      "diagramNote": "إعادة رسم تعليمية مبسطة. قائمة السنوات من منشور تعليمي يذكر تكرار الرسم؛ لم يحدد أدوار كل سنة."
     }
   ]
 }
