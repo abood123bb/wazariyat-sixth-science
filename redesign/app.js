@@ -1,4 +1,4 @@
-const subjects=[['islamic','التربية الإسلامية','☾','الحفظ والفهم'],['arabic','اللغة العربية','أ','القواعد والأدب'],['english','اللغة الإنكليزية','A','Grammar • Reading • Writing'],['math','الرياضيات','∑','المسائل والتفاضل والتكامل'],['physics','الفيزياء','ϟ','القوانين والمسائل'],['chemistry','الكيمياء','⚗','المعادلات والتعاليل'],['biology','الأحياء','✳','التعاريف والرسومات']];
+const subjects=[['islamic','التربية الإسلامية','☾','القرآن والتفسير والحديث والأحكام'],['arabic','اللغة العربية','أ','الأدب والنصوص والقواعد والإنشاء'],['english','اللغة الإنكليزية','A','Grammar • Reading • Writing'],['math','الرياضيات','∑','المسائل والحلول الرياضية'],['physics','الفيزياء','ϟ','القوانين والتجارب والتعاليل'],['chemistry','الكيمياء','⚗','المعادلات والتفاعلات والتجارب'],['biology','الأحياء','✳','الفراغات والتعاريف والرسومات']];
 let all=[],sources=null,active='',activeType='all';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const visible=()=>all.filter(q=>q.verified&&q.frequencyEligible!==false&&q.answer&&q.question);
@@ -32,16 +32,91 @@ function card(q,n,global){
  }
  return '<article class="q-card"><div class="q-top"><span class="q-number">'+String(n).padStart(2,'0')+'</span><span class="q-type">'+esc(kindLabel)+'</span><span class="repeat-badge"><b>'+esc(f[0])+'</b><small>'+esc(f[1])+' • بحسب المصدر</small></span></div>'+(global?'<div class="q-meta subject-chip">'+esc(sub)+'</div>':'')+'<h3 class="q-title">'+esc(q.question)+'</h3><div class="q-meta"><span class="tag">'+esc(s.yearRange||"السنوات غير مفصلة")+'</span><span class="tag">'+esc(s.sourceName||"مصدر غير محدد")+'</span></div>'+answerMarkup+'<div class="frequency-note">'+esc(f[2])+' '+(s.sourceUrl?'<a href="'+esc(s.sourceUrl)+'" target="_blank" rel="noopener">مصدر العدد ↗</a>':'')+'</div><details class="appearances"><summary>تفاصيل السنوات والنسخ ('+apps.length+')</summary><div class="appearances-body">'+(ap||'<p>المصدر لا يسرد تفاصيل كل ورقة على حدة.</p>')+'</div></details><div class="question-separator"><span>✦</span><i></i><span>✦</span></div></article>';
 }
-const categoryDefs=[["all","كل الأقسام",""],["fill_blank","الفراغات",""],["literature","الأدب والنصوص",""],["grammar","القواعد والتحويل",""],["reading_passage","القطع والفهم",""],["reading","القراءة والأسئلة",""],["writing","الإنشاء والكتابة",""],["definition","التعاريف",""],["reasoning","التعاليل والتفسير",""],["comparison","المقارنات",""],["diagram","الرسومات والتأشيرات",""],["problem","المسائل والحلول",""],["short_answer","أسئلة وأجوبة",""]];
+const categoryLabels={
+ islamic:{quran:"القرآن والحفظ",tafsir:"التفسير",hadith:"الحديث الشريف",fiqh:"الأحكام الفقهية",ethics:"التهذيب والسلوك",economy:"الاقتصاد الإسلامي",direct:"أسئلة مباشرة"},
+ arabic:{literature:"الأدب والنصوص",grammar:"القواعد",reading:"المطالعة والفهم",writing:"الإنشاء",fill_blank:"الفراغات",direct:"أسئلة مباشرة"},
+ english:{grammar:"Grammar",fill_blank:"Vocabulary & Blanks",reading:"Reading",reading_passage:"Reading Passages",literature:"Literature",writing:"Writing",direct:"Other Questions"},
+ math:{problem:"المسائل والحلول",proof:"البراهين والاشتقاق",direct:"أسئلة رياضية أخرى"},
+ physics:{problem:"المسائل والحسابات",definition:"التعاريف",reasoning:"التعاليل",experiment:"التجارب والأنشطة",comparison:"المقارنات",diagram:"الرسومات والمخططات",direct:"المفاهيم والقوانين"},
+ chemistry:{problem:"المسائل والحسابات",equation:"المعادلات الكيميائية",experiment:"الكشف والتجارب",definition:"التعاريف",reasoning:"التعاليل",comparison:"المقارنات",diagram:"الرسومات",direct:"أسئلة كيميائية أخرى"},
+ biology:{fill_blank:"الفراغات",definition:"التعاريف",comparison:"المقارنات",reasoning:"التعاليل",diagram:"الرسومات والتأشيرات",function_location:"الموقع والوظيفة",direct:"أسئلة أحيائية أخرى"}
+};
+function categoryFor(q){
+ const t=q.questionType||"short_answer", c=(q.concept||"")+" "+(q.question||""), s=q.subject;
+ if(s==="islamic"){
+  if(/اكتب (?:من سورة|ما حفظت سورة)|اضبط أواخر/.test(c))return "quran";
+  if(/أحكام التلاوة/.test(c))return "hadith";
+  if(/قال تعالى|تفسير سورة|ما تفسير الآية|المقصود بالآية/.test(c))return "tafsir";
+  if(/حديثاً|حديثا|حديث شريف|اكتب حديث/.test(c))return "hadith";
+  if(/حقوق الزوجين|التحريم المؤبد|التحريم المؤقت|تعدد الزوجات|النفقة|المحرمات|الزواج/.test(c))return "fiqh";
+  if(/الاقتصاد|الوظائف الاقتصادية|الأسعار|الاسعار|التوازن في توزيع|التكافل الاجتماعي/.test(c))return "economy";
+  if(/التكبر|الغضب|القناعة|كظم الغيظ|محاسبة النفس|حسن الخلق|أصحاب الكهف|نبأ الفاسق|العدل/.test(c))return "ethics";
+  if(t==="definition")return "direct";
+  return "direct";
+ }
+ if(s==="arabic"){
+  if(t==="literature")return "literature";
+  if(t==="grammar"||/القواعد|النفي|الاستفهام|التقديم والتأخير|الإعراب|أعرب|لام الجحود/.test(c))return "grammar";
+  if(t==="writing")return "writing";
+  if(t==="reading"||t==="reading_passage")return "reading";
+  if(t==="fill_blank")return "fill_blank";
+  return "direct";
+ }
+ if(s==="english"){
+  if(t==="literature")return "literature";
+  if(t==="grammar"||(/Grammar|Rewrite|reported speech|suggestion|passive form/i.test(c)))return "grammar";
+  if(t==="fill_blank")return "fill_blank";
+  if(t==="reading"||t==="reading_passage")return "reading";
+  if(t==="writing")return "writing";
+  return "direct";
+ }
+ if(s==="math"){
+  if(t==="problem"||/حل المعادلة|جد المساحة|جد التكامل|احسب|أوجد/.test(c))return "problem";
+  if(t==="proof")return "proof";
+  return "direct";
+ }
+ if(s==="physics"){
+  if(t==="problem"||/احسب|جد مقدار|أوجد مقدار|مسألة/.test(c))return "problem";
+  if(t==="definition"||/ما المقصود|ماذا يقصد|عرّف/.test(c))return "definition";
+  if(t==="reasoning"||/^علّل|علل:|سبب تولّد/.test(c))return "reasoning";
+  if(/وضح بنشاط|اذكر نشاط|اشرح نشاط|تجربة/.test(c))return "experiment";
+  if(t==="comparison")return "comparison";
+  if(t==="diagram")return "diagram";
+  return "direct";
+ }
+ if(s==="chemistry"){
+  if(t==="problem"||/احسب|جد مقدار|احسب قيمة/.test(c))return "problem";
+  if(t==="equation"||/اكتب معادلة|وازن المعادلة|المعادلة الكيميائية/.test(c))return "equation";
+  if(/الكشف عن|كيف يتم الكشف|نشاط عملي|تجربة/.test(c))return "experiment";
+  if(t==="definition"||/عرّف|عرف قانون|ما هي العناصر الانتقالية/.test(c))return "definition";
+  if(t==="reasoning"||/علّل|علل|لماذا/.test(c))return "reasoning";
+  if(t==="comparison"||/قارن|ما الفرق/.test(c))return "comparison";
+  if(t==="diagram")return "diagram";
+  return "direct";
+ }
+ if(s==="biology"){
+  if(t==="fill_blank")return "fill_blank";
+  if(t==="definition"||/عرّف|عرف /.test(c))return "definition";
+  if(t==="comparison"||/قارن|الفروق بين/.test(c))return "comparison";
+  if(t==="reasoning"||/علّل|علل|ما أسباب|أسباب استخدام/.test(c))return "reasoning";
+  if(t==="diagram"||/ارسم|خطط|أشر على|تأشير/.test(c))return "diagram";
+  if(/موقع ووظيفة|موقع واهمية|موقع وأهمية|موقع وأهمية|ما موقع|ما وظيفة/.test(c))return "function_location";
+  return "direct";
+ }
+ return "direct";
+}
 function renderCategoryFilters(){
  const host=$('#categoryFilters'); if(!host)return;
- const list=items(active);
- host.innerHTML=categoryDefs.map(([type,label])=>{
-   const count=type==='all'?list.length:list.filter(q=>(q.questionType||'short_answer')===type).length;
+ const list=items(active), labels=categoryLabels[active]||{};
+ const present=[...new Set(list.map(categoryFor))];
+ const defs=[['all','كل الأقسام'],...Object.entries(labels).filter(([key])=>present.includes(key))];
+ if(activeType!=='all'&&!present.includes(activeType))activeType='all';
+ host.innerHTML=defs.map(([type,label])=>{
+   const count=type==='all'?list.length:list.filter(q=>categoryFor(q)===type).length;
    return '<button type="button" class="category-chip'+(activeType===type?' active':'')+'" data-type="'+type+'"><span>'+label+'</span><b>'+count+'</b></button>';
  }).join('');
  host.querySelectorAll('[data-type]').forEach(btn=>btn.addEventListener('click',()=>{activeType=btn.dataset.type;renderCategoryFilters();renderQuestions();}));
 }
-function renderQuestions(){const term=$('#search').value.trim().toLowerCase(),list=items(active).filter(q=>(activeType==='all'||(q.questionType||'short_answer')===activeType)&&(!term||text(q).includes(term))).sort(order);$('#subjectCount').textContent=list.length+' سؤالاً';$('#questions').innerHTML=list.length?list.map((q,i)=>card(q,i+1,false)).join(''):'<div class="empty">ماكو سؤال بهذا القسم حالياً. راح يظهر هنا من نضيف أسئلة موثقة من النسخ الوزارية.</div>';}
+function renderQuestions(){const term=$('#search').value.trim().toLowerCase(),list=items(active).filter(q=>(activeType==='all'||categoryFor(q)===activeType)&&(!term||text(q).includes(term))).sort(order);$('#subjectCount').textContent=list.length+' سؤالاً';$('#questions').innerHTML=list.length?list.map((q,i)=>card(q,i+1,false)).join(''):'<div class="empty">ماكو سؤال بهذا القسم حالياً. راح يظهر هنا من نضيف أسئلة موثقة من النسخ الوزارية.</div>';}
 function renderGlobal(){const t=$('#globalSearch').value.trim().toLowerCase();if(!t){$('#globalResultsPanel').hidden=true;return;}const list=visible().filter(q=>text(q).includes(t)).sort(order).slice(0,40);$('#globalResultsPanel').hidden=false;$('#globalResultsTitle').textContent='نتائج البحث ('+list.length+')';$('#globalResults').innerHTML=list.length?list.map((q,i)=>card(q,i+1,true)).join(''):'<div class="empty">ما لقينا سؤال مطابق.</div>';}
 let deferred;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('#install').hidden=false;});$('#install').onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;$('#install').hidden=true;}};if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'));
