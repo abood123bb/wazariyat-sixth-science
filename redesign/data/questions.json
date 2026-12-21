@@ -825,21 +825,32 @@
       "subject": "arabic",
       "concept": "القواعد — أسلوب الاستفهام",
       "question": "متى يستقيم الظل والعود أعوج وهل ذهب صرف يساويه بهرج؟",
-      "answer": "السؤال يطلب تعيين أسلوب الاستفهام وبيان غرضه البلاغي في البيت. لا يقدّم ملف المصدر المفتوح جواباً تفصيلياً لهذا البيت تحديداً؛ لذلك لا أضيف جواباً تخمينياً.",
-      "answerType": "الجواب التفصيلي غير مثبت في المصدر المفتوح؛ أُدرج السؤال كمرشح بحث فقط ولا يدخل ضمن الأسئلة الجاهزة المعتمدة.",
-      "matchType": "near-verbatim",
+      "answer": "«متى»: اسم استفهام مبني على السكون في محل نصب مفعول فيه (ظرف زمان)، لأن بعده فعل تام «يستقيم» يُسأل به عن الزمن.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "matchType": "single-appearance",
       "reportedStats": {
-        "questionCount": 3,
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/repeated",
-        "basis": "قائمة الأسئلة المتكررة تعرض السؤال ×3؛ لا تتوفر سنوات/أدوار مفصلة في صفحة القائمة."
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/393d3f27",
+        "basis": "ورد تاريخياً ثلاث مرات؛ ضمن نطاق التطبيق 2014–2026 توجد نسخة واحدة فقط (2017)، أما ظهورا 2013 فخارج النطاق."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://wahid.ai/q/arabic/repeated",
-      "answerSource": "https://wahid.ai/q/arabic/repeated",
-      "appearances": [],
-      "frequencyNote": "مستبعد مؤقتاً من عداد المجموعات الجاهزة لأن الجواب التفصيلي لم يُتحقق منه.",
+      "questionSource": "https://wahid.ai/q/arabic/393d3f27",
+      "answerSource": "https://wahid.ai/q/arabic/393d3f27",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/393d3f27",
+          "answerSource": "https://wahid.ai/q/arabic/393d3f27",
+          "sourceType": "Wahid.AI — قائمة الظهور"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن 2014–2026؛ الظهوران الآخران في 2013 خارج النطاق.",
       "questionType": "short_answer"
     },
     {
@@ -12130,6 +12141,980 @@
         }
       ],
       "frequencyNote": "تكرار بصيغ متقاربة: 11 ظهورات موثقة داخل نطاق 2014–2026."
+    },
+    {
+      "id": "wahid-islamic-8a3c9c21",
+      "subject": "islamic",
+      "concept": "الاقتصاد الإسلامي — مبدأ العدالة الاجتماعية",
+      "question": "من مبادئ الاقتصاد الإسلامي (مبدأ العدالة الاجتماعية)، وضّحه.",
+      "answer": "مبدأ العدالة الاجتماعية هو المبدأ الثالث في الاقتصاد الإسلامي، ويتجسد في نظام توزيع الثروة من خلال عناصر وضمانات كالزكاة والإرث والصدقة، بما يكفل تحقيق العدالة في التوزيع وفق القيم الإسلامية.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "short_answer",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/8a3c9c21",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/8a3c9c21",
+      "answerSource": "https://wahid.ai/q/islamic/8a3c9c21",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/8a3c9c21",
+          "answerSource": "https://wahid.ai/q/islamic/8a3c9c21",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/8a3c9c21",
+          "answerSource": "https://wahid.ai/q/islamic/8a3c9c21",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/8a3c9c21",
+          "answerSource": "https://wahid.ai/q/islamic/8a3c9c21",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/8a3c9c21",
+          "answerSource": "https://wahid.ai/q/islamic/8a3c9c21",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/8a3c9c21",
+          "answerSource": "https://wahid.ai/q/islamic/8a3c9c21",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-islamic-d099e7b5",
+      "subject": "islamic",
+      "concept": "الوظائف الاقتصادية للدولة — تكافؤ الفرص",
+      "question": "من وظائف الدولة الاقتصادية (توفير تكافؤ الفرص)، وضّح ذلك.",
+      "answer": "الناس متساوون في الحقوق والواجبات؛ ولكل إنسان الحق في العمل وبذل الجهد لاكتساب الرزق، ولا يمنعه من ذلك احتكار أو إقطاع.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "short_answer",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/d099e7b5",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/d099e7b5",
+      "answerSource": "https://wahid.ai/q/islamic/d099e7b5",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/d099e7b5",
+          "answerSource": "https://wahid.ai/q/islamic/d099e7b5",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/d099e7b5",
+          "answerSource": "https://wahid.ai/q/islamic/d099e7b5",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/d099e7b5",
+          "answerSource": "https://wahid.ai/q/islamic/d099e7b5",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/d099e7b5",
+          "answerSource": "https://wahid.ai/q/islamic/d099e7b5",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/d099e7b5",
+          "answerSource": "https://wahid.ai/q/islamic/d099e7b5",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-arabic-6d52f02e",
+      "subject": "arabic",
+      "concept": "القواعد — لات النافية للجنس وتقدير المحذوف",
+      "question": "قال تعالى: ﴿كَمْ أَهْلَكْنَا مِن قَبْلِهِم مِّن قَرْنٍ فَنَادَوا وَلَاتَ حِينَ مَنَاصٍ﴾. قدّر المحذوف في الآية الكريمة.",
+      "answer": "بحسب جواب بنك Wahid.AI: المحذوف بعد «لات» هو اسمها، وتقديره «الحين». ملاحظة تدقيق: بعض شروح المنهج تذكر حذف المبتدأ والخبر مع تقدير «ليس الحين حين مناص»؛ لذلك ينبغي مطابقة صيغة الجواب مع نسخة الكتاب/الحل الوزاري قبل اعتمادها نهائياً.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "grammar",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/6d52f02e",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/6d52f02e",
+      "answerSource": "https://wahid.ai/q/arabic/6d52f02e",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6d52f02e",
+          "answerSource": "https://wahid.ai/q/arabic/6d52f02e",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6d52f02e",
+          "answerSource": "https://wahid.ai/q/arabic/6d52f02e",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6d52f02e",
+          "answerSource": "https://wahid.ai/q/arabic/6d52f02e",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 3 ظهورات ضمن 2014–2026.",
+      "verificationNote": "تم إدراجه مع تنبيه تعارض الشرح"
+    },
+    {
+      "id": "wahid-english-39e9baf3",
+      "subject": "english",
+      "concept": "Grammar — Giving Advice",
+      "question": "Keep your passport in a safe place. (Give an advice)",
+      "answer": "You should keep your passport in a safe place.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "grammar",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 5,
+        "yearRange": "2014–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/39e9baf3",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/39e9baf3",
+      "answerSource": "https://wahid.ai/q/english/39e9baf3",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/39e9baf3",
+          "answerSource": "https://wahid.ai/q/english/39e9baf3",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 7 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-english-9eb330fa",
+      "subject": "english",
+      "concept": "Grammar — Used to and Past Simple",
+      "question": "There (be) a house here, but they (knock) it down two years ago. (Use the correct form of “used to” and the past simple.)",
+      "answer": "There used to be a house here, but they knocked it down two years ago.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "grammar",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/9eb330fa",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/9eb330fa",
+      "answerSource": "https://wahid.ai/q/english/9eb330fa",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9eb330fa",
+          "answerSource": "https://wahid.ai/q/english/9eb330fa",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9eb330fa",
+          "answerSource": "https://wahid.ai/q/english/9eb330fa",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9eb330fa",
+          "answerSource": "https://wahid.ai/q/english/9eb330fa",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي — العلمي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9eb330fa",
+          "answerSource": "https://wahid.ai/q/english/9eb330fa",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9eb330fa",
+          "answerSource": "https://wahid.ai/q/english/9eb330fa",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9eb330fa",
+          "answerSource": "https://wahid.ai/q/english/9eb330fa",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 6 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-math-a8754840",
+      "subject": "math",
+      "concept": "تطبيقات التفاضل — نقطة النهاية الصغرى للدالة التربيعية",
+      "question": "إذا علمت أن النقطة \\((2,1)\\) هي نقطة النهاية الصغرى المحلية للدالة \\(f(x)=a+(x-b)^2\\)، فجد قيمة كل من \\(a,b\\).",
+      "answer": "بما أن \\((2,1)\\) نقطة نهاية صغرى، فإن رأس القطع المكافئ هو \\((b,a)\\). إذن \\(b=2\\) و\\(a=1\\). ويمكن التحقق باشتقاق الدالة: \\(f'(x)=2(x-b)\\)، ومن \\(f'(2)=0\\) نحصل على \\(b=2\\)، ثم \\(f(2)=1\\) فينتج \\(a=1\\).",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "problem",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/a8754840",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/a8754840",
+      "answerSource": "https://wahid.ai/q/math/a8754840",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a8754840",
+          "answerSource": "https://wahid.ai/q/math/a8754840",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a8754840",
+          "answerSource": "https://wahid.ai/q/math/a8754840",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a8754840",
+          "answerSource": "https://wahid.ai/q/math/a8754840",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a8754840",
+          "answerSource": "https://wahid.ai/q/math/a8754840",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a8754840",
+          "answerSource": "https://wahid.ai/q/math/a8754840",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a8754840",
+          "answerSource": "https://wahid.ai/q/math/a8754840",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 6 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-math-9f13c078",
+      "subject": "math",
+      "concept": "التكامل المحدد — التعويض",
+      "question": "جد ناتج التكامل المحدد: \\(\\displaystyle\\int_0^3\\frac{2x}{\\sqrt{x^2+16}}\\,dx\\).",
+      "answer": "نضع \\(u=x^2+16\\)، فيكون \\(du=2x\\,dx\\). إذن:\n\\(\\displaystyle\\int_0^3\\frac{2x}{\\sqrt{x^2+16}}dx=\\left[2\\sqrt{x^2+16}\\right]_0^3\\)\n\\(=2(\\sqrt{25}-\\sqrt{16})=2(5-4)=2\\).",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "problem",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 3,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/9f13c078",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/9f13c078",
+      "answerSource": "https://wahid.ai/q/math/9f13c078",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول — النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9f13c078",
+          "answerSource": "https://wahid.ai/q/math/9f13c078",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9f13c078",
+          "answerSource": "https://wahid.ai/q/math/9f13c078",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9f13c078",
+          "answerSource": "https://wahid.ai/q/math/9f13c078",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9f13c078",
+          "answerSource": "https://wahid.ai/q/math/9f13c078",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9f13c078",
+          "answerSource": "https://wahid.ai/q/math/9f13c078",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-physics-64ae46a8",
+      "subject": "physics",
+      "concept": "الظاهرة الكهروضوئية — سبب استخدام نافذة الكوارتز",
+      "question": "علّل: عادةً يُفضّل استعمال خلية كهروضوئية نافذتها من الكوارتز بدلاً من الزجاج في تجربة الظاهرة الكهروضوئية.",
+      "answer": "لأن الكوارتز يسمح بمرور الأشعة فوق البنفسجية إضافةً إلى الضوء المرئي، مما يتيح استخدام مدى أوسع من الترددات في التجربة.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "reasoning",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 8,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/64ae46a8",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/64ae46a8",
+      "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول — الأنبار",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — خارج القطر — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التكميلي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 8 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-physics-0288f6cb",
+      "subject": "physics",
+      "concept": "دائرة تيار مستمر — المتسعة المشحونة",
+      "question": "علّل: المتسعة الموضوعة في دائرة التيار المستمر تُعدّ مفتاحاً مفتوحاً؟",
+      "answer": "عندما تُشحن المتسعة بالكامل يصبح فرق الجهد بين صفيحتيها مساوياً لفرق جهد البطارية، فيصبح فرق الجهد على المقاومة صفراً، وبالتالي ينعدم التيار في الدائرة؛ لذلك تتصرف المتسعة المشحونة في دائرة التيار المستمر كمفتاح مفتوح.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "reasoning",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 9,
+        "yearsPresent": 7,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/0288f6cb",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/0288f6cb",
+      "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول — النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي — الأنبار",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/0288f6cb",
+          "answerSource": "https://wahid.ai/q/physics/0288f6cb",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 9 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-chemistry-18c4af69",
+      "subject": "chemistry",
+      "concept": "قوانين فاراداي — حساب زمن التحليل الكهربائي",
+      "question": "محلول من كبريتات النحاس \\(CuSO_4\\) تركيزه \\(0.2M\\) وحجمه \\(600ml\\)، مُرّر فيه تيار كهربائي شدته \\(96.5A\\). احسب الزمن اللازم لكي يتبقى \\(0.03mol\\) من أيون النحاس.",
+      "answer": "عدد مولات أيونات النحاس ابتداءً:\n\\(n_{total}=M\\times V=0.2\\times0.6=0.12\\,mol\\).\nالمولات المستهلكة:\n\\(n_{consumed}=0.12-0.03=0.09\\,mol\\).\nالمعادلة: \\(Cu^{2+}+2e^-\\rightarrow Cu\\)، إذن مولات الإلكترونات \\(=0.09\\times2=0.18\\,mol\\).\nالشحنة \\(Q=0.18\\times96500=17370\\,C\\).\nالزمن \\(t=Q/I=17370/96.5=180\\,s\\).",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "problem",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2014–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/18c4af69",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/18c4af69",
+      "answerSource": "https://wahid.ai/q/chemistry/18c4af69",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/18c4af69",
+          "answerSource": "https://wahid.ai/q/chemistry/18c4af69",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/18c4af69",
+          "answerSource": "https://wahid.ai/q/chemistry/18c4af69",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/18c4af69",
+          "answerSource": "https://wahid.ai/q/chemistry/18c4af69",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/18c4af69",
+          "answerSource": "https://wahid.ai/q/chemistry/18c4af69",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/18c4af69",
+          "answerSource": "https://wahid.ai/q/chemistry/18c4af69",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-chemistry-5fedb83c",
+      "subject": "chemistry",
+      "concept": "طرائق حساب إنثالبي التفاعل — قانون هس",
+      "question": "جد إنثالبي التكوين القياسية \\(\\Delta H_f\\) للإيثيلين \\(C_2H_4\\)، إذا علمت أن حرارة الاحتراق القياسية بوحدة \\(kJ/mol\\) لكل من: \\(H_2=-286\\)، \\(C=-394\\)، \\(C_2H_4=-1411\\).",
+      "answer": "معادلة التكوين المطلوبة:\n\\(2C+2H_2\\rightarrow C_2H_4\\).\nنطبق قانون هس:\n- نضرب معادلة احتراق الكربون في 2: \\(2(-394)=-788\\).\n- نضرب معادلة احتراق الهيدروجين في 2: \\(2(-286)=-572\\).\n- نعكس معادلة احتراق الإيثيلين: \\(+1411\\).\nإذن:\n\\(\\Delta H_f=-788-572+1411=+51\\,kJ/mol\\).",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "problem",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 3,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/5fedb83c",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/5fedb83c",
+      "answerSource": "https://wahid.ai/q/chemistry/5fedb83c",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/5fedb83c",
+          "answerSource": "https://wahid.ai/q/chemistry/5fedb83c",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — خارج القطر — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/5fedb83c",
+          "answerSource": "https://wahid.ai/q/chemistry/5fedb83c",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — أسئلة الموصل — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/5fedb83c",
+          "answerSource": "https://wahid.ai/q/chemistry/5fedb83c",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني — خارج القطر — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/5fedb83c",
+          "answerSource": "https://wahid.ai/q/chemistry/5fedb83c",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/5fedb83c",
+          "answerSource": "https://wahid.ai/q/chemistry/5fedb83c",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-biology-7886c292",
+      "subject": "biology",
+      "concept": "النسيج العضلي — الأقراص البينية",
+      "question": "ما موقع وأهمية (وظيفة) الأقراص البينية؟",
+      "answer": "**الموقع:** توجد في العضلات القلبية، أو عند نهايات الألياف العضلية القلبية.\n\n**الوظيفة:** تربط الألياف العضلية القلبية بعضها ببعض عند نهاياتها.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "short_answer",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 9,
+        "yearsPresent": 8,
+        "yearRange": "2015–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/7886c292",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/7886c292",
+      "answerSource": "https://wahid.ai/q/biology/7886c292",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "خارج القطر — الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7886c292",
+          "answerSource": "https://wahid.ai/q/biology/7886c292",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 9 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "wahid-biology-8e060cbe",
+      "subject": "biology",
+      "concept": "انقسام الخلية — مقارنة الانقسام السايتوبلازمي",
+      "question": "قارن بين الانقسام السايتوبلازمي في الخلية الحيوانية والخلية النباتية.",
+      "answer": "**في الخلية الحيوانية:**\n1. يحدث تخصّر في غشاء الخلية قرب خط استواء الخلية.\n2. يمتد التخصّر من الخارج نحو الداخل.\n3. يزداد التخصّر تدريجياً حتى تنقسم الخلية إلى خليتين جديدتين، تحتوي كل منهما على نواة.\n\n**في الخلية النباتية:**\n1. تتكون صفيحة خلوية في منطقة خط استواء الخلية، وتُفرز من قبل بروتوبلاست الخلية.\n2. تنمو الصفيحة الخلوية من المركز نحو الخارج.\n3. تبدأ كل خلية جديدة بتكوين جدارها الخلوي من جهتها، وتكتمل العملية بانفصال الخليتين.",
+      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
+      "questionType": "comparison",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 7,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/8e060cbe",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/8e060cbe",
+      "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8e060cbe",
+          "answerSource": "https://wahid.ai/q/biology/8e060cbe",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 8 ظهورات ضمن 2014–2026."
     }
   ]
 }
