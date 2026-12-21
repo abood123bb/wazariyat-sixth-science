@@ -13051,6 +13051,254 @@
       "answerSource": "https://www.scribd.com/document/1103689014/كتاب-النشاط-السادس-الاعدادي-pdf",
       "appearances": [],
       "frequencyNote": "إنشاء تدريبي مرتبط بدرس الكتاب الحالي؛ لا يُحتسب ظهوراً وزارياً أو تكراراً."
+    },
+    {
+      "id": "arabic-lit-humanization-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر / أنسنة الأشياء",
+      "question": "ما المقصود بـ(أنسنة الأشياء)؟ ومن الشعراء الذين استخدموا هذا النوع في قصيدته؟",
+      "answer": "أنسنة الأشياء أو تشخيصها هي تصوير الأشياء المادية أو النباتات أو الحيوانات بملامح وصفات بشرية، كأن تُجعل شخصيات إنسانية تعي وتشعر وتتكلم. ومن أمثلتها في المنهج قصيدة «أنشودة المطر» لبدر شاكر السياب.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://www.albyatii.com/2023/04/%20%202023.html",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-free-verse-name-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر / شعر التفعيلة",
+      "question": "ماذا أطلق النقاد على الشعر الحر؟ ولماذا؟",
+      "answer": "أطلق النقاد عليه اسم «شعر التفعيلة»؛ لأنه يقوم على التفعيلة ولا يلتزم بعدد ثابت منها في كل شطر، كما لا يلتزم بقافية واحدة، بل تتنوع القوافي بحرية.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://www.scribd.com/document/931840114/%D8%A3%D8%AF%D8%A8-2026-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A3%D9%8E%D9%88%D9%84",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-adonis-kamil-2026-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر / أدونيس",
+      "question": "لماذا نظم أدونيس قصيدته على البحر الكامل؟",
+      "answer": "لأن القصيدة الحرة تميل إلى تكرار تفعيلة متشابهة، والبحور التي تتألف من تكرار تفعيلة واحدة تُسمّى البحور الصافية؛ لذلك اختار أدونيس البحر الكامل.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-play-types-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية الشعرية / ثانية يجيء الحسين",
+      "question": "المسرحية الشعرية نوعان، ما هما؟ وضّح ذلك.",
+      "answer": "1. التراجيديا (المأساة): تتناول أحداثاً جادّة وصراعات مؤلمة، وتنتهي غالباً بنهاية حزينة.\\n2. الكوميديا (الملهاة): تتناول مواقف اجتماعية أو إنسانية بطابع فكاهي أو ساخر، وتنتهي غالباً نهاية سعيدة.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://www.albyatii.com/2023/04/%20%20%20.html?hl=ar",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-empty-chair-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / ثانية يجيء الحسين",
+      "question": "ما دلالة الكرسي الفارغ طوال مدة عرض مسرحية (ثانية يجيء الحسين) لمحمد علي الخفاجي؟",
+      "answer": "يرمز الكرسي الفارغ إلى انتظار الشخص المنشود، وهو الإمام الحسين (عليه السلام)، ويؤكد أهمية التفاعل بين القاعة التي تمثل الواقع والمسرح؛ إذ ينتقل الجمهور من مجرد الانتظار إلى الإسهام في ملء الكرسي بالشخصية المنشودة.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://derasaty.net/lesson/7219/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A7%D9%84%D8%AE%D9%81%D8%A7%D8%AC%D9%8A",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-fouad-novels-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الرواية / فؤاد التكرلي",
+      "question": "اذكر عملين من أعمال فؤاد التكرلي الأدبية في الرواية.",
+      "answer": "من أعماله الروائية: «الرجع البعيد»، و«خاتم الرمل»، و«المسرات والأوجاع»، و«اللا سؤال واللا جواب». ويكفي ذكر عملين منها.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://www.scribd.com/document/894606585/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B3%D8%AC%D8%A7%D8%AF-%D8%A7%D9%84%D9%84%D8%A7%D9%85%D9%8A2025-%D9%86%D8%B3%D8%AE%D8%A9-%D9%86%D9%87-250606-222630",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-oratory-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فنون النثر / الخطابة",
+      "question": "عرّف الخطابة، ومتى عرفها العرب؟",
+      "answer": "الخطابة فنّ نثري يقوم على مخاطبة الجمهور والتأثير فيه وإقناعه واستنهاض هممه. عرفها العرب منذ القدم، وكانت حاضرة في حياتهم قبل الإسلام، ثم ازداد شأنها في العصور الإسلامية.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://www.albyatii.com/2023/04/%20%20%20.html?hl=ar",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-lit-jawahiri-title-language-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الجواهري",
+      "question": "ما لقب الجواهري؟ وكيف كانت لغته الشعرية؟",
+      "answer": "لقبه «شاعر العرب الأكبر». وكانت لغته الشعرية غنية، يختار مفرداتها بعناية ويوظفها بعفوية من غير تكلف أو إقحام، وتمتاز بالقوة والانسياب العاطفي.",
+      "answerType": "حل تعليمي من مصادر مراجعة ثانوية؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "ورقة وزارية + حل تعليمي ثانوي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+        "basis": "ظهور واحد موثق في امتحان 2026؛ لا يُعد تكراراً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "answerSource": "https://www.scribd.com/document/1077194723/%D8%A7%D9%84%D8%A7%D8%AF%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في امتحان 2026. الجواب من مصدر تعليمي ثانوي، وليس مفتاحاً رسمياً من الوزارة.",
+      "questionType": "literature"
     }
   ],
   "syllabusUpdate": {
