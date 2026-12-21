@@ -8,17 +8,17 @@
       "id": "islamic-jihad-hadith",
       "subject": "islamic",
       "concept": "الحديث الشريف — الجهاد وكرامة المجاهد",
-      "question": "اكتب حديثاً شريفاً في الجهاد وكرامة المجاهد. لماذا شرع الله تعالى الجهاد وحث عليه؟ وبم وعد المجاهدين؟ وما جزاء المتخاذلين؟",
-      "answer": "الحديث: «ما من مكلوم يُكلم في سبيل الله إلا جاء يوم القيامة وكلمه يدمي، اللون لون دم، والريح ريح مسك». شرع الجهاد صيانةً لأرواح الناس ودفاعاً عن الدين والأوطان وردّاً للبغي والعدوان، لا للغلبة. وعد الله المجاهدين بالثواب العظيم والجنة، وأنذر المتخاذلين بالذلة في الدنيا والعذاب في الآخرة.",
+      "question": "اكتب حديثاً شريفاً في ( الجهاد وكرامة المجاهد ). لماذا شرع الله تعالى الجهاد وحث عليه ؟ / بم وعد الله المجاهدين ؟ وما جزاؤهم ؟ وبم أنذر المتخاذلين ؟ / ما الغاية من تشريع الله تعالى (الجهاد )؟",
+      "answer": "الحديث: \"ما من مكلوم يكلم في سبيل الله إلا جاء يوم القيامة، وكلمه يدمي، اللون لون دم، والريح ريح مسك\".\n  \nشرع الجهاد: صيانة لأرواح الناس، ودفاعاً عن الدين والأوطان، ولرد البغي والعدوان، لا للغلبة.  \nوعد المجاهدين: الثواب العظيم (الجنة).  \nأنذر المتخاذلين: بالذلة في الدنيا والعذاب في الآخرة.\n\nشرع الجهاد: صيانة لأرواح الناس، ودفاعاً عن الدين والأوطان، ولرد البغي والعدوان، لا للغلبة.\n\nوعد المجاهدين: الثواب العظيم (الجنة).\n\nأنذر المتخاذلين: بالذلة في الدنيا والعذاب في الآخرة.",
       "answerType": "جواب منقول من بنك Wahid.AI المرتبط بالكتاب المنهجي — ليس ملف PDF صادر من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 12,
         "yearsPresent": 7,
         "yearRange": "2016–2024",
-        "sourceName": "واحد Wahid.AI",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/77d7d6b6",
-        "basis": "تكرار هذا السؤال في نسخ امتحانية متعددة، مع احتساب النسخ خارج القطر والمحاولات"
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -39,19 +39,19 @@
         },
         {
           "year": 2017,
-          "round": "الدور الأول — خارج القطر",
+          "round": "الدور الأول (خارج القطر)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
         {
           "year": 2017,
-          "round": "الدور الثالث — الموصل",
+          "round": "الدور الثالث (الموصل)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
         {
           "year": 2018,
-          "round": "الدور الثاني — خارج القطر",
+          "round": "الدور الثاني (خارج القطر)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
@@ -63,23 +63,21 @@
         },
         {
           "year": 2022,
-          "round": "التمهيدي",
+          "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
         {
           "year": 2022,
-          "round": "الدور الأول",
+          "round": "الدور الأول (تطبيقي)",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6",
-          "sourceTrackLabel": "التطبيقي"
+          "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
         {
           "year": 2023,
-          "round": "الدور الأول",
+          "round": "الدور الأول (أحيائي)",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6",
-          "sourceTrackLabel": "الأحيائي"
+          "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
         {
           "year": 2024,
@@ -89,18 +87,18 @@
         },
         {
           "year": 2024,
-          "round": "الدور الثاني — المحاولات",
+          "round": "الدور الثاني (المحاولات)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/77d7d6b6"
         },
         {
           "year": 2024,
-          "round": "التمهيدي",
+          "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/77d7d6b6"
         }
       ],
-      "frequencyNote": "تسرد صفحة المصدر 14 ظهوراً إجمالاً؛ بعد استبعاد نسختين لفرعين مهني/صناعي خارج نطاق السادس العلمي بقي 12 ظهوراً مدرجاً ضمن نطاق التطبيق. لا تتوفر في هذا المصدر صور منفصلة لكل ورقة.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 12 ظهورات ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -643,16 +641,16 @@
       "subject": "biology",
       "concept": "الأنسجة الضامة — أنواع الغضاريف ومواقعها",
       "question": "ما نوع (طبيعة) النسيج في كل مما يأتي: 1. الرغامي 2. صيوان الأذن 3. الأقراص بين الفقرات؟",
-      "answer": "1. الرغامي: الغضروف الشفاف (Hyaline cartilage). 2. صيوان الأذن: الغضروف المطاط (Elastic cartilage). 3. الأقراص بين الفقرات: الغضروف الليفي الأبيض (White fibrocartilage).",
+      "answer": "1- الرغامي: النسيج الغضروفي الشفاف.\n  \n2- صيوان الاذن: الغضروف المطاط (أو نسيج ضام متخصص).  \n3- الاقراص بين الفقرات: النسيج الغضروفي الليفي الابيض.\n\n2- صيوان الاذن: الغضروف المطاط (أو نسيج ضام متخصص).\n\n3- الاقراص بين الفقرات: النسيج الغضروفي الليفي الابيض.",
       "answerType": "إجابة نموذجية مرتبطة بكتاب الأحياء — مصدر Wahid.AI يحدد صفحة الكتاب 72",
-      "matchType": "verbatim",
+      "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 10,
         "yearsPresent": 6,
-        "yearRange": "2014–2025 ضمن نطاق التطبيق",
-        "sourceName": "واحد Wahid.AI",
+        "yearRange": "2014–2025",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/5a81dc71",
-        "basis": "عدد الظهورات من 2014 فصاعداً بعد استبعاد الظهورات 2000–2013 من سجل المصدر"
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "historicalSourceStats": {
         "questionCount": 16,
@@ -680,7 +678,7 @@
         },
         {
           "year": 2015,
-          "round": "الدور الأول — خارج القطر",
+          "round": "خارج القطر - الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/5a81dc71"
         },
@@ -727,7 +725,7 @@
           "source": "https://wahid.ai/q/biology/5a81dc71"
         }
       ],
-      "frequencyNote": "السجل الأصلي يذكر 16 ظهوراً بين 2000 و2025. استبعدنا ستة ظهورات قبل 2014؛ الباقي 10 ظهورات في 6 سنوات ضمن النطاق المطلوب، ومن ضمنها خارج القطر والدور التكميلي.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 10 ظهورات ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -857,46 +855,188 @@
       "id": "english-bank-withdrawal-letter",
       "subject": "english",
       "concept": "Writing — complaint letter to a bank",
-      "question": "Write a letter to your bank to complain about a withdrawal shown on your statement that you didn't make. Write 100–120 words.",
-      "answer": "Dear Mrs. Nada,\n\nI am writing to inform you of a problem that I discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements for the first two months were without mistakes. But last week I was surprised when I got the new bank statement saying that I had made a withdrawal of 100,000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.\n\nI immediately informed the Customers Care Department and was told it was a printing mistake and they would solve it within five days.",
+      "question": "Write a letter to your bank to complain about a withdrawal shown on your statement that you didn't make. Write 100-120 words. اكتب رسالة إلى مصرفك للشكوى بشأن عملية سحب ظاهرة في كشف حسابك وأنت لم تقم بها. اكتب 100-120 كلمة.",
+      "answer": "Dear Mrs. Nada,  \nI am writing to inform you of a problem that I have discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements were sent to me for the first two months were without any mistakes. But last week I was surprised when I got the new bank statement saying that I have made a withdrawal of 100.000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.  \nI immediately informed the Customers Care Department and I was told that it was mere a print mistake and they would solve it within five days, but to no avail. It is really disappointing that the bank took so long time to solve such a simple mistake. I will be very grateful if you look into the problem yourself. Would you please be in touch with me to inform me with the updates?  \nYours sincerely,  \nNada Khalil.\n\nI am writing to inform you of a problem that I have discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements were sent to me for the first two months were without any mistakes. But last week I was surprised when I got the new bank statement saying that I have made a withdrawal of 100.000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.\n\nI immediately informed the Customers Care Department and I was told that it was mere a print mistake and they would solve it within five days, but to no avail. It is really disappointing that the bank took so long time to solve such a simple mistake. I will be very grateful if you look into the problem yourself. Would you please be in touch with me to inform me with the updates?\n\nYours sincerely,\n\nNada Khalil.",
       "answerType": "نموذج إجابة من بنك Wahid.AI؛ ليس جواباً رسمياً صادراً عن الوزارة. النص المتاح في المعاينة مقتطف، لذا لا يُقدّم على أنه 100–120 كلمة مكتملة.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 16,
+        "yearsPresent": 10,
         "yearRange": "2014–2024",
-        "sourceName": "واحد Wahid.AI",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/english/6a89827e",
-        "basis": "ملف الأسئلة المتكررة يذكر 16 مرة."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://wahid.ai/q/english/6a89827e",
       "answerSource": "https://wahid.ai/q/english/6a89827e",
-      "appearances": [],
-      "frequencyNote": "تكراره 16 ضمن 2014–2024، لكن النص المتاح للجواب مقتطف؛ لا يظهر ضمن بنك الأسئلة الجاهز حتى استكمال الإجابة والتحقق منها.",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني - اسئلة خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول - اسئلة خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول - اسئلة التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول - اسئلة الاحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث - تكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول - ادبي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/6a89827e"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 16 ظهورات ضمن 2014–2026.",
       "questionType": "writing"
     },
     {
       "id": "math-critical-point-parameters",
       "subject": "math",
       "concept": "التفاضل — إيجاد الثوابت ونوع النقطة الحرجة",
-      "question": "إذا كانت النقطة (1,4) نقطة حرجة للدالة f(x)=3+ax+bx² فجد قيمة a,b الحقيقيتين وما نوع النقطة الحرجة؟",
-      "answer": "بما أن (1,4) نقطة حرجة: f(1)=4 و f′(1)=0.\n4=3+a+b ⟹ a+b=1.\nf′(x)=a+2bx، ومنه a+2b=0.\nبحل المعادلتين: a=2 و b=−1.\nإذن f(x)=3+2x−x²، و f′(x)=2−2x. تتغير إشارة المشتقة عند x=1 من موجبة إلى سالبة؛ لذا النقطة (1,4) عظمى محلية.",
+      "question": "إذا كانت النقطة (1,4) نقطة حرجة للدالة f(x)=3+ax+bx²، فجد قيمة a وb الحقيقيتين، وما نوع النقطة الحرجة؟",
+      "answer": "بما أن (1,4) نقطة حرجة: 4=3+a+b، إذن a+b=1. كذلك f′(x)=a+2bx، ومن f′(1)=0 نحصل على a+2b=0، أي a=−2b. بالتعويض: −2b+b=1، فيكون b=−1 وa=2. إذن f(x)=3+2x−x²، ومشتقتها f′(x)=2−2x؛ تتغير إشارة المشتقة عند x=1 من موجبة إلى سالبة، لذلك النقطة (1,4) نهاية عظمى محلية.",
       "answerType": "حل منشور في بنك Wahid.AI؛ تحقق جبرياً من المعادلات والمشتقة، وليس جواب PDF رسمي من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 9,
-        "yearRange": "2012–2023",
-        "sourceName": "واحد Wahid.AI",
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/2337c766",
-        "basis": "عدد مرات تكرار السؤال كما يورده ملف الأسئلة المتكررة."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://wahid.ai/q/math/2337c766",
       "answerSource": "https://wahid.ai/q/math/2337c766",
-      "appearances": [],
-      "frequencyNote": "العدد التاريخي 9 يشمل نطاق 2012–2023، وقد يتضمن سنة قبل 2014؛ لا يدخل في ترتيب التطبيق حتى تُفصل مرات الظهور داخل 2014–2026.",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/2337c766"
+        }
+      ],
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 7 ظهورات ضمن 2014–2026.",
       "questionType": "problem"
     },
     {
@@ -1364,15 +1504,16 @@
       "subject": "arabic",
       "concept": "الاستفهام — الاستفهام التصديقي والتصوري",
       "question": "قال الرسول ﷺ: «أتدرون من خيركم عند الله؟ الفقراء والمهاجرون». بيّن نوع الاستفهام وأعرب اسم الاستفهام.",
-      "answer": "«أتدرون»: استفهام تصديق.\n«من خيركم»: استفهام تصور.\n«من»: اسم استفهام مبني على السكون في محل رفع خبر مقدم أو مبتدأ، تلاه اسم معرفة (خيركم).",
+      "answer": "أتدرون : استفهام تصديق ، من خيركم : استفهام تصور .  \nمن : اسم استفهام مبني على السكون في محل رفع خبر مقدم أو مبتدا، تلاه اسم معرفة (خيركم)\n\nمن : اسم استفهام مبني على السكون في محل رفع خبر مقدم أو مبتدا، تلاه اسم معرفة (خيركم)",
       "answerType": "إجابة Wahid.AI ومقتطف الكتاب المنهجي المعروض بالصفحة؛ ليست جواب PDF رسمي من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 2,
-        "yearRange": "2015–2016 ضمن 2014–2026",
-        "sourceName": "واحد Wahid.AI",
+        "yearsPresent": 2,
+        "yearRange": "2015–2016",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/596b13aa",
-        "basis": "السجل الأصلي ثلاثة ظهورات؛ استُبعد ظهور 2002 السابق للنطاق."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1392,7 +1533,7 @@
           "source": "https://wahid.ai/q/arabic/596b13aa"
         }
       ],
-      "frequencyNote": "ثلاث مرات تاريخياً؛ احتُسبت مرتان فقط داخل نطاق التطبيق 2014–2026.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar"
     },
     {
@@ -1400,15 +1541,16 @@
       "subject": "arabic",
       "concept": "التقديم والتأخير — تقديم الخبر على المبتدأ",
       "question": "قال تعالى: ﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا﴾. دلّ على المتقدم، واذكر نوعه وحكم تقديمه والسبب.",
-      "answer": "المتقدم: «على قلوب».\nنوعه: خبر مقدم.\nحكم تقديمه: واجب؛ لأن في المبتدأ ضميراً يعود على بعض الخبر.",
+      "answer": "المتقدم: «على قلوب». نوعه: خبر مقدم وجوباً. السبب: لأن في المبتدأ «أقفالها» ضميراً يعود على بعض الخبر المتقدم.",
       "answerType": "إجابة Wahid.AI؛ ليست جواب PDF رسمي من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 2,
-        "yearRange": "2014–2016 ضمن 2014–2026",
-        "sourceName": "واحد Wahid.AI",
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/718e2e52",
-        "basis": "السجل الأصلي ثلاثة ظهورات؛ استُبعد ظهور 2009."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1428,7 +1570,7 @@
           "source": "https://wahid.ai/q/arabic/718e2e52"
         }
       ],
-      "frequencyNote": "ثلاث مرات تاريخياً؛ احتُسبت مرتان فقط داخل نطاق التطبيق.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar"
     },
     {
@@ -1441,10 +1583,11 @@
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 2,
-        "yearRange": "2016–2017 ضمن 2014–2026",
-        "sourceName": "واحد Wahid.AI",
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/447aed93",
-        "basis": "السجل الأصلي ثلاثة ظهورات؛ استُبعد ظهور 2011."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1464,7 +1607,7 @@
           "source": "https://wahid.ai/q/arabic/447aed93"
         }
       ],
-      "frequencyNote": "ثلاث مرات تاريخياً؛ احتُسبت مرتان فقط داخل نطاق التطبيق.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar"
     },
     {
@@ -1591,16 +1734,17 @@
       "id": "chemistry-extensive-intensive-properties",
       "subject": "chemistry",
       "concept": "الثرموداينمك — الخواص العامة للمواد",
-      "question": "قارن بين الخواص المركزة والخواص الشاملة، مع ذكر مثال لكل منهما.",
-      "answer": "**الخواص الشاملة:** تعتمد على كمية المادة الموجودة في النظام، مثل الكتلة والحجم والسعة الحرارية والإنثالبي والإنتروبي.\n\n**الخواص المركزة:** لا تعتمد على كمية المادة الموجودة في النظام، مثل الضغط ودرجة الحرارة والكثافة والحرارة النوعية.",
+      "question": "ما الفرق (قارن) بين الخواص المركزة والخواص الشاملة و مع ذكر مثال لكل منهما",
+      "answer": "الخواص الشاملة: تشمل جميع الخواص التي تعتمد على كمية المادة الموجودة في النظام. مثل: الحجم أو السعة الحرارية أو الانثالبي او الانتروبي او الطاقة الحرة.\n  \nالخواص المركزة: تشمل جميع الخواص التي لا تعتمد على كمية المادة الموجودة في النظام. مثل: الضغط أو درجة الحرارة أو الكثافة أو الحرارة النوعية.\n\nالخواص المركزة: تشمل جميع الخواص التي لا تعتمد على كمية المادة الموجودة في النظام. مثل: الضغط أو درجة الحرارة أو الكثافة أو الحرارة النوعية.",
       "answerType": "إجابة Wahid.AI ومقارنة بمقتطف الكتاب المنهجي المعروض في الصفحة؛ ليست جواب PDF رسمي من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 8,
+        "yearsPresent": 7,
         "yearRange": "2016–2024",
-        "sourceName": "واحد Wahid.AI",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/chemistry/a2cdd9ba",
-        "basis": "ثمانية ظهورات مفصلة في صفحة السؤال."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1621,7 +1765,7 @@
         },
         {
           "year": 2017,
-          "round": "الدور الأول — أسئلة الموصل",
+          "round": "الدور الأول - اسئلة الموصل",
           "track": "العلمي",
           "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
         },
@@ -1656,7 +1800,7 @@
           "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
         }
       ],
-      "frequencyNote": "ثماني نسخ مفصلة بين 2016 و2024.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 8 ظهورات ضمن 2014–2026.",
       "questionType": "comparison"
     },
     {
@@ -1723,16 +1867,17 @@
       "id": "english-taxi-airport-suggestion",
       "subject": "english",
       "concept": "Grammar — Suggestions",
-      "question": "Take a taxi to the airport. (Suggestion)",
-      "answer": "Shall we take a taxi to the airport?\nOR: Let’s take a taxi to the airport.\nOR: We could take a taxi to the airport.",
+      "question": "Take a taxi to the airport. (suggestion) نأخذ تاكسي للمطار. (اقتراح)",
+      "answer": "Shall we take a taxi to the airport?  \nOr) Let's take a taxi to the airport.  \nOr) We could take a taxi to the airport.\n\nOr) Let's take a taxi to the airport.\n\nOr) We could take a taxi to the airport.",
       "answerType": "إجابة منشورة في Wahid.AI؛ ليست جواب PDF رسمي من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 2,
-        "yearRange": "2014–2019 ضمن العلمي",
-        "sourceName": "واحد Wahid.AI — بعد استبعاد الأدبي",
+        "yearsPresent": 2,
+        "yearRange": "2014–2019",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/english/95b71507",
-        "basis": "المصدر يسجل 3 مرات؛ ظهور 2020 مصنف أدبي، لذلك لا يدخل في العلمي."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1752,7 +1897,7 @@
           "source": "https://wahid.ai/q/english/95b71507"
         }
       ],
-      "frequencyNote": "استُبعد ظهور 2020 لأنه مصنف في المصدر ضمن الأدبي. بقي ظهوران في العلمي.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar"
     },
     {
@@ -1963,16 +2108,17 @@
       "id": "islamic-acquire-restraint-anger",
       "subject": "islamic",
       "concept": "الوحدة الأولى — التهذيب — النهي عن الغضب",
-      "question": "كيف يكتسب الإنسان فضيلة كظم الغيظ؟",
-      "answer": "تكتسب فضيلة كظم الغيظ بشيئين:\n1. ترويض النفس على الخير؛ فإن النفس إذا رُوّضت على الخير اكتسبت هذا الخلق وصار من صفاتها.\n2. الصدق؛ فإن الله تعالى إذا اطلع على قلبك ورأى منك الصدق أوصلك إلى ما تصبو إليه.",
+      "question": "كيف يكتسب الانسان فضيلة كظم الغيظ ؟",
+      "answer": "تكتسب فضيلة كظم الغيظ بشيئين:\n  \n1. ترويض النفس على الخير: فإن النفس إذا روضتها على الخير اكتسبت هذا الخلق وصار من صفاتها.  \n2. الصدق: فإن الله تعالى إذا اطلع على قلبك ورأى منك الصدق أوصلك إلى ما تصبو إليه.\n\n1. ترويض النفس على الخير: فإن النفس إذا روضتها على الخير اكتسبت هذا الخلق وصار من صفاتها.\n\n2. الصدق: فإن الله تعالى إذا اطلع على قلبك ورأى منك الصدق أوصلك إلى ما تصبو إليه.",
       "answerType": "إجابة منشورة في Wahid.AI؛ ليست جواب PDF رسمي من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 9,
-        "yearRange": "2017–2024 ضمن العلمي",
-        "sourceName": "واحد Wahid.AI — بعد استبعاد المهني",
+        "yearsPresent": 6,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/islamic/8e3c0a86",
-        "basis": "المصدر يعرض 10 ظهورات؛ استُبعد ظهور 2016 المصنف للمهني."
+        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1981,7 +2127,7 @@
       "appearances": [
         {
           "year": 2017,
-          "round": "الدور الأول — الموصل",
+          "round": "الدور الأول (الموصل)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/8e3c0a86"
         },
@@ -2017,7 +2163,7 @@
         },
         {
           "year": 2019,
-          "round": "الدور الأول — خارج القطر",
+          "round": "الدور الأول (خارج القطر)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/8e3c0a86"
         },
@@ -2029,109 +2175,12 @@
         },
         {
           "year": 2022,
-          "round": "الدور الأول — أحيائي",
+          "round": "الدور الأول (أحيائي)",
           "track": "العلمي",
           "source": "https://wahid.ai/q/islamic/8e3c0a86"
         }
       ],
-      "frequencyNote": "استُبعد ظهور 2016 لأنه مصنف للفرع المهني في صفحة المصدر؛ بقيت 9 نسخ ضمن العلمي.",
-      "questionType": "short_answer"
-    },
-    {
-      "id": "wahid-islamic-77d7d6b6",
-      "subject": "islamic",
-      "concept": "التربية الإسلاميةالجهاد وكرامة المجاهد",
-      "question": "اكتب حديثاً شريفاً في ( الجهاد وكرامة المجاهد ). لماذا شرع الله تعالى الجهاد وحث عليه ؟ / بم وعد الله المجاهدين ؟ وما جزاؤهم ؟ وبم أنذر المتخاذلين ؟ / ما الغاية من تشريع الله تعالى (الجهاد )؟",
-      "answer": "الحديث: \"ما من مكلوم يكلم في سبيل الله إلا جاء يوم القيامة، وكلمه يدمي، اللون لون دم، والريح ريح مسك\".\n  \nشرع الجهاد: صيانة لأرواح الناس، ودفاعاً عن الدين والأوطان، ولرد البغي والعدوان، لا للغلبة.  \nوعد المجاهدين: الثواب العظيم (الجنة).  \nأنذر المتخاذلين: بالذلة في الدنيا والعذاب في الآخرة.\n\nشرع الجهاد: صيانة لأرواح الناس، ودفاعاً عن الدين والأوطان، ولرد البغي والعدوان، لا للغلبة.\n\nوعد المجاهدين: الثواب العظيم (الجنة).\n\nأنذر المتخاذلين: بالذلة في الدنيا والعذاب في الآخرة.",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 12,
-        "yearsPresent": 7,
-        "yearRange": "2016–2024",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/islamic/77d7d6b6",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/islamic/77d7d6b6",
-      "answerSource": "https://wahid.ai/q/islamic/77d7d6b6",
-      "appearances": [
-        {
-          "year": 2016,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2017,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الأول (خارج القطر)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثالث (الموصل)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الثاني (خارج القطر)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2022,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول (تطبيقي)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول (أحيائي)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني (المحاولات)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        },
-        {
-          "year": 2024,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/77d7d6b6"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 14 ظهوراً تاريخياً؛ التطبيق يحتسب 12 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 9 ظهورات ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -2414,85 +2463,6 @@
       "questionType": "short_answer"
     },
     {
-      "id": "wahid-islamic-8e3c0a86",
-      "subject": "islamic",
-      "concept": "التربية الإسلاميةالنهي عن الغضب",
-      "question": "كيف يكتسب الانسان فضيلة كظم الغيظ ؟",
-      "answer": "تكتسب فضيلة كظم الغيظ بشيئين:\n  \n1. ترويض النفس على الخير: فإن النفس إذا روضتها على الخير اكتسبت هذا الخلق وصار من صفاتها.  \n2. الصدق: فإن الله تعالى إذا اطلع على قلبك ورأى منك الصدق أوصلك إلى ما تصبو إليه.\n\n1. ترويض النفس على الخير: فإن النفس إذا روضتها على الخير اكتسبت هذا الخلق وصار من صفاتها.\n\n2. الصدق: فإن الله تعالى إذا اطلع على قلبك ورأى منك الصدق أوصلك إلى ما تصبو إليه.",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 9,
-        "yearsPresent": 6,
-        "yearRange": "2017–2024",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/islamic/8e3c0a86",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/islamic/8e3c0a86",
-      "answerSource": "https://wahid.ai/q/islamic/8e3c0a86",
-      "appearances": [
-        {
-          "year": 2017,
-          "round": "الدور الأول (الموصل)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2018,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2023,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2024,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول (خارج القطر)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول (أحيائي)",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/islamic/8e3c0a86"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 10 ظهوراً تاريخياً؛ التطبيق يحتسب 9 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "short_answer"
-    },
-    {
       "id": "wahid-islamic-2825d1e0",
       "subject": "islamic",
       "concept": "التربية الإسلاميةالوظائف الاقتصادية للدولة",
@@ -2743,43 +2713,6 @@
       "questionType": "short_answer"
     },
     {
-      "id": "wahid-arabic-596b13aa",
-      "subject": "arabic",
-      "concept": "اللغة العربيةأسلوب الاستفهام",
-      "question": "قال الرسول صلى الله عليه وسلم : \" أتدرون من خيركم عند الله ؟ الفقراء والمهاجرون .\"",
-      "answer": "أتدرون : استفهام تصديق ، من خيركم : استفهام تصور .  \nمن : اسم استفهام مبني على السكون في محل رفع خبر مقدم أو مبتدا، تلاه اسم معرفة (خيركم)\n\nمن : اسم استفهام مبني على السكون في محل رفع خبر مقدم أو مبتدا، تلاه اسم معرفة (خيركم)",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2015–2016",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/596b13aa",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/arabic/596b13aa",
-      "answerSource": "https://wahid.ai/q/arabic/596b13aa",
-      "appearances": [
-        {
-          "year": 2015,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/596b13aa"
-        },
-        {
-          "year": 2016,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/596b13aa"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 3 ظهوراً تاريخياً؛ التطبيق يحتسب 2 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "grammar"
-    },
-    {
       "id": "wahid-english-7c0fcbeb",
       "subject": "english",
       "concept": "اللغة الانكليزيةWriting",
@@ -2901,127 +2834,6 @@
       "questionType": "writing"
     },
     {
-      "id": "wahid-english-6a89827e",
-      "subject": "english",
-      "concept": "اللغة الانكليزيةWriting",
-      "question": "Write a letter to your bank to complain about a withdrawal shown on your statement that you didn't make. Write 100-120 words. اكتب رسالة إلى مصرفك للشكوى بشأن عملية سحب ظاهرة في كشف حسابك وأنت لم تقم بها. اكتب 100-120 كلمة.",
-      "answer": "Dear Mrs. Nada,  \nI am writing to inform you of a problem that I have discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements were sent to me for the first two months were without any mistakes. But last week I was surprised when I got the new bank statement saying that I have made a withdrawal of 100.000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.  \nI immediately informed the Customers Care Department and I was told that it was mere a print mistake and they would solve it within five days, but to no avail. It is really disappointing that the bank took so long time to solve such a simple mistake. I will be very grateful if you look into the problem yourself. Would you please be in touch with me to inform me with the updates?  \nYours sincerely,  \nNada Khalil.\n\nI am writing to inform you of a problem that I have discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements were sent to me for the first two months were without any mistakes. But last week I was surprised when I got the new bank statement saying that I have made a withdrawal of 100.000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.\n\nI immediately informed the Customers Care Department and I was told that it was mere a print mistake and they would solve it within five days, but to no avail. It is really disappointing that the bank took so long time to solve such a simple mistake. I will be very grateful if you look into the problem yourself. Would you please be in touch with me to inform me with the updates?\n\nYours sincerely,\n\nNada Khalil.",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 16,
-        "yearsPresent": 10,
-        "yearRange": "2014–2024",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/6a89827e",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/6a89827e",
-      "answerSource": "https://wahid.ai/q/english/6a89827e",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2015,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الثاني - اسئلة خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2016,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول - اسئلة خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2021,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول - اسئلة التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول - اسئلة الاحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث - تكميلي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الأول - ادبي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 16 ظهوراً تاريخياً؛ التطبيق يحتسب 16 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "writing"
-    },
-    {
       "id": "wahid-physics-5bcf7d23",
       "subject": "physics",
       "concept": "الفيزياءالتيارات الدوامة",
@@ -3099,79 +2911,6 @@
       ],
       "frequencyNote": "المصدر يعرض 10 ظهوراً تاريخياً؛ التطبيق يحتسب 9 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
       "questionType": "short_answer"
-    },
-    {
-      "id": "wahid-chemistry-a2cdd9ba",
-      "subject": "chemistry",
-      "concept": "الكيمياءالخواص العامة للمواد",
-      "question": "ما الفرق (قارن) بين الخواص المركزة والخواص الشاملة و مع ذكر مثال لكل منهما",
-      "answer": "الخواص الشاملة: تشمل جميع الخواص التي تعتمد على كمية المادة الموجودة في النظام. مثل: الحجم أو السعة الحرارية أو الانثالبي او الانتروبي او الطاقة الحرة.\n  \nالخواص المركزة: تشمل جميع الخواص التي لا تعتمد على كمية المادة الموجودة في النظام. مثل: الضغط أو درجة الحرارة أو الكثافة أو الحرارة النوعية.\n\nالخواص المركزة: تشمل جميع الخواص التي لا تعتمد على كمية المادة الموجودة في النظام. مثل: الضغط أو درجة الحرارة أو الكثافة أو الحرارة النوعية.",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 8,
-        "yearsPresent": 7,
-        "yearRange": "2016–2024",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/chemistry/a2cdd9ba",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/chemistry/a2cdd9ba",
-      "answerSource": "https://wahid.ai/q/chemistry/a2cdd9ba",
-      "appearances": [
-        {
-          "year": 2016,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الأول - اسئلة الموصل",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2018,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2020,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2023,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/chemistry/a2cdd9ba"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 8 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "comparison"
     },
     {
       "id": "wahid-chemistry-07143d19",
@@ -3275,91 +3014,6 @@
         }
       ],
       "frequencyNote": "المصدر يعرض 5 ظهوراً تاريخياً؛ التطبيق يحتسب 4 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "short_answer"
-    },
-    {
-      "id": "wahid-biology-5a81dc71",
-      "subject": "biology",
-      "concept": "الأحياءالنسيج الضام",
-      "question": "ما نوع (طبيعة) النسيج في كل مما ياتي: 1. الرغامي 2. صيوان الاذن 3. الاقراص بين الفقرات",
-      "answer": "1- الرغامي: النسيج الغضروفي الشفاف.\n  \n2- صيوان الاذن: الغضروف المطاط (أو نسيج ضام متخصص).  \n3- الاقراص بين الفقرات: النسيج الغضروفي الليفي الابيض.\n\n2- صيوان الاذن: الغضروف المطاط (أو نسيج ضام متخصص).\n\n3- الاقراص بين الفقرات: النسيج الغضروفي الليفي الابيض.",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 10,
-        "yearsPresent": 6,
-        "yearRange": "2014–2025",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/biology/5a81dc71",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/biology/5a81dc71",
-      "answerSource": "https://wahid.ai/q/biology/5a81dc71",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2014,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2015,
-          "round": "خارج القطر - الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2015,
-          "round": "الدور التكميلي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2016,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        },
-        {
-          "year": 2025,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/5a81dc71"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 16 ظهوراً تاريخياً؛ التطبيق يحتسب 10 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
       "questionType": "short_answer"
     },
     {
@@ -5892,43 +5546,6 @@
       "questionType": "short_answer"
     },
     {
-      "id": "wahid-english-95b71507",
-      "subject": "english",
-      "concept": "اللغة الانكليزيةGrammar - Suggestions",
-      "question": "Take a taxi to the airport. (suggestion) نأخذ تاكسي للمطار. (اقتراح)",
-      "answer": "Shall we take a taxi to the airport?  \nOr) Let's take a taxi to the airport.  \nOr) We could take a taxi to the airport.\n\nOr) Let's take a taxi to the airport.\n\nOr) We could take a taxi to the airport.",
-      "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2014–2019",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/95b71507",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/95b71507",
-      "answerSource": "https://wahid.ai/q/english/95b71507",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/95b71507"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/95b71507"
-        }
-      ],
-      "frequencyNote": "المصدر يعرض 3 ظهوراً تاريخياً؛ التطبيق يحتسب 2 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "grammar"
-    },
-    {
       "id": "wahid-physics-0375f4e7",
       "subject": "physics",
       "concept": "الفيزياءرادة الحث",
@@ -7639,73 +7256,6 @@
       "questionType": "literature"
     },
     {
-      "id": "math-critical-point-parameters-2023",
-      "subject": "math",
-      "concept": "التفاضل — إيجاد الثوابت ونوع النقطة الحرجة",
-      "question": "إذا كانت النقطة (1,4) نقطة حرجة للدالة f(x)=3+ax+bx²، فجد قيمة a وb الحقيقيتين، وما نوع النقطة الحرجة؟",
-      "answer": "بما أن (1,4) نقطة حرجة: 4=3+a+b، إذن a+b=1. كذلك f′(x)=a+2bx، ومن f′(1)=0 نحصل على a+2b=0، أي a=−2b. بالتعويض: −2b+b=1، فيكون b=−1 وa=2. إذن f(x)=3+2x−x²، ومشتقتها f′(x)=2−2x؛ تتغير إشارة المشتقة عند x=1 من موجبة إلى سالبة، لذلك النقطة (1,4) نهاية عظمى محلية.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 7,
-        "yearRange": "2014–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/2337c766",
-        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/math/2337c766",
-      "answerSource": "https://wahid.ai/q/math/2337c766",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        },
-        {
-          "year": 2016,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        },
-        {
-          "year": 2017,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/2337c766"
-        }
-      ],
-      "frequencyNote": "استُبعد ظهورا 2012 لأن نطاق التطبيق يبدأ من 2014.",
-      "questionType": "problem"
-    },
-    {
       "id": "math-area-cos2x-2022",
       "subject": "math",
       "concept": "التكامل — المساحة بين المنحنى ومحور السينات",
@@ -8460,80 +8010,6 @@
       ],
       "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
       "questionType": "definition"
-    },
-    {
-      "id": "arabic-fronted-predicate-quran-2016",
-      "subject": "arabic",
-      "concept": "القواعد — تقديم الخبر على المبتدأ",
-      "question": "قال تعالى: ﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا﴾. دلّ على المتقدم، واذكر نوعه وحكم تقديمه والسبب.",
-      "answer": "المتقدم: «على قلوب». نوعه: خبر مقدم وجوباً. السبب: لأن في المبتدأ «أقفالها» ضميراً يعود على بعض الخبر المتقدم.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2014–2016",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/718e2e52",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/arabic/718e2e52",
-      "answerSource": "https://wahid.ai/q/arabic/718e2e52",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/718e2e52"
-        },
-        {
-          "year": 2016,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/718e2e52"
-        }
-      ],
-      "frequencyNote": "استُبعد ظهور 2009 لأنه خارج الفترة المطلوبة.",
-      "questionType": "grammar"
-    },
-    {
-      "id": "arabic-fronted-object-amma-2017",
-      "subject": "arabic",
-      "concept": "القواعد — تقديم المفعول به على فعله",
-      "question": "قال الشاعر: «أخاً لي أما كل شيء سألته .. فيعطي وإما كل ذنب فيغفر». دلّ على المفعول به المتقدم وبيّن حكم تقديمه وسببه.",
-      "answer": "المفعول به المتقدم: «كلّ». حكم تقديمه: واجب؛ لأنه وقع بعد «أمّا» الشرطية التفصيلية مباشرة، وفعله جاء في جوابها.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2016–2017",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/447aed93",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/arabic/447aed93",
-      "answerSource": "https://wahid.ai/q/arabic/447aed93",
-      "appearances": [
-        {
-          "year": 2016,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/447aed93"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/447aed93"
-        }
-      ],
-      "frequencyNote": "استُبعد ظهور 2011 لأنه خارج الفترة المطلوبة.",
-      "questionType": "grammar"
     },
     {
       "id": "arabic-restrictive-emphasis-2019",
