@@ -252,7 +252,10 @@
       ],
       "frequencyNote": "19 سؤالاً ضمن الدرس خلال 7 سنوات بحسب مدرّسي؛ ليست 19 إعادة حرفية للجملة نفسها. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
       "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ.",
-      "questionType": "writing"
+      "questionType": "writing",
+      "questionArabic": "سأل المحاور فيصل: «هل لديك خبرة في هذا المجال؟» أكمل الجملة بتحويل السؤال المباشر إلى غير المباشر.",
+      "answerArabic": "سأل المحاور فيصل عمّا إذا كانت لديه خبرة في ذلك المجال.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "english-cigarette-advertising",
@@ -292,7 +295,10 @@
       ],
       "frequencyNote": "المصدر يذكر 17 تكراراً بين 2014 و2024. لم يقدّم ملخص الصفحة قائمة مفصلة بكل سنة ودور؛ لذلك لا نختلقها.",
       "frequencyReviewNote": "مخفي من عدد التكرار والعرض الوزاري لأن المصدر لا يقدّم قائمة ظهورات دقيقة لكل نسخة/دور؛ يلزم توثيق ورقة الامتحان قبل اعتماده.",
-      "questionType": "writing"
+      "questionType": "writing",
+      "questionArabic": "اكتب من 100 إلى 120 كلمة عن الموضوع الآتي: يجب أن تكون إعلانات السجائر غير قانونية.",
+      "answerArabic": "يجب منع إعلانات السجائر لأنها تضر بصحة المدخنين وغير المدخنين. تظهر هذه الإعلانات في الأماكن العامة والتلفاز والشوارع والمجلات والصحف، فيتعرض لها الأطفال والشباب. وغالباً ما تصوّر أشخاصاً ناجحين وجذابين وهم يدخنون، مما قد يدفع الشباب إلى تقليدهم. كما أنها لا توضّح مخاطر التدخين لأن الشركات تهتم بالربح. لذلك تجعل الإعلانات التدخين يبدو أمراً طبيعياً وجذاباً، ولهذا ينبغي حظرها لحماية صحة الناس، ولا سيما الشباب.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "math-indefinite-integral",
@@ -970,7 +976,10 @@
         }
       ],
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 16 ظهورات ضمن 2014–2026.",
-      "questionType": "writing"
+      "questionType": "writing",
+      "questionArabic": "اكتب رسالة إلى مصرفك للاعتراض على عملية سحب ظهرت في كشف حسابك ولم تقم بها. اكتب من 100 إلى 120 كلمة.",
+      "answerArabic": "السيدة ندى المحترمة، أكتب لإبلاغكم بمشكلة اكتشفتها عند استلام كشف حسابي الأخير. فتحت حساباً جديداً في مصرفكم قبل ثلاثة أشهر، وكانت الكشوفات السابقة خالية من الأخطاء. لكنني فوجئت بظهور عملية سحب بقيمة 100,000 دينار بتاريخ الخامس، وأنا متأكد أنني لم أسحب هذا المبلغ. أبلغت قسم خدمة الزبائن، وأخبروني أن الأمر خطأ مطبعي وسيُحل خلال خمسة أيام، لكن المشكلة لم تُحل. أرجو أن تنظروا في الأمر وتبلغوني بالتحديثات. مع التقدير، ندى خليل.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "math-critical-point-parameters",
@@ -1497,7 +1506,10 @@
         }
       ],
       "frequencyNote": "استُبعد ظهور 2014 لأن المصدر يصفه صراحة بأنه أسئلة الأدبي. بقي ظهوران ضمن العلمي.",
-      "questionType": "grammar"
+      "questionType": "grammar",
+      "questionArabic": "سيقوم شخص ما بتصحيح واجبنا خلال عطلة نهاية الأسبوع. (أعد كتابة الجملة بصيغة المبني للمجهول).",
+      "answerArabic": "سيُصحَّح واجبنا خلال عطلة نهاية الأسبوع.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "arabic-who-best-with-allah",
@@ -1898,7 +1910,10 @@
         }
       ],
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
-      "questionType": "grammar"
+      "questionType": "grammar",
+      "questionArabic": "نأخذ سيارة أجرة إلى المطار. (حوّل العبارة إلى اقتراح).",
+      "answerArabic": "هل نأخذ سيارة أجرة إلى المطار؟ أو: لنأخذ سيارة أجرة إلى المطار. أو: يمكننا أن نأخذ سيارة أجرة إلى المطار.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "english-witnesses-police",
@@ -1940,7 +1955,10 @@
         }
       ],
       "frequencyNote": "ثلاث نسخ مفصلة؛ الأحيائي يظهر تحت العلمي في واجهة التطبيق.",
-      "questionType": "reading"
+      "questionType": "reading",
+      "questionArabic": "كيف يمكن للشهود مساعدة الشرطة؟",
+      "answerArabic": "بإخبار الشرطة عن شكل المجرم أو عن الوقت الذي وقعت فيه الجريمة.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "physics-einstein-special-relativity-postulates",
@@ -2831,7 +2849,10 @@
         }
       ],
       "frequencyNote": "المصدر يعرض 17 ظهوراً تاريخياً؛ التطبيق يحتسب 16 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "writing"
+      "questionType": "writing",
+      "questionArabic": "اكتب من 100 إلى 120 كلمة عن الموضوع: يجب أن تكون إعلانات السجائر غير قانونية.",
+      "answerArabic": "إعلانات السجائر مضرة لأنها تعرض صحة المدخنين وغير المدخنين للخطر. فهي تظهر في الأماكن العامة والتلفاز والشوارع والمجلات والصحف، ويشاهدها الأطفال والشباب. كما تعرض أشخاصاً مشهورين وجذابين وهم يدخنون، فيحاول الشباب تقليدهم. ولا تذكر هذه الإعلانات أضرار التدخين لأن الشركات تهتم بتحقيق الأرباح. وبما أن الشباب يتأثرون بسهولة بهذه الرسائل، فإن الإعلانات تجعل التدخين أمراً شائعاً وجذاباً؛ لذلك يجب منعها.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-physics-5bcf7d23",
@@ -4149,7 +4170,10 @@
         }
       ],
       "frequencyNote": "المصدر يعرض 6 ظهوراً تاريخياً؛ التطبيق يحتسب 3 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "reading"
+      "questionType": "reading",
+      "questionArabic": "لماذا ينظّم بعض رجال الشرطة حركة المرور؟",
+      "answerArabic": "للتأكد من أن السائقين يستخدمون الطرق بسهولة وأمان ومن دون وقوع حوادث. ويمكن القول أيضاً: لتجنب الحوادث أو لمساعدة السائقين على القيادة بأمان.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-english-24a79694",
@@ -4204,7 +4228,10 @@
         }
       ],
       "frequencyNote": "المصدر يعرض 5 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "grammar"
+      "questionType": "grammar",
+      "questionArabic": "اذهب إلى المتاجر قبل إقلاع الطائرة. (حوّل العبارة إلى اقتراح).",
+      "answerArabic": "يمكننا الذهاب إلى المتاجر قبل إقلاع الطائرة. أو: هل نذهب إلى المتاجر قبل إقلاع الطائرة؟ أو: لنذهب إلى المتاجر قبل إقلاع الطائرة.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-physics-789828bd",
@@ -6896,29 +6923,45 @@
       "subQuestions": [
         {
           "question": "1. What does the pronoun “it” point to?",
-          "answer": "The computer."
+          "answer": "The computer.",
+          "questionArabic": "إلى ماذا يعود الضمير it؟",
+          "answerArabic": "إلى الحاسوب."
         },
         {
           "question": "2. What made the writer’s daughter happy?",
-          "answer": "The replacement computer arrived and it worked well."
+          "answer": "The replacement computer arrived and it worked well.",
+          "questionArabic": "ما الذي أسعد ابنة الكاتب؟",
+          "answerArabic": "وصول الحاسوب البديل وعمله بصورة جيدة."
         },
         {
           "question": "3. The box contained pens and books. (True / False)",
-          "answer": "False. It contained computer accessories and wires."
+          "answer": "False. It contained computer accessories and wires.",
+          "questionArabic": "احتوى الصندوق على أقلام وكتب. (صح أم خطأ)",
+          "answerArabic": "خطأ. احتوى على ملحقات الحاسوب وأسلاك."
         },
         {
           "question": "4. State the main benefit of shopping online.",
-          "answer": "It saves time and effort and is available at any time."
+          "answer": "It saves time and effort and is available at any time.",
+          "questionArabic": "اذكر الفائدة الرئيسة للتسوق عبر الإنترنت.",
+          "answerArabic": "يوفر الوقت والجهد، ويمكن استخدامه في أي وقت."
         },
         {
           "question": "5. Why was the first computer replaced?",
-          "answer": "It did not work, so the writer asked the company to take it back."
+          "answer": "It did not work, so the writer asked the company to take it back.",
+          "questionArabic": "لماذا استُبدل الحاسوب الأول؟",
+          "answerArabic": "لأنه لم يعمل، فطلب الكاتب من الشركة إرجاعه."
         },
         {
           "question": "6. Choose the main topic: shopping in malls or shopping online.",
-          "answer": "Shopping online."
+          "answer": "Shopping online.",
+          "questionArabic": "اختر الموضوع الرئيس: التسوق في المراكز التجارية أم التسوق عبر الإنترنت؟",
+          "answerArabic": "التسوق عبر الإنترنت."
         }
-      ]
+      ],
+      "questionArabic": "اقرأ قطعة التسوق عبر الإنترنت، ثم أجب عن أسئلة الفهم الستة.",
+      "answerArabic": "تظهر إجابة كل سؤال فرعي مباشرة أسفل السؤال.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ.",
+      "passageSummaryArabic": "يوضح الكاتب أن التسوق عبر الإنترنت يوفر الوقت والجهد. اشترى حاسوباً هديةً لابنته، لكن الجهاز الأول لم يعمل، فأعادته الشركة واستبدلته. وينصح الكاتب بالشراء من بائع موثوق وقراءة التقييمات."
     },
     {
       "id": "arabic-literature-hafiz-2024",
@@ -7049,25 +7092,39 @@
       "blankItems": [
         {
           "prompt": "Shaumari is a nature ______ located in Jordan.",
-          "answer": "reserve"
+          "answer": "reserve",
+          "promptArabic": "تقع محمية الشومري الطبيعية في الأردن.",
+          "answerArabic": "محمية."
         },
         {
           "prompt": "Waste is frequently ______ or buried.",
-          "answer": "burnt"
+          "answer": "burnt",
+          "promptArabic": "غالباً ما تُحرق النفايات أو تُدفن.",
+          "answerArabic": "تُحرق."
         },
         {
           "prompt": "The ______ on my leg is very dry.",
-          "answer": "skin"
+          "answer": "skin",
+          "promptArabic": "الـ ______ على ساقي جاف جداً.",
+          "answerArabic": "الجلد."
         },
         {
           "prompt": "My sister works as a ______ and guides tourists around London.",
-          "answer": "tour guide"
+          "answer": "tour guide",
+          "promptArabic": "تعمل أختي ______ وتُرشد السياح في لندن.",
+          "answerArabic": "مرشدة سياحية."
         },
         {
           "prompt": "I intend to ______ in a course to improve my English next year.",
-          "answer": "enrol"
+          "answer": "enrol",
+          "promptArabic": "أنوي أن ______ في دورة لتحسين لغتي الإنكليزية السنة المقبلة.",
+          "answerArabic": "أسجّل."
         }
-      ]
+      ],
+      "questionArabic": "أكمل كل جملة بالكلمة المناسبة من الصندوق — الدور الأول 2024.",
+      "answerArabic": "تظهر إجابة كل فراغ تحت الجملة الإنكليزية.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ.",
+      "wordBankArabic": "بنك الكلمات"
     },
     {
       "id": "arabic-literature-mikhail-repetition-2024",
@@ -7309,109 +7366,6 @@
       ],
       "frequencyNote": "عدد الظهورات المدرجة داخل 2014–2026 هو خمسة؛ الظهورات الأحيائي والتطبيقي مدمجة تحت العلمي.",
       "questionType": "problem"
-    },
-    {
-      "id": "english-literature-canary-ending",
-      "subject": "english",
-      "concept": "Literature — The Canary",
-      "question": "How does the story of “The Canary” end?",
-      "answer": "The story ends by the death of the Canary.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 13,
-        "yearsPresent": 10,
-        "yearRange": "2014–2024",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/533e246d",
-        "basis": "عدد النسخ المدرجة تفصيلاً في صفحة السؤال بعد استبعاد الظهورات خارج نطاق السادس العلمي 2014–2026"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/533e246d",
-      "answerSource": "https://wahid.ai/q/english/533e246d",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الأول — أسئلة النازحين",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الثاني — خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2016,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الأول — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2017,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2021,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2023,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        },
-        {
-          "year": 2024,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/533e246d"
-        }
-      ],
-      "frequencyNote": "استُبعد ظهور واحد في 2021 الدور الثاني لأنه خاص بالسادس الأدبي، وليس العلمي.",
-      "questionType": "literature"
     },
     {
       "id": "chemistry-thermal-equation-state",
@@ -8055,146 +8009,6 @@
       "questionType": "grammar"
     },
     {
-      "id": "english-canary-lonely-happy",
-      "subject": "english",
-      "concept": "Literature — The Canary",
-      "question": "In “The Canary”, why was the woman happy to have the canary?",
-      "answer": "Because she lived lonely; the canary made her forget her loneliness.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 8,
-        "yearsPresent": 8,
-        "yearRange": "2014–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/ff79bb4d",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/ff79bb4d",
-      "answerSource": "https://wahid.ai/q/english/ff79bb4d",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2016,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول — خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني — الأحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الأول — التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول — الأحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/ff79bb4d"
-        }
-      ],
-      "frequencyNote": "أُدرجت النسخ العلمية داخل 2014–2026 فقط؛ الأحيائي والتطبيقي مدمجان تحت العلمي.",
-      "questionType": "literature"
-    },
-    {
-      "id": "english-canary-loneliness",
-      "subject": "english",
-      "concept": "Literature — The Canary",
-      "question": "What did the woman in “The Canary” suffer from?",
-      "answer": "She suffered from loneliness. (Or) She suffered from being lonely.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 6,
-        "yearRange": "2014–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/52fedc6c",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/52fedc6c",
-      "answerSource": "https://wahid.ai/q/english/52fedc6c",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول — التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول — الأحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/52fedc6c"
-        }
-      ],
-      "frequencyNote": "استُبعد ظهور 2021 الدور الأول لأنه خاص بالسادس الأدبي.",
-      "questionType": "literature"
-    },
-    {
       "id": "chemistry-fill-extensive-intensive",
       "subject": "chemistry",
       "concept": "الثرموداينمك — الخواص العامة للمواد",
@@ -8318,61 +8132,6 @@
       "questionType": "fill_blank"
     },
     {
-      "id": "english-literature-katherine-famous",
-      "subject": "english",
-      "concept": "Literature — Katherine Mansfield",
-      "question": "Why does Katherine Mansfield remain famous?",
-      "answer": "She became famous for her collections of poems and short stories, especially “Bliss” and “The Garden Party”.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
-        "yearRange": "2016–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/16d7425e",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/16d7425e",
-      "answerSource": "https://wahid.ai/q/english/16d7425e",
-      "appearances": [
-        {
-          "year": 2016,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/16d7425e"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/16d7425e"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/16d7425e"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/16d7425e"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/16d7425e"
-        }
-      ],
-      "frequencyNote": "الظهورات مدرجة من صفحة السؤال؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "literature"
-    },
-    {
       "id": "english-reading-radar-gun",
       "subject": "english",
       "concept": "Reading — Radar Speed Gun",
@@ -8449,7 +8208,10 @@
         }
       ],
       "frequencyNote": "الظهورات مدرجة من صفحة السؤال؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "reading"
+      "questionType": "reading",
+      "questionArabic": "كيف يعمل جهاز رادار قياس سرعة السيارات؟ / يعمل جهاز الرادار عن طريق إرسال ........",
+      "answerArabic": "يعمل جهاز الرادار عن طريق إرسال موجات راديوية باتجاه السيارة.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "english-reading-radar-detector",
@@ -8522,80 +8284,10 @@
         }
       ],
       "frequencyNote": "في ظهور 2020 يذكر المصدر الأدبي/التطبيقي معاً؛ أُبقيت التسمية كما وردت لوجود نسخة تطبيقي ضمن العلمي.",
-      "questionType": "reading"
-    },
-    {
-      "id": "english-reading-mustafa-paramedics",
-      "subject": "english",
-      "concept": "Reading — Mustafa: I'll Always Be Proud of Him",
-      "question": "How did the paramedics know that Mustafa's mother was diabetic?",
-      "answer": "The paramedics knew that she was diabetic when they spotted her insulin user's identity card.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 8,
-        "yearsPresent": 7,
-        "yearRange": "2014–2024",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/b7d0d475",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/b7d0d475",
-      "answerSource": "https://wahid.ai/q/english/b7d0d475",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثاني — خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2018,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني — الأحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الثاني — الأدبي/التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الأول — العلمي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/b7d0d475"
-        }
-      ],
-      "frequencyNote": "في ظهور 2021 يذكر المصدر الأدبي/التطبيقي معاً؛ أُبقيت التسمية كما وردت لوجود نسخة تطبيقي ضمن العلمي.",
-      "questionType": "reading"
+      "questionType": "reading",
+      "questionArabic": "ما كاشف الرادار؟ / كاشف الرادار هو ........",
+      "answerArabic": "جهاز يكشف أجهزة رادار قياس السرعة.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "biology-fill-golgi-dictyosome",
@@ -9101,263 +8793,6 @@
       "questionType": "grammar"
     },
     {
-      "id": "english-canary-cage-location",
-      "subject": "english",
-      "concept": "Literature — The Canary",
-      "question": "Where did the woman in “The Canary” use to hang the canary cage?",
-      "answer": "From the nail to the right of the front door.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 7,
-        "yearRange": "2014–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/9c203136",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/9c203136",
-      "answerSource": "https://wahid.ai/q/english/9c203136",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        },
-        {
-          "year": 2016,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول — التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الأول — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول — التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9c203136"
-        }
-      ],
-      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "literature"
-    },
-    {
-      "id": "english-canary-attract-attention",
-      "subject": "english",
-      "concept": "Literature — The Canary",
-      "question": "What did the canary do to attract the attention of his owner?",
-      "answer": "He hopped from one perch to another and tapped against the bars.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 6,
-        "yearsPresent": 6,
-        "yearRange": "2015–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/31185ae6",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/31185ae6",
-      "answerSource": "https://wahid.ai/q/english/31185ae6",
-      "appearances": [
-        {
-          "year": 2015,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/31185ae6"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/31185ae6"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/31185ae6"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/31185ae6"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/31185ae6"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/31185ae6"
-        }
-      ],
-      "frequencyNote": "استُبعد ظهور 2024 لأنه خاص بالدور الأول الأدبي.",
-      "questionType": "literature"
-    },
-    {
-      "id": "english-shark-attack-fall-water",
-      "subject": "english",
-      "concept": "Literature — The Shark Attack",
-      "question": "Why did Tariq fall into the water?",
-      "answer": "He was pushed by something. (Or) A shark pushed him harder.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 4,
-        "yearRange": "2017–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/9ff1c03f",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/9ff1c03f",
-      "answerSource": "https://wahid.ai/q/english/9ff1c03f",
-      "appearances": [
-        {
-          "year": 2017,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9ff1c03f"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9ff1c03f"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الثاني — الأحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9ff1c03f"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث — التكميلي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9ff1c03f"
-        }
-      ],
-      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "literature"
-    },
-    {
-      "id": "english-shark-attack-rescuer",
-      "subject": "english",
-      "concept": "Literature — The Shark Attack",
-      "question": "Who rescued Tariq by boat?",
-      "answer": "Coastguard Jameel Elalawi rescued Tariq by boat.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2017–2022",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/9a26e0f0",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/9a26e0f0",
-      "answerSource": "https://wahid.ai/q/english/9a26e0f0",
-      "appearances": [
-        {
-          "year": 2017,
-          "round": "الدور الثاني — الموصل",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9a26e0f0"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني — التكميلي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9a26e0f0"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/9a26e0f0"
-        }
-      ],
-      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "literature"
-    },
-    {
-      "id": "english-shark-attack-praying",
-      "subject": "english",
-      "concept": "Literature — The Shark Attack",
-      "question": "Why did Zaid Tariq start praying?",
-      "answer": "Because he thought that he was dying (about to die).",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2015–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/a4150215",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/a4150215",
-      "answerSource": "https://wahid.ai/q/english/a4150215",
-      "appearances": [
-        {
-          "year": 2015,
-          "round": "الدور الأول — النازحين",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a4150215"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول — التطبيقي/الأدبي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a4150215"
-        }
-      ],
-      "frequencyNote": "نسخة 2023 وردت في المصدر بصيغة تطبيقي/أدبي؛ أُدرجت لوجود التطبيقي ضمن العلمي.",
-      "questionType": "literature"
-    },
-    {
       "id": "islamic-ibrahim-millah-tafsir",
       "subject": "islamic",
       "concept": "تفسير سورة آل عمران",
@@ -9695,128 +9130,6 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/english/269e96a0"
-        }
-      ],
-      "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "reading"
-    },
-    {
-      "id": "english-reading-mustafa-open-door",
-      "subject": "english",
-      "concept": "Reading — Mustafa: I'll Always Be Proud of Him",
-      "question": "Mustafa had to stand on a chair to ........ / How did Mustafa open the front door for the paramedics?",
-      "answer": "By standing on a chair to open the front door for the paramedics.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 6,
-        "yearRange": "2014–2021",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/a0375a19",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/a0375a19",
-      "answerSource": "https://wahid.ai/q/english/a0375a19",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        },
-        {
-          "year": 2014,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الثاني — النازحين",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        },
-        {
-          "year": 2017,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثالث — الموصل",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الأول — الأحيائي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        },
-        {
-          "year": 2021,
-          "round": "الدور الأول — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/a0375a19"
-        }
-      ],
-      "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
-      "questionType": "reading"
-    },
-    {
-      "id": "english-reading-mustafa-unconscious",
-      "subject": "english",
-      "concept": "Reading — Mustafa: I'll Always Be Proud of Him",
-      "question": "Why was Mustafa's mother unconscious?",
-      "answer": "Because the levels of sugar in her blood had dropped very low.",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 4,
-        "yearRange": "2016–2023",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/english/bf50d96f",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/english/bf50d96f",
-      "answerSource": "https://wahid.ai/q/english/bf50d96f",
-      "appearances": [
-        {
-          "year": 2016,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/bf50d96f"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الأول — خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/bf50d96f"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول — التكميلي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/bf50d96f"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/bf50d96f"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/bf50d96f"
         }
       ],
       "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
@@ -10176,7 +9489,10 @@
         }
       ],
       "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
-      "questionType": "grammar"
+      "questionType": "grammar",
+      "questionArabic": "استخدم صيغة الأمر لتقديم النصيحة: «لتر ونصف على الأقل يومياً. الشاي والقهوة والمشروبات الغازية ليست ماءً».",
+      "answerArabic": "اشرب لتراً ونصفاً على الأقل من الماء كل يوم. لا تشرب الشاي أو القهوة أو المشروبات الغازية بدلاً من الماء.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "chemistry-propanone-reduction-2025-r1",
@@ -10304,7 +9620,10 @@
         }
       ],
       "frequencyNote": "ظهور موثق في نسخة واحدة من 2026؛ لا يُسمّى سؤالاً متكرراً.",
-      "questionType": "grammar"
+      "questionType": "grammar",
+      "questionArabic": "بينما كان علي (يستحم)، طرق شخص ما (يطرق) الباب الأمامي. ضع فعلاً في الماضي المستمر والآخر في الماضي البسيط.",
+      "answerArabic": "بينما كان علي يستحم، طرق شخص ما الباب الأمامي.\n\nwas having: ماضٍ مستمر يصف الفعل الأطول.\nknocked: ماضٍ بسيط يصف الفعل الأقصر.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "math-complex-conjugates-2026-r1",
@@ -10896,7 +10215,10 @@
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار بصيغ متقاربة: 11 ظهورات موثقة داخل نطاق 2014–2026."
+      "frequencyNote": "تكرار بصيغ متقاربة: 11 ظهورات موثقة داخل نطاق 2014–2026.",
+      "questionArabic": "لقد درست بجد للامتحان، لذلك أعتقد أنني سأنجح. (عبّر عن التوقع).",
+      "answerArabic": "لقد درست بجد للامتحان، لذلك ينبغي أن أنجح.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-english-b6225e91",
@@ -10977,7 +10299,10 @@
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار بصيغ متقاربة: 7 ظهورات موثقة داخل نطاق 2014–2026."
+      "frequencyNote": "تكرار بصيغ متقاربة: 7 ظهورات موثقة داخل نطاق 2014–2026.",
+      "questionArabic": "ساعدك في حمل أمتعتك. (حوّل العبارة إلى عرض للمساعدة).",
+      "answerArabic": "هل أساعدك في حمل أمتعتك؟ أو: سأساعدك في حمل أمتعتك.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-math-113e20c9",
@@ -11877,7 +11202,10 @@
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 7 ظهورات ضمن 2014–2026."
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 7 ظهورات ضمن 2014–2026.",
+      "questionArabic": "احتفظ بجواز سفرك في مكان آمن. (قدّم نصيحة).",
+      "answerArabic": "ينبغي أن تحتفظ بجواز سفرك في مكان آمن.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-english-9eb330fa",
@@ -11950,7 +11278,10 @@
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 6 ظهورات ضمن 2014–2026."
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 6 ظهورات ضمن 2014–2026.",
+      "questionArabic": "كان هناك منزل هنا، لكنهم هدموه قبل سنتين. (استخدم used to والماضي البسيط بالشكل الصحيح).",
+      "answerArabic": "كان يوجد منزل هنا في السابق، لكنهم هدموه قبل سنتين.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-math-a8754840",
@@ -12736,7 +12067,10 @@
           "sourceType": "Wahid.AI — سؤال متكرر مع قائمة الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026.",
+      "questionArabic": "هذا حاسوب جديد، لذلك أعتقد أنه أسرع من الحاسوب الآخر. (أعد الكتابة باستخدام should أو shouldn't).",
+      "answerArabic": "هذا حاسوب جديد، لذلك ينبغي أن يكون أسرع من الحاسوب الآخر.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
     },
     {
       "id": "wahid-math-33e7ecbf",
@@ -13029,6 +12363,415 @@
         }
       ],
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 8 ظهورات ضمن 2014–2026."
+    },
+    {
+      "id": "arabic-literature-first-translated-novel-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فن الرواية",
+      "question": "ما أول رواية أجنبية تُرجمت إلى اللغة العربية؟ ومن ترجمها؟ ومتى ظهرت؟",
+      "answer": "أول رواية أجنبية تُرجمت إلى العربية هي رواية «مغامرات تليماك» لفينيلون، وقد ترجمها رفاعة رافع الطهطاوي، وظهرت سنة 1867م. ويُذكر في بعض المراجع عنوان الترجمة «مواقع الأفلاك في وقائع تليماك».",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://wahid.ai/",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س6/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://wahid.ai/",
+          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-jawahiri-style-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الجواهري",
+      "question": "ما أهم ما يميز شعر الجواهري؟ وكيف كانت لغته الشعرية؟",
+      "answer": "تميّز شعره بالجدّ في الموقف والانسياب العاطفي القوي، ويمنحه التدفق العاطفي قوة إيقاعية تناسب اندفاعاته الغاضبة. أما لغته الشعرية فغنية، يختار مفرداتها بعناية ويوظفها بعفوية من غير تكلف أو إقحام.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=8",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س5/ب/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=8",
+          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-muwashshah-structure-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الموشحة",
+      "question": "ممّ تتألف الموشحة؟",
+      "answer": "تتألف من مطلع وأدوار (مقاطع)، ويتكون كل دور من أغصان يجمعها وزن وقافية، ثم تُختتم بقفل يكون خاتمة الموشحة.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://www.scribd.com/document/1077194723/الادب-والنصوص-سادس-اعدادي-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — الأدب والنصوص/س5/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://www.scribd.com/document/1077194723/الادب-والنصوص-سادس-اعدادي-1",
+          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-haboubi-muqla-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الموشحة",
+      "question": "«إنّ في خدّك روضاً شغفاً / مقلةَ الرائي وكفَّ المجتني». من قائل البيت؟ وما معنى مفردة «مقلة»؟",
+      "answer": "قائل البيت: محمد سعيد الحبوبي. ومعنى «مُقلة»: العين.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://www.albyatii.com/2025/06/الأجوبة-النموذجية-للغة-العربية-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س6/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://www.albyatii.com/2025/06/الأجوبة-النموذجية-للغة-العربية-2025.html",
+          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-hafiz-fame-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — حافظ إبراهيم",
+      "question": "كيف استطاع حافظ إبراهيم أن ينال شهرة واسعة؟",
+      "answer": "نال شهرة واسعة بموضوعاته الشعبية وشعره الاجتماعي، وسلاسة أسلوبه وبساطته ومباشرته، وانسياب عاطفته الذي جعل شعره يستهوي القارئ والسامع مباشرة.",
+      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://ankimaker.com/ar/workbooks/635db596-220d-4f27-9521-11ca8365a02f",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س5/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://ankimaker.com/ar/workbooks/635db596-220d-4f27-9521-11ca8365a02f",
+          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-current-lit-pride-author",
+      "subject": "english",
+      "concept": "Literature — Pride and Prejudice",
+      "question": "Who wrote “Pride and Prejudice”?",
+      "answer": "Jane Austen wrote “Pride and Prejudice”.",
+      "questionArabic": "من كتب رواية «Pride and Prejudice»؟",
+      "answerArabic": "كتبت الرواية الأديبة جين أوستن.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-pride-main-characters",
+      "subject": "english",
+      "concept": "Literature — Pride and Prejudice",
+      "question": "Who are the two central characters in “Pride and Prejudice”?",
+      "answer": "Elizabeth Bennet and Mr. Darcy are the two central characters.",
+      "questionArabic": "من الشخصيتان المحوريتان في رواية «Pride and Prejudice»؟",
+      "answerArabic": "إليزابيث بينيت والسيد دارسي.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-pride-themes",
+      "subject": "english",
+      "concept": "Literature — Pride and Prejudice",
+      "question": "What major themes does “Pride and Prejudice” explore?",
+      "answer": "It explores pride, prejudice, social class, reputation, love and marriage.",
+      "questionArabic": "ما أبرز الموضوعات التي تتناولها رواية «Pride and Prejudice»؟",
+      "answerArabic": "تتناول الكبرياء والتحامل والطبقات الاجتماعية والسمعة والحب والزواج.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-pride-title",
+      "subject": "english",
+      "concept": "Literature — Pride and Prejudice",
+      "question": "What do the words “pride” and “prejudice” suggest in the novel’s title?",
+      "answer": "They point to the characters’ mistaken judgments and personal pride, which affect how they understand one another.",
+      "questionArabic": "إلى ماذا تشير كلمتا الكبرياء والتحامل في عنوان الرواية؟",
+      "answerArabic": "تشيران إلى الاعتزاز بالنفس والأحكام المسبقة التي تؤثر في فهم الشخصيات بعضها لبعض.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-pride-setting",
+      "subject": "english",
+      "concept": "Literature — Pride and Prejudice",
+      "question": "Where and when is “Pride and Prejudice” set?",
+      "answer": "It is set in England in the early nineteenth century, mainly among rural and landed families.",
+      "questionArabic": "أين ومتى تدور أحداث «Pride and Prejudice»؟",
+      "answerArabic": "تدور في إنكلترا في أوائل القرن التاسع عشر، وخصوصاً في أوساط العائلات الريفية ومالكي الأراضي.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-pride-relationship",
+      "subject": "english",
+      "concept": "Literature — Pride and Prejudice",
+      "question": "How does the relationship between Elizabeth and Darcy develop?",
+      "answer": "Their first impressions and misunderstandings gradually change as they learn more about each other and recognise their own mistakes.",
+      "questionArabic": "كيف تتطور العلاقة بين إليزابيث ودارسي؟",
+      "answerArabic": "تتغير الانطباعات وسوء الفهم الأولي تدريجياً عندما يتعرف كل منهما إلى الآخر ويدرك أخطاءه.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-as-you-like-it-author",
+      "subject": "english",
+      "concept": "Literature — As You Like It",
+      "question": "Who wrote the play “As You Like It”?",
+      "answer": "William Shakespeare wrote the play.",
+      "questionArabic": "من كتب مسرحية «As You Like It»؟",
+      "answerArabic": "كتبها ويليام شكسبير.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-as-you-like-it-genre",
+      "subject": "english",
+      "concept": "Literature — As You Like It",
+      "question": "What kind of play is “As You Like It”?",
+      "answer": "It is a pastoral comedy.",
+      "questionArabic": "ما نوع مسرحية «As You Like It»؟",
+      "answerArabic": "هي كوميديا رعوية.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-as-you-like-it-forest",
+      "subject": "english",
+      "concept": "Literature — As You Like It",
+      "question": "What is the name of the forest in “As You Like It”?",
+      "answer": "The Forest of Arden.",
+      "questionArabic": "ما اسم الغابة التي تدور فيها أحداث «As You Like It»؟",
+      "answerArabic": "غابة أردن.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-as-you-like-it-characters",
+      "subject": "english",
+      "concept": "Literature — As You Like It",
+      "question": "Name the two central characters in “As You Like It”.",
+      "answer": "Rosalind and Orlando.",
+      "questionArabic": "اذكر الشخصيتين المحوريتين في مسرحية «As You Like It».",
+      "answerArabic": "روزاليند وأورلاندو.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-as-you-like-it-disguise",
+      "subject": "english",
+      "concept": "Literature — As You Like It",
+      "question": "Why does Rosalind disguise herself as Ganymede?",
+      "answer": "To protect herself while travelling and to move more freely after leaving the court.",
+      "questionArabic": "لماذا تتنكر روزاليند بهوية غانيميد؟",
+      "answerArabic": "لتحمي نفسها أثناء السفر وتتحرك بحرية أكبر بعد مغادرة البلاط.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
+    },
+    {
+      "id": "english-current-lit-as-you-like-it-themes",
+      "subject": "english",
+      "concept": "Literature — As You Like It",
+      "question": "What themes are explored in “As You Like It”?",
+      "answer": "The play explores love, identity, exile, family conflict, forgiveness and the contrast between court life and the forest.",
+      "questionArabic": "ما الموضوعات التي تتناولها مسرحية «As You Like It»؟",
+      "answerArabic": "تتناول الحب والهوية والنفي والخلافات العائلية والتسامح والفرق بين حياة البلاط والغابة.",
+      "answerType": "مراجعة منهج 2026–2027 — سؤال تدريبي غير وزاري",
+      "matchType": "practice",
+      "recordKind": "curriculum-practice",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/bk6enad/",
+      "answerSource": "https://mlazemna.com/bk6enad/",
+      "appearances": [],
+      "questionType": "literature",
+      "frequencyNote": "سؤال تدريبي من أدب المنهج الحالي؛ لا يُحتسب ظهوراً وزارياً ولا تكراراً."
     }
-  ]
+  ],
+  "syllabusUpdate": {
+    "english": {
+      "edition": "2026–2027",
+      "studentBook": "https://mlazemna.com/bk6aen/",
+      "literatureBook": "https://mlazemna.com/bk6enad/",
+      "literatureExercises": "https://mlazemna.com/bk6enad/",
+      "changesChecked": [
+        "استبدال قطعة زيد طارق بقطعة عمار",
+        "استبدال قطعة مصطفى ووالدته بقطعة نجلاء",
+        "إضافة رواية Pride and Prejudice ومسرحية As You Like It",
+        "تحديث الأدب إلى عملين أدبيين مقسمين إلى ستة أقسام لكل عمل بحسب مصادر المنهج",
+        "مراجعة القطع القديمة قبل اعتمادها في بنك المنهج الحالي"
+      ],
+      "note": "أُزيلت من بطاقات المنهج الحالي أسئلة The Canary وKatherine Mansfield وThe Shark Attack وقطعة Mustafa القديمة. الأسئلة التاريخية القديمة لا تُعرض ضمن بنك المنهج الحالي. الأسئلة الجديدة للأدب موسومة كتدريب غير وزاري إلى أن تتوفر أوراق امتحانية عليها."
+    }
+  }
 }
