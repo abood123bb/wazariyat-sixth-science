@@ -8162,6 +8162,293 @@
       ],
       "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
       "questionType": "definition"
+    },
+    {
+      "id": "math-nearest-point-hyperbola",
+      "subject": "math",
+      "concept": "تطبيقات التفاضل — أقرب نقطة على القطع الزائد",
+      "question": "جد نقطة أو أكثر تنتمي إلى القطع الزائد y²−x²=3 بحيث تكون أقرب ما يمكن إلى النقطة (0,4).",
+      "answer": "لتكن S²=x²+(y−4)². ومن القطع الزائد x²=y²−3، إذن S²=2y²−8y+13. نشتق بالنسبة إلى y: 4y−8=0، ومنه y=2. بالتعويض x²=1، فيكون x=±1. إذن أقرب نقطتين هما (1,2) و(−1,2).",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2015–2022",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/3f2c1979",
+        "basis": "عدد الظهورات المفصلة داخل 2014–2026 بعد استبعاد السنوات الأقدم"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/3f2c1979",
+      "answerSource": "https://wahid.ai/q/math/3f2c1979",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/3f2c1979"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/3f2c1979"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/3f2c1979"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/3f2c1979"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/3f2c1979"
+        }
+      ],
+      "frequencyNote": "استُبعدت الظهورات في 2011 و2012 و2013 لأنها خارج الفترة المطلوبة.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-area-cube-root",
+      "subject": "math",
+      "concept": "التكامل — المساحة بين منحنيين",
+      "question": "جد المساحة المحددة بمنحنيي الدالتين f(x)=x وg(x)=∛x على الفترة [−1,1].",
+      "answer": "نحدد نقاط التقاطع من x=∛x، أي x³=x، فنحصل على x=−1 و0 و1. المساحة متناظرة حول الأصل؛ لذلك A=2∫₀¹(∛x−x)dx=2[¾x^(4/3)−x²/2]₀¹=2(¼)=½ وحدة مربعة.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2021",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/d0732c15",
+        "basis": "عدد الظهورات المفصلة داخل 2014–2026 بعد استبعاد السنوات الأقدم"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/d0732c15",
+      "answerSource": "https://wahid.ai/q/math/d0732c15",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d0732c15"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d0732c15"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d0732c15"
+        }
+      ],
+      "frequencyNote": "الظهورات المفصلة داخل النطاق هي 2014 و2015 و2021 فقط.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-definite-integral-cubic",
+      "subject": "math",
+      "concept": "التكامل — التكامل المحدد",
+      "question": "جد ناتج التكامل ∫₄⁰ x(x−1)(x−2) dx.",
+      "answer": "نوسع المقدار: x(x−1)(x−2)=x³−3x²+2x. إذن التكامل من 4 إلى 0 يساوي [x⁴/4−x³+x²]₄⁰ = −(64−64+16)=−16.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 7,
+        "yearRange": "2014–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/52c74a63",
+        "basis": "عدد الظهورات المفصلة داخل 2014–2026 بعد استبعاد السنوات الأقدم"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/52c74a63",
+      "answerSource": "https://wahid.ai/q/math/52c74a63",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/52c74a63"
+        }
+      ],
+      "frequencyNote": "الظهورات مدرجة بحسب قائمة المصدر؛ الأحيائي والتطبيقي مدمجان تحت العلمي.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-related-rate-parabola",
+      "subject": "math",
+      "concept": "تطبيقات التفاضل — معدلات التغير الزمنية",
+      "question": "لتكن M نقطة متحركة على القطع المكافئ x²=4y، ويكون معدل ابتعادها عن النقطة (0,7) مساوياً 0.2 وحدة/ثانية. جد معدل التغير الزمني للإحداثي الصادي للنقطة M عندما y=4.",
+      "answer": "المسافة S تحقق S²=x²+(y−7)². وبالتعويض x²=4y نحصل على S²=y²−10y+49. بالتفاضل بالنسبة إلى الزمن: 2S(dS/dt)=(2y−10)(dy/dt). عند y=4 تكون S=5 وdS/dt=0.2، لذلك 2×5×0.2=(−2)(dy/dt)، ومنه dy/dt=−1 وحدة/ثانية.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2015–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/cfdb1f23",
+        "basis": "عدد الظهورات المفصلة داخل 2014–2026 بعد استبعاد السنوات الأقدم"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/cfdb1f23",
+      "answerSource": "https://wahid.ai/q/math/cfdb1f23",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/cfdb1f23"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/cfdb1f23"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/cfdb1f23"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/cfdb1f23"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/cfdb1f23"
+        }
+      ],
+      "frequencyNote": "استُبعدت الظهورات في 2012 و2013 لأنها خارج الفترة المطلوبة.",
+      "questionType": "problem"
+    },
+    {
+      "id": "chemistry-state-function-definition",
+      "subject": "chemistry",
+      "concept": "الثرموداينمك — دوال الحالة",
+      "question": "عرّف دالة الحالة (State Function).",
+      "answer": "دالة الحالة هي خاصية أو كمية تعتمد على الحالة الابتدائية للنظام قبل التغير والحالة النهائية بعد التغير، بغض النظر عن الطريق أو المسار الذي حدث به التغير. من أمثلتها الإنثالبي والانتروبي وطاقة كبس.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 3,
+        "yearRange": "2017–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/374f728a",
+        "basis": "عدد الظهورات المفصلة داخل 2014–2026 بعد استبعاد السنوات الأقدم"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/374f728a",
+      "answerSource": "https://wahid.ai/q/chemistry/374f728a",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/374f728a"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/374f728a"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/374f728a"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/374f728a"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/374f728a"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/374f728a"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "definition"
     }
   ]
 }
