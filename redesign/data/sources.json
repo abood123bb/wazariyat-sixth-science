@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-19",
+  "lastChecked": "2026-12-21",
   "archiveYearsTarget": [
     2014,
     2026
@@ -139,7 +139,10 @@
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
       "mlazemnaUrl": "https://mlazemna.com/allqos/",
       "blankSampleUrl": "https://karraraliraqii.blogspot.com/2024/06/blog-post_23.html",
-      "blankAnswerSourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf"
+      "blankAnswerSourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "diagramSampleUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "diagramSampleLabel": "رسومات الأحياء: الشرب الخلوي والنقل الفعال والإخراج الخلوي والالتقام",
+      "diagramNote": "الرسومات المعروضة داخل التطبيق إعادة رسم تعليمية مبسطة للتدريب على التأشير؛ قائمة الظهورات مأخوذة من ملزمة تعليمية ثانوية وليست سجلاً رسمياً من مركز الفحص."
     }
   ],
   "crossChecks": [
