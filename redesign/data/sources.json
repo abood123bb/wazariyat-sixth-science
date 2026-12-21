@@ -66,8 +66,8 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس Wahid.AI يعرض 94 سؤالاً تاريخياً. أُضيفت أسئلة موثقة من أرشيف مدرّسي للأعوام 2021–2023، مع وسم الظهور الواحد بوضوح. لا يعني وجود سؤال في سنة اكتمال جميع نسخها.",
-      "answerNote": "حلول Wahid.AI ومدرّسي مصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. سؤال (ولات حين مناص) موقوف عن العرض بسبب اختلاف تقدير المحذوف حتى التحقق من الجواب.",
+      "coverageNote": "فهرس Wahid.AI يعرض 94 سؤالاً تاريخياً. أُضيفت أسئلة أدب ونصوص من امتحان 2026 (الدور الأول والثاني) مع أجوبة تعليمية ثانوية موثقة. تبقى العينة غير مكتملة لكل نسخ 2014–2026.",
+      "answerNote": "حلول Wahid.AI ومدرّسي ومصادر المراجعة الأدبية مصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. سؤال (ولات حين مناص) موقوف عن العرض بسبب اختلاف تقدير المحذوف حتى التحقق من الجواب.",
       "repeatIndexUrl": "https://wahid.ai/q/arabic/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/arabic-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
@@ -75,8 +75,8 @@
       "answerArchiveUrl": "https://mlazemna.com/gallar/",
       "answerArchiveLabel": "أرشيف أجوبة مركز الفحص 2014–2021",
       "answerArchiveNote": "تصف الصفحة الملف بأنه أجوبة نموذجية صادرة من مركز الفحص لجميع أدوار العربية 2014–2021؛ يلزم فحص ملف PDF نفسه قبل اعتماد أي نص منه داخل البنك.",
-      "literatureSampleUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
-      "literatureSampleLabel": "أسئلة الأدب والنصوص 2024",
+      "literatureSampleUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "literatureSampleLabel": "أسئلة الأدب والنصوص 2026 — الدور الأول والثاني",
       "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
@@ -101,7 +101,29 @@
       "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
       "year2021Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
       "year2022Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-      "year2023Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023"
+      "year2023Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "currentSyllabusLinks": [
+        {
+          "label": "كتاب العربي الحالي 2026–2027 — الجزء الأول",
+          "url": "https://up.mlazemna.com/bkasdar1/"
+        },
+        {
+          "label": "كتاب العربي الحالي 2026–2027 — الجزء الثاني",
+          "url": "https://up.mlazemna.com/bkasdar2/"
+        },
+        {
+          "label": "أسئلة العربي 2026 — الدور الأول",
+          "url": "https://mlazemna.com/as26ara/"
+        },
+        {
+          "label": "أسئلة العربي 2026 — جميع الأدوار وحلول تعليمية",
+          "url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026"
+        },
+        {
+          "label": "مراجعة الأدب والنصوص",
+          "url": "https://www.stadiraq.com/PDF/1749363508.pdf#page=20"
+        }
+      ]
     },
     {
       "id": "english",
@@ -491,6 +513,25 @@
       "url": "https://wahid.ai/pdf/english-repeated.pdf",
       "verificationStatus": "pdf-search-snippet-inspected",
       "notes": "يعرض موضوع كتابة رسالة شكوى للمصرف 16 مرة بين 2014 و2024؛ نص الإجابة الظاهر في المعاينة مقتطف، لذا لا يُعتمد كنموذج كامل بعد."
+    },
+    {
+      "title": "أسئلة العربي السادس العلمي 2026 — الدور الأول والثاني",
+      "url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
+      "authority": "ورقة أسئلة وزارية كما نقلها المصدر؛ الحلول المنشورة إعداد مدرّسي",
+      "verificationStatus": "question-list-and-two-literature-solutions-inspected",
+      "notes": "استُخدمت أسئلة الأدب والنصوص الظاهرة في الورقة لإضافة بطاقات 2026. حلول بقية البطاقات جرى مطابقتها مع مصادر مراجعة تعليمية ثانوية منفصلة."
+    },
+    {
+      "title": "شرح أدبي — أنسنة الأشياء والشعر الحر",
+      "url": "https://www.albyatii.com/2023/04/%20%202023.html",
+      "verificationStatus": "answer-text-inspected",
+      "notes": "مصدر تعليمي ثانوي لشرح أنسنة الأشياء ومفاهيم الأدب."
+    },
+    {
+      "title": "أسئلة مناقشة مسرحية ثانية يجيء الحسين",
+      "url": "https://derasaty.net/lesson/7219/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A7%D9%84%D8%AE%D9%81%D8%A7%D8%AC%D9%8A",
+      "verificationStatus": "answer-text-inspected",
+      "notes": "مصدر تعليمي ثانوي لجواب دلالة الكرسي الفارغ."
     }
   ],
   "examVersionModel": {
