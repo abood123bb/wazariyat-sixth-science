@@ -8449,6 +8449,263 @@
       ],
       "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
       "questionType": "definition"
+    },
+    {
+      "id": "arabic-fronted-predicate-quran-2016",
+      "subject": "arabic",
+      "concept": "القواعد — تقديم الخبر على المبتدأ",
+      "question": "قال تعالى: ﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا﴾. دلّ على المتقدم، واذكر نوعه وحكم تقديمه والسبب.",
+      "answer": "المتقدم: «على قلوب». نوعه: خبر مقدم وجوباً. السبب: لأن في المبتدأ «أقفالها» ضميراً يعود على بعض الخبر المتقدم.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/718e2e52",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/718e2e52",
+      "answerSource": "https://wahid.ai/q/arabic/718e2e52",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/718e2e52"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/718e2e52"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2009 لأنه خارج الفترة المطلوبة.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-fronted-object-amma-2017",
+      "subject": "arabic",
+      "concept": "القواعد — تقديم المفعول به على فعله",
+      "question": "قال الشاعر: «أخاً لي أما كل شيء سألته .. فيعطي وإما كل ذنب فيغفر». دلّ على المفعول به المتقدم وبيّن حكم تقديمه وسببه.",
+      "answer": "المفعول به المتقدم: «كلّ». حكم تقديمه: واجب؛ لأنه وقع بعد «أمّا» الشرطية التفصيلية مباشرة، وفعله جاء في جوابها.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/447aed93",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/447aed93",
+      "answerSource": "https://wahid.ai/q/arabic/447aed93",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/447aed93"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/447aed93"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2011 لأنه خارج الفترة المطلوبة.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-restrictive-emphasis-2019",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد بالقصر",
+      "question": "قال تعالى: ﴿إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ﴾. استخرج أسلوب القصر وبيّن طريقته.",
+      "answer": "أسلوب القصر: «إنْ هو إلا وحي». طريقته: النفي والاستثناء؛ إذ نُفي الحكم بـ«إنْ» وجاء الاستثناء بـ«إلا».",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2019",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/401e7a76",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/401e7a76",
+      "answerSource": "https://wahid.ai/q/arabic/401e7a76",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/401e7a76"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/401e7a76"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/401e7a76"
+        }
+      ],
+      "frequencyNote": "أُدرجت النسخ العلمية داخل 2014–2026 فقط؛ الأحيائي والتطبيقي مدمجان تحت العلمي.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "english-canary-lonely-happy",
+      "subject": "english",
+      "concept": "Literature — The Canary",
+      "question": "In “The Canary”, why was the woman happy to have the canary?",
+      "answer": "Because she lived lonely; the canary made her forget her loneliness.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 8,
+        "yearRange": "2014–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/ff79bb4d",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/ff79bb4d",
+      "answerSource": "https://wahid.ai/q/english/ff79bb4d",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول — التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/ff79bb4d"
+        }
+      ],
+      "frequencyNote": "أُدرجت النسخ العلمية داخل 2014–2026 فقط؛ الأحيائي والتطبيقي مدمجان تحت العلمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-canary-loneliness",
+      "subject": "english",
+      "concept": "Literature — The Canary",
+      "question": "What did the woman in “The Canary” suffer from?",
+      "answer": "She suffered from loneliness. (Or) She suffered from being lonely.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 8,
+        "yearRange": "2014–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/52fedc6c",
+        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/52fedc6c",
+      "answerSource": "https://wahid.ai/q/english/52fedc6c",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول — التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/52fedc6c"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2021 الدور الأول لأنه خاص بالسادس الأدبي.",
+      "questionType": "literature"
     }
   ]
 }
