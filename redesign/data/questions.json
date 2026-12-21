@@ -9942,6 +9942,398 @@
       ],
       "frequencyNote": "استُبعدت نسخ الأدبي والمهني والتجاري التي يوردها المصدر.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "math-ellipse-from-hyperbola-foci",
+      "subject": "math",
+      "concept": "القطوع المخروطية — إيجاد معادلة القطع الناقص",
+      "question": "جد معادلة القطع الناقص الذي بؤرتاه هما بؤرتا القطع الزائد x²−3y²=12، إذا كانت النسبة بين طولي محوريه 5/3.",
+      "answer": "نحوّل معادلة القطع الزائد إلى x²/12−y²/4=1، فيكون c²=12+4=16 ومنه c=4. بؤرتا القطع الناقص على محور السينات، لذا a/b=5/3 وa²=b²+16. بالتعويض: 25b²/9=b²+16، فنحصل على b²=9 وa²=25. إذن معادلة القطع الناقص: x²/25+y²/9=1.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2021",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/296b7756",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/296b7756",
+      "answerSource": "https://wahid.ai/q/math/296b7756",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الرابع",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/296b7756"
+        },
+        {
+          "year": 2015,
+          "round": "أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/296b7756"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/296b7756"
+        }
+      ],
+      "frequencyNote": "استُبعدت الظهورات في 2000 و2007 و2008 و2013 لأنها خارج الفترة المطلوبة.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-cubic-local-extrema-parameters",
+      "subject": "math",
+      "concept": "تطبيقات التفاضل — النهايات المحلية ونقطة الانقلاب",
+      "question": "إذا علمت أن للدالة f(x)=x³+ax²+bx نهاية عظمى محلية عند x=−1 ونهاية صغرى محلية عند x=2، جد قيمتي a وb ثم جد نقطة الانقلاب إن وجدت.",
+      "answer": "f′(x)=3x²+2ax+b. من f′(2)=0 نحصل على 4a+b=−12، ومن f′(−1)=0 نحصل على 2a−b=3. بحل المعادلتين: a=−3/2 وb=−6. ثم f″(x)=6x+2a=6x−3، فتساوي صفراً عند x=1/2؛ وهي نقطة الانقلاب.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2015–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/b4049acc",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/b4049acc",
+      "answerSource": "https://wahid.ai/q/math/b4049acc",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/b4049acc"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/b4049acc"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/b4049acc"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/b4049acc"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/b4049acc"
+        }
+      ],
+      "frequencyNote": "استُبعدت الظهورات في 2008 و2012 لأنها خارج الفترة المطلوبة.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-ellipse-hyperbola-related",
+      "subject": "math",
+      "concept": "القطوع المخروطية — علاقة القطع الناقص بالزائد",
+      "question": "قطع ناقص مركزه نقطة الأصل وقطع زائد مركزه نقطة الأصل، يمر كل منهما ببؤرة الآخر. إذا كانت معادلة القطع الناقص 9x²+25y²=225، جد مساحة ومحيط القطع الناقص ومعادلة القطع الزائد واختلافه المركزي.",
+      "answer": "نكتب القطع الناقص x²/25+y²/9=1، إذن a=5 وb=3 وc=4. مساحته 15π، ومحيطه وفق صيغة المصدر 2π√17، واختلافه المركزي 4/5. وبما أن بؤرتي القطعين تتبادلان: a للزائد=4 وc للزائد=5، فيكون b²=25−16=9. معادلة القطع الزائد x²/16−y²/9=1 واختلافه المركزي 5/4.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2018",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/d3c5f72d",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/d3c5f72d",
+      "answerSource": "https://wahid.ai/q/math/d3c5f72d",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d3c5f72d"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d3c5f72d"
+        }
+      ],
+      "frequencyNote": "استُبعدت الظهورات في 2004 و2005 و2006 و2008 لأنها خارج الفترة المطلوبة.",
+      "questionType": "problem"
+    },
+    {
+      "id": "math-marginal-cost-total-cost",
+      "subject": "math",
+      "concept": "التطبيقات الاقتصادية للتكامل — دالة التكلفة الكلية",
+      "question": "إذا كانت دالة التكلفة الحدية T′=2+60v−5v²، حيث v حجم الإنتاج، جد دالة التكلفة الكلية علماً أن T=65 عندما v=0.",
+      "answer": "بالتكامل: T=∫(2+60v−5v²)dv=2v+30v²−(5/3)v³+C. وبما أن T(0)=65، إذن C=65. لذلك T=2v+30v²−(5/3)v³+65.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2014–2022",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/01a27c0f",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/01a27c0f",
+      "answerSource": "https://wahid.ai/q/math/01a27c0f",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/01a27c0f"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/01a27c0f"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/01a27c0f"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/01a27c0f"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/01a27c0f"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2012 لأنه خارج الفترة المطلوبة.",
+      "questionType": "problem"
+    },
+    {
+      "id": "english-reading-radar-invention",
+      "subject": "english",
+      "concept": "Reading — Radar Speed Gun",
+      "question": "The radar was invented during the ........ / When was the radar invented?",
+      "answer": "During the Second World War. (Or) During World War II.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2017–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/0747f4c7",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/0747f4c7",
+      "answerSource": "https://wahid.ai/q/english/0747f4c7",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/0747f4c7"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/0747f4c7"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/0747f4c7"
+        }
+      ],
+      "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "reading"
+    },
+    {
+      "id": "english-reading-radar-maintenance",
+      "subject": "english",
+      "concept": "Reading — Radar Speed Gun",
+      "question": "Radar speed guns can be maintained if they are ........ (True / False).",
+      "answer": "Checked and fixed regularly. (True)",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2015",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/269e96a0",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/269e96a0",
+      "answerSource": "https://wahid.ai/q/english/269e96a0",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/269e96a0"
+        },
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/269e96a0"
+        }
+      ],
+      "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "reading"
+    },
+    {
+      "id": "english-reading-mustafa-open-door",
+      "subject": "english",
+      "concept": "Reading — Mustafa: I'll Always Be Proud of Him",
+      "question": "Mustafa had to stand on a chair to ........ / How did Mustafa open the front door for the paramedics?",
+      "answer": "By standing on a chair to open the front door for the paramedics.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 6,
+        "yearRange": "2014–2021",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/a0375a19",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/a0375a19",
+      "answerSource": "https://wahid.ai/q/english/a0375a19",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني — النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a0375a19"
+        }
+      ],
+      "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "reading"
+    },
+    {
+      "id": "english-reading-mustafa-unconscious",
+      "subject": "english",
+      "concept": "Reading — Mustafa: I'll Always Be Proud of Him",
+      "question": "Why was Mustafa's mother unconscious?",
+      "answer": "Because the levels of sugar in her blood had dropped very low.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2016–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/bf50d96f",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/bf50d96f",
+      "answerSource": "https://wahid.ai/q/english/bf50d96f",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/bf50d96f"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/bf50d96f"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/bf50d96f"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/bf50d96f"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/bf50d96f"
+        }
+      ],
+      "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "reading"
     }
   ]
 }
