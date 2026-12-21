@@ -38,7 +38,7 @@ const categoryLabels={
  english:{grammar:"Grammar",fill_blank:"Vocabulary & Blanks",reading:"Reading",reading_passage:"Reading Passages",literature:"Literature",writing:"Writing",direct:"Other Questions"},
  math:{problem:"المسائل والحلول",proof:"البراهين والاشتقاق",direct:"أسئلة رياضية أخرى"},
  physics:{problem:"المسائل والحسابات",definition:"التعاريف",reasoning:"التعاليل",experiment:"التجارب والأنشطة",applications:"التطبيقات العملية",comparison:"المقارنات",diagram:"الرسومات والمخططات",direct:"المفاهيم والقوانين"},
- chemistry:{problem:"المسائل والحسابات",equation:"المعادلات الكيميائية",experiment:"الكشف والتجارب",definition:"التعاريف",reasoning:"التعاليل",comparison:"المقارنات",diagram:"الرسومات",direct:"أسئلة كيميائية أخرى"},
+ chemistry:{fill_blank:"الفراغات",problem:"المسائل والحسابات",equation:"المعادلات الكيميائية",experiment:"الكشف والتجارب",definition:"التعاريف",reasoning:"التعاليل",comparison:"المقارنات",diagram:"الرسومات",direct:"أسئلة كيميائية أخرى"},
  biology:{fill_blank:"الفراغات",definition:"التعاريف",comparison:"المقارنات",reasoning:"التعاليل",diagram:"الرسومات والتأشيرات",function_location:"الموقع والوظيفة",direct:"أسئلة أحيائية أخرى"}
 };
 function categoryFor(q){
@@ -86,6 +86,7 @@ function categoryFor(q){
   return "direct";
  }
  if(s==="chemistry"){
+  if(t==="fill_blank")return "fill_blank";
   if(t==="problem"||/احسب|جد مقدار|احسب قيمة/.test(c))return "problem";
   if(t==="equation"||/اكتب معادلة|وازن المعادلة|المعادلة الكيميائية/.test(c))return "equation";
   if(/الكشف عن|كيف يتم الكشف|نشاط عملي|تجربة/.test(c))return "experiment";
