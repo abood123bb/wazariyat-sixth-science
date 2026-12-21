@@ -10334,6 +10334,209 @@
       ],
       "frequencyNote": "الظهورات خارج 2014–2026 مستبعدة؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
       "questionType": "reading"
+    },
+    {
+      "id": "biology-diagram-pinocytosis",
+      "subject": "biology",
+      "concept": "الخلية — الشرب الخلوي",
+      "question": "ارسم مع التأشير: الشرب الخلوي.",
+      "answer": "التسميات المطلوبة: 1) الغشاء البلازمي. 2) قطرة أو مادة سائلة خارج الخلية. 3) انغلاف الغشاء. 4) الحويصلة المتكوّنة داخل السايتوبلازم. الفكرة: يحيط الغشاء بالمادة السائلة ثم تنفصل حويصلة إلى داخل الخلية.",
+      "answerType": "رسم تعليمي مبسّط مع التسميات — مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2020",
+        "sourceName": "ملزمة وزاريات الأحياء 2024 — علي أبو السود خضير",
+        "sourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+        "basis": "قائمة الظهورات المكتوبة تحت الرسم في الملزمة",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        }
+      ],
+      "frequencyNote": "عدد الظهورات المنقولة من قائمة النسخ المكتوبة تحت الرسم في الملزمة التعليمية؛ ليس توثيقاً رسمياً من مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-pinocytosis.svg",
+      "diagramLabels": [
+        "الغشاء البلازمي",
+        "قطرة سائل",
+        "انغلاف الغشاء",
+        "حويصلة داخلية"
+      ],
+      "diagramNote": "رسم تخطيطي مبسّط أُعيد رسمه للتدريب على التأشير. راجع ملف المصدر للتأكد من صيغة السؤال والنسخ المذكورة."
+    },
+    {
+      "id": "biology-diagram-active-transport",
+      "subject": "biology",
+      "concept": "الخلية — النقل الفعال",
+      "question": "ارسم مع التأشير: خطوات عملية النقل الفعال عبر الغشاء البلازمي.",
+      "answer": "التسميات المطلوبة: 1) الغشاء البلازمي بطبقتي الدهون المفسفرة. 2) البروتين أو المادة الحاملة. 3) الجزيئات أو الأيونات المنقولة. 4) ATP مصدر الطاقة. يتم النقل عكس تدرج التركيز، من التركيز الواطئ إلى العالي، مع استهلاك الطاقة.",
+      "answerType": "رسم تعليمي مبسّط مع التسميات — مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016",
+        "sourceName": "ملزمة وزاريات الأحياء 2024 — علي أبو السود خضير",
+        "sourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+        "basis": "قائمة الظهورات المكتوبة تحت الرسم في الملزمة",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        }
+      ],
+      "frequencyNote": "عدد الظهورات المنقولة من قائمة النسخ المكتوبة تحت الرسم في الملزمة التعليمية؛ ليس توثيقاً رسمياً من مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-active-transport.svg",
+      "diagramLabels": [
+        "الغشاء البلازمي",
+        "البروتين الناقل",
+        "الجزيئات أو الأيونات",
+        "ATP والطاقة"
+      ],
+      "diagramNote": "رسم تخطيطي مبسّط أُعيد رسمه للتدريب على التأشير. راجع ملف المصدر للتأكد من صيغة السؤال والنسخ المذكورة."
+    },
+    {
+      "id": "biology-diagram-exocytosis",
+      "subject": "biology",
+      "concept": "الخلية — الإخراج الخلوي",
+      "question": "ارسم مع التأشير: الإخراج الخلوي.",
+      "answer": "التسميات المطلوبة: 1) الحويصلة الإفرازية. 2) محتويات الحويصلة. 3) الغشاء البلازمي. 4) اندماج الحويصلة مع الغشاء. 5) طرح المواد إلى خارج الخلية.",
+      "answerType": "رسم تعليمي مبسّط مع التسميات — مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 4,
+        "yearRange": "2014–2018",
+        "sourceName": "ملزمة وزاريات الأحياء 2024 — علي أبو السود خضير",
+        "sourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+        "basis": "قائمة الظهورات المكتوبة تحت الرسم في الملزمة",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2014,
+          "round": "نسخة خاصة",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول — النازحين",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — الموصل",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        }
+      ],
+      "frequencyNote": "عدد الظهورات المنقولة من قائمة النسخ المكتوبة تحت الرسم في الملزمة التعليمية؛ ليس توثيقاً رسمياً من مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-exocytosis.svg",
+      "diagramLabels": [
+        "حويصلة إفرازية",
+        "محتويات الحويصلة",
+        "الغشاء البلازمي",
+        "اندماج الحويصلة",
+        "مواد مطروحة خارج الخلية"
+      ],
+      "diagramNote": "رسم تخطيطي مبسّط أُعيد رسمه للتدريب على التأشير. راجع ملف المصدر للتأكد من صيغة السؤال والنسخ المذكورة."
+    },
+    {
+      "id": "biology-diagram-endocytosis",
+      "subject": "biology",
+      "concept": "الخلية — الالتقام (الأكل الخلوي)",
+      "question": "ارسم مع التأشير: الالتقام (الأكل الخلوي).",
+      "answer": "التسميات المطلوبة: 1) جسيم أو مادة صلبة خارج الخلية. 2) الغشاء البلازمي وهو يحيط بالجسيم. 3) انغلاف الغشاء. 4) حويصلة داخلية تحتوي المادة الملتقمة. بعدها تهضم الحويصلة بمساعدة إنزيمات الجسيمات الحالة.",
+      "answerType": "رسم تعليمي مبسّط مع التسميات — مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2020",
+        "sourceName": "ملزمة وزاريات الأحياء 2024 — علي أبو السود خضير",
+        "sourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
+        "basis": "قائمة الظهورات المكتوبة تحت الرسم في الملزمة",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+        }
+      ],
+      "frequencyNote": "عدد الظهورات المنقولة من قائمة النسخ المكتوبة تحت الرسم في الملزمة التعليمية؛ ليس توثيقاً رسمياً من مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-endocytosis.svg",
+      "diagramLabels": [
+        "جسم صلب",
+        "الغشاء البلازمي",
+        "انغلاف الغشاء",
+        "حويصلة داخلية"
+      ],
+      "diagramNote": "رسم تخطيطي مبسّط أُعيد رسمه للتدريب على التأشير. راجع ملف المصدر للتأكد من صيغة السؤال والنسخ المذكورة."
     }
   ]
 }
