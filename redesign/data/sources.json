@@ -21,8 +21,8 @@
         2025,
         2026
       ],
-      "coverageNote": "فهرس التكرارات يعرض 147 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
-      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "coverageNote": "فهرس Wahid.AI يعرض 147 سؤالاً تاريخياً. عُثر على ورقة الإسلامية 2014 الدور الأول، لكن نص أسئلتها لم يُستخرج بعد إلى البنك؛ تبقى 2014 سنة ورقة مؤكدة بلا سؤال مستورد.",
+      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. تُستبعد النسخ التجارية والمهنية والملغاة بوضوح من عدّ التكرار.",
       "repeatIndexUrl": "https://wahid.ai/q/islamic/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/islamic-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
@@ -66,8 +66,8 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس التكرارات يعرض 94 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
-      "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
+      "coverageNote": "فهرس Wahid.AI يعرض 94 سؤالاً تاريخياً. أُضيفت أسئلة موثقة من أرشيف مدرّسي للأعوام 2021–2023، مع وسم الظهور الواحد بوضوح. لا يعني وجود سؤال في سنة اكتمال جميع نسخها.",
+      "answerNote": "حلول Wahid.AI ومدرّسي مصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. سؤال (ولات حين مناص) موقوف عن العرض بسبب اختلاف تقدير المحذوف حتى التحقق من الجواب.",
       "repeatIndexUrl": "https://wahid.ai/q/arabic/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/arabic-repeated.pdf",
       "archiveUrl": "https://darwinedu.net/questions/sixth_sci/",
@@ -90,8 +90,8 @@
         2019,
         2020,
         2021,
-        "2022",
-        "2023",
+        2022,
+        2023,
         2024,
         2025,
         2026
@@ -521,5 +521,90 @@
       "note": "تظهر نسخ التمهيدي والأول والثاني والثالث وخارج العراق/المؤجلين للكيمياء 2014."
     }
   ],
-  "scopeDecision": "السادس العلمي فقط؛ الأحيائي والتطبيقي تحت مسمى العلمي الواحد."
+  "scopeDecision": "السادس العلمي فقط؛ الأحيائي والتطبيقي تحت مسمى العلمي الواحد.",
+  "darwinVersionIndex": {
+    "sourceUrl": "https://darwinedu.net/questions/sixth_sci/",
+    "checkedAt": "2026-12-21",
+    "yearPages": {
+      "2014": "https://darwinedu.net/questions/sixth_sci/2014/",
+      "2015": "https://darwinedu.net/questions/sixth_sci/2015/",
+      "2016": "https://darwinedu.net/questions/sixth_sci/2016/",
+      "2017": "https://darwinedu.net/questions/sixth_sci/2017/",
+      "2018": "https://darwinedu.net/questions/sixth_sci/2018/",
+      "2019": "https://darwinedu.net/questions/sixth_sci/2019/",
+      "2020": "https://darwinedu.net/questions/sixth_sci/2020/",
+      "2021": "https://darwinedu.net/questions/sixth_sci/2021/",
+      "2022": "https://darwinedu.net/questions/sixth_sci/2022/",
+      "2023": "https://darwinedu.net/questions/sixth_sci/2023/",
+      "2024": "https://darwinedu.net/questions/sixth_sci/2024/",
+      "2025": "https://darwinedu.net/questions/sixth_sci/2025/",
+      "2026": "https://darwinedu.net/questions/sixth_sci/2026/"
+    },
+    "versionHeadingCounts": {
+      "2014": {
+        "included": 8,
+        "excluded": 2
+      },
+      "2015": {
+        "included": 6,
+        "excluded": 2
+      },
+      "2016": {
+        "included": 7,
+        "excluded": 3
+      },
+      "2017": {
+        "included": 38,
+        "excluded": 8
+      },
+      "2018": {
+        "included": 19,
+        "excluded": 6
+      },
+      "2019": {
+        "included": 15,
+        "excluded": 5
+      },
+      "2020": {
+        "included": 17,
+        "excluded": 6
+      },
+      "2021": {
+        "included": 14,
+        "excluded": 9
+      },
+      "2022": {
+        "included": 7,
+        "excluded": 7
+      },
+      "2023": {
+        "included": 12,
+        "excluded": 9
+      },
+      "2024": {
+        "included": 12,
+        "excluded": 6
+      },
+      "2025": {
+        "included": 4,
+        "excluded": 3
+      },
+      "2026": {
+        "included": 4,
+        "excluded": 3
+      }
+    },
+    "excludedVersionTypes": [
+      "منهج المتميزين",
+      "المنهج التركماني"
+    ],
+    "countingNote": "الأعداد تمثل عناوين نسخ/أدوار h3 المفهرسة في صفحة داروين لكل سنة بعد استبعاد العناوين التي تتضمن المتميزين أو التركماني. ليست أعداد أوراق لكل مادة، ولا تثبت أن كل مادة موجودة في كل عنوان؛ يجب فتح ورقة كل مادة للتحقق.",
+    "auditNotes": [
+      "فهرس داروين يعرض سنوات 2014–2026 وعناوين أدوار ونسخ متعددة، ومنها التمهيدي، الأول، الثاني، الثالث/التكميلي، خارج العراق، الموصل، المحاولات، والتكميلي/الدور الرابع في بعض السنوات.",
+      "صفحة 2021 تعرض روابط أسئلة اللغة العربية للدور الأول والثاني والثالث، كما تعرض الكيمياء للتمهيدي الأحيائي والتطبيقي.",
+      "عُثر على ورقة التربية الإسلامية 2014 الدور الأول في https://darwinedu.net/exam/369/؛ لم تُستخرج أسئلتها نصياً إلى التطبيق بعد.",
+      "لم تُعثر في صفحات 2015 المفحوصة على رابط واضح لأسئلة الإسلامية؛ لا يُحسم غياب الورقة دون مراجعة كل روابط الامتحانات.",
+      "ملازم مدرّسي توفر صفحات عربية 2021 و2022 و2023 مع نصوص الأسئلة والأجوبة التعليمية؛ استُخدمت لإضافة بطاقات محددة فقط، لا لإعلان اكتمال نسخ السنوات."
+    ]
+  }
 }
