@@ -54,3 +54,7 @@ body.booklet-mode .back{background:#f7f3e9;border-color:#e7dcc6;font-weight:800}
 .category-chip.active b{background:#ffffff24;color:#f4d795}
 body.booklet-mode .category-filters{position:sticky;top:119px;z-index:3;background:#fffefa;padding-top:9px;border-bottom:1px solid #eee5d5}
 @media(max-width:560px){body.booklet-mode .category-filters{top:111px}.category-chip{font-size:10px;padding:8px 9px}}
+
+
+/* Biology diagram cards */
+.biology-diagram{display:block;width:100%;max-height:360px;object-fit:contain;background:#f8fbff;border:1px solid #dce8f4;border-radius:16px;margin:14px 0;padding:8px}.diagram-labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin:12px 0;padding:0 24px 0 0}.diagram-labels li{padding:6px 8px;background:#f4f8fc;border-radius:9px;color:#18344f;font-size:.94rem}.diagram-answer .format-note{margin-top:12px}
