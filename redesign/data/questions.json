@@ -9477,6 +9477,471 @@
       ],
       "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "chemistry-spontaneous-salt-dissolution",
+      "subject": "chemistry",
+      "concept": "الثرموداينمك — طاقة كبس الحرة",
+      "question": "علّل على وفق معادلة كبس: ذوبان ملح الطعام في الماء عملية تلقائية وهي ماصة للحرارة.",
+      "answer": "لأن العملية تلقائية، لذا ΔG<0، وهي ماصة للحرارة ΔH>0، ويصاحبها ازدياد في العشوائية ΔS>0. ولكي تكون ΔG سالبة يجب أن تكون TΔS أكبر من ΔH.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2015–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/ccb4116a",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/ccb4116a",
+      "answerSource": "https://wahid.ai/q/chemistry/ccb4116a",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/ccb4116a"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/ccb4116a"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/ccb4116a"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/ccb4116a"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/ccb4116a"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/ccb4116a"
+        }
+      ],
+      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "chemistry-aldehyde-reduction-equation",
+      "subject": "chemistry",
+      "concept": "الكيمياء العضوية — الألديهيدات والكيتونات",
+      "question": "أكمل التفاعل: CH₃CHO + 2[H] ⟶ (Ni/Pt) ........",
+      "answer": "هذا تفاعل اختزال (هدرجة) للألديهيد: CH₃CHO + 2[H] ⟶ CH₃CH₂OH. الناتج هو الإيثانول، وهو كحول أولي.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/chemistry/037788ae",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/chemistry/037788ae",
+      "answerSource": "https://wahid.ai/q/chemistry/037788ae",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/037788ae"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/chemistry/037788ae"
+        }
+      ],
+      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "equation"
+    },
+    {
+      "id": "arabic-how-rises-question",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام",
+      "question": "«ألم ترَ للنوائب كيف تسمو إلى أهل النوافل والعقول؟» أعرب اسم الاستفهام «كيف».",
+      "answer": "كيف: اسم استفهام مبني في محل نصب حال؛ لأنه تلاه فعل تام.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2020",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/14b05e02",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/14b05e02",
+      "answerSource": "https://wahid.ai/q/arabic/14b05e02",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/14b05e02"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/14b05e02"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2005 لأنه خارج الفترة المطلوبة.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "english-canary-cage-location",
+      "subject": "english",
+      "concept": "Literature — The Canary",
+      "question": "Where did the woman in “The Canary” use to hang the canary cage?",
+      "answer": "From the nail to the right of the front door.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2014–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/9c203136",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/9c203136",
+      "answerSource": "https://wahid.ai/q/english/9c203136",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول — التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9c203136"
+        }
+      ],
+      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-canary-attract-attention",
+      "subject": "english",
+      "concept": "Literature — The Canary",
+      "question": "What did the canary do to attract the attention of his owner?",
+      "answer": "He hopped from one perch to another and tapped against the bars.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/31185ae6",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/31185ae6",
+      "answerSource": "https://wahid.ai/q/english/31185ae6",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/31185ae6"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/31185ae6"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/31185ae6"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/31185ae6"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/31185ae6"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/31185ae6"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2024 لأنه خاص بالدور الأول الأدبي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-shark-attack-fall-water",
+      "subject": "english",
+      "concept": "Literature — The Shark Attack",
+      "question": "Why did Tariq fall into the water?",
+      "answer": "He was pushed by something. (Or) A shark pushed him harder.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2017–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/9ff1c03f",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/9ff1c03f",
+      "answerSource": "https://wahid.ai/q/english/9ff1c03f",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9ff1c03f"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9ff1c03f"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9ff1c03f"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9ff1c03f"
+        }
+      ],
+      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-shark-attack-rescuer",
+      "subject": "english",
+      "concept": "Literature — The Shark Attack",
+      "question": "Who rescued Tariq by boat?",
+      "answer": "Coastguard Jameel Elalawi rescued Tariq by boat.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2017–2022",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/9a26e0f0",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/9a26e0f0",
+      "answerSource": "https://wahid.ai/q/english/9a26e0f0",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9a26e0f0"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9a26e0f0"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/9a26e0f0"
+        }
+      ],
+      "frequencyNote": "تم استبعاد نسخ الأدبي والمهني والتجاري غير الداخلة في نطاق العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "english-shark-attack-praying",
+      "subject": "english",
+      "concept": "Literature — The Shark Attack",
+      "question": "Why did Zaid Tariq start praying?",
+      "answer": "Because he thought that he was dying (about to die).",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/english/a4150215",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/english/a4150215",
+      "answerSource": "https://wahid.ai/q/english/a4150215",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول — النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a4150215"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي/الأدبي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/english/a4150215"
+        }
+      ],
+      "frequencyNote": "نسخة 2023 وردت في المصدر بصيغة تطبيقي/أدبي؛ أُدرجت لوجود التطبيقي ضمن العلمي.",
+      "questionType": "literature"
+    },
+    {
+      "id": "islamic-ibrahim-millah-tafsir",
+      "subject": "islamic",
+      "concept": "تفسير سورة آل عمران",
+      "question": "قال تعالى: ﴿قُلْ صَدَقَ اللَّهُ فَاتَّبِعُوا مِلَّةَ إِبْرَاهِيمَ حَنِيفًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ﴾. ماذا أراد الله تعالى من الرسول أن يقول لبني إسرائيل؟",
+      "answer": "أن يقول لهم: صدق الله فيما أخبر به وشرعه، فاتبعوا ملة الإسلام التي هي ملة إبراهيم، فهو على الحق ولم يكن من المشركين في عقيدته وعبادته.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 8,
+        "yearsPresent": 6,
+        "yearRange": "2016–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/islamic/aa84178c",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/islamic/aa84178c",
+      "answerSource": "https://wahid.ai/q/islamic/aa84178c",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/islamic/aa84178c"
+        }
+      ],
+      "frequencyNote": "استُبعدت نسخ الأدبي والمهني والتجاري التي يوردها المصدر.",
+      "questionType": "short_answer"
     }
   ]
 }
