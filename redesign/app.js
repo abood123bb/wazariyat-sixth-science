@@ -37,7 +37,7 @@ const categoryLabels={
  arabic:{literature:"الأدب والنصوص",grammar:"القواعد",reading:"المطالعة والفهم",writing:"الإنشاء",fill_blank:"الفراغات",direct:"أسئلة مباشرة"},
  english:{grammar:"Grammar",fill_blank:"Vocabulary & Blanks",reading:"Reading",reading_passage:"Reading Passages",literature:"Literature",writing:"Writing",direct:"Other Questions"},
  math:{problem:"المسائل والحلول",proof:"البراهين والاشتقاق",direct:"أسئلة رياضية أخرى"},
- physics:{problem:"المسائل والحسابات",definition:"التعاريف",reasoning:"التعاليل",experiment:"التجارب والأنشطة",applications:"التطبيقات العملية",comparison:"المقارنات",diagram:"الرسومات والمخططات",direct:"المفاهيم والقوانين"},
+ physics:{problem:"المسائل والحسابات",proof:"إثباتات القوانين",definition:"التعاريف",reasoning:"التعاليل",experiment:"التجارب والأنشطة",applications:"التطبيقات العملية",comparison:"المقارنات",diagram:"الرسومات والمخططات",direct:"المفاهيم والقوانين"},
  chemistry:{fill_blank:"الفراغات",problem:"المسائل والحسابات",equation:"المعادلات الكيميائية",experiment:"الكشف والتجارب",definition:"التعاريف",reasoning:"التعاليل",comparison:"المقارنات",diagram:"الرسومات",direct:"أسئلة كيميائية أخرى"},
  biology:{fill_blank:"الفراغات",definition:"التعاريف",comparison:"المقارنات",reasoning:"التعاليل",diagram:"الرسومات والتأشيرات",function_location:"الموقع والوظيفة",direct:"أسئلة أحيائية أخرى"}
 };
@@ -77,6 +77,7 @@ function categoryFor(q){
  }
  if(s==="physics"){
   if(t==="problem"||/احسب|جد مقدار|أوجد مقدار|مسألة/.test(c))return "problem";
+  if(t==="proof")return "proof";
   if(/الفائدة العملية|الفائدة العلمية|تطبيقات عملية/.test(c))return "applications";
   if(t==="definition"||/ما المقصود|ماذا يقصد|عرّف/.test(c))return "definition";
   if(t==="reasoning"||/^علّل|علل:|سبب تولّد/.test(c))return "reasoning";
