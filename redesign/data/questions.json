@@ -9109,6 +9109,374 @@
       ],
       "frequencyNote": "في ظهور 2021 يذكر المصدر الأدبي/التطبيقي معاً؛ أُبقيت التسمية كما وردت لوجود نسخة تطبيقي ضمن العلمي.",
       "questionType": "reading"
+    },
+    {
+      "id": "biology-fill-golgi-dictyosome",
+      "subject": "biology",
+      "concept": "الخلية — جهاز كولجي",
+      "question": "أملأ الفراغات: يطلق على جهاز كولجي في الخلية النباتية اسم ........، الذي يقوم بـ ........ و........ .",
+      "answer": "الدكتيوسوم؛ بناء السليلوز؛ بناء بعض مكونات الجدار الخلوي.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/e25a55e9",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/e25a55e9",
+      "answerSource": "https://wahid.ai/q/biology/e25a55e9",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e25a55e9"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e25a55e9"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e25a55e9"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e25a55e9"
+        }
+      ],
+      "frequencyNote": "استُبعدت أسئلة الفصل 2026 لأنها ليست دوراً وزارياً.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "biology-fill-thromboplastin-platelets",
+      "subject": "biology",
+      "concept": "الأنسجة — تخثر الدم",
+      "question": "أملأ الفراغات بما يتعلق بإنزيم ثرومبوبلاستين والخلايا الخثرية ووظيفة الصفيحات الدموية.",
+      "answer": "1) الإنزيم: ثرومبوبلاستين. 2) الخلايا المسؤولة عن تحريره: الخلايا الخثرية. 3) وظيفة الصفيحات الدموية: تحرير إنزيم ثرومبوبلاستين.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2018–2021",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/567d5160",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/567d5160",
+      "answerSource": "https://wahid.ai/q/biology/567d5160",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/567d5160"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/567d5160"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/567d5160"
+        }
+      ],
+      "frequencyNote": "الأحيائي والتطبيقي مدمجان تحت العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "biology-fill-er-types",
+      "subject": "biology",
+      "concept": "الخلية — الشبكة البلازمية الداخلية",
+      "question": "أملأ الفراغات: تقسم الشبكة البلازمية الداخلية إلى نوعين هما ........ و........ .",
+      "answer": "الشبكة البلازمية الداخلية الخشنة، والشبكة البلازمية الداخلية الملساء.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2017–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/b3a799d7",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/b3a799d7",
+      "answerSource": "https://wahid.ai/q/biology/b3a799d7",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b3a799d7"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b3a799d7"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b3a799d7"
+        }
+      ],
+      "frequencyNote": "الأحيائي والتطبيقي مدمجان تحت العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "biology-fill-congenital-malformations",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التشوهات الخلقية",
+      "question": "أملأ الفراغات: العوامل التي تؤدي إلى حدوث تشوهات جنينية ........ و........ .",
+      "answer": "العوامل الوراثية، والعوامل البيئية أو الخارجية.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2024",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/4ca22208",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/4ca22208",
+      "answerSource": "https://wahid.ai/q/biology/4ca22208",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4ca22208"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4ca22208"
+        }
+      ],
+      "frequencyNote": "الأحيائي والتطبيقي مدمجان تحت العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "physics-capacitance-factors",
+      "subject": "physics",
+      "concept": "المتسعات — العوامل المؤثرة في السعة",
+      "question": "ما العوامل المؤثرة في سعة المتسعة؟ اكتب علاقة رياضية توضح ذلك.",
+      "answer": "1) المساحة السطحية المتقابلة للصفيحتين A، وتتناسب معها السعة طردياً. 2) البعد بين الصفيحتين d، وتتناسب معه عكسياً. 3) نوع الوسط العازل. للعازل الهوائي: C=ε₀A/d، وعند وجود عازل ثابت عزله K: Cₖ=K·C.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2017–2025",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/442c93f3",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/442c93f3",
+      "answerSource": "https://wahid.ai/q/physics/442c93f3",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/442c93f3"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني — الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/442c93f3"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/442c93f3"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/442c93f3"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/442c93f3"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "physics-dual-nature-photon",
+      "subject": "physics",
+      "concept": "الفيزياء الحديثة — الطبيعة المزدوجة للفوتون",
+      "question": "كيف يمكننا رياضياً تفسير السلوك المزدوج للفوتون؟",
+      "answer": "من معادلة بلانك E=hf ومعادلة أينشتاين E=mc² نحصل على علاقة دي برولي λ=h/p، التي تربط الطول الموجي بزخم الفوتون.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2016–2023",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/4abdd790",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/4abdd790",
+      "answerSource": "https://wahid.ai/q/physics/4abdd790",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/4abdd790"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/4abdd790"
+        },
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/4abdd790"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/4abdd790"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/4abdd790"
+        }
+      ],
+      "frequencyNote": "الأحيائي والتطبيقي مدمجان تحت العلمي؛ الإجابة مصدر تعليمي ثانوي وليست جواب مركز الفحص الرسمي.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "physics-inductive-reactance-proof",
+      "subject": "physics",
+      "concept": "التيار المتناوب — رادة الحث",
+      "question": "أثبت أن رادة الحث (Xₗ) تقاس بالأوم (Ω).",
+      "answer": "رادة الحث Xₗ=2πfL. وبالتحليل البعدي: [Hz]×[H]=(1/s)×(V·s/A)=V/A=Ω؛ إذن تقاس رادة الحث بالأوم.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2022",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/8271ea86",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/8271ea86",
+      "answerSource": "https://wahid.ai/q/physics/8271ea86",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/8271ea86"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/8271ea86"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/8271ea86"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "proof"
+    },
+    {
+      "id": "physics-motional-emf-factors",
+      "subject": "physics",
+      "concept": "الحث الكهرومغناطيسي — القوة الدافعة الحركية",
+      "question": "علام تعتمد القوة الدافعة الكهربائية الحركية المتولدة على طرفي ساق موصلة تتحرك داخل مجال مغناطيسي منتظم؟",
+      "answer": "تعتمد على: 1) كثافة الفيض المغناطيسي B. 2) سرعة حركة الساق v. 3) طول الساق l. 4) زاوية حركة الساق بالنسبة إلى المجال θ. وتُعطى بالعلاقة ε=v·l·B·sinθ.",
+      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2019",
+        "sourceName": "واحد Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/e8a4708d",
+        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/physics/e8a4708d",
+      "answerSource": "https://wahid.ai/q/physics/e8a4708d",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e8a4708d"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e8a4708d"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/e8a4708d"
+        }
+      ],
+      "frequencyNote": "استُبعد ظهور 2013 لأنه خارج الفترة المطلوبة.",
+      "questionType": "short_answer"
     }
   ]
 }
