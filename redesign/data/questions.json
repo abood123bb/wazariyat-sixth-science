@@ -9186,10 +9186,10 @@
       "answerType": "رسم تعليمي مبسّط مع التسميات — مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة",
       "matchType": "concept",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
+        "questionCount": 4,
+        "yearsPresent": 4,
         "yearRange": "2014–2026",
-        "sourceName": "ملزمة وزاريات الأحياء + أرشيف مدرّسي 2026",
+        "sourceName": "ملزمة وزاريات الأحياء + أرشيف مدرّسي",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
         "basis": "قائمة الظهورات المكتوبة تحت الرسم في الملزمة",
         "statKind": "diagram_appearance"
@@ -9212,6 +9212,14 @@
           "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
         },
         {
+          "year": 2024,
+          "round": "الدور الأول — س5/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/year/2024",
+          "sourceType": "نص السؤال الوزاري كما نشره مدرّسي"
+        },
+        {
           "year": 2026,
           "round": "الدور الأول — س6/أ",
           "track": "العلمي",
@@ -9219,7 +9227,7 @@
           "sourceType": "question listed in subject archive"
         }
       ],
-      "frequencyNote": "ظهوران سابقان مدونان في ملزمة تعليمية، وظهور 2026 الدور الأول موثق في أرشيف مدرّسي. هذه مصادر ثانوية وليست سجلاً رسمياً من مركز الفحص.",
+      "frequencyNote": "أربع نسخ/ظهورات موثقة في 2014 و2020 و2024 و2026، بحسب ملزمة رسومات وزارية وأرشيف مدرّسي؛ ليست إحصائية رسمية من مركز الفحص.",
       "questionType": "diagram",
       "diagramImage": "./diagrams/biology-pinocytosis.svg",
       "diagramLabels": [
@@ -15778,6 +15786,51 @@
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 6 ظهورات ضمن 2014–2026.",
       "questionType": "definition",
       "verificationNote": "تمت مطابقة التعريف مع مقتطف كتاب الأحياء المنهجي في صفحة المصدر؛ ليست جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "biology-diagram-prokaryotic-cell",
+      "subject": "biology",
+      "concept": "الخلية — الخلية بدائية النواة (البكتيريا)",
+      "question": "ارسم مع التأشير خلية بدائية النواة (البكتيريا) موضحاً المنطقة النووية.",
+      "answer": "التأشيرات الأساسية: 1) المنطقة النووية (DNA حلقي غير محاط بغشاء نووي). 2) السايتوبلازم. 3) الغشاء البلازمي. 4) الجدار الخلوي. 5) الريبوسومات. ويمكن إظهار المحفظة والسوط والبلازميد والأهداب بحسب الرسم المنهجي.",
+      "answerType": "رسم تعليمي توضيحي للسؤال الوزاري؛ لا يمثل صورة ورقة الامتحان الأصلية.",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021",
+        "sourceName": "مدرّسي — أرشيف الأسئلة الوزارية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
+        "basis": "السؤال منشور تحت 2021 — الدور الثالث في صفحة فصل الخلية؛ الحل/الرسم توضيحي ثانوي.",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
+          "sourceType": "سؤال وزاري كما نشره مدرّسي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2021 — الدور الثالث. لا يُدّعى وجود تكرار.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-prokaryotic-cell.svg",
+      "diagramLabels": [
+        "المحفظة (إن وجدت)",
+        "الجدار الخلوي",
+        "الغشاء البلازمي",
+        "السايتوبلازم",
+        "المنطقة النووية (DNA)",
+        "الريبوسومات",
+        "البلازميد",
+        "السوط"
+      ],
+      "diagramNote": "رسم توضيحي للتدريب على سؤال 2021 الوزاري؛ ركّز على إظهار المنطقة النووية بوضوح."
     }
   ],
   "syllabusUpdate": {
