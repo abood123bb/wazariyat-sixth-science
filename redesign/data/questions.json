@@ -9196,7 +9196,7 @@
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
+      "questionSource": "https://darwinedu.net/exam/232/",
       "answerSource": "https://www.stadiraq.com/PDF/1740945352.pdf",
       "appearances": [
         {
@@ -9209,22 +9209,28 @@
           "year": 2020,
           "round": "الدور الأول",
           "track": "العلمي",
-          "source": "https://www.stadiraq.com/PDF/1740945352.pdf"
+          "source": "https://darwinedu.net/exam/232/",
+          "paperSource": "https://darwinedu.net/exam/232/",
+          "questionSource": "https://darwinedu.net/exam/232/"
         },
         {
           "year": 2024,
           "round": "الدور الأول — س5/ب/2",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/year/2024",
+          "source": "https://darwinedu.net/exam/293/",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/year/2024",
-          "sourceType": "نص السؤال الوزاري كما نشره مدرّسي"
+          "sourceType": "نص السؤال الوزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/293/",
+          "questionSource": "https://darwinedu.net/exam/293/"
         },
         {
           "year": 2026,
           "round": "الدور الأول — س6/أ",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-1",
-          "sourceType": "question listed in subject archive"
+          "source": "https://darwinedu.net/exam/55/",
+          "sourceType": "question listed in subject archive",
+          "paperSource": "https://darwinedu.net/exam/55/",
+          "questionSource": "https://darwinedu.net/exam/55/"
         }
       ],
       "frequencyNote": "أربع نسخ/ظهورات موثقة في 2014 و2020 و2024 و2026، بحسب ملزمة رسومات وزارية وأرشيف مدرّسي؛ ليست إحصائية رسمية من مركز الفحص.",
@@ -9241,7 +9247,8 @@
       "diagramBookPage": 29,
       "diagramBookFigure": "1-21 (ب)",
       "diagramBookTopic": "الشرب الخلوي",
-      "diagramSourceNote": "مرجع الرسم: كتاب علم الأحياء للسادس العلمي، وزارة التربية العراقية، الطبعة الثانية عشرة 2025. الرسم الظاهر في التطبيق إعادة رسم تعليمية مبسطة، وليس صورة مقتطعة من الكتاب."
+      "diagramSourceNote": "مرجع الرسم: كتاب علم الأحياء للسادس العلمي، وزارة التربية العراقية، الطبعة الثانية عشرة 2025. الرسم الظاهر في التطبيق إعادة رسم تعليمية مبسطة، وليس صورة مقتطعة من الكتاب.",
+      "sourceNote": "مصدر نص السؤال: أرشيف صورة ورقة الامتحان لدى داروين لبعض السنوات، وأرشيف مدرّسي/ملزمة وزارية للظهورات الأخرى. الحل والرسم المعروض توضيحي من مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "biology-diagram-active-transport",
@@ -15851,22 +15858,26 @@
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "questionSource": "https://darwinedu.net/exam/232/",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
       "appearances": [
         {
           "year": 2020,
           "round": "الدور الأول — س1/ج",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
-          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+          "source": "https://darwinedu.net/exam/232/",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/232/",
+          "questionSource": "https://darwinedu.net/exam/232/"
         },
         {
           "year": 2022,
           "round": "الدور الثاني — الإحيائي — س4/ج",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
-          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+          "source": "https://darwinedu.net/exam/282/",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/282/",
+          "questionSource": "https://darwinedu.net/exam/282/"
         }
       ],
       "frequencyNote": "2 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
@@ -15878,7 +15889,8 @@
         "الغشاء القاعدي",
         "اللمعة"
       ],
-      "diagramNote": "سؤال الرسم ظهر ضمن خيارات 2020 الدور الأول، وورد مستقلاً في 2022 الدور الثاني الإحيائي. الرسم الحالي مخطط توضيحي للتدريب."
+      "diagramNote": "سؤال الرسم ظهر ضمن خيارات 2020 الدور الأول، وورد مستقلاً في 2022 الدور الثاني الإحيائي. الرسم الحالي مخطط توضيحي للتدريب.",
+      "sourceNote": "مصدر نص السؤال: أرشيف صورة ورقة الامتحان لدى داروين لبعض السنوات، وأرشيف مدرّسي/ملزمة وزارية للظهورات الأخرى. الحل والرسم المعروض توضيحي من مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "biology-diagram-stratified-cuboidal-epithelium",
@@ -15899,15 +15911,17 @@
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "questionSource": "https://darwinedu.net/exam/305/",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
       "appearances": [
         {
           "year": 2025,
           "round": "الدور الثاني — س2/ب",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
-          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+          "source": "https://darwinedu.net/exam/305/",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/305/",
+          "questionSource": "https://darwinedu.net/exam/305/"
         }
       ],
       "frequencyNote": "1 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
@@ -15919,7 +15933,8 @@
         "الغشاء القاعدي",
         "اللمعة"
       ],
-      "diagramNote": "السؤال وارد في 2025 الدور الثاني. الرسم الحالي مخطط توضيحي للتدريب."
+      "diagramNote": "السؤال وارد في 2025 الدور الثاني. الرسم الحالي مخطط توضيحي للتدريب.",
+      "sourceNote": "مصدر نص السؤال: أرشيف صورة ورقة الامتحان لدى داروين لبعض السنوات، وأرشيف مدرّسي/ملزمة وزارية للظهورات الأخرى. الحل والرسم المعروض توضيحي من مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "biology-diagram-stratified-columnar-epithelium",
@@ -15940,15 +15955,17 @@
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "questionSource": "https://darwinedu.net/exam/311/",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
       "appearances": [
         {
           "year": 2026,
           "round": "الدور الثاني — س2/ب",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
-          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+          "source": "https://darwinedu.net/exam/311/",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/311/",
+          "questionSource": "https://darwinedu.net/exam/311/"
         }
       ],
       "frequencyNote": "1 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
@@ -15961,7 +15978,8 @@
         "الغشاء القاعدي",
         "اللمعة"
       ],
-      "diagramNote": "السؤال وارد في 2026 الدور الثاني. الرسم الحالي مخطط توضيحي للتدريب."
+      "diagramNote": "السؤال وارد في 2026 الدور الثاني. الرسم الحالي مخطط توضيحي للتدريب.",
+      "sourceNote": "مصدر نص السؤال: أرشيف صورة ورقة الامتحان لدى داروين لبعض السنوات، وأرشيف مدرّسي/ملزمة وزارية للظهورات الأخرى. الحل والرسم المعروض توضيحي من مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "biology-diagram-alternation-generations",
@@ -15982,15 +16000,17 @@
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+      "questionSource": "https://darwinedu.net/exam/282/",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
       "appearances": [
         {
           "year": 2022,
           "round": "الدور الثاني — الإحيائي — س1/ب",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
-          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+          "source": "https://darwinedu.net/exam/282/",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/282/",
+          "questionSource": "https://darwinedu.net/exam/282/"
         },
         {
           "year": 2023,
@@ -16003,8 +16023,10 @@
           "year": 2026,
           "round": "الدور الأول — س1/ب",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
-          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+          "source": "https://darwinedu.net/exam/55/",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي",
+          "paperSource": "https://darwinedu.net/exam/55/",
+          "questionSource": "https://darwinedu.net/exam/55/"
         }
       ],
       "frequencyNote": "3 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
@@ -16019,7 +16041,8 @@
         "الإخصاب",
         "اللاقحة (2n)"
       ],
-      "diagramNote": "مخطط تعاقب الأجيال ورد في 2022 الدور الثاني، و2023 الدور الثالث، و2026 الدور الأول. المخطط الحالي توضيحي."
+      "diagramNote": "مخطط تعاقب الأجيال ورد في 2022 الدور الثاني، و2023 الدور الثالث، و2026 الدور الأول. المخطط الحالي توضيحي.",
+      "sourceNote": "مصدر نص السؤال: أرشيف صورة ورقة الامتحان لدى داروين لبعض السنوات، وأرشيف مدرّسي/ملزمة وزارية للظهورات الأخرى. الحل والرسم المعروض توضيحي من مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة."
     }
   ],
   "syllabusUpdate": {
