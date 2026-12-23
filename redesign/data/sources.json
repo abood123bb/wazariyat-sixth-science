@@ -68,7 +68,10 @@
       "year2015ArchiveDownloadUrl": "http://www.gulfup.com/?jXxwK1",
       "year2015ArchiveDownloadNote": "رابط التحميل القديم المذكور في صفحة التعليم لأجل العراق لملف PDF بحجم 18.98MB. لم يتم التحقق من إمكانية تنزيله حالياً؛ ورد تعليق في الصفحة بتاريخ 2 أكتوبر 2015 بأن الرابط غير فعال.",
       "year2015FirstRoundFacebookPostUrl": "https://www.facebook.com/groups/saeedmuhi/posts/1607791439469345/",
-      "year2015FirstRoundFacebookNote": "منشور عام في مجموعة اوج الفيزياء بتاريخ 27 يونيو 2015 بعنوان «اسئلة التربيه الاسلاميه للسادس العلمي 2015»، ويعرض مرفق صورة. نص المنشور يؤكد أنه نموذج 2، ويذكر أن نموذج 1 تسرّب. رابط الصورة المرفقة الحالي من CDN لا يمكن تنزيله/قراءته مباشرة عبر الأرشيف، لذلك لم تُفرغ الأسئلة بعد."
+      "year2015FirstRoundFacebookNote": "منشور عام في مجموعة اوج الفيزياء بتاريخ 27 يونيو 2015 بعنوان «اسئلة التربيه الاسلاميه للسادس العلمي 2015»، ويعرض مرفق صورة. نص المنشور يؤكد أنه نموذج 2، ويذكر أن نموذج 1 تسرّب. رابط الصورة المرفقة الحالي من CDN لا يمكن تنزيله/قراءته مباشرة عبر الأرشيف، لذلك لم تُفرغ الأسئلة بعد.",
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1569",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     },
     {
       "id": "arabic",
@@ -137,7 +140,10 @@
           "label": "مراجعة الأدب والنصوص",
           "url": "https://www.stadiraq.com/PDF/1749363508.pdf#page=20"
         }
-      ]
+      ],
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1572",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     },
     {
       "id": "english",
@@ -222,7 +228,10 @@
           "label": "كتاب النشاط — تمارين Unit 1",
           "url": "https://www.scribd.com/document/1103689014/كتاب-النشاط-السادس-الاعدادي-pdf"
         }
-      ]
+      ],
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1585",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     },
     {
       "id": "math",
@@ -261,7 +270,10 @@
       ],
       "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1"
+      "year2026Url": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1615",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     },
     {
       "id": "physics",
@@ -300,7 +312,10 @@
       ],
       "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/physics/year/2026"
+      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/physics/year/2026",
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1643",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     },
     {
       "id": "chemistry",
@@ -341,7 +356,10 @@
       ],
       "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2026"
+      "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2026",
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1629",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     },
     {
       "id": "biology",
@@ -388,7 +406,10 @@
       "year2026Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2026",
       "officialBookUrl": "https://minhaji.net/download/4370",
       "officialBookEdition": "الطبعة الثانية عشرة 2025؛ مركز تحميل ملازمنا يذكر أن النسخة المرفوعة مطابقة 100% للعام الدراسي 2026–2027.",
-      "currentEditionVerificationUrl": "https://up.mlazemna.com/bkasdbio/"
+      "currentEditionVerificationUrl": "https://up.mlazemna.com/bkasdbio/",
+      "allYearsCopiesUrl": "https://t.me/IraqEduExams/1599",
+      "allYearsCopiesLabel": "فهرس نسخ السنوات والأدوار (2014–2026)",
+      "allYearsCopiesNote": "منشور فهرسة خارجي يربط نسخ الأعوام والأدوار المتاحة للمادة. ليس موقعاً رسمياً لوزارة التربية؛ يجب مطابقة كل نسخة وجواب قبل إدخالها في بنك الأسئلة."
     }
   ],
   "crossChecks": [
