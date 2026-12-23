@@ -79,7 +79,10 @@
           "url": "https://darwinedu.net/exam/369/"
         }
       ],
-      "year2015ArchivePages": []
+      "year2015ArchivePages": [],
+      "answerBundleUrl": "https://t.me/Newton1998/33230",
+      "answerBundleLabel": "الأجوبة النموذجية — الإسلامية (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2016 إلى التمهيدي 2026؛ يلزم فرز أوراق العلمي عند الاستخراج."
     },
     {
       "id": "arabic",
@@ -180,7 +183,10 @@
           "label": "العربي — الدور الثالث 2015",
           "url": "https://darwinedu.net/exam/10/"
         }
-      ]
+      ],
+      "answerBundleUrl": "https://t.me/Newton1998/33231",
+      "answerBundleLabel": "الأجوبة النموذجية — العربي العلمي (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2014 إلى التمهيدي 2026."
     },
     {
       "id": "english",
@@ -305,7 +311,10 @@
           "label": "ملزمة الإنكليزي الوزارية 2014–2023 لجميع الأدوار",
           "url": "https://mlazemna.com/asalen19/"
         }
-      ]
+      ],
+      "answerBundleUrl": "https://t.me/Newton1998/33232",
+      "answerBundleLabel": "الأجوبة النموذجية — الإنكليزي (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2016 إلى التمهيدي 2026؛ يلزم فرز العلمي من الأدبي عند وجودهما."
     },
     {
       "id": "math",
@@ -376,7 +385,10 @@
           "label": "ملزمة الرياضيات الوزارية 1996–2015 لجميع الأدوار",
           "url": "https://program6th.blogspot.com/2016/09/1996-2015.html"
         }
-      ]
+      ],
+      "answerBundleUrl": "https://t.me/Newton1998/33234",
+      "answerBundleLabel": "الأجوبة النموذجية — الرياضيات العلمي (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2011 إلى التمهيدي 2026."
     },
     {
       "id": "physics",
@@ -463,7 +475,10 @@
           "label": "الفيزياء — خارج العراق والمؤجلين 2015",
           "url": "https://darwinedu.net/exam/114/"
         }
-      ]
+      ],
+      "answerBundleUrl": "https://t.me/Newton1998/33236",
+      "answerBundleLabel": "الأجوبة النموذجية — الفيزياء العلمي (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2015 إلى التمهيدي 2026."
     },
     {
       "id": "chemistry",
@@ -568,7 +583,10 @@
           "label": "الكيمياء — طلبة الموصل (الدور الأول) 2015",
           "url": "https://darwinedu.net/exam/171/"
         }
-      ]
+      ],
+      "answerBundleUrl": "https://t.me/Newton1998/33235",
+      "answerBundleLabel": "الأجوبة النموذجية — الكيمياء العلمي (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2015 إلى التمهيدي 2026."
     },
     {
       "id": "biology",
@@ -2133,7 +2151,10 @@
           "url": "https://darwinedu.net/exam/314/"
         }
       ],
-      "textbookBookSource": "ملف المستخدم المرفق: كتاب الطالب لمادة الأحياء للصف السادس العلمي.pdf، 228 صفحة PDF."
+      "textbookBookSource": "ملف المستخدم المرفق: كتاب الطالب لمادة الأحياء للصف السادس العلمي.pdf، 228 صفحة PDF.",
+      "answerBundleUrl": "https://t.me/Newton1998/33233",
+      "answerBundleLabel": "الأجوبة النموذجية — الأحياء العلمي (مركز الفحص)",
+      "answerBundleNote": "أرشيف منشور يذكر تغطية 2016 إلى التمهيدي 2026."
     }
   ],
   "crossChecks": [
