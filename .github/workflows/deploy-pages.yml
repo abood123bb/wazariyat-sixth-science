@@ -63,3 +63,5 @@ jobs:
 # Rebuild with refined figure-only segmentation.
 
 # Rebuild with unique crop asset names for every textbook entry.
+
+# Rebuild with official subject answer archive references.
