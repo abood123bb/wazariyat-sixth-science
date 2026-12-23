@@ -42,7 +42,7 @@ function yearSourceDetails(s,year){
  return pages.length?'<details class="year-source"><summary>نسخ '+year+' المتاحة ('+pages.length+')</summary><div class="source-actions">'+linkButtons(pages.map(x=>[x.label,x.url]))+'</div></details>':'';
 }
 function sourcePanel(s){
- return '<<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
+ return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
 }
 function renderSources(){
  const box=$('#sourceCatalog');box.innerHTML='';
