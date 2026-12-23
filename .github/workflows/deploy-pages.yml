@@ -38,10 +38,11 @@ jobs:
 
       - name: Extract scanned biology textbook pages
         run: |
-          python -m pip install --disable-pip-version-check pymupdf pillow
+          python -m pip install --disable-pip-version-check pymupdf pillow opencv-python-headless
           curl -fL --retry 3 'https://app.minhaji.net/download/4370' -o /tmp/biology-textbook.pdf
-          python scripts/extract_biology_scans.py --pdf /tmp/biology-textbook.pdf --sources site/data/sources.json --out site/images/biology
-          test "$(find site/images/biology -name '*.webp' | wc -l)" -ge 100
+          python scripts/extract_biology_figures.py --pdf /tmp/biology-textbook.pdf --sources site/data/sources.json --out site/images/biology/figures
+          test "$(find site/images/biology/figures -name '*.webp' | wc -l)" -ge 100
+          node -e "const d=JSON.parse(require('fs').readFileSync('site/data/sources.json','utf8'));const f=d.subjects.find(x=>x.id==='biology').textbookFigures;const n=f.reduce((a,x)=>a+(x.imageCrops||[]).length,0);if(n<100)process.exit(1);console.log('Verified '+n+' original figure crops across '+f.length+' textbook entries')"
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
