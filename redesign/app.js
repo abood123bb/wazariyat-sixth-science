@@ -15,6 +15,7 @@ function sourceLinks(s){
   ['فهرس التكرارات',s.repeatIndexUrl],
   ['ملف التكرارات PDF',s.repeatPdfUrl],
   ['أجوبة مركز الفحص 2014–2021',s.answerArchiveUrl],
+  [s.answerBundleLabel||'أرشيف الأجوبة النموذجية — مركز الفحص',s.answerBundleUrl],
   ['أرشيف 2021',s.year2021Url],
   ['أرشيف 2022',s.year2022Url],
   ['أرشيف 2023',s.year2023Url],
