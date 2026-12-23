@@ -102,3 +102,11 @@
 - هذا حل عرض داخل التطبيق لصفحة الكتاب، وليس قصّاً منفصلاً لصورة الشكل من PDF. استخراج صور الأشكال كملفات صور مستقلة لم يكتمل في هذه الجولة بسبب تعذر تنزيل ملف PDF الخام من بيئة البناء؛ لا نصف الصور المبسطة بأنها صور الكتاب.
 - المصدر: [كتاب الأحياء، الطبعة الثانية عشرة 2025](https://app.minhaji.net/download/4370). صفحة 14/شكل 1-7، صفحة 28/شكل 1-20، صفحة 29/شكل 1-21 و1-22.
 - ملفات الواجهة: `redesign/app.js`, `redesign/style.css`, `redesign/sw.js`; cache: `wazariyat-sixth-v56`.
+
+
+## Biology textbook figure index — 2026-12-23
+
+- Expanded the biology textbook figure index from 5 references to 140 selected illustrated pages across all six chapters of the uploaded 2025 Ministry biology textbook.
+- Each entry opens the original PDF page in an on-demand embedded viewer; PDF page numbering is mapped as printed page + 1. This provides the original page art for inspection/zoom without claiming the figures were separately cropped into PNG assets.
+- Figures are grouped by chapter; viewers load only when the user expands an individual page.
+- The app cache was bumped to wazariyat-sixth-v58.
