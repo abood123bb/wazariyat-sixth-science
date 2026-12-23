@@ -61,3 +61,5 @@ jobs:
 # Rebuild after figure extraction and booklet gallery updates.
 
 # Rebuild with refined figure-only segmentation.
+
+# Rebuild with unique crop asset names for every textbook entry.
