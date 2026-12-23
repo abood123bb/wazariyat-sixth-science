@@ -1,13 +1,63 @@
 const subjects=[['islamic','التربية الإسلامية','☾','القرآن والتفسير والحديث والأحكام'],['arabic','اللغة العربية','أ','الأدب والنصوص والقواعد والإنشاء'],['english','اللغة الإنكليزية','A','Grammar • Reading • Writing'],['math','الرياضيات','∑','المسائل والحلول الرياضية'],['physics','الفيزياء','ϟ','القوانين والتجارب والتعاليل'],['chemistry','الكيمياء','⚗','المعادلات والتفاعلات والتجارب'],['biology','الأحياء','✳','الفراغات والتعاريف والرسومات']];
-let all=[],sources=null,active='',activeType='all';
+let all=[],sources=null,active='',activeType='all',activeYear='all';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const visible=()=>all.filter(q=>q.verified&&q.frequencyEligible!==false&&q.answer&&q.question);
 Promise.all([fetch('./data/questions.json').then(r=>r.json()),fetch('./data/sources.json').then(r=>r.json())]).then(([d,s])=>{all=d.questions||[];sources=s;$('#verifiedCount').textContent=visible().length;renderSubjects();renderSources();$('#globalSearch').disabled=false;}).catch(()=>{$('#subjects').innerHTML='<p class="empty">تعذر تحميل الأسئلة. حدّث الصفحة.</p>';});
 function source(id){return sources?.subjects?.find(x=>x.id===id)}
 function items(id){return visible().filter(q=>q.subject===id)}
 function renderSubjects(){const box=$('#subjects');box.innerHTML='';subjects.forEach((s,i)=>{const b=document.createElement('button');b.className='subject';b.innerHTML='<span class="subject-no">0'+(i+1)+'</span><span class="subject-symbol">'+esc(s[2])+'</span><span class="subject-copy"><b>'+esc(s[1])+'</b><small>'+esc(s[3])+'</small><em>'+items(s[0]).length+' سؤال/موضوع متاح حالياً</em></span><span class="chev">‹</span>';b.onclick=()=>openSubject(s[0],s[1]);box.append(b);});}
-function renderSources(){const box=$('#sourceCatalog');box.innerHTML='';const archive=sources?.darwinVersionIndex;if(archive){const card=document.createElement('div');card.className='source-card';const yearLinks=Object.entries(archive.versionHeadingCounts||{}).map(([year,counts])=>['أرشيف '+year+' · '+counts.included+' عناوين',archive.yearPages?.[year]]).filter(x=>x[1]);card.innerHTML='<span><b>أرشيف النسخ حسب السنة — 2014 إلى 2026</b><small>'+esc(archive.countingNote||'')+'</small><div class="source-actions">'+yearLinks.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join('')+'</div></span>';box.append(card);}(sources?.subjects||[]).forEach(s=>{const a=document.createElement('div');a.className='source-card';const links=[['فهرس التكرارات',s.repeatIndexUrl],['ملزمة التكرارات PDF',s.repeatPdfUrl],['نسخ الأسئلة والأجوبة',s.indexUrl],['أرشيف 2021',s.year2021Url],['أرشيف 2022',s.year2022Url],['أرشيف 2023',s.year2023Url],['أرشيف 2025 حسب المادة',s.year2025Url],['أسئلة 2026 المتاحة',s.year2026Url],['صفحة أسئلة الإسلامية 2014 والحلول',s.year2014PaperUrl],['صورة ورقة الإسلامية 2014 مباشرة',s.year2014ScanImageUrl],['ورقة الإسلامية 2014 — درر العراق',s.year2014DorarArchiveUrl],['ورقة الإسلامية 2015 — الدور الأول',s.year2015PaperUrl],['منشور صورة أسئلة الإسلامية 2015',s.year2015FirstRoundFacebookPostUrl],['أرشيف ورقة 2015 المجمّع',s.year2015ArchiveBundleUrl],['رابط التحميل القديم لحزمة 2015 (قد لا يعمل)',s.year2015ArchiveDownloadUrl],['توثيق امتحان الإسلامية 2015 — الدور الثاني',s.year2015SecondRoundPaperUrl],['نسخ 2026 — الدور الأول',s.latestPaperIndexUrl],['أرشيف السنوات والأدوار',s.archiveUrl],['فهرس جميع مواد 2014',s.archive2014Url],['فهرس جميع مواد 2015',s.archive2015Url],['أجوبة مركز الفحص 2014–2021',s.answerArchiveUrl],['فراغات الأحياء 2024',s.blankSampleUrl],['حلول فراغات الأحياء',s.blankAnswerSourceUrl],['رسومات الأحياء',s.diagramSampleUrl],['أسئلة الأدب والنصوص',s.literatureSampleUrl],['قطعة الإنكليزي وأسئلتها',s.readingSampleUrl],['ملازمنا 2013–2023',s.mlazemnaUrl]].concat((s.year2014ArchivePages||[]).map(x=>[x.label,x.url]),(s.currentSyllabusLinks||[]).map(x=>[x.label,x.url])).filter(x=>x[1]);a.innerHTML='<span><b>'+esc(s.name)+'</b><small>'+esc(s.coverageNote)+'<br>'+esc(s.answerNote)+'</small><div class="source-actions">'+links.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join('')+'</div></span>';box.append(a);});}
-function openSubject(id,name){active=id;activeType='all';document.body.classList.add('booklet-mode');$('#questionsPanel').hidden=false;$('#globalResultsPanel').hidden=true;$('#subjectTitle').textContent=name;$('#subjectCount').textContent=items(id).length+' سؤالاً موثقاً';$('#search').value='';renderCategoryFilters();const s=source(id);$('#subjectSource').innerHTML=s?'<div class="source-card active-source"><span><b>مصادر الملزمة</b><small>'+esc(s.coverageNote)+'<br>'+esc(s.answerNote)+'</small><div class="source-actions">'+[['التكرارات',s.repeatIndexUrl],['PDF التكرارات',s.repeatPdfUrl],['نسخ الأسئلة والأجوبة',s.indexUrl],['أرشيف 2021',s.year2021Url],['أرشيف 2022',s.year2022Url],['أرشيف 2023',s.year2023Url],['أرشيف 2025 حسب المادة',s.year2025Url],['أسئلة 2026 المتاحة',s.year2026Url],['صفحة أسئلة الإسلامية 2014 والحلول',s.year2014PaperUrl],['صورة ورقة الإسلامية 2014 مباشرة',s.year2014ScanImageUrl],['ورقة الإسلامية 2014 — درر العراق',s.year2014DorarArchiveUrl],['ورقة الإسلامية 2015 — الدور الأول',s.year2015PaperUrl],['منشور صورة أسئلة الإسلامية 2015',s.year2015FirstRoundFacebookPostUrl],['أرشيف ورقة 2015 المجمّع',s.year2015ArchiveBundleUrl],['رابط التحميل القديم لحزمة 2015 (قد لا يعمل)',s.year2015ArchiveDownloadUrl],['توثيق امتحان الإسلامية 2015 — الدور الثاني',s.year2015SecondRoundPaperUrl],['نسخ 2026 — الدور الأول',s.latestPaperIndexUrl],['أرشيف السنوات',s.archiveUrl],['فهرس جميع مواد 2014',s.archive2014Url],['فهرس جميع مواد 2015',s.archive2015Url],['أجوبة مركز الفحص 2014–2021',s.answerArchiveUrl],['فراغات الأحياء 2024',s.blankSampleUrl],['حلول فراغات الأحياء',s.blankAnswerSourceUrl],['رسومات الأحياء',s.diagramSampleUrl],['أسئلة الأدب والنصوص',s.literatureSampleUrl],['قطعة الإنكليزي وأسئلتها',s.readingSampleUrl],['ملازمنا',s.mlazemnaUrl]].concat((s.year2014ArchivePages||[]).map(x=>[x.label,x.url]),(s.currentSyllabusLinks||[]).map(x=>[x.label,x.url])).filter(x=>x[1]).map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join('')+'</div></span></div>':'';renderQuestions();window.scrollTo({top:0,behavior:'smooth'});}
+function sourceLinks(s){
+ const links=[
+  ['نسخ المادة مع الأجوبة',s.indexUrl],
+  ['أرشيف جميع السنوات والأدوار',s.archiveUrl],
+  ['أرشيف السادس العلمي 2014',s.archive2014Url],
+  ['أرشيف السادس العلمي 2015',s.archive2015Url],
+  ['فهرس التكرارات',s.repeatIndexUrl],
+  ['ملف التكرارات PDF',s.repeatPdfUrl],
+  ['أجوبة مركز الفحص 2014–2021',s.answerArchiveUrl],
+  ['أرشيف 2021',s.year2021Url],
+  ['أرشيف 2022',s.year2022Url],
+  ['أرشيف 2023',s.year2023Url],
+  ['أرشيف 2025 حسب المادة',s.year2025Url],
+  ['أسئلة 2026 المتاحة',s.year2026Url],
+  ['ملازمنا',s.mlazemnaUrl],
+  ...(s.currentSyllabusLinks||[]).map(x=>[x.label,x.url])
+ ];
+ if(s.id==='islamic')links.push(
+  ['صورة ورقة الإسلامية 2014',s.year2014ScanImageUrl],
+  ['توثيق الإسلامية 2014',s.year2014DorarArchiveUrl],
+  ['منشور صورة الإسلامية 2015 (لم تُقرأ)',s.year2015FirstRoundFacebookPostUrl],
+  ['توثيق الإسلامية 2015 — الدور الثاني',s.year2015SecondRoundPaperUrl]
+ );
+ const seen=new Set();
+ return links.filter(([label,url])=>url&&!seen.has(url)&&seen.add(url));
+}
+function linkButtons(links){
+ return links.map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+' ↗</a>').join('');
+}
+function yearSourceDetails(s,year){
+ const pages=s['year'+year+'ArchivePages']||[];
+ return pages.length?'<details class="year-source"><summary>نسخ '+year+' المتاحة ('+pages.length+')</summary><div class="source-actions">'+linkButtons(pages.map(x=>[x.label,x.url]))+'</div></details>':'';
+}
+function sourcePanel(s){
+ return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+yearSourceDetails(s,2014)+yearSourceDetails(s,2015)+'</details>';
+}
+function renderSources(){
+ const box=$('#sourceCatalog');box.innerHTML='';
+ const archive=sources?.darwinVersionIndex;
+ if(archive){
+  const card=document.createElement('details');card.className='source-card';
+  const yearLinks=Object.entries(archive.versionHeadingCounts||{}).map(([year,counts])=>['أرشيف '+year+' · '+counts.included+' عناوين',archive.yearPages?.[year]]).filter(x=>x[1]);
+  card.innerHTML='<summary><b>أرشيف النسخ حسب السنة — 2014 إلى 2026</b><small>'+esc(archive.countingNote||'')+'</small></summary><div class="source-actions">'+linkButtons(yearLinks)+'</div>';
+  box.append(card);
+ }
+ (sources?.subjects||[]).forEach(s=>{
+  const a=document.createElement('details');a.className='source-card';
+  a.innerHTML='<summary><b>'+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+yearSourceDetails(s,2014)+yearSourceDetails(s,2015);
+  box.append(a);
+ });
+}
+function openSubject(id,name){active=id;activeType='all';document.body.classList.add('booklet-mode');$('#questionsPanel').hidden=false;$('#globalResultsPanel').hidden=true;$('#subjectTitle').textContent=name;$('#subjectCount').textContent=items(id).length+' سؤالاً موثقاً';$('#search').value='';activeYear='all';const s=source(id);$('#subjectSource').innerHTML=s?sourcePanel(s):'';renderCategoryFilters();renderYearFilters();renderQuestions()window.scrollTo({top:0,behavior:'smooth'});}
 $('#back').onclick=()=>{activeType='all';document.body.classList.remove('booklet-mode');$('#questionsPanel').hidden=true;window.scrollTo({top:0,behavior:'smooth'});};$('#search').oninput=renderQuestions;$('#globalSearch').oninput=renderGlobal;
 function text(q){return (q.question+' '+(q.questionArabic||'')+' '+(q.answer||'')+' '+(q.answerArabic||'')+' '+(q.concept||'')+' '+(q.appearances||[]).map(a=>a.year+' '+(a.round||'')).join(' ')).toLowerCase();}
 function info(q){if(q.recordKind==='curriculum-practice')return ['تدريب منهجي','ليس ظهوراً وزارياً','سؤال تدريبي من موضوعات المنهج الحالي، ولا يدخل في إحصاء التكرار الوزاري.'];const s=q.reportedStats||{},e=q.exactRepeatStats;if(s.statKind==='lesson_volume')return [s.questionCount+' سؤالاً في الدرس','إحصاء الدرس','هذا عدد أسئلة الدرس/الموضوع، وليس تكرار نص هذا السؤال.'];if(e?.count!=null)return ['تكرار حرفي: '+e.count+' ظهوراً','تكرار حرفي','العدد بحسب المصدر المستقل.'];if(s.questionCount==null)return ['عدد التكرار غير موثق','غير محسوب','المصدر لا يتيح عدداً واضحاً.'];if(Number(s.questionCount)===1)return ['ظهور موثق: نسخة واحدة','ظهور واحد','هذا السؤال موثق في نسخة واحدة، وليس تكراراً مثبتاً.'];if(q.matchType==='verbatim')return ['تكرار السؤال نفسه: '+s.questionCount+' ظهوراً','نص السؤال','العدد بحسب المصدر المذكور.'];if(q.matchType==='near-verbatim')return ['تكرار بصيغ متقاربة: '+s.questionCount+' ظهوراً','صياغات متقاربة','قد تختلف صياغة السؤال بين النسخ.'];return ['تكرار الفكرة: '+s.questionCount+' ظهوراً','تكرار الفكرة','العدد للفكرة أو النمط، وليس بالضرورة للنص نفسه.'];}
@@ -123,6 +173,18 @@ function renderCategoryFilters(){
  }).join('');
  host.querySelectorAll('[data-type]').forEach(btn=>btn.addEventListener('click',()=>{activeType=btn.dataset.type;renderCategoryFilters();renderQuestions();}));
 }
-function renderQuestions(){const term=$('#search').value.trim().toLowerCase(),list=items(active).filter(q=>(activeType==='all'||categoryFor(q)===activeType)&&(!term||text(q).includes(term))).sort(order);$('#subjectCount').textContent=list.length+' سؤالاً';$('#questions').innerHTML=list.length?list.map((q,i)=>card(q,i+1,false)).join(''):'<div class="empty">ماكو سؤال بهذا القسم حالياً. راح يظهر هنا من نضيف أسئلة موثقة من النسخ الوزارية.</div>';}
+function renderYearFilters(){
+ const host=$('#yearFilters');if(!host)return;
+ const list=items(active);
+ const years=[...new Set(list.flatMap(q=>(q.appearances||[]).map(a=>Number(a.year)).filter(y=>y>=2014&&y<=2026)))].sort((a,b)=>b-a);
+ const defs=[['all','كل السنوات'],['curriculum','المنهج الحالي'],...years.map(y=>[String(y),String(y)])];
+ if(activeYear!=='all'&&activeYear!=='curriculum'&&!years.includes(Number(activeYear)))activeYear='all';
+ host.innerHTML=defs.map(([year,label])=>{
+  const count=year==='all'?list.length:year==='curriculum'?list.filter(q=>q.recordKind==='curriculum-practice').length:list.filter(q=>(q.appearances||[]).some(a=>Number(a.year)===Number(year))).length;
+  return '<button type="button" class="year-chip'+(activeYear===year?' active':'')+'" data-year="'+year+'"><span>'+label+'</span><b>'+count+'</b></button>';
+ }).join('');
+ host.querySelectorAll('[data-year]').forEach(btn=>btn.addEventListener('click',()=>{activeYear=btn.dataset.year;renderYearFilters();renderQuestions();}));
+}
+function renderQuestions(){const term=$('#search').value.trim().toLowerCase(),list=items(active).filter(q=>(activeType==='all'||categoryFor(q)===activeType)&&(activeYear==='all'||(activeYear==='curriculum'?q.recordKind==='curriculum-practice':(q.appearances||[]).some(a=>Number(a.year)===Number(activeYear))))&&(!term||text(q).includes(term))).sort(order);$('#subjectCount').textContent=list.length+' سؤالاً';$('#questions').innerHTML=list.length?list.map((q,i)=>card(q,i+1,false)).join(''):'<div class="empty">ماكو سؤال بهذا القسم حالياً. راح يظهر هنا من نضيف أسئلة موثقة من النسخ الوزارية.</div>';}
 function renderGlobal(){const t=$('#globalSearch').value.trim().toLowerCase();if(!t){$('#globalResultsPanel').hidden=true;return;}const list=visible().filter(q=>text(q).includes(t)).sort(order).slice(0,40);$('#globalResultsPanel').hidden=false;$('#globalResultsTitle').textContent='نتائج البحث ('+list.length+')';$('#globalResults').innerHTML=list.length?list.map((q,i)=>card(q,i+1,true)).join(''):'<div class="empty">ما لقينا سؤال مطابق.</div>';}
 let deferred;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('#install').hidden=false;});$('#install').onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;$('#install').hidden=true;}};if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'));
