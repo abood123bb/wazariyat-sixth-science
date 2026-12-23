@@ -659,7 +659,34 @@
           "label": "الأحياء — خارج العراق والمؤجلين 2015",
           "url": "https://darwinedu.net/exam/75/"
         }
-      ]
+      ],
+      "textbookFigures": [
+        {
+          "label": "الغشاء البلازمي — شكل 1-7",
+          "page": 14,
+          "figure": "1-7",
+          "url": "https://app.minhaji.net/download/4370"
+        },
+        {
+          "label": "النقل الفعال — شكل 1-20",
+          "page": 28,
+          "figure": "1-20",
+          "url": "https://app.minhaji.net/download/4370"
+        },
+        {
+          "label": "البلعمة والشرب الخلوي — شكل 1-21 (أ، ب)",
+          "page": 29,
+          "figure": "1-21",
+          "url": "https://app.minhaji.net/download/4370"
+        },
+        {
+          "label": "الإخراج الخلوي — شكل 1-22",
+          "page": 29,
+          "figure": "1-22",
+          "url": "https://app.minhaji.net/download/4370"
+        }
+      ],
+      "textbookFiguresNote": "مرجع الرسومات: كتاب الأحياء للسادس العلمي الصادر عن وزارة التربية العراقية، الطبعة الثانية عشرة 2025. الرسومات المعروضة داخل البطاقات إعادة رسم تعليمية مبسطة وليست صوراً مقتطعة من الكتاب؛ افتح رابط الكتاب لمشاهدة الشكل الأصلي."
     }
   ],
   "crossChecks": [
