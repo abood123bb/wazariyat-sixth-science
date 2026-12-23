@@ -41,23 +41,23 @@ function yearSourceDetails(s,year){
  return pages.length?'<details class="year-source"><summary>نسخ '+year+' المتاحة ('+pages.length+')</summary><div class="source-actions">'+linkButtons(pages.map(x=>[x.label,x.url]))+'</div></details>':'';
 }
 function textbookFigureDetails(s){
- const figures=s.textbookFigures||[];
- if(!figures.length)return '';
+ const figures=s.textbookFigures||[];if(!figures.length)return '';
  const groups=[...new Set(figures.map(x=>x.chapterName||'رسومات الكتاب'))];
- const groupMarkup=groups.map(group=>{
+ const groupMarkup=groups.map((group,index)=>{
   const rows=figures.filter(x=>(x.chapterName||'رسومات الكتاب')===group);
   const cards=rows.map(x=>{
-   const pdfPage=Number(x.pdfPage||Number(x.page)+1);
-   const image='./images/biology/page-'+String(pdfPage).padStart(3,'0')+'.webp';
-   const source=x.url||((s.officialBookUrl||s.diagramSampleUrl||'https://minhaji.net/download/4370')+'#page='+pdfPage);
-   return '<article class="figure-page"><div class="figure-page-head"><b>'+esc(x.label)+'</b><small>صفحة '+esc(x.page)+(x.figure&&x.figure!=='—'?' • شكل '+esc(x.figure):'')+'</small></div><a class="figure-scan-link" href="'+image+'" target="_blank" rel="noopener"><img src="'+image+'" alt="مسح ضوئي من كتاب الأحياء — '+esc(x.label)+' — صفحة '+esc(x.page)+'" loading="lazy" decoding="async"></a><a class="figure-original-link" href="'+esc(source)+'" target="_blank" rel="noopener">مرجع الصفحة الأصلية ↗</a></article>';
+   const images=x.imageCrops||[];
+   const source=x.url||((s.officialBookUrl||s.diagramSampleUrl||'https://minhaji.net/download/4370')+'#page='+(x.imageSourcePdfPage||x.pdfPage||Number(x.page)+1));
+   const imageMarkup=images.length?images.map((url,k)=>'<a class="figure-crop-link" href="'+esc(url)+'" target="_blank" rel="noopener"><img src="'+esc(url)+'" alt="'+esc(x.label)+' — قصاصة '+(k+1)+'" loading="lazy" decoding="async"></a>').join(''):'<p class="figure-pending">الصورة الأصلية قيد المعالجة</p>';
+   return '<article class="figure-card"><div class="figure-card-head"><b>'+esc(x.label)+'</b><small>صفحة '+esc(x.page)+(x.figure&&x.figure!=='—'?' • شكل '+esc(x.figure):'')+'</small></div><div class="figure-crops">'+imageMarkup+'</div><a class="figure-original-link" href="'+esc(source)+'" target="_blank" rel="noopener">فتح موضع الشكل في الكتاب ↗</a></article>';
   }).join('');
-  return '<details class="figure-chapter"><summary><b>'+esc(group)+'</b><small>'+rows.length+' صورة ممسوحة</small></summary><div class="figure-page-list">'+cards+'</div></details>';
+  return '<details class="figure-chapter" '+(index===0?'open':'')+'><summary><b>'+esc(group)+'</b><small>'+rows.length+' موضعاً مصوراً</small></summary><div class="figure-card-grid">'+cards+'</div></details>';
  }).join('');
- return '<details class="year-source textbook-figures"><summary>صور صفحات الرسومات من كتاب الوزارة ('+figures.length+')</summary><p class="textbook-figures-note">صور فعلية مستخرجة من صفحات نسخة كتاب الأحياء المرفقة، وليست نافذة PDF. اضغط الصورة لفتحها بحجمها الكامل.</p>'+groupMarkup+'</details>';
+ return '<section class="biology-figure-gallery"><div class="figure-gallery-title"><div><span>من كتاب الوزارة</span><h3>رسومات الأحياء الأصلية</h3></div><b>'+figures.length+' موضع</b></div><p class="textbook-figures-note">قصاصات مصوّرة من الأشكال والرسومات داخل صفحات الكتاب، مع رابط يرجع إلى الصفحة الأصلية.</p>'+groupMarkup+'</section>';
 }
 function sourcePanel(s){
- return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+textbookFigureDetails(s)+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
+ const figures=s.id==='biology'?textbookFigureDetails(s):'';
+ return figures+'<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
 }
 function renderSources(){
  const box=$('#sourceCatalog');box.innerHTML='';
