@@ -73,7 +73,7 @@ function card(q,n,global){
  const f=info(q),s=q.reportedStats||{},apps=q.appearances||[],sub=subjects.find(x=>x[0]===q.subject)?.[1]||q.subject;
  const kind=q.questionType||"short_answer",kindLabel=typeLabels[kind]||"سؤال وجواب";
  let ap=apps.slice().sort((a,b)=>Number(a.year)-Number(b.year)).map(a=>'<div class="appearance"><b>'+esc(a.year)+' — '+esc(a.round||a.sessionType||'نسخة غير محددة')+'</b><small><a href="'+esc(a.source||q.questionSource||'#')+'" target="_blank" rel="noopener">مصدر النسخة ↗</a></small>'+(a.questionVariant?'<p>'+esc(a.questionVariant)+'</p>':'')+(a.answerVariant?'<p><b>حل النسخة:</b> '+esc(a.answerVariant)+'</p>':'')+'</div>').join('');
- const sourceLine='<div class="answer-source">مصدر الجواب: <a href="'+esc(q.answerSource||'#')+'" target="_blank" rel="noopener">افتح المصدر ↗</a></div>';
+ const sourceLine='<div class="answer-source diagram-book-source">مصدر الجواب: <a href="'+esc(q.answerSource||'#')+'" target="_blank" rel="noopener">افتح المصدر ↗</a></div>';
  let answerMarkup='';
  if(kind==="reading_passage"&&Array.isArray(q.subQuestions)){
    const sub=q.subQuestions.map((item,i)=>'<div class="subqa"><div class="subq">'+esc(item.question)+'</div>'+(item.questionArabic?'<div class="translation"><b>ترجمة السؤال</b><p>'+esc(item.questionArabic)+'</p></div>':'')+'<div class="suba"><b>Answer:</b> '+esc(item.answer)+'</div>'+(item.answerArabic?'<div class="translation"><b>ترجمة الجواب</b><p>'+esc(item.answerArabic)+'</p></div>':'')+'</div>').join('');
