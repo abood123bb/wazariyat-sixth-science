@@ -43,8 +43,17 @@ function yearSourceDetails(s,year){
 function textbookFigureDetails(s){
  const figures=s.textbookFigures||[];
  if(!figures.length)return '';
- const links=figures.map(x=>[x.label+' — صفحة '+x.page+'، شكل '+x.figure,x.url]);
- return '<details class="year-source textbook-figures"><summary>رسومات كتاب الوزارة ('+figures.length+')</summary><div class="source-actions">'+linkButtons(links)+'</div><small class="textbook-figures-note">'+esc(s.textbookFiguresNote||'')+'</small></details>';
+ const groups=[...new Set(figures.map(x=>x.chapterName||'رسومات الكتاب'))];
+ const groupMarkup=groups.map(group=>{
+  const rows=figures.filter(x=>(x.chapterName||'رسومات الكتاب')===group);
+  const cards=rows.map(x=>{
+   const pdfPage=Number(x.pdfPage||Number(x.page)+1);
+   const url=x.url||((s.officialBookUrl||s.diagramSampleUrl||'https://minhaji.net/download/4370')+'#page='+pdfPage);
+   return '<details class="figure-page"><summary><span>'+esc(x.label)+'</span><small>صفحة '+esc(x.page)+(x.figure&&x.figure!=='—'?' • شكل '+esc(x.figure):'')+'</small></summary><iframe src="'+esc(url)+'" title="'+esc(x.label)+' — صفحة '+esc(x.page)+'" loading="lazy"></iframe><a href="'+esc(url)+'" target="_blank" rel="noopener">فتح الصفحة الأصلية كاملة ↗</a></details>';
+  }).join('');
+  return '<details class="figure-chapter"><summary><b>'+esc(group)+'</b><small>'+rows.length+' موضعاً من الكتاب</small></summary><div class="figure-page-list">'+cards+'</div></details>';
+ }).join('');
+ return '<details class="year-source textbook-figures"><summary>رسومات وأشكال كتاب الوزارة ('+figures.length+')</summary><p class="textbook-figures-note">'+esc(s.textbookFiguresNote||'')+'</p>'+groupMarkup+'</details>';
 }
 function sourcePanel(s){
  return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+textbookFigureDetails(s)+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
