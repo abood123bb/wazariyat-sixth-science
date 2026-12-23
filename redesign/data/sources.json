@@ -350,9 +350,9 @@
       "mlazemnaUrl": "https://mlazemna.com/allqos/",
       "blankSampleUrl": "https://karraraliraqii.blogspot.com/2024/06/blog-post_23.html",
       "blankAnswerSourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
-      "diagramSampleUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
-      "diagramSampleLabel": "رسومات الأحياء: الشرب الخلوي والنقل الفعال والإخراج الخلوي والالتقام",
-      "diagramNote": "الرسومات المعروضة داخل التطبيق إعادة رسم تعليمية مبسطة للتدريب على التأشير؛ قائمة الظهورات مأخوذة من ملزمة تعليمية ثانوية وليست سجلاً رسمياً من مركز الفحص.",
+      "diagramSampleUrl": "https://minhaji.net/download/4370",
+      "diagramSampleLabel": "كتاب الأحياء الرسمي — رسومات الفصل الأول (الأشكال 1-7 و1-20 إلى 1-22)",
+      "diagramNote": "الرسومات الظاهرة داخل البطاقات إعادة رسم تعليمية للتدريب، وأضيف رابط مرجعي إلى مواضع الأشكال الأصلية في كتاب الأحياء الصادر عن وزارة التربية العراقية (الطبعة الثانية عشرة 2025). لا تُنسب الرسومات المبسطة إلى الكتاب.",
       "year2025Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
@@ -374,7 +374,9 @@
       ],
       "yearsWithoutAppearanceRecords": [],
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
-      "year2026Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2026"
+      "year2026Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2026",
+      "officialBookUrl": "https://minhaji.net/download/4370",
+      "officialBookEdition": "الطبعة الثانية عشرة 2025؛ كتاب وزارة التربية / المديرية العامة للمناهج. يُستخدم كرابط مرجعي للرسومات؛ تحقّق من تحديثات 2026–2027 قبل اعتماد أي شكل."
     }
   ],
   "crossChecks": [
