@@ -377,17 +377,16 @@
       "subject": "physics",
       "concept": "الفيزياء الحديثة — الظاهرة الكهروضوئية ونافذة الكوارتز",
       "question": "علّل: عادةً يُفضّل استعمال خلية كهروضوئية نافذتها من الكوارتز بدلاً من الزجاج في تجربة الظاهرة الكهروضوئية.",
-      "answer": "لأن الكوارتز يسمح بمرور الأشعة فوق البنفسجية إضافةً إلى الضوء المرئي، بينما يمتص الزجاج معظم الأشعة فوق البنفسجية؛ وبذلك يكون مدى الترددات التي يمكن استعمالها في التجربة أوسع.",
-      "answerType": "جواب مطابق لمرجع تعليمي معزز بمصدر مستقل — ليس ملف جواب وزاري رسمي",
+      "answer": "لأن الكوارتز يسمح بمرور الأشعة فوق البنفسجية إضافةً إلى الضوء المرئي، مما يتيح استخدام مدى أوسع من الترددات في التجربة.",
+      "answerType": "إجابة منشورة في Wahid.AI ومراجعة مع مصدر تعليمي مستقل؛ ليست جواب PDF رسمي من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 15,
-        "yearsPresent": 6,
-        "yearRange": "2018–2026",
-        "sourceName": "مدرّسي",
-        "sourceUrl": "https://mudarsi.com/lessons/s6-physics/6-3",
-        "basis": "أسئلة درس الظاهرة الكهروضوئية عبر السنوات",
-        "statKind": "lesson_volume"
+        "questionCount": 8,
+        "yearsPresent": 8,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/64ae46a8",
+        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
       },
       "exactRepeatStats": {
         "count": 9,
@@ -395,31 +394,80 @@
         "sourceUrl": "https://wahid.ai/q/physics/64ae46a8",
         "note": "المنصة الأخرى تحصي هذا السؤال نفسه 9 مرات؛ نطاقها التاريخي أوسع من نطاق التطبيق."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/lessons/s6-physics/6-3",
+      "questionSource": "https://wahid.ai/q/physics/64ae46a8",
       "answerSource": "https://wahid.ai/q/physics/64ae46a8",
       "appearances": [
         {
-          "year": 2025,
-          "round": "الدور الثالث",
+          "year": 2014,
+          "round": "الدور الأول — الأنبار",
           "track": "العلمي",
-          "source": "https://mudarsi.com/lessons/s6-physics/6-3",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
           "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "question indexed by Mudarsi; answer independently cross-checked with Wahid.AI"
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         },
         {
           "year": 2017,
-          "round": "الدور الثالث",
+          "round": "الدور الثاني — أسئلة الموصل",
           "track": "العلمي",
-          "source": "https://www.scribd.com/document/1033376324/وزاريات-الفيزياء-السادس-العلمي",
-          "answerSource": "https://www.scribd.com/document/1033376324/وزاريات-الفيزياء-السادس-العلمي",
-          "sourceType": "older scan/transcription; same question and answer wording"
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول — خارج القطر — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التكميلي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64ae46a8",
+          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
+          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "15 سؤالاً في درس الظاهرة الكهروضوئية عبر 6 سنوات بحسب مدرّسي؛ وواحد Wahid.AI يذكر أن هذا السؤال بعينه تكرر 9 مرات في أرشيفه. لا نخلط إحصاء الدرس مع عدّ النص الحرفي. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
-      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ.",
-      "questionType": "short_answer"
+      "frequencyNote": "تكرار موثق بصيغ متقاربة: 8 ظهورات ضمن 2014–2026.",
+      "frequencyReviewNote": "تم استبدال إحصاء الدرس العام بقائمة الظهورات التفصيلية للسؤال نفسه، بعد استبعاد النسخ خارج نطاق 2014–2026.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع مصدر تعليمي مستقل، والمصدر ليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "physics-pn-depletion-region",
@@ -11445,95 +11493,6 @@
         }
       ],
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
-    },
-    {
-      "id": "wahid-physics-64ae46a8",
-      "subject": "physics",
-      "concept": "الظاهرة الكهروضوئية — سبب استخدام نافذة الكوارتز",
-      "question": "علّل: عادةً يُفضّل استعمال خلية كهروضوئية نافذتها من الكوارتز بدلاً من الزجاج في تجربة الظاهرة الكهروضوئية.",
-      "answer": "لأن الكوارتز يسمح بمرور الأشعة فوق البنفسجية إضافةً إلى الضوء المرئي، مما يتيح استخدام مدى أوسع من الترددات في التجربة.",
-      "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
-      "questionType": "reasoning",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 8,
-        "yearsPresent": 8,
-        "yearRange": "2014–2023",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/physics/64ae46a8",
-        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/physics/64ae46a8",
-      "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-      "appearances": [
-        {
-          "year": 2014,
-          "round": "الدور الأول — الأنبار",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2015,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثاني — أسئلة الموصل",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول — خارج القطر — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني — التكميلي — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2021,
-          "round": "الدور التمهيدي — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2022,
-          "round": "الدور التمهيدي — التطبيقي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث — التكميلي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/physics/64ae46a8",
-          "answerSource": "https://wahid.ai/q/physics/64ae46a8",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        }
-      ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 8 ظهورات ضمن 2014–2026."
     },
     {
       "id": "wahid-physics-0288f6cb",
