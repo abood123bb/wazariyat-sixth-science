@@ -54,7 +54,7 @@ def main():
         if n not in cache and 1<=n<=len(doc): cache[n]=regions_for_page(doc[n-1])
         return cache.get(n)
     records=bio.get('textbookFigures',[]);total=0
-    for item in records:
+    for record_index,item in enumerate(records,1):
         candidates=list(dict.fromkeys([int(item.get('pdfPage') or int(item['page'])+1),int(item['page'])]))
         options=[(result(n)[2],n) for n in candidates if result(n)]
         if not options: item['imageCrops']=[];continue
@@ -67,7 +67,7 @@ def main():
             if x1-x0>width*.88 and y0<height*.12 and y1-y0>height*.30:
                 y1=min(y1,int(height*.43))
             crop=Image.fromarray(rgb[y0:y1,x0:x1]);crop.thumbnail((1200,1200),Image.Resampling.LANCZOS)
-            name=f'figure-p{chosen:03d}-{idx:02d}.webp'
+            name=f'figure-{record_index:03d}-p{chosen:03d}-{idx:02d}.webp'
             crop.save(out/name,'WEBP',quality=88,method=6)
             images.append(f'./images/biology/figures/{name}');total+=1
         item['imageCrops']=images;item['imageSourcePdfPage']=chosen
