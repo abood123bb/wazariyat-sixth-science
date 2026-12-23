@@ -15831,6 +15831,195 @@
         "السوط"
       ],
       "diagramNote": "رسم توضيحي للتدريب على سؤال 2021 الوزاري؛ ركّز على إظهار المنطقة النووية بوضوح."
+    },
+    {
+      "id": "biology-diagram-simple-cuboidal-epithelium",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — النسيج الظهاري المكعبي البسيط",
+      "question": "ارسم مع التأشير: النسيج الظهاري المكعبي البسيط.",
+      "answer": "التأشيرات: 1) طبقة واحدة من خلايا مكعبة. 2) نواة خلية. 3) الغشاء القاعدي. 4) اللمعة أو السطح الحر.",
+      "answerType": "رسم توضيحي للتدريب على سؤال وزاري؛ ليس صورة أصلية من ورقة الامتحان.",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2022",
+        "sourceName": "مدرّسي — أرشيف الأسئلة الوزارية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+        "basis": "نص سؤال الرسم مذكور في أرشيف السنة/الفصل، والرسم المعروض توضيحي ثانوي.",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني — الإحيائي — س4/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        }
+      ],
+      "frequencyNote": "2 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-simple-cuboidal-epithelium.svg",
+      "diagramLabels": [
+        "طبقة واحدة من خلايا مكعبة",
+        "النواة",
+        "الغشاء القاعدي",
+        "اللمعة"
+      ],
+      "diagramNote": "سؤال الرسم ظهر ضمن خيارات 2020 الدور الأول، وورد مستقلاً في 2022 الدور الثاني الإحيائي. الرسم الحالي مخطط توضيحي للتدريب."
+    },
+    {
+      "id": "biology-diagram-stratified-cuboidal-epithelium",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — النسيج الظهاري المطبق المكعبي",
+      "question": "ارسم مع التأشير: النسيج الظهاري المطبق المكعبي.",
+      "answer": "التأشيرات: 1) طبقتان أو أكثر من الخلايا المكعبة. 2) الأنوية. 3) الغشاء القاعدي. 4) اللمعة.",
+      "answerType": "رسم توضيحي للتدريب على سؤال وزاري؛ ليس صورة أصلية من ورقة الامتحان.",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الأسئلة الوزارية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+        "basis": "نص سؤال الرسم مذكور في أرشيف السنة/الفصل، والرسم المعروض توضيحي ثانوي.",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س2/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        }
+      ],
+      "frequencyNote": "1 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-stratified-cuboidal-epithelium.svg",
+      "diagramLabels": [
+        "طبقات الخلايا المكعبة",
+        "الأنوية",
+        "الغشاء القاعدي",
+        "اللمعة"
+      ],
+      "diagramNote": "السؤال وارد في 2025 الدور الثاني. الرسم الحالي مخطط توضيحي للتدريب."
+    },
+    {
+      "id": "biology-diagram-stratified-columnar-epithelium",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — النسيج الظهاري المطبق العمودي",
+      "question": "ارسم مع التأشير: النسيج الظهاري المطبق العمودي.",
+      "answer": "التأشيرات: 1) الخلايا السطحية العمودية. 2) الطبقات القاعدية. 3) الأنوية. 4) الغشاء القاعدي. 5) اللمعة.",
+      "answerType": "رسم توضيحي للتدريب على سؤال وزاري؛ ليس صورة أصلية من ورقة الامتحان.",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الأسئلة الوزارية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+        "basis": "نص سؤال الرسم مذكور في أرشيف السنة/الفصل، والرسم المعروض توضيحي ثانوي.",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س2/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-2",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        }
+      ],
+      "frequencyNote": "1 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-stratified-columnar-epithelium.svg",
+      "diagramLabels": [
+        "الخلايا السطحية العمودية",
+        "الطبقات القاعدية",
+        "الأنوية",
+        "الغشاء القاعدي",
+        "اللمعة"
+      ],
+      "diagramNote": "السؤال وارد في 2026 الدور الثاني. الرسم الحالي مخطط توضيحي للتدريب."
+    },
+    {
+      "id": "biology-diagram-alternation-generations",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات — مخطط تعاقب الأجيال",
+      "question": "وضّح مخطط تعاقب الأجيال في تكاثر النبات.",
+      "answer": "الطور البوغي (2n) يُنتج الأبواغ (n) بالانقسام الاختزالي. تنبت الأبواغ لتكوّن الطور المشيجي (n)، الذي يُنتج الأمشاج (n) بالانقسام المتساوي. تتحد الأمشاج بالإخصاب لتكوين اللاقحة (2n)، التي تنمو إلى طور بوغي جديد.",
+      "answerType": "رسم توضيحي للتدريب على سؤال وزاري؛ ليس صورة أصلية من ورقة الامتحان.",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2022–2026",
+        "sourceName": "مدرّسي — أرشيف الأسئلة الوزارية",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+        "basis": "نص سؤال الرسم مذكور في أرشيف السنة/الفصل، والرسم المعروض توضيحي ثانوي.",
+        "statKind": "diagram_appearance"
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — الإحيائي — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — س5/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/biology/chapter/s6-biology-3",
+          "sourceType": "نص سؤال وزاري كما نشره مدرّسي"
+        }
+      ],
+      "frequencyNote": "3 ظهور/نسخ موثقة في أرشيف الأسئلة الوزارية؛ لا تُنسب الإجابة أو الرسم إلى مركز الفحص.",
+      "questionType": "diagram",
+      "diagramImage": "./diagrams/biology-alternation-of-generations.svg",
+      "diagramLabels": [
+        "الطور البوغي (2n)",
+        "الانقسام الاختزالي",
+        "الأبواغ (n)",
+        "الطور المشيجي (n)",
+        "الأمشاج (n)",
+        "الإخصاب",
+        "اللاقحة (2n)"
+      ],
+      "diagramNote": "مخطط تعاقب الأجيال ورد في 2022 الدور الثاني، و2023 الدور الثالث، و2026 الدور الأول. المخطط الحالي توضيحي."
     }
   ],
   "syllabusUpdate": {
