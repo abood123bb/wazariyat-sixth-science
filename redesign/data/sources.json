@@ -662,37 +662,1267 @@
       ],
       "textbookFigures": [
         {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 7,
+          "pdfPage": 8,
           "label": "تركيب الغشاء البلازمي",
-          "page": 14,
-          "figure": "1-7",
+          "figure": "1-1",
+          "url": "https://minhaji.net/download/4370#page=8"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 9,
+          "pdfPage": 10,
+          "label": "مقارنة الخلايا والكائنات المجهرية",
+          "figure": "1-2",
+          "url": "https://minhaji.net/download/4370#page=10"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 10,
+          "pdfPage": 11,
+          "label": "تدرج التنظيم الحيوي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=11"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 11,
+          "pdfPage": 12,
+          "label": "تركيب الخلية بدائية النواة",
+          "figure": "1-4",
+          "url": "https://minhaji.net/download/4370#page=12"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 12,
+          "pdfPage": 13,
+          "label": "الخلايا النباتية والحيوانية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=13"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 13,
+          "pdfPage": 14,
+          "label": "مقارنة الخلية النباتية والحيوانية",
+          "figure": "1-6",
           "url": "https://minhaji.net/download/4370#page=14"
         },
         {
-          "label": "النقل الفعال",
-          "page": 28,
-          "figure": "1-20",
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 14,
+          "pdfPage": 15,
+          "label": "تركيب الخلية والغشاء البلازمي",
+          "figure": "1-7",
+          "url": "https://minhaji.net/download/4370#page=15"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 16,
+          "pdfPage": 17,
+          "label": "الشبكة الإندوبلازمية وجهاز كولجي",
+          "figure": "1-8",
+          "url": "https://minhaji.net/download/4370#page=17"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 17,
+          "pdfPage": 18,
+          "label": "المايتوكوندريا",
+          "figure": "1-9",
+          "url": "https://minhaji.net/download/4370#page=18"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 18,
+          "pdfPage": 19,
+          "label": "البلاستيدات الخضراء",
+          "figure": "1-10",
+          "url": "https://minhaji.net/download/4370#page=19"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 19,
+          "pdfPage": 20,
+          "label": "مكونات الخلية والعضيات",
+          "figure": "1-12",
+          "url": "https://minhaji.net/download/4370#page=20"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 20,
+          "pdfPage": 21,
+          "label": "الهيكل الخلوي والأنابيب الدقيقة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=21"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 21,
+          "pdfPage": 22,
+          "label": "الجسيم المركزي والأنيبيبات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=22"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 22,
+          "pdfPage": 23,
+          "label": "تركيب النواة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=23"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 23,
+          "pdfPage": 24,
+          "label": "الغلاف النووي والنوية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=24"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 24,
+          "pdfPage": 25,
+          "label": "الكروموسومات والكروماتين",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=25"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 26,
+          "pdfPage": 27,
+          "label": "الانتشار والأسموزية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=27"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 27,
+          "pdfPage": 28,
+          "label": "محاليل الخلايا وتأثيرها",
+          "figure": "—",
           "url": "https://minhaji.net/download/4370#page=28"
         },
         {
-          "label": "البلعمة / الأكل الخلوي",
-          "page": 29,
-          "figure": "1-21 (أ)",
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 28,
+          "pdfPage": 29,
+          "label": "تأثير المحاليل في الخلايا",
+          "figure": "1-19",
           "url": "https://minhaji.net/download/4370#page=29"
         },
         {
-          "label": "الشرب الخلوي",
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
           "page": 29,
-          "figure": "1-21 (ب)",
-          "url": "https://minhaji.net/download/4370#page=29"
+          "pdfPage": 30,
+          "label": "النقل الفعال والبلعمة والشرب الخلوي",
+          "figure": "1-20 و1-21",
+          "url": "https://minhaji.net/download/4370#page=30"
         },
         {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 30,
+          "pdfPage": 31,
           "label": "الإخراج الخلوي",
-          "page": 29,
           "figure": "1-22",
-          "url": "https://minhaji.net/download/4370#page=29"
+          "url": "https://minhaji.net/download/4370#page=31"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 32,
+          "pdfPage": 33,
+          "label": "التنفس الخلوي الهوائي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=33"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 33,
+          "pdfPage": 34,
+          "label": "مراحل التنفس الخلوي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=34"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 36,
+          "pdfPage": 37,
+          "label": "مراحل الانقسام الخيطي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=37"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 37,
+          "pdfPage": 38,
+          "label": "أطوار الانقسام الخيطي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=38"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 38,
+          "pdfPage": 39,
+          "label": "الانقسام الاختزالي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=39"
+        },
+        {
+          "chapter": 1,
+          "chapterName": "الفصل الأول — الخلية",
+          "page": 39,
+          "pdfPage": 40,
+          "label": "مراحل الانقسام الاختزالي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=40"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 53,
+          "pdfPage": 54,
+          "label": "الأنسجة النباتية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=54"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 54,
+          "pdfPage": 55,
+          "label": "تركيب الساق والأنسجة الوعائية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=55"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 55,
+          "pdfPage": 56,
+          "label": "النسيج البرنكيمي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=56"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 56,
+          "pdfPage": 57,
+          "label": "النسيج الإسكلرنشيمي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=57"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 57,
+          "pdfPage": 58,
+          "label": "الخشب واللحاء",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=58"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 59,
+          "pdfPage": 60,
+          "label": "الأنسجة الطلائية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=60"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 60,
+          "pdfPage": 61,
+          "label": "النسيج الطلائي الحرشفي والمكعبي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=61"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 61,
+          "pdfPage": 62,
+          "label": "النسيج الطلائي العمودي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=62"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 62,
+          "pdfPage": 63,
+          "label": "النسيج الطلائي الطبقي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=63"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 63,
+          "pdfPage": 64,
+          "label": "النسيج الطلائي الانتقالي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=64"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 64,
+          "pdfPage": 65,
+          "label": "أنواع الأنسجة الطلائية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=65"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 67,
+          "pdfPage": 68,
+          "label": "النسيج الضام ومكوناته",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=68"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 68,
+          "pdfPage": 69,
+          "label": "تصنيف الأنسجة الضامة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=69"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 69,
+          "pdfPage": 70,
+          "label": "النسيج الضام الرخو والكثيف",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=70"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 70,
+          "pdfPage": 71,
+          "label": "الغضاريف والأنسجة الدهنية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=71"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 71,
+          "pdfPage": 72,
+          "label": "النسيج الغضروفي والعظمي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=72"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 72,
+          "pdfPage": 73,
+          "label": "تركيب العظم والغضروف",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=73"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 73,
+          "pdfPage": 74,
+          "label": "العظم الكثيف والإسفنجي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=74"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 74,
+          "pdfPage": 75,
+          "label": "تركيب العظم ومقاطع نسيجية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=75"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 75,
+          "pdfPage": 76,
+          "label": "مكونات الدم وخلايا الدم",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=76"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 78,
+          "pdfPage": 79,
+          "label": "الأنسجة العضلية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=79"
+        },
+        {
+          "chapter": 2,
+          "chapterName": "الفصل الثاني — الأنسجة",
+          "page": 80,
+          "pdfPage": 81,
+          "label": "أنواع الأنسجة العضلية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=81"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 87,
+          "pdfPage": 88,
+          "label": "مقدمة التكاثر في النباتات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=88"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 90,
+          "pdfPage": 91,
+          "label": "تكوين الأمشاج الذكرية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=91"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 91,
+          "pdfPage": 92,
+          "label": "تكوين البويضات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=92"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 92,
+          "pdfPage": 93,
+          "label": "تركيب المبيض والجريب",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=93"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 93,
+          "pdfPage": 94,
+          "label": "التكاثر في البكتيريا",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=94"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 94,
+          "pdfPage": 95,
+          "label": "التكاثر الفيروسي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=95"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 95,
+          "pdfPage": 96,
+          "label": "الانشطار الثنائي في البكتيريا",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=96"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 96,
+          "pdfPage": 97,
+          "label": "الاقتران والتحول الوراثي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=97"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 97,
+          "pdfPage": 98,
+          "label": "التكاثر في البراميسيوم",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=98"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 98,
+          "pdfPage": 99,
+          "label": "دورة حياة البراميسيوم",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=99"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 99,
+          "pdfPage": 100,
+          "label": "الاقتران في الكائنات وحيدة الخلية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=100"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 100,
+          "pdfPage": 101,
+          "label": "التكاثر في اليوغلينا",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=101"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 102,
+          "pdfPage": 103,
+          "label": "التكاثر في الفطريات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=103"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 103,
+          "pdfPage": 104,
+          "label": "تعاقب الأجيال",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=104"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 104,
+          "pdfPage": 105,
+          "label": "التكاثر في النباتات اللازهرية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=105"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 105,
+          "pdfPage": 106,
+          "label": "دورة حياة السرخس",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=106"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 106,
+          "pdfPage": 107,
+          "label": "التكاثر في النباتات الزهرية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=107"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 107,
+          "pdfPage": 108,
+          "label": "تركيب الزهرة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=108"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 110,
+          "pdfPage": 111,
+          "label": "تكوين الكيس الجنيني",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=111"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 111,
+          "pdfPage": 112,
+          "label": "تكوين حبوب اللقاح والكيس الجنيني",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=112"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 114,
+          "pdfPage": 115,
+          "label": "مراحل الإخصاب وتكوين الجنين",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=115"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 115,
+          "pdfPage": 116,
+          "label": "تكوين البذور والثمار",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=116"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 116,
+          "pdfPage": 117,
+          "label": "أنواع الثمار والبذور",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=117"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 117,
+          "pdfPage": 118,
+          "label": "تركيب البذرة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=118"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 120,
+          "pdfPage": 121,
+          "label": "التلقيح في النباتات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=121"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 121,
+          "pdfPage": 122,
+          "label": "التكاثر في البرمائيات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=122"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 122,
+          "pdfPage": 123,
+          "label": "الجهاز التناسلي في الأسماك",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=123"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 123,
+          "pdfPage": 124,
+          "label": "التكاثر في الضفادع",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=124"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 124,
+          "pdfPage": 125,
+          "label": "الجهاز التناسلي الذكري",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=125"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 126,
+          "pdfPage": 127,
+          "label": "تركيب الخصية والحيوان المنوي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=127"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 127,
+          "pdfPage": 128,
+          "label": "تركيب الحيوان المنوي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=128"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 128,
+          "pdfPage": 129,
+          "label": "الجهاز التناسلي الأنثوي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=129"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 130,
+          "pdfPage": 131,
+          "label": "مراحل الدورة المبيضية والرحمية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=131"
+        },
+        {
+          "chapter": 3,
+          "chapterName": "الفصل الثالث — التكاثر",
+          "page": 131,
+          "pdfPage": 132,
+          "label": "الدورة الشهرية والتغيرات المبيضية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=132"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 143,
+          "pdfPage": 144,
+          "label": "مقدمة التكوين الجنيني",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=144"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 144,
+          "pdfPage": 145,
+          "label": "مفهوم علم الأجنة ومشتقات الأنسجة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=145"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 145,
+          "pdfPage": 146,
+          "label": "مراحل التكوين الجنيني",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=146"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 146,
+          "pdfPage": 147,
+          "label": "نظرية تكوين الجنين",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=147"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 151,
+          "pdfPage": 152,
+          "label": "التشوهات الخلقية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=152"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 152,
+          "pdfPage": 153,
+          "label": "التوائم المتماثلة وغير المتماثلة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=153"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 153,
+          "pdfPage": 154,
+          "label": "مراحل تكوين التوائم",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=154"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 154,
+          "pdfPage": 155,
+          "label": "الخلايا الجذعية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=155"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 156,
+          "pdfPage": 157,
+          "label": "تحديد الجنس وتطور الجنين",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=157"
+        },
+        {
+          "chapter": 4,
+          "chapterName": "الفصل الرابع — التكوين الجنيني",
+          "page": 157,
+          "pdfPage": 158,
+          "label": "تحديد الجنس في الثدييات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=158"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 167,
+          "pdfPage": 168,
+          "label": "الصفات الوراثية وشجرة النسب",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=168"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 168,
+          "pdfPage": 169,
+          "label": "مخطط شجرة النسب",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=169"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 170,
+          "pdfPage": 171,
+          "label": "التهجين والصفات الوراثية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=171"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 171,
+          "pdfPage": 172,
+          "label": "التلقيح في نبات البازلاء",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=172"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 172,
+          "pdfPage": 173,
+          "label": "نتائج تجارب مندل",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=173"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 174,
+          "pdfPage": 175,
+          "label": "التهجين الأحادي وتكوين الأمشاج",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=175"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 176,
+          "pdfPage": 177,
+          "label": "الوراثة والسيادة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=177"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 177,
+          "pdfPage": 178,
+          "label": "الانعزال وتوزيع العوامل الوراثية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=178"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 179,
+          "pdfPage": 180,
+          "label": "مربع بانيت والتهجين",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=180"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 180,
+          "pdfPage": 181,
+          "label": "التهجين الاختباري والرجعي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=181"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 181,
+          "pdfPage": 182,
+          "label": "توزيع العوامل الوراثية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=182"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 182,
+          "pdfPage": 183,
+          "label": "التهجين الثنائي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=183"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 183,
+          "pdfPage": 184,
+          "label": "الارتباط الوراثي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=184"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 184,
+          "pdfPage": 185,
+          "label": "الكروموسومات والجينات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=185"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 185,
+          "pdfPage": 186,
+          "label": "الوراثة المرتبطة بالجنس",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=186"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 187,
+          "pdfPage": 188,
+          "label": "أنماط الوراثة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=188"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 188,
+          "pdfPage": 189,
+          "label": "الوراثة المشتركة والسيادة غير التامة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=189"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 189,
+          "pdfPage": 190,
+          "label": "الصفات المرتبطة بالكروموسومات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=190"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 190,
+          "pdfPage": 191,
+          "label": "فصائل الدم والوراثة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=191"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 191,
+          "pdfPage": 192,
+          "label": "الوراثة متعددة الجينات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=192"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 192,
+          "pdfPage": 193,
+          "label": "الوراثة في النباتات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=193"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 193,
+          "pdfPage": 194,
+          "label": "التهجين والصفات الكمية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=194"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 194,
+          "pdfPage": 195,
+          "label": "التفاعل الجيني",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=195"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 195,
+          "pdfPage": 196,
+          "label": "الوراثة والصفات المتعددة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=196"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 196,
+          "pdfPage": 197,
+          "label": "فصائل الدم والتراكيب الوراثية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=197"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 198,
+          "pdfPage": 199,
+          "label": "الصفات الوراثية في الحيوانات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=199"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 199,
+          "pdfPage": 200,
+          "label": "الطفرات الوراثية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=200"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 200,
+          "pdfPage": 201,
+          "label": "الطفرات والتباين الوراثي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=201"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 201,
+          "pdfPage": 202,
+          "label": "أنواع الطفرات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=202"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 202,
+          "pdfPage": 203,
+          "label": "الطفرات الجينية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=203"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 204,
+          "pdfPage": 205,
+          "label": "أنماط انتقال الصفات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=205"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 205,
+          "pdfPage": 206,
+          "label": "شجرة النسب وتحليل الوراثة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=206"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 206,
+          "pdfPage": 207,
+          "label": "الاختلافات الوراثية والصفات الجسمية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=207"
+        },
+        {
+          "chapter": 5,
+          "chapterName": "الفصل الخامس — الوراثة",
+          "page": 207,
+          "pdfPage": 208,
+          "label": "الصفات الوراثية والجدول المقارن",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=208"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 208,
+          "pdfPage": 209,
+          "label": "الكروموسومات وتركيبها",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=209"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 209,
+          "pdfPage": 210,
+          "label": "النمط النووي والكروموسومات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=210"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 211,
+          "pdfPage": 212,
+          "label": "تركيب DNA",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=212"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 212,
+          "pdfPage": 213,
+          "label": "بنية DNA واللولب المزدوج",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=213"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 213,
+          "pdfPage": 214,
+          "label": "النيوكليوتيدات وتركيب DNA",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=214"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 214,
+          "pdfPage": 215,
+          "label": "القواعد النيتروجينية",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=215"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 217,
+          "pdfPage": 218,
+          "label": "تضاعف DNA",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=218"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 218,
+          "pdfPage": 219,
+          "label": "آلية تضاعف DNA",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=219"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 219,
+          "pdfPage": 220,
+          "label": "النسخ وتكوين RNA",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=220"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 220,
+          "pdfPage": 221,
+          "label": "أنواع RNA والترجمة",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=221"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 221,
+          "pdfPage": 222,
+          "label": "التعبير الجيني",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=222"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 222,
+          "pdfPage": 223,
+          "label": "تقنية DNA المعاد الاتحاد والإنزيمات",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=223"
+        },
+        {
+          "chapter": 6,
+          "chapterName": "الفصل السادس — الأحياء الجزيئي",
+          "page": 223,
+          "pdfPage": 224,
+          "label": "تطبيقات وتقنيات الأحياء الجزيئي",
+          "figure": "—",
+          "url": "https://minhaji.net/download/4370#page=224"
         }
       ],
-      "textbookFiguresNote": "الصفحة بحسب ترقيم نسخة PDF المتاحة؛ تفتح رابطاً إلى موضع الشكل في كتاب وزارة التربية، الطبعة 12/2025. البطاقات تعرض حالياً رسوماً SVG تعليمية مبسطة وليست قصاصات أصلية من الكتاب.",
+      "textbookFiguresNote": "فهرس موسع لصفحات الأشكال والرسومات التوضيحية في كتاب الوزارة المرفق (228 صفحة PDF). رقم الصفحة في القائمة هو رقم الصفحة المطبوع أسفل الكتاب؛ عارض الصفحة يستخدم رقم صفحة PDF الصحيح (الصفحة المطبوعة + 1). افتح كل بند لعرض صفحة الكتاب الأصلية كاملة، ويمكن تكبيرها من عارض PDF.",
       "year2016ArchivePages": [
         {
           "label": "الأحياء — التمهيدي 2016",
@@ -902,7 +2132,8 @@
           "label": "الأحياء — الدور الخاص (الدخول الشامل) 2026",
           "url": "https://darwinedu.net/exam/314/"
         }
-      ]
+      ],
+      "textbookBookSource": "ملف المستخدم المرفق: كتاب الطالب لمادة الأحياء للصف السادس العلمي.pdf، 228 صفحة PDF."
     }
   ],
   "crossChecks": [
