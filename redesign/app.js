@@ -70,7 +70,7 @@ function renderSources(){
  }
  (sources?.subjects||[]).forEach(s=>{
   const a=document.createElement('details');a.className='source-card';
-  a.innerHTML='<summary><b>'+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+textbookFigureDetails(s)+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('');
+  a.innerHTML='<summary><b>'+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('');
   box.append(a);
  });
 }
