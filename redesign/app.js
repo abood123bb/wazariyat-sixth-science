@@ -39,8 +39,14 @@ function yearSourceDetails(s,year){
  const pages=s['year'+year+'ArchivePages']||[];
  return pages.length?'<details class="year-source"><summary>نسخ '+year+' المتاحة ('+pages.length+')</summary><div class="source-actions">'+linkButtons(pages.map(x=>[x.label,x.url]))+'</div></details>':'';
 }
+function textbookFigureDetails(s){
+ const figures=s.textbookFigures||[];
+ if(!figures.length)return '';
+ const links=figures.map(x=>[x.label+' — صفحة '+x.page+'، شكل '+x.figure,x.url]);
+ return '<details class="year-source textbook-figures"><summary>رسومات كتاب الوزارة ('+figures.length+')</summary><div class="source-actions">'+linkButtons(links)+'</div><small class="textbook-figures-note">'+esc(s.textbookFiguresNote||'')+'</small></details>';
+}
 function sourcePanel(s){
- return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+yearSourceDetails(s,2014)+yearSourceDetails(s,2015)+'</details>';
+ return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+textbookFigureDetails(s)+yearSourceDetails(s,2014)+yearSourceDetails(s,2015)+'</details>';
 }
 function renderSources(){
  const box=$('#sourceCatalog');box.innerHTML='';
@@ -53,7 +59,7 @@ function renderSources(){
  }
  (sources?.subjects||[]).forEach(s=>{
   const a=document.createElement('details');a.className='source-card';
-  a.innerHTML='<summary><b>'+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+yearSourceDetails(s,2014)+yearSourceDetails(s,2015);
+  a.innerHTML='<summary><b>'+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+textbookFigureDetails(s)+yearSourceDetails(s,2014)+yearSourceDetails(s,2015);
   box.append(a);
  });
 }
