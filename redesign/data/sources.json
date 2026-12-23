@@ -352,7 +352,7 @@
       "blankAnswerSourceUrl": "https://www.stadiraq.com/PDF/1740945352.pdf",
       "diagramSampleUrl": "https://minhaji.net/download/4370",
       "diagramSampleLabel": "كتاب الأحياء الرسمي — رسومات الفصل الأول (الأشكال 1-7 و1-20 إلى 1-22)",
-      "diagramNote": "الرسومات الظاهرة داخل البطاقات إعادة رسم تعليمية للتدريب، وأضيف رابط مرجعي إلى مواضع الأشكال الأصلية في كتاب الأحياء الصادر عن وزارة التربية العراقية (الطبعة الثانية عشرة 2025). لا تُنسب الرسومات المبسطة إلى الكتاب.",
+      "diagramNote": "الرسومات الظاهرة داخل البطاقات إعادة رسم تعليمية للتدريب، مع روابط إلى مواضع الأشكال الأصلية في كتاب وزارة التربية (الطبعة 12/2025)، والنسخة نفسها مؤكدة المطابقة للعام 2026–2027.",
       "year2025Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
@@ -376,7 +376,8 @@
       "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
       "year2026Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2026",
       "officialBookUrl": "https://minhaji.net/download/4370",
-      "officialBookEdition": "الطبعة الثانية عشرة 2025؛ كتاب وزارة التربية / المديرية العامة للمناهج. يُستخدم كرابط مرجعي للرسومات؛ تحقّق من تحديثات 2026–2027 قبل اعتماد أي شكل."
+      "officialBookEdition": "الطبعة الثانية عشرة 2025؛ مركز تحميل ملازمنا يذكر أن النسخة المرفوعة مطابقة 100% للعام الدراسي 2026–2027.",
+      "currentEditionVerificationUrl": "https://up.mlazemna.com/bkasdbio/"
     }
   ],
   "crossChecks": [
