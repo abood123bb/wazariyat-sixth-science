@@ -91,7 +91,7 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس Wahid.AI يعرض 94 سؤالاً تاريخياً. أُضيفت أسئلة أدب ونصوص من امتحان 2026 (الدور الأول والثاني) مع أجوبة تعليمية ثانوية موثقة. تبقى العينة غير مكتملة لكل نسخ 2014–2026.",
+      "coverageNote": "فهرس Wahid.AI يعرض 94 سؤالاً تاريخياً. بنك التطبيق الآن 43 بطاقة، منها 41 مؤهلة للعرض بعد إضافة 7 أسئلة متكررة مع إجابات مراجَعة وظهورات مفصلة بين 2014–2026. تبقى العينة غير مكتملة لكل نسخ السنوات والأدوار؛ لا يُعلن اكتمال الأرشيف.",
       "answerNote": "حلول Wahid.AI ومدرّسي ومصادر المراجعة الأدبية مصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. سؤال (ولات حين مناص) موقوف عن العرض بسبب اختلاف تقدير المحذوف حتى التحقق من الجواب.",
       "repeatIndexUrl": "https://wahid.ai/q/arabic/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/arabic-repeated.pdf",
@@ -105,7 +105,7 @@
       "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
-      "coverageAuditDate": "2026-12-21",
+      "coverageAuditDate": "2026-12-23",
       "verifiedAppearanceYearsInApp": [
         2014,
         2015,
@@ -122,7 +122,7 @@
         2026
       ],
       "yearsWithoutAppearanceRecords": [],
-      "coverageAuditNote": "توجد الآن سجلات سؤال/جواب من 2014–2026 مع إدخال أسئلة موثقة من أرشيف 2021 و2022 و2023. ما زالت هذه عينة تغطية وليست جرداً كاملاً لكل نسخ تلك السنوات؛ راجع روابط السنوات والأدوار في الأرشيف قبل إعلان اكتمالها. الظهور الواحد موسوم بوضوح ولا يُعرض كتكرار.",
+      "coverageAuditNote": "توجد الآن سجلات سؤال/جواب من 2014–2026 مع إدخال أسئلة موثقة من أرشيف 2021 و2022 و2023. ما زالت هذه عينة تغطية وليست جرداً كاملاً لكل نسخ تلك السنوات؛ راجع روابط السنوات والأدوار في الأرشيف قبل إعلان اكتمالها. الظهور الواحد موسوم بوضوح ولا يُعرض كتكرار. تدقيق 2026-12-23: أضيفت سجلات متكررة من صفحات Wahid.AI بعد مطابقة الظهورات التفصيلية ضمن 2014–2026، ومراجعة الأجوبة حسابياً أو مع مقتطف الكتاب. المصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. لم تُستكمل جميع النسخ لكل سنة.",
       "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2026",
       "year2021Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
       "year2022Url": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
@@ -192,7 +192,7 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس التكرارات يعرض 75 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "coverageNote": "بنك الإنكليزي الآن 38 بطاقة، منها 36 مؤهلة للعرض. أُبقيت موضوعات المنهج الجديد 2026–2027 فقط في بطاقات التدريب، مع ترجمة عربية لكل سؤال وجواب. الأسئلة القديمة التي خرجت من الأدب/القطع الجديدة مستبعدة؛ وتبقى بعض البطاقات تدريباً من الكتاب لا ظهورات وزارية.",
       "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
       "repeatIndexUrl": "https://wahid.ai/q/english/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/english-repeated.pdf",
@@ -203,7 +203,7 @@
       "year2025Url": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
-      "coverageAuditDate": "2026-12-21",
+      "coverageAuditDate": "2026-12-23",
       "verifiedAppearanceYearsInApp": [
         2014,
         2015,
@@ -220,7 +220,7 @@
         2026
       ],
       "yearsWithoutAppearanceRecords": [],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة. تدقيق 2026-12-23: أضيفت سجلات متكررة من صفحات Wahid.AI بعد مطابقة الظهورات التفصيلية ضمن 2014–2026، ومراجعة الأجوبة حسابياً أو مع مقتطف الكتاب. المصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. لم تُستكمل جميع النسخ لكل سنة.",
       "year2026Url": "https://www.swiftllama.net/ministerial/s6-scientific/english/year/2026",
       "currentSyllabusEdition": "2026–2027",
       "currentStudentBookUrl": "https://mlazemna.com/bk6aen/",
@@ -283,7 +283,7 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس التكرارات يعرض 391 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "coverageNote": "فهرس Wahid.AI يعرض 391 سؤالاً تاريخياً. بنك التطبيق الآن 30 بطاقة، منها 28 مؤهلة للعرض. أُضيفت 9 مسائل متكررة مع خطوات حل تمت مراجعتها جبرياً، بعد استبعاد الظهورات خارج 2014–2026. التغطية ليست كاملة لكل النسخ.",
       "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
       "repeatIndexUrl": "https://wahid.ai/q/math/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/math-repeated.pdf",
@@ -292,7 +292,7 @@
       "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
-      "coverageAuditDate": "2026-12-21",
+      "coverageAuditDate": "2026-12-23",
       "verifiedAppearanceYearsInApp": [
         2014,
         2015,
@@ -309,7 +309,7 @@
         2026
       ],
       "yearsWithoutAppearanceRecords": [],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة. تدقيق 2026-12-23: أضيفت سجلات متكررة من صفحات Wahid.AI بعد مطابقة الظهورات التفصيلية ضمن 2014–2026، ومراجعة الأجوبة حسابياً أو مع مقتطف الكتاب. المصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. لم تُستكمل جميع النسخ لكل سنة.",
       "year2026Url": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
       "archive2014Url": "https://darwinedu.net/questions/sixth_sci/2014/",
       "archive2015Url": "https://darwinedu.net/questions/sixth_sci/2015/",
@@ -328,7 +328,7 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس التكرارات يعرض 287 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "coverageNote": "فهرس Wahid.AI يعرض 287 سؤالاً تاريخياً. بنك التطبيق الآن 38 بطاقة، كلها مؤهلة للعرض، بعد إضافة 8 أسئلة متكررة ومراجعة أجوبتها مع الكتاب/المصادر التعليمية. التغطية ليست كاملة لكل النسخ.",
       "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
       "repeatIndexUrl": "https://wahid.ai/q/physics/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/physics-repeated.pdf",
@@ -337,7 +337,7 @@
       "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/physics/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
-      "coverageAuditDate": "2026-12-21",
+      "coverageAuditDate": "2026-12-23",
       "verifiedAppearanceYearsInApp": [
         2014,
         2015,
@@ -354,7 +354,7 @@
         2026
       ],
       "yearsWithoutAppearanceRecords": [],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة. تدقيق 2026-12-23: أضيفت سجلات متكررة من صفحات Wahid.AI بعد مطابقة الظهورات التفصيلية ضمن 2014–2026، ومراجعة الأجوبة حسابياً أو مع مقتطف الكتاب. المصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. لم تُستكمل جميع النسخ لكل سنة.",
       "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/physics/year/2026",
       "archive2014Url": "https://darwinedu.net/questions/sixth_sci/2014/",
       "archive2015Url": "https://darwinedu.net/questions/sixth_sci/2015/",
@@ -415,7 +415,7 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس التكرارات يعرض 231 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "coverageNote": "فهرس Wahid.AI يعرض 231 سؤالاً تاريخياً. بنك التطبيق الآن 39 بطاقة، منها 37 مؤهلة للعرض. أُضيفت 9 أسئلة متكررة بعد مراجعة المعادلات والحسابات، مع استبعاد مسألة تبيّن وجود اختلاف في معادلتها بين نص السؤال ومقتطف الكتاب لحين حسمها.",
       "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
       "answerProofUrl": "https://questions.shr4.com/questions/%D8%A7%D9%84%D8%A7%D8%AC%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A/2025/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%202025/%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%202025%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%88%D9%84/%D8%A7%D9%84%D8%A7%D8%AC%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%202025%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84.pdf",
       "answerProofLabel": "عينة جواب مركز الفحص — 2024/2025، الدور الأول",
@@ -426,7 +426,7 @@
       "year2025Url": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
-      "coverageAuditDate": "2026-12-21",
+      "coverageAuditDate": "2026-12-23",
       "verifiedAppearanceYearsInApp": [
         2014,
         2015,
@@ -443,7 +443,7 @@
         2026
       ],
       "yearsWithoutAppearanceRecords": [],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة. تدقيق 2026-12-23: أضيفت سجلات متكررة من صفحات Wahid.AI بعد مطابقة الظهورات التفصيلية ضمن 2014–2026، ومراجعة الأجوبة حسابياً أو مع مقتطف الكتاب. المصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. لم تُستكمل جميع النسخ لكل سنة.",
       "year2026Url": "https://mudarsi.com/ministerial/s6-scientific/chemistry/year/2026",
       "archive2014Url": "https://darwinedu.net/questions/sixth_sci/2014/",
       "archive2015Url": "https://darwinedu.net/questions/sixth_sci/2015/",
@@ -520,7 +520,7 @@
         2026
       ],
       "listedRange": true,
-      "coverageNote": "فهرس التكرارات يعرض 331 سؤالاً تاريخياً؛ أُضيفت للتطبيق فقط السجلات التي أمكن التحقق من جوابها وظهوراتها ضمن 2014–2026.",
+      "coverageNote": "فهرس Wahid.AI يعرض 331 سؤالاً تاريخياً. بنك التطبيق الآن 48 بطاقة، منها 46 مؤهلة للعرض. أُضيفت 7 تعريفات وأسئلة متكررة بعد مطابقة الإجابات مع مقتطفات الكتاب المنهجي؛ التغطية ليست كاملة لكل النسخ.",
       "answerNote": "حلول Wahid.AI مصدر تعليمي ثانوي وليست أجوبة رسمية من الوزارة. استخدم أرشيف النسخ للتحقق من ورقة الامتحان.",
       "repeatIndexUrl": "https://wahid.ai/q/biology/repeated",
       "repeatPdfUrl": "https://wahid.ai/pdf/biology-repeated.pdf",
@@ -534,7 +534,7 @@
       "year2025Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2025",
       "latestPaperIndexUrl": "https://mlazemna.com/d126all/",
       "latestPaperLabel": "فهرس نسخ الدور الأول 2026 لجميع المواد",
-      "coverageAuditDate": "2026-12-21",
+      "coverageAuditDate": "2026-12-23",
       "verifiedAppearanceYearsInApp": [
         2014,
         2015,
@@ -551,7 +551,7 @@
         2026
       ],
       "yearsWithoutAppearanceRecords": [],
-      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة.",
+      "coverageAuditNote": "هذه السنوات تعني وجود سجلات ظهور داخل بنك التطبيق الحالي فقط. السنة غير الموجودة هنا تعني أن البنك لم يوثق سؤالاً منها بعد، ولا تعني عدم وجود امتحان وزاري في تلك السنة. تدقيق 2026-12-23: أضيفت سجلات متكررة من صفحات Wahid.AI بعد مطابقة الظهورات التفصيلية ضمن 2014–2026، ومراجعة الأجوبة حسابياً أو مع مقتطف الكتاب. المصادر تعليمية ثانوية وليست أجوبة رسمية من الوزارة. لم تُستكمل جميع النسخ لكل سنة.",
       "year2026Url": "https://lughati.space/ministerial/s6-scientific/biology/year/2026",
       "officialBookUrl": "https://minhaji.net/download/4370",
       "officialBookEdition": "الطبعة الثانية عشرة 2025؛ مركز تحميل ملازمنا يذكر أن النسخة المرفوعة مطابقة 100% للعام الدراسي 2026–2027.",
