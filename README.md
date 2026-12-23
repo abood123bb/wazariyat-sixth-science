@@ -110,3 +110,8 @@
 - Each entry opens the original PDF page in an on-demand embedded viewer; PDF page numbering is mapped as printed page + 1. This provides the original page art for inspection/zoom without claiming the figures were separately cropped into PNG assets.
 - Figures are grouped by chapter; viewers load only when the user expands an individual page.
 - The app cache was bumped to wazariyat-sixth-v58.
+
+
+### Biology textbook figure extraction — 2026-12-23
+
+The Pages build now extracts individual illustration crops from the 2025 biology textbook scan (OpenCV segmentation), stores them under `images/biology/figures/`, and attaches crop paths to the 140 indexed textbook figure entries. The biology booklet displays a visible chapter-grouped gallery before the question cards. Build validation checks that at least 100 crop files and 100 figure references exist. The crops are machine-segmented from scanned pages and should be visually spot-checked; entries without a confidently detected crop remain marked as pending rather than being represented by a full-page scan.
