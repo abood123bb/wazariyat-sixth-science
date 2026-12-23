@@ -12,12 +12,12 @@ def regions_for_page(page):
     rgb=np.frombuffer(pix.samples,dtype=np.uint8).reshape(pix.height,pix.width,3)
     hsv=cv2.cvtColor(rgb,cv2.COLOR_RGB2HSV)
     _,sat,val=cv2.split(hsv)
-    mask=((sat>32)&(val>55)&(val<250)).astype(np.uint8)*255
+    mask=((sat>55)&(val>55)&(val<250)).astype(np.uint8)*255
     height,width=mask.shape
     mask[:int(height*.035)]=0
     mask[int(height*.94):]=0
-    kernel=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(25,25))
-    mask=cv2.morphologyEx(mask,cv2.MORPH_CLOSE,kernel,iterations=2)
+    kernel=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9))
+    mask=cv2.morphologyEx(mask,cv2.MORPH_CLOSE,kernel,iterations=1)
     count,_,stats,_=cv2.connectedComponentsWithStats(mask,8)
     rects=[]
     for x,y,w,h,area in stats[1:count]:
@@ -62,6 +62,10 @@ def main():
         for idx,(x0,y0,x1,y1,area) in enumerate(boxes,1):
             px,py=int(width*.025),int(height*.025)
             x0,y0=max(0,x0-px),max(0,y0-py);x1,y1=min(width,x1+px),min(height,y1+py)
+            # A full-width top component is usually the main printed figure plus
+            # colored text below it; keep the illustration band, not the page text.
+            if x1-x0>width*.88 and y0<height*.12 and y1-y0>height*.30:
+                y1=min(y1,int(height*.43))
             crop=Image.fromarray(rgb[y0:y1,x0:x1]);crop.thumbnail((1200,1200),Image.Resampling.LANCZOS)
             name=f'figure-p{chosen:03d}-{idx:02d}.webp'
             crop.save(out/name,'WEBP',quality=88,method=6)
