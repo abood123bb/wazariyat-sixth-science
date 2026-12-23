@@ -178,3 +178,19 @@ main{padding-top:20px}
 .figure-page iframe{display:block;width:100%;height:430px;border:0;background:#f8fafc}
 .figure-page>a{display:block;padding:11px 13px;text-decoration:none;font-weight:700;color:var(--primary,#245a83);border-top:1px solid var(--line,#e2e8f0)}
 @media(max-width:600px){.figure-page iframe{height:390px}.figure-page>summary{align-items:flex-start;flex-direction:column;gap:4px}}
+
+/* Scanned biology textbook pages */
+.figure-page{min-width:0;border:1px solid #e5e9ef;border-radius:11px;background:#fff;padding:9px;overflow:hidden}
+.figure-page-head{display:flex;justify-content:space-between;align-items:start;gap:8px;margin-bottom:8px}
+.figure-page-head b{font-size:11px;color:#18324f;line-height:1.7}
+.figure-page-head small{font-size:9px;color:#7b8795;white-space:nowrap}
+.figure-scan-link{display:block;background:#f4f6f8;border-radius:7px;overflow:hidden}
+.figure-scan-link img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain}
+.figure-original-link{display:inline-block;margin-top:7px;font-size:9px;color:#31577e;text-decoration:none}
+.figure-page-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+.figure-chapter{margin-top:9px;border:1px solid #e6eaf0;border-radius:10px;padding:10px;background:#fbfcfd}
+.figure-chapter>summary{display:flex;justify-content:space-between;gap:8px;cursor:pointer}
+.figure-chapter>summary b{font-size:11px;color:#173451}
+.figure-chapter>summary small{font-size:9px;color:#7d8997}
+.textbook-figures-note{font-size:10px;line-height:1.8;color:#687789}
+@media(max-width:560px){.figure-page-list{grid-template-columns:1fr}.figure-scan-link img{max-height:480px}}
