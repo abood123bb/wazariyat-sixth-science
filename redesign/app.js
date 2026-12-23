@@ -29,6 +29,7 @@ function sourceLinks(s){
   ['منشور صورة الإسلامية 2015 (لم تُقرأ)',s.year2015FirstRoundFacebookPostUrl],
   ['توثيق الإسلامية 2015 — الدور الثاني',s.year2015SecondRoundPaperUrl]
  );
+ for(let year=2014;year<=2026;year++){const url=sources?.darwinVersionIndex?.yearPages?.[year];if(url)links.push(['أرشيف '+year+' — نسخ العلمي المتاحة',url]);}
  const seen=new Set();
  return links.filter(([label,url])=>url&&!seen.has(url)&&seen.add(url));
 }
