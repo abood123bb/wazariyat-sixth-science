@@ -48,12 +48,13 @@ function textbookFigureDetails(s){
   const rows=figures.filter(x=>(x.chapterName||'رسومات الكتاب')===group);
   const cards=rows.map(x=>{
    const pdfPage=Number(x.pdfPage||Number(x.page)+1);
-   const url=x.url||((s.officialBookUrl||s.diagramSampleUrl||'https://minhaji.net/download/4370')+'#page='+pdfPage);
-   return '<details class="figure-page"><summary><span>'+esc(x.label)+'</span><small>صفحة '+esc(x.page)+(x.figure&&x.figure!=='—'?' • شكل '+esc(x.figure):'')+'</small></summary><iframe src="'+esc(url)+'" title="'+esc(x.label)+' — صفحة '+esc(x.page)+'" loading="lazy"></iframe><a href="'+esc(url)+'" target="_blank" rel="noopener">فتح الصفحة الأصلية كاملة ↗</a></details>';
+   const image='./images/biology/page-'+String(pdfPage).padStart(3,'0')+'.webp';
+   const source=x.url||((s.officialBookUrl||s.diagramSampleUrl||'https://minhaji.net/download/4370')+'#page='+pdfPage);
+   return '<article class="figure-page"><div class="figure-page-head"><b>'+esc(x.label)+'</b><small>صفحة '+esc(x.page)+(x.figure&&x.figure!=='—'?' • شكل '+esc(x.figure):'')+'</small></div><a class="figure-scan-link" href="'+image+'" target="_blank" rel="noopener"><img src="'+image+'" alt="مسح ضوئي من كتاب الأحياء — '+esc(x.label)+' — صفحة '+esc(x.page)+'" loading="lazy" decoding="async"></a><a class="figure-original-link" href="'+esc(source)+'" target="_blank" rel="noopener">مرجع الصفحة الأصلية ↗</a></article>';
   }).join('');
-  return '<details class="figure-chapter"><summary><b>'+esc(group)+'</b><small>'+rows.length+' موضعاً من الكتاب</small></summary><div class="figure-page-list">'+cards+'</div></details>';
+  return '<details class="figure-chapter"><summary><b>'+esc(group)+'</b><small>'+rows.length+' صورة ممسوحة</small></summary><div class="figure-page-list">'+cards+'</div></details>';
  }).join('');
- return '<details class="year-source textbook-figures"><summary>رسومات وأشكال كتاب الوزارة ('+figures.length+')</summary><p class="textbook-figures-note">'+esc(s.textbookFiguresNote||'')+'</p>'+groupMarkup+'</details>';
+ return '<details class="year-source textbook-figures"><summary>صور صفحات الرسومات من كتاب الوزارة ('+figures.length+')</summary><p class="textbook-figures-note">صور فعلية مستخرجة من صفحات نسخة كتاب الأحياء المرفقة، وليست نافذة PDF. اضغط الصورة لفتحها بحجمها الكامل.</p>'+groupMarkup+'</details>';
 }
 function sourcePanel(s){
  return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+textbookFigureDetails(s)+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
