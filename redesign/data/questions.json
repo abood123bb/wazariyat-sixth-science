@@ -10907,12 +10907,12 @@
       "questionType": "reasoning",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 11,
-        "yearsPresent": 9,
-        "yearRange": "2014–2023",
+        "questionCount": 12,
+        "yearsPresent": 10,
+        "yearRange": "2014–2024",
         "sourceName": "واحد Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/f63aaba1",
-        "basis": "عدد الظهورات الموثقة داخل نطاق 2014–2026 بعد استبعاد النسخ غير التابعة للسادس العلمي والنسخ التجارية/المهنية الواضحة. المصدر الأصلي يذكر 11 ظهوراً داخل هذا النطاق."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -11006,9 +11006,15 @@
           "source": "https://wahid.ai/q/biology/f63aaba1",
           "answerSource": "https://wahid.ai/q/biology/f63aaba1",
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — نظام المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/057a9e79"
         }
       ],
-      "frequencyNote": "تكرار بصيغ متقاربة: 11 ظهورات موثقة داخل نطاق 2014–2026."
+      "frequencyNote": "12 ظهورات وزارية موثقة ضمن 2014–2026."
     },
     {
       "id": "wahid-islamic-8a3c9c21",
@@ -17608,17 +17614,17 @@
       "id": "wahid-biology-d0c2641d",
       "subject": "biology",
       "concept": "الأنسجة الضامة — الألياف البيض والصفر والشبكية",
-      "question": "قارن بين الألياف البيض والألياف الصفر (أو الليف الأبيض والليف الشبكي).",
+      "question": "قارن بين الألياف البيض والصفر، أو اذكر مميزات الليف الأصفر.",
       "answer": "الألياف البيض (المغراوية): بيضاء في حالة الطراوة، توجد بشكل حزم، تقاوم السحب، وتوجد في الأوتار وأدمة الجلد.\\n\\nالألياف الصفر (المرنة): صفراء في حالة الطراوة، مفردة ومتفرعة، مرنة سهلة التمدد، وتوجد في صيوان الأذن.\\n\\nالألياف الشبكية: تتشابك تفرعاتها لتكوّن شبكة رفيعة تسند الخلايا، وتوجد في العقد اللمفاوية.",
       "answerType": "حل منشور في Wahid.AI ومسنود بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
+        "questionCount": 9,
+        "yearsPresent": 8,
         "yearRange": "2016–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/d0c2641d",
-        "basis": "قائمة الظهورات التفصيلية مع إضافة ورقة 2026 المؤرشفة من داروين."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -17654,9 +17660,33 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://darwinedu.net/exam/311/"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/559e614b"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/559e614b"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/559e614b"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/559e614b"
         }
       ],
-      "frequencyNote": "5 ظهورات وزارية موثقة بحسب قائمة النسخ التفصيلية ومصدر ورقة 2026.",
+      "frequencyNote": "9 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "comparison"
     },
     {
@@ -23622,6 +23652,492 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-e99feeb4",
+      "subject": "biology",
+      "concept": "الخلية — الجزء المركزي",
+      "question": "ما موقع وأهمية الجزء المركزي؟",
+      "answer": "الموقع: عند نقطة ارتباط الكروماتيدين الشقيقين في الكروموسوم.\\nالأهمية: يربط الكروماتيدين الشقيقين معاً.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 5,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/e99feeb4",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/e99feeb4",
+      "answerSource": "https://wahid.ai/q/biology/e99feeb4",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e99feeb4"
+        }
+      ],
+      "frequencyNote": "7 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-9ce966a4",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — المباعدة بين الولادات",
+      "question": "علّل: تحتاج الأم إلى ما لا يقل عن سنتين بين كل عملية حمل وولادة وأخرى.",
+      "answer": "لإعطاء جسم الأم فرصة للتعافي من آثار الحمل والولادة واستجماع القوة والطاقة، ومنح الطفل فرصة للرعاية الجسمية والعقلية الكاملة، والمحافظة على صحة الأم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/9ce966a4",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/9ce966a4",
+      "answerSource": "https://wahid.ai/q/biology/9ce966a4",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9ce966a4"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9ce966a4"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9ce966a4"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9ce966a4"
+        }
+      ],
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-0cd32a8a",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — نظرية التكوين التراكمي",
+      "question": "عرّف نظرية التكوين التراكمي.",
+      "answer": "نظرية تنسب إلى العالم وولف، وتفترض أن الجنين يتكون من مادة حبيبية داخل البيضة تمر بتغيرات متحولة تدريجياً حتى تتكون هيئة الجنين.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/0cd32a8a",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/0cd32a8a",
+      "answerSource": "https://wahid.ai/q/biology/0cd32a8a",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0cd32a8a"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0cd32a8a"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0cd32a8a"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-48da98ad",
+      "subject": "biology",
+      "concept": "الأنسجة النباتية — مقارنة الأنسجة البرنكيمية والكولنكيمية والسكلرنكيمية",
+      "question": "قارن بين النسيج البرنكيمي والكولنكيمي والسكلرنكيمي.",
+      "answer": "البرنكيمي: خلاياه حية رقيقة الجدران، كروية أو مضلعة، وبينها مسافات بينية؛ للتهوية وخزن الغذاء وتوصيله.\\nالكولنكيمي: خلاياه حية متطاولة وجدرانها متغلظة بصورة غير منتظمة؛ للدعم والتقوية.\\nالسكلرنكيمي: خلاياه ميتة ذات جدران متغلظة؛ للدعم والتقوية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2021–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/48da98ad",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/48da98ad",
+      "answerSource": "https://wahid.ai/q/biology/48da98ad",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/48da98ad"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/48da98ad"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/48da98ad"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-ce455a46",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — مقاومة الغضروف للشد والضغط",
+      "question": "علّل: يقاوم النسيج الغضروفي الشد والضغط.",
+      "answer": "لأن مادته بين الخلوية صلدة لاحتوائها على مركب المخاطين الغضروفي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/ce455a46",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/ce455a46",
+      "answerSource": "https://wahid.ai/q/biology/ce455a46",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/ce455a46"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/ce455a46"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-6bd2fb48",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التحول الشكلي لدعموص الضفدع",
+      "question": "اشرح التغيرات والتحورات التي تحدث في مرحلة التحول الشكلي لدعموص الضفدع.",
+      "answer": "تتضمن مرحلة التحول الشكلي تغيرات وتحورات جسمية سريعة يتحول بعدها الدعموص المذنب آكل النبات في الماء إلى ضفدع صغير آكل لحوم على اليابسة.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/6bd2fb48",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/6bd2fb48",
+      "answerSource": "https://wahid.ai/q/biology/6bd2fb48",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6bd2fb48"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6bd2fb48"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "explanation"
+    },
+    {
+      "id": "wahid-biology-2733fdc8",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — تعريف التكوين الجنيني",
+      "question": "عرّف التكوين الجنيني (النماء).",
+      "answer": "عملية تكوين الفرد من خلية واحدة تمثل البيضة المخصبة، حتى يكتمل تكوينه ويصبح عديد الخلايا ومعقد التركيب وشبيهاً بأبويه.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2733fdc8",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2733fdc8",
+      "answerSource": "https://wahid.ai/q/biology/2733fdc8",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2733fdc8"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2733fdc8"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-4a05220e",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — الصفيحات الدموية",
+      "question": "عرّف الصفيحات الدموية، واذكر صفاتها ووظيفتها.",
+      "answer": "أقراص كروية أو بيضوية صغيرة عديمة اللون وخالية من النواة، قطرها نحو 2–4 مايكرومتر، وتعيش في الإنسان 9–10 أيام. تحرر إنزيم الثرومبوبلاستين المهم في تخثر الدم، وتحتوي السيروتونين الذي يساعد على تقلص الأوعية الدموية الصغيرة.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/4a05220e",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/4a05220e",
+      "answerSource": "https://wahid.ai/q/biology/4a05220e",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4a05220e"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-c046b519",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — نظرية التكوين المسبق",
+      "question": "علّل: في الوقت الحالي يمكن قبول نظرية التكوين المسبق.",
+      "answer": "لأن المعلومات الخاصة بتشكيل الجنين محددة سلفاً ومحمولة في الحامض النووي DNA.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/c046b519",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/c046b519",
+      "answerSource": "https://wahid.ai/q/biology/c046b519",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c046b519"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c046b519"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c046b519"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-60b37035",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات — أهمية التلقيح الخلطي",
+      "question": "علّل: التلقيح الخلطي أهم من التلقيح الذاتي.",
+      "answer": "لأن الثمار والبذور الناتجة عنه تكون أكبر حجماً وأكثر عدداً وأسرع نمواً من الناتجة عن التلقيح الذاتي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/60b37035",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/60b37035",
+      "answerSource": "https://wahid.ai/q/biology/60b37035",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/60b37035"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-ec628e20",
+      "subject": "biology",
+      "concept": "التكاثر في الفيروسات — اعتماد الفيروس على الخلايا الحية",
+      "question": "علّل: تستطيع الفيروسات التكاثر والنمو داخل الخلايا الحية لكنها تفقد هذه القدرة خارجها.",
+      "answer": "لأنها لا تمتلك العضيات الخلوية، بما فيها الأجهزة الإنزيمية الضرورية للتنفس وبناء البروتين ومضاعفة الحامض النووي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/ec628e20",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/ec628e20",
+      "answerSource": "https://wahid.ai/q/biology/ec628e20",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — نظام المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/ec628e20"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-011e31a0",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — مصادر الخلايا الجذعية",
+      "question": "أكمل: يتم الحصول على الخلايا الجذعية من عدة مصادر أهمها ...",
+      "answer": "المراحل المبكرة من التكوين الجنيني، ودم الحبل السري والمشيمة، ونخاع العظم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/011e31a0",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/011e31a0",
+      "answerSource": "https://wahid.ai/q/biology/011e31a0",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/011e31a0"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/011e31a0"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "fill_blank"
     }
   ],
   "syllabusUpdate": {
