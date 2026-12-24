@@ -25763,6 +25763,82 @@
       ],
       "frequencyNote": "10 ظهورات موثقة ضمن 2014–2025 بعد استبعاد الظهورات السابقة لعام 2014.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-arabic-2cd19d8a",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام واستبدال أداة الاستفهام",
+      "question": "بِمَنْ يثق الإنسان فيما ينوبه، ومِنْ أينَ للحرِّ الكريمِ صِحابٌ؟ استبدل أداة الاستفهام «من أين» بأداة أخرى تؤدي معناها.",
+      "answer": "«وأَنّى للحرِّ الكريمِ صِحابٌ؟»؛ «أنّى» هنا بمعنى «من أين».",
+      "answerType": "إجابة منشورة في Wahid.AI مع ربطها بكتاب المنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/2cd19d8a",
+        "basis": "صفحة السؤال تعرض ظهورين محددين: 2014 الدور الأول و2016 الدور الأول، ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/2cd19d8a",
+      "answerSource": "https://wahid.ai/q/arabic/2cd19d8a",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/2cd19d8a",
+          "answerSource": "https://wahid.ai/q/arabic/2cd19d8a",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهورين بالأدوار"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/2cd19d8a",
+          "answerSource": "https://wahid.ai/q/arabic/2cd19d8a",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهورين بالأدوار"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة المعنى النحوي؛ «أنّى» هنا بمعنى «من أين». المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-264f4026",
+      "subject": "arabic",
+      "concept": "القواعد — ما الحجازية وإعمال ما النافية",
+      "question": "قال تعالى: ﴿مَا هَٰذَا بَشَرًا إِنْ هَٰذَا إِلَّا مَلَكٌ كَرِيمٌ﴾، وقال تعالى: ﴿وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ﴾. وردت «ما» مرة عاملة وأخرى مهملة؛ بيّن نوعها في كل موضع وسبب الإهمال.",
+      "answer": "«ما هذا بشراً»: «ما» نافية حجازية عاملة عمل «ليس»؛ لتوافر شروط إعمالها، فلم يتقدم خبرها على اسمها ولم ينتقض نفيها بـ«إلا». أما «وما الحياة الدنيا إلا متاع الغرور»: «ما» نافية مهملة؛ لأن نفيها انتقض بـ«إلا».",
+      "answerType": "إجابة منشورة في Wahid.AI ومربوطة بصفحة 51 من كتاب العربي — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/264f4026",
+        "basis": "المصدر يذكر ظهورين تاريخياً: 2013 الدور الثاني و2016 الدور الثالث؛ احتُسب ظهور 2016 فقط ضمن نطاق التطبيق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/264f4026",
+      "answerSource": "https://wahid.ai/q/arabic/264f4026",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/264f4026",
+          "answerSource": "https://wahid.ai/q/arabic/264f4026",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور 2016 الدور الثالث"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن 2014–2026؛ الظهور الآخر في 2013 خارج النطاق.",
+      "questionType": "grammar",
+      "verificationNote": "راجعت الإجابة مع قاعدة شروط إعمال «ما» الحجازية في كتاب العربي (ص51). المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     }
   ],
   "syllabusUpdate": {
