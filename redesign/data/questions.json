@@ -16610,7 +16610,7 @@
       "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 9,
+        "questionCount": 10,
         "yearsPresent": 8,
         "yearRange": "2014–2026",
         "sourceName": "Wahid.AI",
@@ -16622,6 +16622,12 @@
       "questionSource": "https://wahid.ai/q/biology/974ef51b",
       "answerSource": "https://wahid.ai/q/biology/974ef51b",
       "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/19a9a9d7"
+        },
         {
           "year": 2015,
           "round": "الدور الأول أسئلة النازحين",
@@ -16641,10 +16647,22 @@
           "source": "https://wahid.ai/q/biology/974ef51b"
         },
         {
+          "year": 2019,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/19a9a9d7"
+        },
+        {
           "year": 2020,
           "round": "الدور الثالث",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/974ef51b"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/19a9a9d7"
         },
         {
           "year": 2024,
@@ -16659,25 +16677,17 @@
           "source": "https://mlazemna.com/t262bi/"
         },
         {
-          "year": 2014,
-          "round": "الدور الثالث",
+          "year": 2026,
+          "round": "الدور الأول — س1/أ",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/19a9a9d7"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول خارج القطر",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/19a9a9d7"
-        },
-        {
-          "year": 2020,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/19a9a9d7"
+          "source": "https://darwinedu.net/exam/55/",
+          "paperSource": "https://darwinedu.net/exam/55/",
+          "questionSource": "https://darwinedu.net/exam/55/",
+          "questionVariant": "عرّف الخيط الدقيق.",
+          "answerVariant": "الخيوط الدقيقة تراكيب رقيقة مستقيمة تتكون من خيوط الأكتين والمايوسين، وتظهر بوضوح في الخلايا العضلية."
         }
       ],
-      "frequencyNote": "9 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "10 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -21524,9 +21534,9 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2023–2024",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2023–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/561680e4",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
@@ -21547,9 +21557,19 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/561680e4"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س1/أ",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/55/",
+          "paperSource": "https://darwinedu.net/exam/55/",
+          "questionSource": "https://darwinedu.net/exam/55/",
+          "questionVariant": "عرّف الليف الشبكي.",
+          "answerVariant": "ألياف دقيقة متفرعة تتشابك لتكوّن شبكة تسند الخلايا، وتوجد في العقد اللمفاوية."
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
