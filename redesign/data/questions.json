@@ -25623,6 +25623,91 @@
       ],
       "frequencyNote": "ظهوران وزاريان موثقان ضمن 2014–2026.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-5a81dc71",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — أنواع الغضاريف ومواقعها",
+      "question": "ما نوع النسيج في كل مما يأتي: 1) الرغامي 2) صيوان الأذن 3) الأقراص بين الفقرات؟",
+      "answer": "1) الرغامي: النسيج الغضروفي الشفاف.\\n2) صيوان الأذن: الغضروف المطاط.\\n3) الأقراص بين الفقرات: النسيج الغضروفي الليفي الأبيض.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 10,
+        "yearsPresent": 7,
+        "yearRange": "2014–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/5a81dc71",
+        "basis": "الظهورات المفصلة ضمن 2014–2026 فقط؛ استُبعدت السنوات السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/5a81dc71",
+      "answerSource": "https://wahid.ai/q/biology/5a81dc71",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2015,
+          "round": "الدور التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5a81dc71"
+        }
+      ],
+      "frequencyNote": "10 ظهورات موثقة ضمن 2014–2025 بعد استبعاد الظهورات السابقة لعام 2014.",
+      "questionType": "short_answer"
     }
   ],
   "syllabusUpdate": {
