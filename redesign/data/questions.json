@@ -20556,17 +20556,17 @@
       "id": "wahid-biology-6a50d195",
       "subject": "biology",
       "concept": "الخلية — الجسيمات الحالة",
-      "question": "ما هي الجسيمات الحالة؟ وما وظائفها؟",
+      "question": "ما هي الجسيمات الحالة وما وظائفها؟ (أو) عرّف الجسيمات الحالة.",
       "answer": "الجسيمات الحالة حويصلات محاطة بغشاء أحادي الطبقة وتحتوي أعداداً كبيرة من الإنزيمات الهاضمة (أكثر من 40 إنزيماً) المسؤولة عن الهضم داخل الخلية.\\nوظائفها: تخليص السايتوبلازم من الدقائق الغذائية وقطع المايتوكوندريا والأحياء المجهرية، والمساهمة في التحول الشكلي، وتحطيم الخلايا عند موت الكائن، وتدوير العناصر في الطبيعة.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
+        "questionCount": 3,
+        "yearsPresent": 3,
         "yearRange": "2014–2021",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/6a50d195",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "دمج تعريف الجسيمات الحالة مع سؤال وظائفها، وجمع الظهورات غير المكررة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -20580,13 +20580,19 @@
           "source": "https://wahid.ai/q/biology/6a50d195"
         },
         {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b300353e"
+        },
+        {
           "year": 2021,
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/6a50d195"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "3 ظهورات موثقة بعد دمج التعريف مع سؤال الوظائف.",
       "questionType": "short_answer"
     },
     {
@@ -22586,6 +22592,316 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-143b7de1",
+      "subject": "biology",
+      "concept": "الخلية — وظائف الشبكة البلازمية الداخلية الملساء",
+      "question": "ما وظائف الشبكة البلازمية الداخلية الملساء؟",
+      "answer": "1) نقل المواد داخل الخلية.\\n2) تعمل كشبكة هيكلية للمادة البينية السايتوبلازمية.\\n3) إزالة التأثير السمي لبعض السموم والأدوية المخدرة.\\n4) بناء وتجميع الشحوم لغرض خزنها.\\n5) إفراز الهرمونات الستيرويدية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/143b7de1",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/143b7de1",
+      "answerSource": "https://wahid.ai/q/biology/143b7de1",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/143b7de1"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-2e852f5f",
+      "subject": "biology",
+      "concept": "التنفس الخلوي — حساب ATP من أكسدة الكلوكوز",
+      "question": "أثبت أن الطاقة المتحررة من أكسدة جزيء غرامي واحد من الكلوكوز أكسدة تامة تقدر بـ38 جزيئة ATP.",
+      "answer": "1) ربح الطاقة في التحلل السكري = 2 ATP.\\n2) من تحول جزيئتي الحامض البايروفي إلى أستيل كو-A = 6 ATP.\\n3) من نواتج التحلل السكري بعد مرورها بسلسلة نقل الإلكترونات = 6 ATP.\\n4) من دورتي كريبس = 24 ATP.\\nالمجموع = 38 ATP.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2e852f5f",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2e852f5f",
+      "answerSource": "https://wahid.ai/q/biology/2e852f5f",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2e852f5f"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "problem"
+    },
+    {
+      "id": "wahid-biology-d4d75cac",
+      "subject": "biology",
+      "concept": "التكاثر في الهايدرا — الخصى والمبايض",
+      "question": "كيف تميز بين خصى الهايدرا ومبايض الهايدرا؟",
+      "answer": "الخصى: بروزات مخروطية الشكل تقع في النصف العلوي من الجسم وتنتج النطف.\\nالمبايض: بروزات مكورة الشكل تقع في النصف السفلي من الجسم وتنتج البيوض (بيضة واحدة عادة).",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/d4d75cac",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/d4d75cac",
+      "answerSource": "https://wahid.ai/q/biology/d4d75cac",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d4d75cac"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-cbd22efe",
+      "subject": "biology",
+      "concept": "التكاثر في البدائيات — إعادة الخلط الجيني",
+      "question": "علل: ظهور سلالة جديدة عند دمج سلالتين مختلفتين من بكتيريا القولون في وسط زراعي واحد؟",
+      "answer": "لأن نوعاً من الاتحاد الجيني يحدث بين الخليتين يتمثل بإعادة الخلط الوراثي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/cbd22efe",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/cbd22efe",
+      "answerSource": "https://wahid.ai/q/biology/cbd22efe",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/cbd22efe"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-ab592753",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — التلقيح الذاتي والخلطي",
+      "question": "قارن بين التلقيح الذاتي والتلقيح الخلطي؟",
+      "answer": "التلقيح الذاتي: انتقال حبوب اللقاح من متك زهرة إلى ميسم الزهرة نفسها أو زهرة أخرى على النبات نفسه، كما في الحنطة والشعير والرز؛ وتكون الثمار الناتجة أقل جودة وحجماً.\\n\\nالتلقيح الخلطي: انتقال حبوب اللقاح من متك زهرة إلى ميسم زهرة لنبات آخر من النوع نفسه؛ ويعطي ثماراً وبذوراً أكبر حجماً وأكثر عدداً وأسرع نمواً.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/ab592753",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/ab592753",
+      "answerSource": "https://wahid.ai/q/biology/ab592753",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/ab592753"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-bda264ce",
+      "subject": "biology",
+      "concept": "التنفس الخلوي — استهلاك ATP في التحلل السكري",
+      "question": "علل: تستهلك جزيئتان من ATP خلال عملية التحلل السكري؟",
+      "answer": "تُستهلك الجزيئة الأولى لتنشيط الكلوكوز بالفسفرة فيتحول إلى كلوكوز أحادي الفوسفات، وتُستهلك الجزيئة الثانية لتنشيط الفركتوز أحادي الفوسفات بفسفرة ثانية فيتحول إلى فركتوز ثنائي الفوسفات.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/bda264ce",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/bda264ce",
+      "answerSource": "https://wahid.ai/q/biology/bda264ce",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bda264ce"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-baa429e8",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — خلايا الحبل السري الجذعية",
+      "question": "ما وظيفة خلايا الحبل السري الجذعية؟",
+      "answer": "استبدال وتعويض الخلايا المتضررة أو الميتة في الجسم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/baa429e8",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/baa429e8",
+      "answerSource": "https://wahid.ai/q/biology/baa429e8",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/baa429e8"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-9fd587c7",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — الشبكي والمخاطاني",
+      "question": "قارن بين النسيج الضام الشبكي والنسيج الضام المخاطاني.",
+      "answer": "النسيج الضام الشبكي: يوجد في الأعضاء اللمفية ونقي العظم والكبد، ووظيفته الإسناد، وتسود فيه الخلايا الشبكية ومادته بين الخلوية سائلة.\\n\\nالنسيج الضام المخاطاني: يوجد في الحبل السري، ووظيفته الإسناد، وتتخلل خلاياه الأرومات الليفية ذات المظهر النجمي مادة بين خلوية جيلاتينية مخاطية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/9fd587c7",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/9fd587c7",
+      "answerSource": "https://wahid.ai/q/biology/9fd587c7",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9fd587c7"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-6f3ce529",
+      "subject": "biology",
+      "concept": "الأنسجة النباتية — الكولنكيمي في السيقان العشبية",
+      "question": "علل: يكثر وجود النسيج الكولنكيمي في سيقان النباتات العشبية؟",
+      "answer": "لأنه يقدم الدعم والإسناد للنباتات العشبية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/6f3ce529",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/6f3ce529",
+      "answerSource": "https://wahid.ai/q/biology/6f3ce529",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6f3ce529"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-d68d6a53",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — الطبقات الجرثومية في الأجنة",
+      "question": "املأ الفراغات: في أجنة اللافقريات والحبليات الأولية، تتكون المعيدة من طبقتين هما ____ و ____.",
+      "answer": "طبقة الأديم الظاهر وطبقة الأديم المتوسط الباطن.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/d68d6a53",
+        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/d68d6a53",
+      "answerSource": "https://wahid.ai/q/biology/d68d6a53",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني للنازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d68d6a53"
+        }
+      ],
+      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "fill_blank"
     }
   ],
   "syllabusUpdate": {
