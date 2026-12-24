@@ -5,7 +5,6 @@ from pathlib import Path
 import fitz
 from PIL import Image
 
-# PDF page numbers are 1-based; boxes are normalized to each full page.
 FIGURES = {
     "bio-prokaryotic-cell.webp": (11, (0.08, 0.30, 0.33, 0.80)),
     "bio-active-transport.webp": (29, (0.16, 0.30, 0.82, 0.45)),
@@ -36,7 +35,7 @@ def main():
                            int(image.width*x1), int(image.height*y1)))
         crop.thumbnail((1800, 1600), Image.Resampling.LANCZOS)
         crop.save(out / name, "WEBP", quality=94, method=6)
-        print(f"{name}: original textbook page {page_no}, {crop.width}x{crop.height}")
+        print(f"{name}: page {page_no}, {crop.width}x{crop.height}")
     print(f"Generated {len(FIGURES)} original textbook crops.")
 if __name__ == "__main__":
     main()
