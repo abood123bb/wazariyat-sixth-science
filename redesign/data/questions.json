@@ -25839,6 +25839,216 @@
       "frequencyNote": "ظهور موثق: نسخة واحدة ضمن 2014–2026؛ الظهور الآخر في 2013 خارج النطاق.",
       "questionType": "grammar",
       "verificationNote": "راجعت الإجابة مع قاعدة شروط إعمال «ما» الحجازية في كتاب العربي (ص51). المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-9da32454",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام وإعراب اسم الاستفهام",
+      "question": "قال الشاعر: «وما لي لا أثني عليك وطالما وفيت بعهدي والوفاء قليل». أعرب اسم الاستفهام «ما» وبيّن السبب.",
+      "answer": "«ما»: اسم استفهام مبني على السكون في محل رفع مبتدأ؛ لأنه تلاه شبه جملة من الجار والمجرور.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/9da32454",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/9da32454",
+      "answerSource": "https://wahid.ai/q/arabic/9da32454",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/9da32454",
+          "answerSource": "https://wahid.ai/q/arabic/9da32454",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/9da32454",
+          "answerSource": "https://wahid.ai/q/arabic/9da32454",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تتصل الإجابة بقاعدة إعراب اسم الاستفهام الواردة في كتاب العربي (ص15 و26). المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-53c01d4c",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — النثر وفنونه / القصة القصيرة",
+      "question": "ما القصة القصيرة؟ وما الفرق بينها وبين الرواية؟",
+      "answer": "القصة القصيرة: حكاية أدبية نثرية أقصر من الرواية، تركز غالباً على حدث واحد وشخصية واحدة. أما الرواية فأطول، وتتعدد فيها الشخصيات والأحداث والأزمنة.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/53c01d4c",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/53c01d4c",
+      "answerSource": "https://wahid.ai/q/arabic/53c01d4c",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/53c01d4c",
+          "answerSource": "https://wahid.ai/q/arabic/53c01d4c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/53c01d4c",
+          "answerSource": "https://wahid.ai/q/arabic/53c01d4c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "موضوع القصة القصيرة وارد في منهج العربي الحالي 2026–2027 ضمن النثر وفنونه؛ راجع فهرس المنهج الحالي. الإجابة التعليمية من Wahid.AI وليست جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-6c16fde2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الإحياء",
+      "question": "بم نادت مدرسة الإحياء؟ وعمن تمثلت؟",
+      "answer": "نادت بإحياء التقاليد الشعرية العربية، مع لغة سامية وأسلوب جزيل، والمحافظة على تقاليد النظم العربي الموروث. وتمثلت في رواد مثل البارودي والحبوبي والجواهري والرصافي.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/6c16fde2",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/6c16fde2",
+      "answerSource": "https://wahid.ai/q/arabic/6c16fde2",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6c16fde2",
+          "answerSource": "https://wahid.ai/q/arabic/6c16fde2",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6c16fde2",
+          "answerSource": "https://wahid.ai/q/arabic/6c16fde2",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "صفحة المصدر تربط الجواب بكتاب اللغة العربية، صفحة 34. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-878c3320",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام وإعراب كيف",
+      "question": "قال تعالى: ﴿فَبَعَثَ اللَّهُ غُرَابًا يَبْحَثُ فِي الْأَرْضِ لِيُرِيَهُ كَيْفَ يُوَارِي سَوْءَةَ أَخِيهِ﴾. أعرب اسم الاستفهام «كيف» وبيّن السبب.",
+      "answer": "«كيف»: اسم استفهام مبني على الفتح في محل نصب حال؛ لأنه تلاه فعل تام هو «يواري».",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/878c3320",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/878c3320",
+      "answerSource": "https://wahid.ai/q/arabic/878c3320",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/878c3320",
+          "answerSource": "https://wahid.ai/q/arabic/878c3320",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/878c3320",
+          "answerSource": "https://wahid.ai/q/arabic/878c3320",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة الإعراب وفق قاعدة اسم الاستفهام؛ المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-69ae43eb",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر",
+      "question": "ما مدرسة الشعر الحر؟ ومتى ظهرت؟ ومن أبرز روادها؟",
+      "answer": "مدرسة الشعر الحر (شعر التفعيلة) حركة شعرية ظهرت في نهاية الأربعينيات. ومن أبرز روادها بدر شاكر السياب ونازك الملائكة وعبد الوهاب البياتي وبلند الحيدري.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/69ae43eb",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/69ae43eb",
+      "answerSource": "https://wahid.ai/q/arabic/69ae43eb",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/69ae43eb",
+          "answerSource": "https://wahid.ai/q/arabic/69ae43eb",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/69ae43eb",
+          "answerSource": "https://wahid.ai/q/arabic/69ae43eb",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "موضوع مدرسة الشعر الحر وارد في منهج العربي الحالي 2026–2027؛ راجع فهرس المنهج الحالي. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     }
   ],
   "syllabusUpdate": {
