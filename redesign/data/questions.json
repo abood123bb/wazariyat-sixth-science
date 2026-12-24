@@ -28422,8 +28422,8 @@
     {
       "id": "english-u5-term-begins",
       "subject": "english",
-      "chapter": "unit5",
-      "concept": "Unit 5 — Present simple / Timetables",
+      "chapter": "unit7",
+      "concept": "Unit 7 — A language school / Timetables",
       "question": "The term (begins / is beginning) on September 3.",
       "questionArabic": "يبدأ الفصل الدراسي في الثالث من أيلول. اختر الصيغة الصحيحة بين begins وis beginning.",
       "answer": "begins.",
@@ -28435,28 +28435,28 @@
         "yearsPresent": 1,
         "yearRange": "2024–2024",
         "sourceName": "مدرّسي",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
         "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
       },
       "frequencyEligible": true,
       "verified": true,
-      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
       "appearances": [
         {
           "year": 2024,
           "round": "الدور الثاني · Q2/B/6",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
-          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
-          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "sourceType": "Lughati — فهرس وزاري Unit 7"
         }
       ],
       "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q2/B/6.",
       "questionType": "grammar",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
-      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+      "verificationNote": "صُنّف ضمن Unit 7 لأن السؤال من درس A language school في كتاب المنهج الحالي."
     },
     {
       "id": "english-u5-holidays-chance",
@@ -28504,6 +28504,795 @@
       "questionType": "reading",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
       "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-library-careers",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Books and the internet / Reading",
+      "question": "What does the whole section of books about different careers in a library describe?",
+      "questionArabic": "ماذا يصف قسم الكتب الكامل الذي يتناول المهن المختلفة في المكتبة؟",
+      "answer": "They describe the various jobs and tell you what skills or qualifications you need to do them.",
+      "answerArabic": "إنها تصف الوظائف المختلفة وتخبرك بالمهارات أو المؤهلات التي تحتاج إليها للقيام بها.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأحيائي · Q1/B/5",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثاني — الأحيائي · Q1/B/5.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-study-while-working",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Volunteers at the Children’s Hospital / Writing",
+      "question": "Write a short essay giving your opinion about: “Studying while you’re working is worth all the hard work.” Write 100–120 words.",
+      "questionArabic": "اكتب مقالاً قصيراً تعبّر فيه عن رأيك في العبارة: «الدراسة أثناء العمل تستحق كل هذا الجهد». اكتب من 100 إلى 120 كلمة.",
+      "answer": "Studying while working can be difficult, but I believe it is worth the effort. First, students gain practical experience and learn how workplaces operate. They can also earn money, which helps them pay for their education and become more independent. In addition, having a job teaches students how to manage their time and take responsibility. However, they must plan carefully so that work does not affect their studies or health. It is important to keep a balance between lessons, work and rest. In conclusion, studying while working requires determination, but it builds useful skills and can create better opportunities for the future.",
+      "answerArabic": "قد تكون الدراسة أثناء العمل صعبة، لكنني أعتقد أنها تستحق الجهد. أولاً، يكتسب الطلاب خبرة عملية ويتعلمون كيف تسير أماكن العمل. كما يمكنهم كسب المال، مما يساعدهم على دفع تكاليف دراستهم وأن يصبحوا أكثر استقلالاً. إضافة إلى ذلك، تعلّم الوظيفة الطلاب كيفية تنظيم وقتهم وتحمل المسؤولية. لكن عليهم التخطيط جيداً حتى لا يؤثر العمل في دراستهم أو صحتهم. ومن المهم الحفاظ على التوازن بين الدروس والعمل والراحة. في الختام، تتطلب الدراسة أثناء العمل عزيمة، لكنها تبني مهارات مفيدة وتوفر فرصاً أفضل في المستقبل.",
+      "answerType": "نموذج إنشاء أصلي من 102 كلمة، ضمن العدد الوزاري 100–120 كلمة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q5/A",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q5/A.",
+      "questionType": "writing",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-library-tests",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Books and the internet / Reading",
+      "question": "The library has information about language tests. It has also ……………….",
+      "questionArabic": "تحتوي المكتبة على معلومات عن اختبارات اللغة. كما أنها ……………….",
+      "answer": "has practice books to help prepare for examinations if you need the qualifications.",
+      "answerArabic": "تحتوي على كتب تدريبية تساعدك على الاستعداد للامتحانات إذا كنت بحاجة إلى المؤهلات.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q1/B/2",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q1/B/2.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-enrol-course",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Improve your computer skills / Vocabulary",
+      "question": "Next year I plan to ………… on a course to improve my English. (Box: tour guide, sick, reserve, skin, burnt, enrol)",
+      "questionArabic": "في السنة القادمة أخطط لأن ………… في دورة لتحسين لغتي الإنكليزية. (اختر من صندوق الكلمات).",
+      "answer": "enrol.",
+      "answerArabic": "ألتحق / أسجل.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q3/A/5",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q3/A/5.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-enrolled-course",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — What can I study? / Vocabulary",
+      "question": "I’m ………… on a language course. (Box: sore, qualifications, inform, package, enrolled, scared)",
+      "questionArabic": "أنا ………… في دورة لغات. (اختر من صندوق الكلمات).",
+      "answer": "enrolled.",
+      "answerArabic": "مسجل / ملتحق.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q3/A/5",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q3/A/5.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-work-it-out",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — A language school / Phrasal verbs",
+      "question": "I need a calculator. I can’t (work out it / work it out) in my head.",
+      "questionArabic": "أحتاج إلى آلة حاسبة. لا أستطيع حلها ذهنياً. اختر الترتيب الصحيح للضمير مع الفعل المركب.",
+      "answer": "work it out.",
+      "answerArabic": "أحلها / أتوصل إلى الحل.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · Q2/B/3",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي · Q2/B/3.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-computers-software",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — A language school / Matching",
+      "question": "Match: “If he’s used computers before, …………”.",
+      "questionArabic": "أكمل المطابقة: «إذا كان قد استخدم الحواسيب سابقاً، …………».",
+      "answer": "he should know how to use this software.",
+      "answerArabic": "فينبغي أن يعرف كيفية استخدام هذا البرنامج.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · Q3/B/2",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي · Q3/B/2.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-volunteer-training",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Improve your computer skills / Timetables",
+      "question": "Volunteer training (will be beginning / begins) on the first of the month.",
+      "questionArabic": "يبدأ تدريب المتطوعين في اليوم الأول من الشهر. اختر الصيغة الصحيحة.",
+      "answer": "begins.",
+      "answerArabic": "يبدأ؛ لأن المضارع البسيط يُستخدم للمواعيد والجداول الثابتة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث · Q2/B/4",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثالث · Q2/B/4.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-catalogue-classes",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Improve your computer skills / Reading",
+      "question": "When I read the catalogue, I ………… .",
+      "questionArabic": "عندما قرأت الفهرس، أنا ………… .",
+      "answer": "saw that classes started in June.",
+      "answerArabic": "رأيت أن الدروس بدأت في حزيران.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · Q3/B/5",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الأحيائي · Q3/B/5.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u7-course-fees",
+      "subject": "english",
+      "chapter": "unit7",
+      "concept": "Unit 7 — Improve your computer skills / Vocabulary",
+      "question": "You have to pay your ………… in advance. (Box: nonrenewable, architect, pills, locations, level, course fees)",
+      "questionArabic": "عليك أن تدفع ………… مقدماً. (اختر من صندوق الكلمات).",
+      "answer": "course fees.",
+      "answerArabic": "رسوم الدورة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/A/4",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/english/chapter/s6-english-7",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/A/4.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-wind-renewable",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — A renewable resource / Reading",
+      "question": "Why is wind power renewable?",
+      "questionArabic": "لماذا تُعد طاقة الرياح مورداً متجدداً؟",
+      "answer": "Because wind is a natural resource that is constantly replenished and does not run out.",
+      "answerArabic": "لأن الرياح مورد طبيعي يتجدد باستمرار ولا ينفد.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · Q1/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/932835165/انكليزي-سادس-الاستاذ-علي-التميمي-ن-1-1",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · Q1/B/1.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-wind-used",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — A renewable resource / Reading",
+      "question": "In what ways has wind power been used for thousands of years?",
+      "questionArabic": "بأي طرق استُخدمت طاقة الرياح منذ آلاف السنين؟",
+      "answer": "To power sailing boats and grind corn into flour for bread.",
+      "answerArabic": "لتشغيل القوارب الشراعية وطحن الذرة وتحويلها إلى دقيق لصنع الخبز.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2024",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q1/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهورات ضمن 2014–2026.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-clean-energy",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — A renewable resource / Reading",
+      "question": "What is the most important aspect of wind power?",
+      "questionArabic": "ما أهم جانب في طاقة الرياح؟",
+      "answer": "It is clean energy.",
+      "answerArabic": "إنها طاقة نظيفة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-wind-efficient",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — A renewable resource / Reading",
+      "question": "Why does the author say wind power is efficient?",
+      "questionArabic": "لماذا يقول الكاتب إن طاقة الرياح فعّالة؟",
+      "answer": "Because the land under the turbines can also be used for agriculture.",
+      "answerArabic": "لأن الأرض الموجودة تحت توربينات الرياح يمكن استخدامها أيضاً للزراعة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2017",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-petrol-nonrenewable",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — The environment and recycling / Vocabulary",
+      "question": "Petrol is a ………… natural resource. (Complete with the suitable word.)",
+      "questionArabic": "النفط مورد طبيعي ………… . أكمل بالكلمة المناسبة.",
+      "answer": "nonrenewable.",
+      "answerArabic": "غير متجدد.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/A/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/A/3.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-renewable-resources",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — The environment and recycling / Vocabulary",
+      "question": "Water, wind and sunlight are examples of ………… natural resources.",
+      "questionArabic": "الماء والرياح وضوء الشمس أمثلة على الموارد الطبيعية ………… .",
+      "answer": "renewable.",
+      "answerArabic": "المتجددة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q3/A/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q3/A/2.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-pollution-definition",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — The environment and recycling / Vocabulary",
+      "question": "What is pollution?",
+      "questionArabic": "ما التلوث؟",
+      "answer": "Pollution is the process of damaging air, water or land with harmful chemicals or substances.",
+      "answerArabic": "التلوث هو عملية إلحاق الضرر بالهواء أو الماء أو الأرض باستعمال مواد أو مواد كيميائية ضارة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q3/B/6",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q3/B/6.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-waste-burnt",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — The environment and recycling / Vocabulary",
+      "question": "Waste is often ………… or buried.",
+      "questionArabic": "غالباً ما يتم ………… النفايات أو دفنها.",
+      "answer": "burnt.",
+      "answerArabic": "حرقها.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q3/A/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q3/A/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u8-environment-fill-blanks",
+      "subject": "english",
+      "chapter": "unit8",
+      "concept": "Unit 8 — The environment and recycling / Fill in the blanks",
+      "question": "Complete the sentences with: allowed, painkillers, investigate, lonely, shallow.\\n1. People are not ………… to kill animals in the park.\\n2. She often carries ………… in her bag for emergencies.\\n3. Police will ………… the cause of the accident.\\n4. She has no friends. She always feels ………… .\\n5. The lower part of the Euphrates River is quite ………… .",
+      "questionArabic": "أكمل الجمل بالكلمات: مسموح، مسكنات ألم، يحقق، وحيدة، ضحل.\\n1. لا يُسمح للناس بقتل الحيوانات في الحديقة.\\n2. غالباً ما تحمل ………… في حقيبتها للطوارئ.\\n3. سوف ………… الشرطة في سبب الحادث.\\n4. ليس لديها أصدقاء، وتشعر دائماً بأنها ………… .\\n5. الجزء السفلي من نهر الفرات ………… جداً.",
+      "answer": "1. allowed\\n2. painkillers\\n3. investigate\\n4. lonely\\n5. shallow",
+      "answerArabic": "1. مسموح.\\n2. مسكنات الألم.\\n3. تحقق.\\n4. وحيدة.\\n5. ضحل.",
+      "answerType": "خمسة فراغات من سؤال وزاري واحد، مع ترجمة كل جملة.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Lughati/Mudarsi",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+      "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · Q3/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-8",
+          "answerSource": "https://www.scribd.com/document/831710370/ملزمة-اللمعان-للصف-السادس-الاعدادي-الطبعة-الاولى-2",
+          "sourceType": "Lughati/Mudarsi — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · Q3/A.",
+      "questionType": "fill_blank",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
     }
   ],
   "syllabusUpdate": {
