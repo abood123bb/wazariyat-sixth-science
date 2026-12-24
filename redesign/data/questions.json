@@ -344,33 +344,62 @@
       "matchType": "verbatim",
       "reportedStats": {
         "questionCount": 5,
-        "yearsPresent": "غير محدد في ملخص التكرار",
-        "yearRange": "موجود في سجلات 2021 و2024",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/repeated",
-        "basis": "السؤال نفسه مدرج ×5 في قائمة المتكرر؛ صفحة 2021 وصفحة 2024 تعرضانه ضمن أسئلة السنة"
+        "yearsPresent": 3,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/d51f68c1",
+        "basis": "صفحة السؤال تعرض خمس ظهورات مفصلة ضمن 2016–2024؛ تم دمجها مع البطاقة الموجودة مسبقاً وعدم إنشاء نسخة ثانية."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://wahid.ai/q/math/repeated",
-      "answerSource": "https://wahid.ai/q/math/repeated",
+      "questionSource": "https://wahid.ai/q/math/d51f68c1",
+      "answerSource": "https://wahid.ai/q/math/d51f68c1",
       "appearances": [
         {
-          "year": 2021,
-          "round": "ضمن سجل أسئلة السنة",
+          "year": 2016,
+          "round": "الدور الثاني",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/math/year/2021"
+          "source": "https://wahid.ai/q/math/d51f68c1",
+          "answerSource": "https://wahid.ai/q/math/d51f68c1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d51f68c1",
+          "answerSource": "https://wahid.ai/q/math/d51f68c1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         },
         {
           "year": 2024,
-          "round": "ضمن سجل أسئلة السنة",
+          "round": "الدور التمهيدي",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/math/year/2024"
+          "source": "https://wahid.ai/q/math/d51f68c1",
+          "answerSource": "https://wahid.ai/q/math/d51f68c1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d51f68c1",
+          "answerSource": "https://wahid.ai/q/math/d51f68c1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d51f68c1",
+          "answerSource": "https://wahid.ai/q/math/d51f68c1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         }
       ],
-      "frequencyNote": "السؤال مدرج خمس مرات في بنك التكرار. لم ينشر المصدر في هذه الصفحة قائمة مفصلة بكل النسخ الخمس، لذلك لا نضع تواريخ غير متاحة.",
-      "frequencyReviewNote": "مخفي من عدد التكرار والعرض الوزاري لأن المصدر لا يقدّم قائمة ظهورات دقيقة لكل نسخة/دور؛ يلزم توثيق ورقة الامتحان قبل اعتماده.",
-      "questionType": "short_answer"
+      "frequencyNote": "تكرار موثق: خمسة ظهورات ضمن 2014–2026 (2016، 2021، وثلاث نسخ في 2024).",
+      "frequencyReviewNote": "تم استكمال قائمة الظهورات التفصيلية من صفحة السؤال، وأصبحت البطاقة مؤهلة للعرض دون إنشاء بطاقة مكررة.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة تحليل مجموع المكعبين والاشتقاق العكسي؛ صفحة Wahid.AI توفر قائمة الظهورات التفصيلية. المصدر تعليمي ثانوي وليس جواباً رسمياً."
     },
     {
       "id": "physics-photoelectric-quartz",
@@ -26427,6 +26456,346 @@
       "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
       "questionType": "grammar",
       "verificationNote": "صفحة المصدر تربط القاعدة بكتاب اللغة العربية، صفحة 29، وتعرض الظهورين: 2014 التمهيدي و2017 الأول. الإجابة تعليمية ثانوية وليست جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-9bbe2659",
+      "subject": "math",
+      "concept": "الأعداد المركبة — مبرهنة ديموافر",
+      "question": "باستخدام مبرهنة ديموافر احسب (1 − i)⁷.",
+      "answer": "نكتب 1−i = √2(cos 7π/4 + i sin 7π/4). وبحسب مبرهنة ديموافر: (1−i)⁷ = (√2)⁷[cos(49π/4)+i sin(49π/4)]. وباختزال الزاوية إلى π/4 نحصل على 8√2(√2/2+i√2/2)= **8+8i**.",
+      "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2017–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/9bbe2659",
+        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/9bbe2659",
+      "answerSource": "https://wahid.ai/q/math/9bbe2659",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9bbe2659",
+          "answerSource": "https://wahid.ai/q/math/9bbe2659",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9bbe2659",
+          "answerSource": "https://wahid.ai/q/math/9bbe2659",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/9bbe2659",
+          "answerSource": "https://wahid.ai/q/math/9bbe2659",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-8b61d87f",
+      "subject": "math",
+      "concept": "القطوع المخروطية — القطع الناقص وبؤرة القطع المكافئ",
+      "question": "جد معادلة القطع الناقص الذي مركزه نقطة الأصل وإحدى بؤرتيه بؤرة القطع المكافئ y² + 8x = 0، علماً أن القطع الناقص يمر بالنقطة (2√3، √3).",
+      "answer": "من y²=−8x يكون p=2، إذن بؤرة القطع المكافئ (−2,0)، وبالتالي c=2 للقطع الناقص. بما أن a²−b²=c²=4، وبالتعويض عن النقطة (2√3,√3): 12/a² + 3/b² = 1. ينتج b²=12 وa²=16. إذن المعادلة: **x²/16 + y²/12 = 1**.",
+      "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/8b61d87f",
+        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/8b61d87f",
+      "answerSource": "https://wahid.ai/q/math/8b61d87f",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/8b61d87f",
+          "answerSource": "https://wahid.ai/q/math/8b61d87f",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/8b61d87f",
+          "answerSource": "https://wahid.ai/q/math/8b61d87f",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/8b61d87f",
+          "answerSource": "https://wahid.ai/q/math/8b61d87f",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/8b61d87f",
+          "answerSource": "https://wahid.ai/q/math/8b61d87f",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-d409e8fe",
+      "subject": "math",
+      "concept": "التكامل — تطبيقات التكامل والمسافة",
+      "question": "جسم يتحرك على خط مستقيم بتعجيل مقداره 10 m/s²، وبعد ثانيتين من بدء الحركة أصبحت سرعته 24 m/s. جد المسافة المقطوعة في الثانية الخامسة، ثم المسافة المقطوعة بعد مضي 4 ثوانٍ من بدء الحركة.",
+      "answer": "من a=10 نحصل على v(t)=10t+C. وبما أن v(2)=24، إذن C=4، فتكون v(t)=10t+4. المسافة في الثانية الخامسة: ∫₄⁵(10t+4)dt = **49 m**. والمسافة خلال أول أربع ثوانٍ: ∫₀⁴(10t+4)dt = **96 m**.",
+      "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2015–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/d409e8fe",
+        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/d409e8fe",
+      "answerSource": "https://wahid.ai/q/math/d409e8fe",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d409e8fe",
+          "answerSource": "https://wahid.ai/q/math/d409e8fe",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — تطبيقي خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d409e8fe",
+          "answerSource": "https://wahid.ai/q/math/d409e8fe",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول — أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d409e8fe",
+          "answerSource": "https://wahid.ai/q/math/d409e8fe",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/d409e8fe",
+          "answerSource": "https://wahid.ai/q/math/d409e8fe",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-ff04fab8",
+      "subject": "math",
+      "concept": "تطبيقات التفاضل — نقطة الانقلاب والنهاية العظمى المحلية",
+      "question": "إذا كانت f(x)=x³−bx²+cx تمر بالنقطة (−2,−2)، وكان للدالة نقطة انقلاب عند x=1، جد b وc، ثم جد نقطة النهاية العظمى المحلية.",
+      "answer": "من f(−2)=−2: −8−4b−2c=−2. ومن شرط نقطة الانقلاب f″(1)=0: 6−2b=0، إذن b=3. بالتعويض c=−9. تصبح f(x)=x³−3x²−9x، ومشتقتها f′(x)=3(x−3)(x+1)، لذا النهاية العظمى عند x=−1. وبالتعويض f(−1)=5؛ إذن نقطة النهاية العظمى المحلية **(−1,5)**.",
+      "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/ff04fab8",
+        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/ff04fab8",
+      "answerSource": "https://wahid.ai/q/math/ff04fab8",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الرابع",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/ff04fab8",
+          "answerSource": "https://wahid.ai/q/math/ff04fab8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/ff04fab8",
+          "answerSource": "https://wahid.ai/q/math/ff04fab8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/ff04fab8",
+          "answerSource": "https://wahid.ai/q/math/ff04fab8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/ff04fab8",
+          "answerSource": "https://wahid.ai/q/math/ff04fab8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/ff04fab8",
+          "answerSource": "https://wahid.ai/q/math/ff04fab8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-21b23b9c",
+      "subject": "math",
+      "concept": "التكامل — المساحة المحددة بمنحنى ومحور السينات",
+      "question": "جد المساحة المحددة بمنحنى الدالة y=sin(3x) ومحور السينات على الفترة [0، π/2].",
+      "answer": "تتقاطع الدالة مع محور السينات عند x=0 وx=π/3. لذلك نقسم المساحة إلى جزأين: A₁=∫₀^(π/3) sin(3x)dx=2/3، وA₂=|∫_(π/3)^(π/2) sin(3x)dx|=1/3. المساحة الكلية = 2/3+1/3 = **1 وحدة مربعة**.",
+      "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2015–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/21b23b9c",
+        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/21b23b9c",
+      "answerSource": "https://wahid.ai/q/math/21b23b9c",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/21b23b9c",
+          "answerSource": "https://wahid.ai/q/math/21b23b9c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — أحيائي خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/21b23b9c",
+          "answerSource": "https://wahid.ai/q/math/21b23b9c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث — أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/21b23b9c",
+          "answerSource": "https://wahid.ai/q/math/21b23b9c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي — أحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/21b23b9c",
+          "answerSource": "https://wahid.ai/q/math/21b23b9c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث — تطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/21b23b9c",
+          "answerSource": "https://wahid.ai/q/math/21b23b9c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-8ee2eada",
+      "subject": "math",
+      "concept": "الأعداد المركبة — الصيغة القطبية",
+      "question": "عبّر عن العدد المركب 2√3 − 2i بالصيغة القطبية.",
+      "answer": "المقدار r=√((2√3)²+(−2)²)=4. كما أن cosθ=√3/2 وsinθ=−1/2، فالعدد يقع في الربع الرابع، وθ=11π/6. إذن الصيغة القطبية: **4(cos(11π/6)+i sin(11π/6))**.",
+      "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/8ee2eada",
+        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/math/8ee2eada",
+      "answerSource": "https://wahid.ai/q/math/8ee2eada",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/8ee2eada",
+          "answerSource": "https://wahid.ai/q/math/8ee2eada",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/8ee2eada",
+          "answerSource": "https://wahid.ai/q/math/8ee2eada",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     }
   ],
   "syllabusUpdate": {
