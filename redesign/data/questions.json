@@ -19729,16 +19729,16 @@
       "subject": "biology",
       "concept": "التكاثر في النباتات — الإثمار العذري",
       "question": "عرّف الإثمار العذري؟",
-      "answer": "هو تكوين ثمار من دون عملية إخصاب، وتكون الثمار الناتجة خالية من البذور. وقد يحدث طبيعياً أو اصطناعياً.",
+      "answer": "هو تكوين ثمار من دون حدوث إخصاب، وتكون الثمار الناتجة خالية من البذور. قد يحدث طبيعياً كما في الأناناس وبرتقال أبو سرة وبعض أنواع العنب، أو اصطناعياً بتحفيز المبايض بالهرمونات النباتية.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2018–2022",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2022",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/20142e4e",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد دمج الصيغ المتطابقة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -19756,9 +19756,21 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/20142e4e"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d4276819"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d4276819"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "definition"
     },
     {
@@ -22222,7 +22234,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/d4276819",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/d4276819",
       "answerSource": "https://wahid.ai/q/biology/d4276819",
@@ -22240,7 +22252,7 @@
           "source": "https://wahid.ai/q/biology/d4276819"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض: صياغة مطابقة مدمجة في البطاقة wahid-biology-20142e4e، مع الاحتفاظ بظهورات 2016 و2021.",
       "questionType": "definition"
     },
     {
