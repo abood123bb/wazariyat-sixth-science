@@ -17264,12 +17264,12 @@
       "answerType": "حل منشور في Wahid.AI ومسنود بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
+        "questionCount": 6,
         "yearsPresent": 5,
         "yearRange": "2014–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/c307d5cd",
-        "basis": "قائمة الظهورات الوزارية التفصيلية، بعد استبعاد النسخ السابقة لعام 2014."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -17305,9 +17305,15 @@
           "round": "الدور الثالث التكميلي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/c307d5cd"
+        },
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8d3ac352"
         }
       ],
-      "frequencyNote": "5 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "6 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
     },
     {
@@ -24230,9 +24236,9 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2020–2024",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/ec628e20",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -24253,9 +24259,21 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/da69b01d"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/23aec447"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/23aec447"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
     },
     {
@@ -25193,14 +25211,14 @@
       "id": "wahid-biology-10531dd8",
       "subject": "biology",
       "concept": "التكوين الجنيني — وقاية الحامل",
-      "question": "ما الأمور التي يجب على الحامل الوقاية منها؟",
-      "answer": "الابتعاد عن التدخين، والتقليل من الكافيين، وتجنب الأدوية الشعبية والأعشاب دون استشارة المختصين، وتجنب الكحول وداء القطط (المقوسات). كما تتناول الحامل حامض الفوليك حسب الإرشادات الطبية.",
+      "question": "ما الأمور التي يجب على الحامل تجنبها؟ وعلّل عدم تناولها الدواء دون استشارة طبية.",
+      "answer": "الابتعاد عن التدخين، والتقليل من الكافيين، وتجنب الأدوية الشعبية والأعشاب دون استشارة المختصين، وتجنب الكحول وداء القطط (المقوسات). كما تتناول الحامل حامض الفوليك حسب الإرشادات الطبية.\nلا يجوز تناول الدواء دون استشارة طبية لأن بعض العقاقير تسبب تشوهات جنينية، مثل تشوهات الجهاز العصبي والهيكلي وانشقاق الشفة والحنك المشقوق.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 1,
-        "yearRange": "2018–2018",
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2017–2018",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/10531dd8",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -25221,9 +25239,15 @@
           "round": "الدور الثالث",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/10531dd8"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/05d2e02c"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "list"
     },
     {
@@ -25262,6 +25286,68 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-4519e1a8",
+      "subject": "biology",
+      "concept": "الخلية — أشكال أنوية الخلايا",
+      "question": "علّل: تظهر نوى الخلايا تبايناً في أشكالها.",
+      "answer": "لأن شكل النواة يرتبط بشكل الخلية؛ فقد تكون كروية أو بيضوية أو مفصصة أو غير منتظمة، كما في خلايا الدم البيض.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/4519e1a8",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/4519e1a8",
+      "answerSource": "https://wahid.ai/q/biology/4519e1a8",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4519e1a8"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-971ab80b",
+      "subject": "biology",
+      "concept": "الخلية — التركيب الكيميائي للجدار الخلوي",
+      "question": "ما التركيب الكيميائي للجدار الخلوي؟",
+      "answer": "يتركب من السليلوز في الخلايا الفتية، ويتشبع بإضافة الخشبين (اللجنين) في الخلايا المتقدمة في العمر.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/971ab80b",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/971ab80b",
+      "answerSource": "https://wahid.ai/q/biology/971ab80b",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/971ab80b"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
     }
   ],
   "syllabusUpdate": {
