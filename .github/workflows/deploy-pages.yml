@@ -36,6 +36,13 @@ jobs:
           node --check site/app.js
           node -e "JSON.parse(require('fs').readFileSync('site/data/questions.json','utf8')); JSON.parse(require('fs').readFileSync('site/data/sources.json','utf8')); console.log('App JavaScript and JSON data validated')"
 
+      - name: Extract only ministerial biology drawings from the official textbook
+        run: |
+          python -m pip install --disable-pip-version-check pymupdf pillow
+          curl -fL --retry 3 'https://app.minhaji.net/download/4370' -o /tmp/biology-textbook.pdf
+          python scripts/extract_ministerial_biology_figures.py --pdf /tmp/biology-textbook.pdf --out site/images/biology/ministerial
+          test "$(find site/images/biology/ministerial -name '*.webp' | wc -l)" -eq 9
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
@@ -50,10 +57,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# Biology drawings are limited to ministerial exam questions.
-
-# Rebuild with refined figure-only segmentation.
-
-# Rebuild with unique crop asset names for every textbook entry.
-
-# Rebuild with official subject answer archive references.
+# Biology ministerial drawing cards use original cropped textbook figures only.
