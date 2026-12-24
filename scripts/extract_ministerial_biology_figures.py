@@ -7,15 +7,15 @@ from PIL import Image
 
 # PDF page numbers are 1-based; boxes are normalized to each full page.
 FIGURES = {
-    "bio-prokaryotic-cell.webp": (11, (0.08, 0.30, 0.40, 0.80)),
-    "bio-active-transport.webp": (29, (0.16, 0.28, 0.82, 0.51)),
-    "bio-phagocytosis.webp": (29, (0.09, 0.55, 0.53, 0.66)),
-    "bio-pinocytosis.webp": (29, (0.09, 0.69, 0.53, 0.88)),
+    "bio-prokaryotic-cell.webp": (11, (0.08, 0.30, 0.33, 0.80)),
+    "bio-active-transport.webp": (29, (0.16, 0.30, 0.82, 0.45)),
+    "bio-phagocytosis.webp": (29, (0.09, 0.55, 0.48, 0.65)),
+    "bio-pinocytosis.webp": (29, (0.09, 0.69, 0.42, 0.85)),
     "bio-exocytosis.webp": (30, (0.15, 0.34, 0.65, 0.59)),
-    "bio-simple-cuboidal.webp": (60, (0.33, 0.70, 0.59, 0.87)),
+    "bio-simple-cuboidal.webp": (60, (0.34, 0.70, 0.56, 0.86)),
     "bio-stratified-cuboidal.webp": (63, (0.36, 0.70, 0.86, 0.94)),
-    "bio-stratified-columnar.webp": (64, (0.22, 0.18, 0.59, 0.41)),
-    "bio-fern-life-cycle.webp": (106, (0.22, 0.28, 0.73, 0.63)),
+    "bio-stratified-columnar.webp": (64, (0.22, 0.18, 0.57, 0.37)),
+    "bio-fern-life-cycle.webp": (106, (0.22, 0.28, 0.73, 0.61)),
 }
 
 def main():
