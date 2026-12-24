@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastAudited": "2026-12-21",
+  "lastAudited": "2026-12-24",
   "frequencyMethod": "verified-source-appearance-list",
   "frequencyDisclaimer": "تُعرض الأسئلة التي لها إجابة منشورة وقائمة ظهورات مفصلة فقط. حلول Wahid.AI ومدرّسي مصادر تعليمية ثانوية وليست أجوبة رسمية من وزارة التربية. تُستبعد الظهورات قبل 2014 والمتميزين والتركماني والمهني/الصناعي/الأدبي. الأحيائي والتطبيقي ضمن العلمي.",
   "questions": [
@@ -1198,20 +1198,82 @@
       "question": "علل: يعد الغشاء البلازمي اختياري النفوذية.",
       "answer": "لأنه يسمح بمرور المواد اختيارياً تبعاً لحجم جزيئاتها.",
       "answerType": "إجابة من بنك Wahid.AI مرتبطة بالكتاب المنهجي؛ ليست ورقة أجوبة رسمية من الوزارة.",
-      "matchType": "near-verbatim",
+      "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 16,
-        "yearRange": "1988–2024",
-        "sourceName": "واحد Wahid.AI",
+        "questionCount": 10,
+        "yearsPresent": 10,
+        "yearRange": "2014–2024",
+        "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/f151e039",
-        "basis": "ملف الأسئلة المتكررة يذكر 16 مرة."
+        "basis": "القائمة التفصيلية في صفحة السؤال؛ تم استبعاد ستة ظهورات قبل 2014."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/f151e039",
       "answerSource": "https://wahid.ai/q/biology/f151e039",
-      "appearances": [],
-      "frequencyNote": "العدد التاريخي 16 يشمل نطاق 1988–2024، ومعظم النطاق خارج السنوات المطلوبة؛ لا يدخل في ترتيب التطبيق حتى تُفصل مرات الظهور داخل 2014–2026.",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f151e039"
+        }
+      ],
+      "frequencyNote": "10 ظهورات موثقة ضمن 2014–2024؛ استُبعدت الظهورات الستة السابقة لعام 2014.",
       "questionType": "reasoning"
     },
     {
@@ -4926,17 +4988,17 @@
       "id": "wahid-biology-f3900b68",
       "subject": "biology",
       "concept": "الأحياءالنسيج الضام",
-      "question": "قارن بين البلازما واللمف",
+      "question": "قارن بين البلازما واللمف. (أو) قارن بين بلازما الدم واللمف.",
       "answer": "بلازما الدم:\n  \n1- سائل متجانس يمكن الحصول عليه بترشيح الدم ويكون بلون اصفر فاتح ويمثل المادة البينية لنسيج الدم.  \n2- يتركب من (90%) من الماء و (10%) يمثل مواد صلبة مثل البروتينات والهورمونات والانزيمات واملاح لا عضوية وكلوكوز.  \n3- عملية التخثر اسرع.  \n4- الخثرة تكون صلبة.  \n5- لا يحتوي على خلايا لمفية.  \n  \nاللمف:  \n1- سائل يتجمع من الانسجة ويرجع الى مجرى الدم بواسطة اوعية لمفاوية وهو نسيج ضام متخصص.  \n2- يشبه البلازما في التركيب الا ان محتواه البروتيني اقل.  \n3- عملية التخثر ابطأ.  \n4- الخثرة تكون لينة.  \n5- يحتوي على خلايا لمفية بالدرجة الرئيسية.\n\n1- سائل متجانس يمكن الحصول عليه بترشيح الدم ويكون بلون اصفر فاتح ويمثل المادة البينية لنسيج الدم.\n\n2- يتركب من (90%) من الماء و (10%) يمثل مواد صلبة مثل البروتينات والهورمونات والانزيمات واملاح لا عضوية وكلوكوز.\n\n3- عملية التخثر اسرع.\n\n4- الخثرة تكون صلبة.\n\n5- لا يحتوي على خلايا لمفية.\n\nاللمف:\n\n1- سائل يتجمع من الانسجة ويرجع الى مجرى الدم بواسطة اوعية لمفاوية وهو نسيج ضام متخصص.\n\n2- يشبه البلازما في التركيب الا ان محتواه البروتيني اقل.\n\n3- عملية التخثر ابطأ.\n\n4- الخثرة تكون لينة.\n\n5- يحتوي على خلايا لمفية بالدرجة الرئيسية.",
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
+        "questionCount": 6,
         "yearsPresent": 5,
         "yearRange": "2014–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/f3900b68",
-        "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
+        "basis": "دمج صيغتين متقاربتين للسؤال نفسه، مع إزالة الظهور المتكرر المطابق."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -4950,31 +5012,37 @@
           "source": "https://wahid.ai/q/biology/f3900b68"
         },
         {
+          "year": 2014,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/030a16fb"
+        },
+        {
           "year": 2015,
           "round": "الدور الأول",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/f3900b68"
+          "source": "https://wahid.ai/q/biology/030a16fb"
         },
         {
           "year": 2018,
           "round": "الدور الأول",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/f3900b68"
+          "source": "https://wahid.ai/q/biology/030a16fb"
         },
         {
           "year": 2020,
           "round": "الدور التمهيدي",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/f3900b68"
+          "source": "https://wahid.ai/q/biology/030a16fb"
         },
         {
           "year": 2023,
           "round": "الدور الأول",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/f3900b68"
+          "source": "https://wahid.ai/q/biology/030a16fb"
         }
       ],
-      "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
+      "frequencyNote": "6 ظهورات موثقة بعد دمج الصيغ المتقاربة وإزالة التكرار المطابق.",
       "questionType": "comparison"
     },
     {
@@ -5048,7 +5116,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/030a16fb",
         "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/030a16fb",
       "answerSource": "https://wahid.ai/q/biology/030a16fb",
@@ -5084,8 +5152,9 @@
           "source": "https://wahid.ai/q/biology/030a16fb"
         }
       ],
-      "frequencyNote": "المصدر يعرض 8 ظهوراً تاريخياً؛ التطبيق يحتسب 5 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "comparison"
+      "frequencyNote": "صياغة مكررة مدمجة في بطاقة قارن بين البلازما واللمف.",
+      "questionType": "comparison",
+      "duplicateOf": "wahid-biology-f3900b68"
     },
     {
       "id": "wahid-biology-cfa9aef0",
@@ -5152,8 +5221,8 @@
       "id": "wahid-biology-6b4395f8",
       "subject": "biology",
       "concept": "الأحياءالنسيج العضلي",
-      "question": "بماذا تمتاز العضلات الملساء ؟ / ما مميزات العضلات الملساء ؟ / اذكر ميزتين فقط : العضلات الملساء ؟",
-      "answer": "ج/ 1. خلاياها او اليافها مغزلية الشكل بنهايتين مستدقتين وتكون سميكة عند الوسط ورقيقة في النهايات.\n  \n2. يحاط الليف العضلي بغشاء عضلي.  \n3. النواة فيها مركزية الموقع.  \n4. فعل العضلة يكون لا ارادياً.  \n5. توجد العضلات الملساء في جدران الامعاء والمعدة والاوعية الدموية وغير ذلك من الاعضاء الداخلية المجوفة.\n\n2. يحاط الليف العضلي بغشاء عضلي.\n\n3. النواة فيها مركزية الموقع.\n\n4. فعل العضلة يكون لا ارادياً.\n\n5. توجد العضلات الملساء في جدران الامعاء والمعدة والاوعية الدموية وغير ذلك من الاعضاء الداخلية المجوفة.",
+      "question": "بماذا تمتاز العضلات الملساء؟ (أو) ما مميزاتها؟ اذكر ميزتين.",
+      "answer": "1- خلاياها او اليافها مغزلية الشكل بنهايتين مستدقتين وتكون سميكة عند الوسط ورقيقة في النهايات.\n  \n2- يحاط الليف العضلي بغشاء عضلي.  \n3- النواة فيها مركزية الموقع.  \n4- فعل العضلة يكون لا ارادياً.  \n5- توجد العضلات الملساء في جدران الامعاء والمعدة والاوعية الدموية وغير ذلك من الاعضاء الداخلية المجوفة.  \n6- تسمى بالعضلات الحشوية.\n\n2- يحاط الليف العضلي بغشاء عضلي.\n\n3- النواة فيها مركزية الموقع.\n\n4- فعل العضلة يكون لا ارادياً.\n\n5- توجد العضلات الملساء في جدران الامعاء والمعدة والاوعية الدموية وغير ذلك من الاعضاء الداخلية المجوفة.\n\n6- تسمى بالعضلات الحشوية.",
       "answerType": "حل منشور في Wahid.AI — مصدر تعليمي ثانوي، وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -5997,7 +6066,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/b81231e9",
         "basis": "قائمة النسخ المفصلة بعد استبعاد ما قبل 2014 والنسخ غير المطلوبة."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/b81231e9",
       "answerSource": "https://wahid.ai/q/biology/b81231e9",
@@ -6039,8 +6108,9 @@
           "source": "https://wahid.ai/q/biology/b81231e9"
         }
       ],
-      "frequencyNote": "المصدر يعرض 7 ظهوراً تاريخياً؛ التطبيق يحتسب 6 ظهوراً موثقاً ضمن 2014–2026 بعد الاستبعادات.",
-      "questionType": "short_answer"
+      "frequencyNote": "صياغة مكررة مدمجة في بطاقة مميزات العضلات الملساء.",
+      "questionType": "short_answer",
+      "duplicateOf": "wahid-biology-6b4395f8"
     },
     {
       "id": "wahid-biology-cb042213",
@@ -16048,6 +16118,745 @@
       "diagramNote": "قصاصة أصلية من كتاب الأحياء تعرض دورة التكاثر في السرخسيات وتعاقب الطورين البوغي والمشيجي — صفحة 106.",
       "sourceNote": "مصدر نص السؤال: أرشيف صورة ورقة الامتحان لدى داروين لبعض السنوات، وأرشيف مدرّسي/ملزمة وزارية للظهورات الأخرى. الحل والرسم المعروض توضيحي من مصدر تعليمي ثانوي، وليس جواباً رسمياً من الوزارة.",
       "diagramBookPage": 106
+    },
+    {
+      "id": "wahid-biology-a01029ed",
+      "subject": "biology",
+      "concept": "الأنسجة النباتية — النسيج الكولنكيمي",
+      "question": "علل: تتمثل الوظيفة الرئيسية للنسيج الكولنكيمي بالدعم والتقوية.",
+      "answer": "بسبب تغلظ جدران خلاياه وطريقة توزيعها في النبات.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/a01029ed",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/a01029ed",
+      "answerSource": "https://wahid.ai/q/biology/a01029ed",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a01029ed"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 7 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-3cde7b29",
+      "subject": "biology",
+      "concept": "التكاثر في الطليعيات — الكلاميدوموناس",
+      "question": "اشرح عملية التكاثر اللاجنسي في الكلاميدوموناس.",
+      "answer": "تتكون 2–8 أو 16 بوغاً متحركاً داخل الجدار السليلوزي للخلية الأم بانقسامات متتالية. يتمزق الجدار وتتحرر الأبواغ، ثم تنمو إلى خلايا خضرية مستقلة سابحة في الماء.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/3cde7b29",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/3cde7b29",
+      "answerSource": "https://wahid.ai/q/biology/3cde7b29",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3cde7b29"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3cde7b29"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3cde7b29"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3cde7b29"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-bce0f1fa",
+      "subject": "biology",
+      "concept": "التكاثر في الطليعيات — البراميسيوم",
+      "question": "قارن بين طريقة الاقتران وطريقة الإخصاب الذاتي في البراميسيوم؟",
+      "answer": "**الاقتران:** يحدث تبادل للأنوية الذكرية الصغيرة بين فردين من سلالتين مختلفتين، وتمر النواة الذكرية عبر جسر الاقتران، وتتكون نواة مندمجة متباينة العوامل الوراثية.\\n\\n**الإخصاب الذاتي:** لا يحدث تبادل للأنوية بين فردين، ولا يمر جسر اقتران؛ تتحد النواتان الصغيرتان الأوليتان داخل الفرد نفسه، وتتكون نواة مندمجة متماثلة العوامل الوراثية.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/bce0f1fa",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/bce0f1fa",
+      "answerSource": "https://wahid.ai/q/biology/bce0f1fa",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bce0f1fa"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bce0f1fa"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bce0f1fa"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bce0f1fa"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bce0f1fa"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/bce0f1fa"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 6 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-f5ba2486",
+      "subject": "biology",
+      "concept": "علم الوراثة — قانون مندل الأول",
+      "question": "عرّف قانون الانعزال (قانون مندل الأول).",
+      "answer": "العوامل الوراثية المزدوجة في الفرد تنعزل (تنفصل) عن بعضها عند تكوين الأمشاج، ثم تعود لتزدوج بعملية الإخصاب عند تكوين أفراد النسل.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2014–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f5ba2486",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f5ba2486",
+      "answerSource": "https://wahid.ai/q/biology/f5ba2486",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f5ba2486"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 7 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-c1f50572",
+      "subject": "biology",
+      "concept": "علم الوراثة — التضريب الاختباري",
+      "question": "عرّف التضريب الاختباري.",
+      "answer": "هو تضريب يجري بين فرد يحمل الصفة السائدة مجهولة النقاوة مع فرد آخر يحمل الصفة المتنحية لتلك الصفة، لغرض التعرف على نقاوة الصفة السائدة: هل هي نقية أم هجينة.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/c1f50572",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/c1f50572",
+      "answerSource": "https://wahid.ai/q/biology/c1f50572",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1f50572"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1f50572"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1f50572"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1f50572"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1f50572"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1f50572"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 6 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-005f91ca",
+      "subject": "biology",
+      "concept": "التكاثر الخضري — الزراعة النسيجية",
+      "question": "عرّف الزراعة النسيجية.",
+      "answer": "هي عملية تنمية أجزاء من أنسجة النبات أو خلاياه خارج جسم النبات في بيئة غذائية مناسبة (زجاجية) لإنتاج نباتات جديدة، وتستخدم للحصول على نباتات بصفات مرغوبة أو خالية من الأمراض أو لإكثار النباتات النادرة.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2015–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/005f91ca",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/005f91ca",
+      "answerSource": "https://wahid.ai/q/biology/005f91ca",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/005f91ca"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/005f91ca"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/005f91ca"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/005f91ca"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/005f91ca"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/005f91ca"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 6 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-79f19920",
+      "subject": "biology",
+      "concept": "الأنسجة النباتية — النسيج البرنكيمي",
+      "question": "علل: غالباً ما تكون خلايا النسيج البرنكيمي كروية الشكل أو مضلعة.",
+      "answer": "بسبب الضغط الواقع عليها من الخلايا المجاورة.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 7,
+        "yearsPresent": 7,
+        "yearRange": "2014–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/79f19920",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/79f19920",
+      "answerSource": "https://wahid.ai/q/biology/79f19920",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/79f19920"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 7 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-8d8572ce",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة المتخصصة — الصفيحات الدموية والخلايا الخثرية",
+      "question": "قارن بين الصفيحات الدموية والخلايا الخثرية؟",
+      "answer": "**الصفيحات الدموية:** توجد في دم الثدييات، عديمة النواة، قرصية كروية أو بيضوية، قطرها نحو 2–4 مايكرومتر، وتحرر الثرومبوبلاستين وتحتوي السيروتونين الذي يساعد على تقلص الأوعية الدموية الصغيرة.\\n\\n**الخلايا الخثرية:** توجد في دم الفقاريات الأوطأ من الثدييات كالطيور والبرمائيات، ذات نواة، مغزلية الشكل وأكبر حجماً، وتشابه الصفيحات في وظيفة التخثر.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/8d8572ce",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/8d8572ce",
+      "answerSource": "https://wahid.ai/q/biology/8d8572ce",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8d8572ce"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول نظام المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8d8572ce"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-974ef51b",
+      "subject": "biology",
+      "concept": "هيكل الخلية — الخيوط الدقيقة",
+      "question": "ما موقع وأهمية (وظيفة) الخيوط الدقيقة؟",
+      "answer": "**الموقع:** لوحظت بوضوح لأول مرة في الخلايا العضلية.\\n**الأهمية:** مسؤولة عن قدرة الخلية على التقلص والانبساط.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/974ef51b",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/974ef51b",
+      "answerSource": "https://wahid.ai/q/biology/974ef51b",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/974ef51b"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/974ef51b"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/974ef51b"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/974ef51b"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/974ef51b"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-7baaa001",
+      "subject": "biology",
+      "concept": "التكاثر الخضري — التطعيم",
+      "question": "ما الشروط الواجب توفرها في الطُعم؟",
+      "answer": "1) أن يحتوي على برعم واحد أو أكثر.\\n2) أن يكون من صنف مرغوب وخالياً من الأمراض.\\n3) عند قطعه يجب مراعاة انطباق طبقة الكامبيوم للطُعم مع طبقة الكامبيوم للأصل.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/7baaa001",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/7baaa001",
+      "answerSource": "https://wahid.ai/q/biology/7baaa001",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7baaa001"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7baaa001"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7baaa001"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7baaa001"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-6fecb5a7",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — قنوات فولكمان",
+      "question": "عرّف قنوات فولكمان.",
+      "answer": "هي قنوات مستعرضة توجد في المقطع العرضي للعظم المصمت، ووظيفتها ربط قنوات هافرس بعضها ببعض.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2017–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/6fecb5a7",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/6fecb5a7",
+      "answerSource": "https://wahid.ai/q/biology/6fecb5a7",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6fecb5a7"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6fecb5a7"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6fecb5a7"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6fecb5a7"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6fecb5a7"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-b784a6c0",
+      "subject": "biology",
+      "concept": "الخلية — التركيب الكيميائي للغشاء البلازمي",
+      "question": "ما التركيب الكيميائي للغشاء البلازمي؟",
+      "answer": "يتركب كيميائياً من طبقتين رقيقتين من جزيئات الدهون المفسفرة، لها طرف محب للماء وطرف نافر للماء، وتتخلل الطبقتين جزيئات بروتينية تسمح أو تتحكم بمرور المواد.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/b784a6c0",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/b784a6c0",
+      "answerSource": "https://wahid.ai/q/biology/b784a6c0",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b784a6c0"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b784a6c0"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b784a6c0"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b784a6c0"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b784a6c0"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-44907075",
+      "subject": "biology",
+      "concept": "الانقسام الاختزالي — التصالبات في الدور الحركي",
+      "question": "علل: يقل عدد التصالبات في الدور الحركي؟",
+      "answer": "لأن مواقع التصالبات تتحرك باتجاه نهايات الكروموسومات، مما يؤدي إلى تناقص عدد التصالبات.",
+      "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2018–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/44907075",
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/44907075",
+      "answerSource": "https://wahid.ai/q/biology/44907075",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/44907075"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/44907075"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/44907075"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/44907075"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/44907075"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "questionType": "reasoning"
     }
   ],
   "syllabusUpdate": {
