@@ -23899,13 +23899,13 @@
       "id": "wahid-biology-0cd32a8a",
       "subject": "biology",
       "concept": "التكوين الجنيني — نظرية التكوين التراكمي",
-      "question": "عرّف نظرية التكوين التراكمي.",
-      "answer": "نظرية تنسب إلى العالم وولف، وتفترض أن الجنين يتكون من مادة حبيبية داخل البيضة تمر بتغيرات متحولة تدريجياً حتى تتكون هيئة الجنين.",
+      "question": "عرّف نظرية التكوين التراكمي، وعلّل إمكانية قبولها حالياً.",
+      "answer": "نظرية تنسب إلى العالم وولف، وتفترض أن الجنين يتكون من مادة حبيبية داخل البيضة تمر بتغيرات متحولة تدريجياً حتى تتكون هيئة الجنين. ويمكن قبولها حالياً لأن أعضاء الجنين المختلفة تتكون بطريقة تراكمية وبالتدريج.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
+        "questionCount": 4,
+        "yearsPresent": 4,
         "yearRange": "2016–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/0cd32a8a",
@@ -23933,9 +23933,15 @@
           "round": "الدور الثالث",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/0cd32a8a"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b6613c3b"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "definition"
     },
     {
@@ -24960,6 +24966,185 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-38ac504e",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — قانون فون بير",
+      "question": "عرّف قانون فون بير.",
+      "answer": "قانون يشير إلى أن الصفات العامة الأساسية لأجنة الحبليات تظهر قبل الصفات الخاصة المميزة لأفراد تلك المجموعة؛ مثل ظهور الحبل الظهري قبل الصفات التي تميز الأنواع كالريش في الطيور.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2017–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/38ac504e",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/38ac504e",
+      "answerSource": "https://wahid.ai/q/biology/38ac504e",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/38ac504e"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/38ac504e"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/38ac504e"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-9a6c2b13",
+      "subject": "biology",
+      "concept": "الخلية — الغشاء البلازمي",
+      "question": "عرّف الغشاء البلازمي.",
+      "answer": "غشاء خلوي رقيق ومرن ونصف نفاذ يحيط بالسايتوبلازم في الخلايا بدائية النوى وحقيقية النوى، ويتكون من طبقتين من الدهون المفسفرة تتخللهما جزيئات بروتينية تسمح أو تتحكم بمرور المواد.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/9a6c2b13",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/9a6c2b13",
+      "answerSource": "https://wahid.ai/q/biology/9a6c2b13",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثالث — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9a6c2b13"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9a6c2b13"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-4096268c",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — منشأ الثمرة",
+      "question": "ما منشأ الثمرة؟",
+      "answer": "تنشأ الثمرة من نمو وتضخم جدار المبيض، وقد تساهم أجزاء أخرى من الزهرة في بعض الحالات.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/4096268c",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/4096268c",
+      "answerSource": "https://wahid.ai/q/biology/4096268c",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4096268c"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-71121ab6",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — الإثمار العذري في الأناناس",
+      "question": "علّل: ينتج الأناناس ثماراً عذرية (بدون بذور).",
+      "answer": "لأن مبايض أزهاره ذات محتوى هرموني عالٍ يحفزها على النمو والتحول إلى ثمار دون الحاجة إلى عملية الإخصاب.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/71121ab6",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/71121ab6",
+      "answerSource": "https://wahid.ai/q/biology/71121ab6",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/71121ab6"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/71121ab6"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-85b40858",
+      "subject": "biology",
+      "concept": "التكاثر في الطحالب — البوغ الزيجي",
+      "question": "عرّف البوغ الزيجي.",
+      "answer": "زيجة تتكون بعد اتحاد أمشاج متشابهة، تفقد أسواطها وتُحاط بجدار سليلوزي سميك يقاوم الظروف البيئية غير الملائمة، ثم تنقسم اختزالياً عند تحسن الظروف.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/85b40858",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/85b40858",
+      "answerSource": "https://wahid.ai/q/biology/85b40858",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/85b40858"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
     }
   ],
   "syllabusUpdate": {
