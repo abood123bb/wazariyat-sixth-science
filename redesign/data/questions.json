@@ -23948,14 +23948,14 @@
       "id": "wahid-biology-48da98ad",
       "subject": "biology",
       "concept": "الأنسجة النباتية — مقارنة الأنسجة البرنكيمية والكولنكيمية والسكلرنكيمية",
-      "question": "قارن بين النسيج البرنكيمي والكولنكيمي والسكلرنكيمي.",
+      "question": "قارن بين النسيج البرنكيمي والكولنكيمي والسكلرنشيمي، أو بين البرنكيمي والكولنكيمي.",
       "answer": "البرنكيمي: خلاياه حية رقيقة الجدران، كروية أو مضلعة، وبينها مسافات بينية؛ للتهوية وخزن الغذاء وتوصيله.\\nالكولنكيمي: خلاياه حية متطاولة وجدرانها متغلظة بصورة غير منتظمة؛ للدعم والتقوية.\\nالسكلرنكيمي: خلاياه ميتة ذات جدران متغلظة؛ للدعم والتقوية.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2021–2024",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2018–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/48da98ad",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -23982,9 +23982,15 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/48da98ad"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/1e478a7f"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "comparison"
     },
     {
@@ -25144,6 +25150,117 @@
         }
       ],
       "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-726dfe9b",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — صلابة العظم",
+      "question": "علّل: يمتاز العظم بصلابته.",
+      "answer": "لاحتواء مادته بين الخلوية على نسبة كبيرة من أملاح الكالسيوم، مثل فوسفات الكالسيوم وكربونات الكالسيوم، إضافة إلى الألياف البيض.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/726dfe9b",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/726dfe9b",
+      "answerSource": "https://wahid.ai/q/biology/726dfe9b",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/726dfe9b"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/726dfe9b"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-10531dd8",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — وقاية الحامل",
+      "question": "ما الأمور التي يجب على الحامل الوقاية منها؟",
+      "answer": "الابتعاد عن التدخين، والتقليل من الكافيين، وتجنب الأدوية الشعبية والأعشاب دون استشارة المختصين، وتجنب الكحول وداء القطط (المقوسات). كما تتناول الحامل حامض الفوليك حسب الإرشادات الطبية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/10531dd8",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/10531dd8",
+      "answerSource": "https://wahid.ai/q/biology/10531dd8",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/10531dd8"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/10531dd8"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "list"
+    },
+    {
+      "id": "wahid-biology-b581ce32",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التوائم الأخوية",
+      "question": "عرّف التوائم الأخوية وكيف تتكون.",
+      "answer": "تتكون من بيضتين منفصلتين تنطلقان من المبيض في الوقت نفسه، وتُخصب كل واحدة بحيوان منوي. لا يلزم أن تتشابه، وقد تكون من الجنس نفسه أو من جنسين مختلفين.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/b581ce32",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/b581ce32",
+      "answerSource": "https://wahid.ai/q/biology/b581ce32",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b581ce32"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b581ce32"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "definition"
     }
   ],
