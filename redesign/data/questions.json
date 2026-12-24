@@ -22995,6 +22995,99 @@
       ],
       "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-38cbe9c3",
+      "subject": "biology",
+      "concept": "الأنسجة العصبية — الدبق العصبي",
+      "question": "علل: وجود الدبق العصبي في النسيج العصبي؟",
+      "answer": "لأن خلاياه تسند الخلايا العصبية، فضلاً عن كونها تبتلع البكتيريا والفتات الخلوي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/38cbe9c3",
+        "basis": "ظهور واحد موثق ضمن 2014–2026؛ استُبعدت النسخة غير الوزارية أو السابقة لعام 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/38cbe9c3",
+      "answerSource": "https://wahid.ai/q/biology/38cbe9c3",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/38cbe9c3"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-58604ab1",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — الجويزاء",
+      "question": "ما وظيفة أو أهمية الجويزاء؟",
+      "answer": "تتولد داخلها الخلية الأم للأبواغ الكبيرة.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/58604ab1",
+        "basis": "ظهور واحد موثق ضمن 2014–2026؛ استُبعدت النسخة غير الوزارية أو السابقة لعام 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/58604ab1",
+      "answerSource": "https://wahid.ai/q/biology/58604ab1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/58604ab1"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-846c9922",
+      "subject": "biology",
+      "concept": "الأنسجة — بطانة الأوعية الدموية وغلافها",
+      "question": "كيف نميز بين النسيج الذي يبطن الأوعية الدموية والذي يغلفها؟",
+      "answer": "بطانة الأوعية الدموية: نسيج ظهاري حرشفي بسيط من طبقة مفردة من الخلايا المسطحة، تستند على غشاء قاعدي.\\n\\nغلاف الأوعية الدموية: نسيج ضام خلالي أو هلي، مادته بين الخلوية تشغل المسافات بين الخلايا والألياف، ولا تستند خلاياه على غشاء قاعدي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/846c9922",
+        "basis": "ظهور واحد موثق ضمن 2014–2026؛ استُبعدت النسخة غير الوزارية أو السابقة لعام 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/846c9922",
+      "answerSource": "https://wahid.ai/q/biology/846c9922",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/846c9922"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "comparison"
     }
   ],
   "syllabusUpdate": {
