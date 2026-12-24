@@ -22142,6 +22142,450 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-f7a6ea7a",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — العظم الإسفنجي",
+      "question": "علل: يحتوي العظم الإسفنجي على فراغات يشغلها نقي العظم.",
+      "answer": "لأن صفائحه العظمية غير مرتبة كترتيب العظم المصمت، وتتخذ شكل حواجز أو عوارض غير منتظمة تتفرع وتلتقي فتحصر بينها فراغات يشغلها نقي العظم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f7a6ea7a",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f7a6ea7a",
+      "answerSource": "https://wahid.ai/q/biology/f7a6ea7a",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f7a6ea7a"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f7a6ea7a"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-b6510f31",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات — الطور المشيجي",
+      "question": "عرّف الطور المشيجي؟",
+      "answer": "هو الطور الجنسي الذي تنتج فيه الأمشاج، وبعد الإخصاب الذي يتم بين الأمشاج الذكرية والأنثوية يبدأ الطور البوغي وهكذا تتعاقب الأجيال.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/b6510f31",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/b6510f31",
+      "answerSource": "https://wahid.ai/q/biology/b6510f31",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b6510f31"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/b6510f31"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-f62cb349",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التمايز الخلوي",
+      "question": "عرّف التمايز الخلوي؟",
+      "answer": "قدرة الخلايا الجنينية في المراحل المبكرة من التكوين الجنيني أو النماء على اكتساب المقدرة الوظيفية الخاصة بالخلية أو مجموعة الخلايا التي لا تستطيع الخلايا الأخرى القيام بها.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f62cb349",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f62cb349",
+      "answerSource": "https://wahid.ai/q/biology/f62cb349",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f62cb349"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f62cb349"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-93ae098a",
+      "subject": "biology",
+      "concept": "التكاثر في الفيروسات — سيطرة DNA الفيروس",
+      "question": "علل: تصبح الآلية البكتيرية لتكوين البروتين وإنتاج الطاقة تحت سيطرة DNA الفيروس.",
+      "answer": "لأن DNA الفيروس يبدأ باستنساخ mRNA الفيروسي اللازم لبناء إنزيمات تحليل DNA وmRNA البكتيريا، فتُسخّر الآلية البكتيرية لتكوين مكونات فيروسية جديدة.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/93ae098a",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/93ae098a",
+      "answerSource": "https://wahid.ai/q/biology/93ae098a",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/93ae098a"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/93ae098a"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-8fada999",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — الخلية الحشوية المتوسطة",
+      "question": "ما موقع وأهمية الخلية الحشوية المتوسطة؟",
+      "answer": "الموقع: إحدى خلايا النسيج الضام الجنيني.\\nالأهمية: خلية غير متخصصة يمكن أن تتمايز إلى أي نوع من خلايا النسيج الضام لدى البالغين.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/8fada999",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/8fada999",
+      "answerSource": "https://wahid.ai/q/biology/8fada999",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8fada999"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/8fada999"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-e5952947",
+      "subject": "biology",
+      "concept": "الخلية — البلعمة والشرب الخلوي",
+      "question": "قارن بين البلعمة (الأكل الخلوي) والشرب الخلوي.",
+      "answer": "البلعمة: إدخال مادة صلبة، تُهضم بإنزيمات الجسيمات الحالة، ويحيط غشاء الخلية بالمادة الصلبة داخل جيب ينفصل إلى داخل الخلية.\\n\\nالشرب الخلوي: إدخال مادة سائلة، لا تحتاج إلى إنزيمات هاضمة، ويحدث انبعاج صغير في غشاء الخلية يحيط بالسائل داخل حويصلة تنفصل إلى داخل الخلية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/e5952947",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/e5952947",
+      "answerSource": "https://wahid.ai/q/biology/e5952947",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e5952947"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e5952947"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-0ee10fed",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التوائم المتماثلة",
+      "question": "عرّف التوائم المتماثلة (المتطابقة)؟",
+      "answer": "تتكون من بويضة مخصبة واحدة بحيوان منوي واحد، ثم تنقسم البيضة المخصبة إلى خليتين وتواصل كل خلية نموها لتكوين جنين كامل. تتشابه التوائم المتماثلة بدرجة كبيرة في الشكل والجنس.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/0ee10fed",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/0ee10fed",
+      "answerSource": "https://wahid.ai/q/biology/0ee10fed",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0ee10fed"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0ee10fed"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-a1f844fa",
+      "subject": "biology",
+      "concept": "التكاثر في الإنسان — قناة فالوب",
+      "question": "ما وظيفة قناة فالوب (قناة البيض) في الإنسان؟",
+      "answer": "تنقل البيضة من المبيض إلى الرحم، وتعد موقعاً لحصول الإخصاب، كما تدفع بطانتها المهدبة البيضة أثناء حركتها.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/a1f844fa",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/a1f844fa",
+      "answerSource": "https://wahid.ai/q/biology/a1f844fa",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a1f844fa"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a1f844fa"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-1306ade1",
+      "subject": "biology",
+      "concept": "التكاثر في الحشرات — الغدد المساعدة",
+      "question": "ما وظيفة الغدد المساعدة في ذكر الحشرات؟",
+      "answer": "إفراز سائل مخاطي يحيط بالنطف ويشكل جزءاً من السائل المنوي، أو يساهم في تكوين كيس النطف (Spermatophore).",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/1306ade1",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/1306ade1",
+      "answerSource": "https://wahid.ai/q/biology/1306ade1",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/1306ade1"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/1306ade1"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-2ba151b1",
+      "subject": "biology",
+      "concept": "الأنسجة النباتية — النشاط الانقسامي للنسيج المرستيمي",
+      "question": "ماذا ينتج عن النشاط الانقسامي للنسيج المرستيمي؟",
+      "answer": "1) انقسام الخلايا والنمو.\\n2) استطالة قمم الجذور والسيقان.\\n3) نمو البراعم.\\n4) تثخن بعض الجذور والسيقان.\\n5) إنتاج خلايا جديدة تضيف للنبات طولاً وسمكاً.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2ba151b1",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2ba151b1",
+      "answerSource": "https://wahid.ai/q/biology/2ba151b1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2ba151b1"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول نظام المحاولات",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2ba151b1"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-200872f3",
+      "subject": "biology",
+      "concept": "التكاثر في الإنسان — أسباب العقم",
+      "question": "ما أسباب العقم عند الرجال أو النساء؟",
+      "answer": "عند الرجال: قلة عدد النطف، تشوه النطف، مشاكل هرمونية، أو انسداد القنوات.\\nعند النساء: مشاكل في التبويض، انسداد قنوات فالوب، مشاكل رحمية، أو اضطرابات هرمونية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/200872f3",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/200872f3",
+      "answerSource": "https://wahid.ai/q/biology/200872f3",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/200872f3"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/200872f3"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-337d2fe4",
+      "subject": "biology",
+      "concept": "الخلية — موقع ووظيفة المايتوكوندريا",
+      "question": "ما موقع ووظيفة المايتوكوندريا؟",
+      "answer": "الموقع: توجد في جميع الخلايا حقيقية النواة.\\nالوظيفة: التنفس الخلوي وإنتاج الطاقة.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/337d2fe4",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/337d2fe4",
+      "answerSource": "https://wahid.ai/q/biology/337d2fe4",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/337d2fe4"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/337d2fe4"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
     }
   ],
   "syllabusUpdate": {
