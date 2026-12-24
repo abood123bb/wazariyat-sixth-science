@@ -207,7 +207,7 @@
           "id": "ch4",
           "label": "الفصل الرابع · التكامل",
           "kind": "chapter",
-          "questionCount": 11,
+          "questionCount": 12,
           "diagramCount": 0
         },
         {
@@ -917,6 +917,7 @@
     "wahid-math-d409e8fe": "ch4",
     "wahid-math-ff04fab8": "ch3",
     "wahid-math-21b23b9c": "ch4",
-    "wahid-math-8ee2eada": "ch1"
+    "wahid-math-8ee2eada": "ch1",
+    "math-cubic-integral": "ch4"
   }
 }
