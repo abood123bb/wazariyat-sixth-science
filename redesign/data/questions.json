@@ -20663,12 +20663,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2014–2021",
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2014–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/6a50d195",
-        "basis": "دمج تعريف الجسيمات الحالة مع سؤال وظائفها، وجمع الظهورات غير المكررة."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -20692,9 +20692,21 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/6a50d195"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f2caad88"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f2caad88"
         }
       ],
-      "frequencyNote": "3 ظهورات موثقة بعد دمج التعريف مع سؤال الوظائف.",
+      "frequencyNote": "5 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -24565,7 +24577,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/f2caad88",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/f2caad88",
       "answerSource": "https://wahid.ai/q/biology/f2caad88",
@@ -24583,7 +24595,7 @@
           "source": "https://wahid.ai/q/biology/f2caad88"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "مخفي عن العرض: صيغة مدمجة في البطاقة wahid-biology-6a50d195 لتوحيد سؤال تعريف الجسيمات الحالة ووظائفها دون تكرار.",
       "questionType": "list"
     },
     {
@@ -24782,6 +24794,99 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-69af366e",
+      "subject": "biology",
+      "concept": "الأنسجة العصبية — التشجرات",
+      "question": "ما موقع ووظيفة التشجرات؟",
+      "answer": "الموقع: نتوءات أو بروزات من جسم الخلية العصبية. الوظيفة: توصل الإشارات أو الحوافز العصبية إلى جسم الخلية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/69af366e",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/69af366e",
+      "answerSource": "https://wahid.ai/q/biology/69af366e",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/69af366e"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-3558f431",
+      "subject": "biology",
+      "concept": "التكاثر في الإنسان — مصير الجسم الأصفر",
+      "question": "ما مصير الجسم الأصفر؟",
+      "answer": "في حال عدم الحمل يضمر ويتحول إلى جسم أبيض. وفي حال الحمل يستمر بالنمو والإفراز حتى الشهر الرابع، ثم يضمر وتقوم المشيمة مقامه.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/3558f431",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/3558f431",
+      "answerSource": "https://wahid.ai/q/biology/3558f431",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3558f431"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-a6ac5063",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — الدم نسيج ضام متخصص",
+      "question": "علّل: الدم نسيج ضام متخصص.",
+      "answer": "لأنه ينشأ من خلايا متوسطة جنينية، ويتكون من خلايا ومادة بينية (البلازما) ومواد بروتينية تتحول إلى ألياف عند حصول التخثر.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/a6ac5063",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/a6ac5063",
+      "answerSource": "https://wahid.ai/q/biology/a6ac5063",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a6ac5063"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
     }
   ],
   "syllabusUpdate": {
