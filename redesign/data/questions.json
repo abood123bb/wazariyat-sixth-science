@@ -21550,6 +21550,598 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
       "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-66055f23",
+      "subject": "biology",
+      "concept": "الأنسجة الظهارية — الروابط البلازمية",
+      "question": "ما موقع الروابط البلازمية؟",
+      "answer": "حافات خلايا الأنسجة الظهارية مع بعضها البعض.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/66055f23",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/66055f23",
+      "answerSource": "https://wahid.ai/q/biology/66055f23",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/66055f23"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/66055f23"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-60c213c3",
+      "subject": "biology",
+      "concept": "الخلية — الكرانا",
+      "question": "عرّف الكرانا؟",
+      "answer": "تراكيب غشائية كيسية قرصية الشكل توجد داخل البلاستيدة الخضراء، وتحتوي على الكلوروفيل وإنزيمات تساهم في عملية البناء الضوئي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/60c213c3",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/60c213c3",
+      "answerSource": "https://wahid.ai/q/biology/60c213c3",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/60c213c3"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/60c213c3"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-25c9811f",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات — أنواع الثمار",
+      "question": "عدد أنواع الثمار مع ذكر مثال لكل نوع؟",
+      "answer": "1) الثمار البسيطة: مثل الباقلاء والطماطة.\\n2) الثمار المتجمعة: مثل التوت الأسود.\\n3) الثمار المركبة (المضاعفة): مثل الأناناس.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/25c9811f",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/25c9811f",
+      "answerSource": "https://wahid.ai/q/biology/25c9811f",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/25c9811f"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/25c9811f"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-d78130ac",
+      "subject": "biology",
+      "concept": "الخلية — اختفاء النوية",
+      "question": "في أي دور أو طور يحدث اختفاء النوية؟",
+      "answer": "في الطور التمهيدي للانقسام الخيطي، أو الدور الحركي من الطور التمهيدي الأول للانقسام الاختزالي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/d78130ac",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/d78130ac",
+      "answerSource": "https://wahid.ai/q/biology/d78130ac",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d78130ac"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d78130ac"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-d55611ba",
+      "subject": "biology",
+      "concept": "الانقسام الاختزالي — الدور القلادي",
+      "question": "ما مميزات الكروموسومات في الدور القلادي؟",
+      "answer": "1) تكون الكروموسومات خيوطاً طويلة ونحيفة ومفردة.\\n2) تظهر فيها تثخنات شبيهة بالفصوص أو الخرز تعطيها شكل القلادة.\\n3) يكون DNA متضاعفاً في كل كروموسوم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/d55611ba",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/d55611ba",
+      "answerSource": "https://wahid.ai/q/biology/d55611ba",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d55611ba"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d55611ba"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-0a789a8a",
+      "subject": "biology",
+      "concept": "الخلية — تأثير المحاليل على الخلية الحيوانية",
+      "question": "ماذا يحصل للخلية الحيوانية عند وضعها في محلول عالي التركيز ومحلول واطئ التركيز؟",
+      "answer": "1) في المحلول عالي التركيز: تنكمش الخلية نتيجة خروج الماء منها.\\n2) في المحلول واطئ التركيز: تنتفخ الخلية وقد تتمزق نتيجة دخول الماء إليها.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/0a789a8a",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/0a789a8a",
+      "answerSource": "https://wahid.ai/q/biology/0a789a8a",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0a789a8a"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0a789a8a"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-7939872e",
+      "subject": "biology",
+      "concept": "الخلية — الانتشار",
+      "question": "عرّف الانتشار؟",
+      "answer": "حركة الأيونات والجزيئات خلال وسط معين من المناطق ذات التركيز العالي إلى المناطق ذات التركيز الواطئ.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/7939872e",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/7939872e",
+      "answerSource": "https://wahid.ai/q/biology/7939872e",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7939872e"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/7939872e"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-2903b2d6",
+      "subject": "biology",
+      "concept": "التكاثر في الإنسان — النبيبات المنوية",
+      "question": "ما موقع وأهمية النبيبات المنوية؟",
+      "answer": "الموقع: في الخصية.\\nالأهمية: تحوي بطانتها على الخلايا الجرثومية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2903b2d6",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2903b2d6",
+      "answerSource": "https://wahid.ai/q/biology/2903b2d6",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2903b2d6"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2903b2d6"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-dbb0d1c1",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — النمو الخلالي",
+      "question": "عرّف النمو الخلالي (البيني).",
+      "answer": "هو النمو الحاصل من زيادة المواد البينية التي تدخل في بناء الأنسجة، مثل ألياف الأنسجة الضامة والمواد البينية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/dbb0d1c1",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/dbb0d1c1",
+      "answerSource": "https://wahid.ai/q/biology/dbb0d1c1",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/dbb0d1c1"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/dbb0d1c1"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-678d7528",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — العظم الإسفنجي",
+      "question": "ما مميزات العظم الإسفنجي؟",
+      "answer": "1) صفائحه العظمية غير مرتبة كترتيب العظم المصمت.\\n2) تتخذ شكل حواجز أو عوارض غير منتظمة المظهر.\\n3) تتفرع وتلتقي فتحصر بينها فراغات يشغلها نقي العظم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/678d7528",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/678d7528",
+      "answerSource": "https://wahid.ai/q/biology/678d7528",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/678d7528"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/678d7528"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-2a97fac8",
+      "subject": "biology",
+      "concept": "الخلية — اختفاء الغشاء النووي",
+      "question": "في أي دور أو طور يحدث اختفاء الغشاء النووي؟",
+      "answer": "في الطور التمهيدي للانقسام الخيطي، أو الدور الحركي من الطور التمهيدي الأول للانقسام الاختزالي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2a97fac8",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2a97fac8",
+      "answerSource": "https://wahid.ai/q/biology/2a97fac8",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2a97fac8"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2a97fac8"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-4ca22208",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — أسباب التشوهات الجنينية",
+      "question": "املأ الفراغ: العوامل التي تؤدي إلى حدوث تشوهات جنينية هي ____ و ____.",
+      "answer": "العوامل الوراثية والعوامل البيئية أو الخارجية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/4ca22208",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/4ca22208",
+      "answerSource": "https://wahid.ai/q/biology/4ca22208",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4ca22208"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/4ca22208"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "fill_blank"
+    },
+    {
+      "id": "wahid-biology-525e30d5",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — الخلية البدينة",
+      "question": "حدد المسؤول عن: تكوين مادة الهيبارين، والهستامين، وتقلص العضلات الملساء في القصيبات الرئوية.",
+      "answer": "الخلية البدينة مسؤولة عن تكوين الهيبارين والهستامين؛ والهستامين يسبب تقلص العضلات الملساء في القصيبات الرئوية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/525e30d5",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/525e30d5",
+      "answerSource": "https://wahid.ai/q/biology/525e30d5",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/525e30d5"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/525e30d5"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-d4276819",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — الإثمار العذري",
+      "question": "عرّف الإثمار العذري؟",
+      "answer": "هو تكوين ثمار خالية من البذور، وقد يكون طبيعياً كما في الأناناس وبرتقال أبو سرة وبعض أنواع العنب، أو اصطناعياً برش المبايض بهرمونات نباتية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/d4276819",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/d4276819",
+      "answerSource": "https://wahid.ai/q/biology/d4276819",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d4276819"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/d4276819"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-f3bbb1fc",
+      "subject": "biology",
+      "concept": "الأنسجة الضامة — الخلايا الخثرية",
+      "question": "اذكر مميزات الخلايا الخثرية؟",
+      "answer": "1) خلايا مغزلية الشكل.\\n2) تحتوي على نواة.\\n3) كبيرة الحجم.\\n4) توجد في دم الطيور والبرمائيات (الفقاريات الأوطأ).\\n5) وظيفتها تخثر الدم.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2019–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f3bbb1fc",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f3bbb1fc",
+      "answerSource": "https://wahid.ai/q/biology/f3bbb1fc",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3bbb1fc"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f3bbb1fc"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-fcaec8ca",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — دور حبوب اللقاح في تكوين الثمار",
+      "question": "ما دور حبوب اللقاح في تكوين الثمار؟",
+      "answer": "تؤدي حبوب اللقاح دورين: إنتاج الخلايا الذكرية للإخصاب، وتحفيز تكوين الهرمونات التي تنظم نضج المبيض وتحوله إلى ثمرة (حتى لو لم يحصل الإخصاب في بعض الحالات).",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2020",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/fcaec8ca",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/fcaec8ca",
+      "answerSource": "https://wahid.ai/q/biology/fcaec8ca",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/fcaec8ca"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/fcaec8ca"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "questionType": "short_answer"
     }
   ],
   "syllabusUpdate": {
