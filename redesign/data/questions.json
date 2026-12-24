@@ -24212,14 +24212,14 @@
       "id": "wahid-biology-60b37035",
       "subject": "biology",
       "concept": "التكاثر في النباتات — أهمية التلقيح الخلطي",
-      "question": "علّل: التلقيح الخلطي أهم من التلقيح الذاتي.",
+      "question": "علّل أهمية التلقيح الخلطي، واذكر نتيجته مقارنة بالتلقيح الذاتي.",
       "answer": "لأن الثمار والبذور الناتجة عنه تكون أكبر حجماً وأكثر عدداً وأسرع نمواً من الناتجة عن التلقيح الذاتي.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2018–2024",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2015–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/60b37035",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -24246,9 +24246,15 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/a8b58abd"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0716647b"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
     },
     {
@@ -25556,6 +25562,43 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-62196604",
+      "subject": "biology",
+      "concept": "الأنسجة النباتية — موقع ووظيفة النسيج السكلرنشيمي",
+      "question": "ما موقع وأهمية (وظيفة) النسيج السكلرنشيمي؟",
+      "answer": "الموقع: يوجد في أجزاء النباتات التي تحتاج إلى تقوية. الأهمية: الدعم والتقوية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/62196604",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/62196604",
+      "answerSource": "https://wahid.ai/q/biology/62196604",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/62196604"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/62196604"
+        }
+      ],
+      "frequencyNote": "ظهوران وزاريان موثقان ضمن 2014–2026.",
+      "questionType": "short_answer"
     }
   ],
   "syllabusUpdate": {
