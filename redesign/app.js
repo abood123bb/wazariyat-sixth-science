@@ -1,10 +1,18 @@
 const subjects=[['islamic','التربية الإسلامية','☾','القرآن والتفسير والحديث والأحكام'],['arabic','اللغة العربية','أ','الأدب والنصوص والقواعد والإنشاء'],['english','اللغة الإنكليزية','A','Grammar • Reading • Writing'],['math','الرياضيات','∑','المسائل والحلول الرياضية'],['physics','الفيزياء','ϟ','القوانين والتجارب والتعاليل'],['chemistry','الكيمياء','⚗','المعادلات والتفاعلات والتجارب'],['biology','الأحياء','✳','الفراغات والتعاريف والرسومات']];
-let all=[],active='',activeType='all',activeYear='all';
+let all=[],chaptersData=null,active='',activeType='all',activeChapter='all';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const visible=()=>all.filter(q=>q.verified&&q.frequencyEligible!==false&&q.answer&&q.question);
-fetch('./data/questions.json').then(r=>r.json()).then(d=>{all=d.questions||[];$('#verifiedCount').textContent=visible().length;renderSubjects();$('#globalSearch').disabled=false;updateStudyStats();}).catch(()=>{$('#subjects').innerHTML='<p class="empty">تعذر تحميل الأسئلة. حدّث الصفحة.</p>';});
-function openSubject(id,name){active=id;activeType='all';document.body.classList.add('booklet-mode');$('#questionsPanel').hidden=false;$('#globalResultsPanel').hidden=true;$('#subjectTitle').textContent=name;$('#subjectCount').textContent=items(id).length+' سؤالاً موثقاً';$('#search').value='';activeYear='all';renderCategoryFilters();renderYearFilters();renderQuestions();window.scrollTo({top:0,behavior:'smooth'});}
-$('#back').onclick=()=>{activeType='all';document.body.classList.remove('booklet-mode');$('#questionsPanel').hidden=true;window.scrollTo({top:0,behavior:'smooth'});};$('#search').oninput=renderQuestions;$('#globalSearch').oninput=renderGlobal;
+const items=id=>visible().filter(q=>q.subject===id);
+const chapterFor=q=>chaptersData?.questionChapterMap?.[q.id]||'unmapped';
+const subjectChapters=id=>chaptersData?.subjects?.[id]?.chapters||[];
+function renderSubjects(){
+ const host=$('#subjects');if(!host)return;
+ host.innerHTML=subjects.map(([id,name,symbol,description],i)=>'<button type="button" class="subject" data-subject="'+id+'"><span class="subject-no">'+String(i+1).padStart(2,'0')+'</span><span class="subject-symbol">'+symbol+'</span><span class="subject-copy"><b>'+name+'</b><small>'+description+'</small><em>'+items(id).length+' سؤالاً للمراجعة</em></span><span class="chev">‹</span></button>').join('');
+ host.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',()=>{const s=subjects.find(x=>x[0]===btn.dataset.subject);openSubject(s[0],s[1]);}));
+}
+Promise.all([fetch('./data/questions.json').then(r=>{if(!r.ok)throw Error('questions');return r.json();}),fetch('./data/chapters.json').then(r=>{if(!r.ok)throw Error('chapters');return r.json();})]).then(([d,c])=>{all=d.questions||[];chaptersData=c;$('#verifiedCount').textContent=visible().length;renderSubjects();$('#globalSearch').disabled=false;updateStudyStats();}).catch(()=>{$('#subjects').innerHTML='<p class="empty">تعذر تحميل فهرس المواد. حدّث الصفحة.</p>';});
+function openSubject(id,name){active=id;activeType='all';activeChapter='all';document.body.classList.add('booklet-mode');$('#questionsPanel').hidden=false;$('#globalResultsPanel').hidden=true;$('#subjectTitle').textContent=name;$('#search').value='';renderChapterFilters();renderCategoryFilters();renderQuestions();window.scrollTo({top:0,behavior:'smooth'});}
+$('#back').onclick=()=>{activeType='all';activeChapter='all';document.body.classList.remove('booklet-mode');$('#questionsPanel').hidden=true;window.scrollTo({top:0,behavior:'smooth'});};$('#search').oninput=renderQuestions;$('#globalSearch').oninput=renderGlobal;
 function text(q){return (q.question+' '+(q.questionArabic||'')+' '+(q.answer||'')+' '+(q.answerArabic||'')+' '+(q.concept||'')+' '+(q.appearances||[]).map(a=>a.year+' '+(a.round||'')).join(' ')).toLowerCase();}
 function info(q){if(q.recordKind==='curriculum-practice')return ['تدريب منهجي','ليس ظهوراً وزارياً','سؤال تدريبي من موضوعات المنهج الحالي، ولا يدخل في إحصاء التكرار الوزاري.'];const s=q.reportedStats||{},e=q.exactRepeatStats;if(s.statKind==='lesson_volume')return [s.questionCount+' سؤالاً في الدرس','إحصاء الدرس','هذا عدد أسئلة الدرس/الموضوع، وليس تكرار نص هذا السؤال.'];if(e?.count!=null)return ['تكرار حرفي: '+e.count+' ظهوراً','تكرار حرفي','العدد بحسب المصدر المستقل.'];if(s.questionCount==null)return ['عدد التكرار غير موثق','غير محسوب','المصدر لا يتيح عدداً واضحاً.'];if(Number(s.questionCount)===1)return ['ظهور موثق: نسخة واحدة','ظهور واحد','هذا السؤال موثق في نسخة واحدة، وليس تكراراً مثبتاً.'];if(q.matchType==='verbatim')return ['تكرار السؤال نفسه: '+s.questionCount+' ظهوراً','نص السؤال','العدد بحسب المصدر المذكور.'];if(q.matchType==='near-verbatim')return ['تكرار بصيغ متقاربة: '+s.questionCount+' ظهوراً','صياغات متقاربة','قد تختلف صياغة السؤال بين النسخ.'];return ['تكرار الفكرة: '+s.questionCount+' ظهوراً','تكرار الفكرة','العدد للفكرة أو النمط، وليس بالضرورة للنص نفسه.'];}
 function order(a,b){const rank=q=>q.reportedStats?.statKind==='lesson_volume'?3:q.matchType==='verbatim'?0:q.matchType==='near-verbatim'?1:2;return rank(a)-rank(b)||(Number(b.exactRepeatStats?.count??b.reportedStats?.questionCount??0)-Number(a.exactRepeatStats?.count??a.reportedStats?.questionCount??0));}
@@ -24,7 +32,7 @@ function card(q,n,global){
    answerMarkup='<section class="passage-panel"><div class="passage-heading">Passage • مضمون القطعة</div><p>'+esc(q.passageSummary||"")+'</p>'+(q.passageSummaryArabic?'<div class="translation"><b>ترجمة ملخص القطعة</b><p>'+esc(q.passageSummaryArabic)+'</p></div>':'')+'<small>هذا ملخص للقطعة المنشورة، وليس بديلاً عن نص الورقة الأصلي.</small></section><section class="answer-block"><div class="answer-heading"><b>أسئلة القطعة وأجوبتها</b><small>Reading Comprehension</small></div><div class="subqa-list">'+sub+'</div>'+'</section>';
  }else if(kind==="diagram"){
    const labels=Array.isArray(q.diagramLabels)?q.diagramLabels.map((label,i)=>'<li><b>'+(i+1)+'.</b> '+esc(label)+'</li>').join(''):"";
-   answerMarkup='<section class="answer-block diagram-answer"><div class="answer-heading"><b>الرسم الوزاري والتأشيرات</b><small>سؤال رسم وارد في نسخة وزارية</small></div><figure class="diagram-figure"><img class="biology-diagram" src="'+esc(q.diagramImage||"")+'" alt="'+esc(q.concept||"رسم أحياء")+'" loading="lazy"><figcaption>قصاصة أصلية من كتاب الأحياء الوزاري المستخدم، مطابقة لموضوع الرسم.</figcaption></figure><ol class="diagram-labels">'+labels+'</ol><div class="format-note">'+esc(q.diagramNote||"رسم تعليمي للتدريب")+'</div>'+'</section>';
+   answerMarkup='<section class="answer-block diagram-answer"><div class="answer-heading"><b>الرسم الوزاري والتأشيرات</b><small>سؤال رسم وارد في نسخة وزارية</small></div><figure class="diagram-figure"><img class="biology-diagram" src="'+esc(q.diagramImage||"")+'" alt="'+esc(q.concept||"رسم أحياء")+'" loading="lazy"><figcaption>الرسم الوزاري المرتبط بهذا السؤال.</figcaption></figure><ol class="diagram-labels">'+labels+'</ol><div class="format-note">'+esc(q.diagramNote||"رسم تعليمي للتدريب")+'</div>'+'</section>';
  }else if(kind==="fill_blank"&&Array.isArray(q.blankItems)){
    const blanks=q.blankItems.map((item,i)=>'<div class="blank-item"><div class="blank-prompt"><span>'+(i+1)+'.</span> '+esc(item.prompt)+'</div>'+(item.promptArabic?'<div class="translation"><b>ترجمة الجملة</b><p>'+esc(item.promptArabic)+'</p></div>':'')+'<div class="blank-answer"><b>الجواب:</b> <u>'+esc(item.answer)+'</u></div>'+(item.answerArabic?'<div class="translation"><b>معنى الجواب</b><p>'+esc(item.answerArabic)+'</p></div>':'')+'</div>').join('');
    const bank=Array.isArray(q.wordBank)?'<div class="word-bank"><b>Word Bank:</b> '+q.wordBank.map(esc).join(' • ')+'</div>':'';
@@ -112,31 +120,37 @@ function categoryFor(q){
  }
  return "direct";
 }
+function chapterItems(){
+ const list=items(active);
+ return activeChapter==='all'?list:list.filter(q=>chapterFor(q)===activeChapter);
+}
+function renderChapterFilters(){
+ const host=$('#chapterFilters');if(!host)return;
+ const list=items(active),defs=[{id:'all',label:'الكل',kind:'all'},...subjectChapters(active)];
+ const unmapped=list.filter(q=>chapterFor(q)==='unmapped').length;
+ if(unmapped)defs.push({id:'unmapped',label:'غير مصنف',kind:'section'});
+ host.innerHTML=defs.map(c=>{const count=c.id==='all'?list.length:list.filter(q=>chapterFor(q)===c.id).length;return '<button type="button" class="chapter-chip'+(activeChapter===c.id?' active':'')+'" data-chapter="'+c.id+'"><span>'+esc(c.label)+'</span><b>'+count+'</b></button>';}).join('');
+ host.querySelectorAll('[data-chapter]').forEach(btn=>btn.addEventListener('click',()=>{activeChapter=btn.dataset.chapter;activeType='all';renderChapterFilters();renderCategoryFilters();renderQuestions();}));
+}
 function renderCategoryFilters(){
- const host=$('#categoryFilters'); if(!host)return;
- const list=items(active), labels=categoryLabels[active]||{};
+ const host=$('#categoryFilters');if(!host)return;
+ const list=chapterItems(),labels=categoryLabels[active]||{};
  const present=[...new Set(list.map(categoryFor))];
- const defs=[['all','كل الأقسام'],...Object.entries(labels).filter(([key])=>present.includes(key))];
+ const defs=[['all','كل الأنواع'],...Object.entries(labels).filter(([key])=>present.includes(key))];
  if(activeType!=='all'&&!present.includes(activeType))activeType='all';
- host.innerHTML=defs.map(([type,label])=>{
-   const count=type==='all'?list.length:list.filter(q=>categoryFor(q)===type).length;
-   return '<button type="button" class="category-chip'+(activeType===type?' active':'')+'" data-type="'+type+'"><span>'+label+'</span><b>'+count+'</b></button>';
- }).join('');
+ host.innerHTML=defs.map(([type,label])=>{const count=type==='all'?list.length:list.filter(q=>categoryFor(q)===type).length;return '<button type="button" class="category-chip'+(activeType===type?' active':'')+'" data-type="'+type+'"><span>'+label+'</span><b>'+count+'</b></button>';}).join('');
  host.querySelectorAll('[data-type]').forEach(btn=>btn.addEventListener('click',()=>{activeType=btn.dataset.type;renderCategoryFilters();renderQuestions();}));
 }
-function renderYearFilters(){
- const host=$('#yearFilters');if(!host)return;
- const list=items(active);
- const years=[...new Set(list.flatMap(q=>(q.appearances||[]).map(a=>Number(a.year)).filter(y=>y>=2014&&y<=2026)))].sort((a,b)=>b-a);
- const defs=[['all','كل السنوات'],['curriculum','المنهج الحالي'],...years.map(y=>[String(y),String(y)])];
- if(activeYear!=='all'&&activeYear!=='curriculum'&&!years.includes(Number(activeYear)))activeYear='all';
- host.innerHTML=defs.map(([year,label])=>{
-  const count=year==='all'?list.length:year==='curriculum'?list.filter(q=>q.recordKind==='curriculum-practice').length:list.filter(q=>(q.appearances||[]).some(a=>Number(a.year)===Number(year))).length;
-  return '<button type="button" class="year-chip'+(activeYear===year?' active':'')+'" data-year="'+year+'"><span>'+label+'</span><b>'+count+'</b></button>';
- }).join('');
- host.querySelectorAll('[data-year]').forEach(btn=>btn.addEventListener('click',()=>{activeYear=btn.dataset.year;renderYearFilters();renderQuestions();}));
+function renderQuestions(){
+ const term=$('#search').value.trim().toLowerCase();
+ const list=chapterItems().filter(q=>(activeType==='all'||categoryFor(q)===activeType)&&(!term||text(q).includes(term))).sort(order);
+ const drawings=list.filter(q=>q.questionType==='diagram');
+ const normal=list.filter(q=>q.questionType!=='diagram');
+ const drawingHost=$('#chapterDrawings');
+ if(drawingHost){drawingHost.hidden=!drawings.length;drawingHost.innerHTML=drawings.length?'<div class="drawings-head"><b>رسومات هذا الفصل</b><span>'+drawings.length+' رسومات وزارية</span></div><div class="drawings-list">'+drawings.map((q,i)=>card(q,i+1,false)).join('')+'</div>':'';}
+ $('#subjectCount').textContent=list.length+' سؤالاً · '+drawings.length+' رسومات';
+ $('#questions').innerHTML=normal.length?normal.map((q,i)=>card(q,i+1,false)).join(''):(activeType==='diagram'?'':'<div class="empty">ماكو أسئلة بهذا الفصل حالياً.</div>');
 }
-function renderQuestions(){const term=$('#search').value.trim().toLowerCase(),list=items(active).filter(q=>(activeType==='all'||categoryFor(q)===activeType)&&(activeYear==='all'||(activeYear==='curriculum'?q.recordKind==='curriculum-practice':(q.appearances||[]).some(a=>Number(a.year)===Number(activeYear))))&&(!term||text(q).includes(term))).sort(order);$('#subjectCount').textContent=list.length+' سؤالاً';$('#questions').innerHTML=list.length?list.map((q,i)=>card(q,i+1,false)).join(''):'<div class="empty">ماكو سؤال بهذا القسم حالياً. راح يظهر هنا من نضيف أسئلة موثقة من النسخ الوزارية.</div>';}
 function renderGlobal(){const t=$('#globalSearch').value.trim().toLowerCase();if(!t){$('#globalResultsPanel').hidden=true;return;}const list=visible().filter(q=>text(q).includes(t)).sort(order).slice(0,40);$('#globalResultsPanel').hidden=false;$('#globalResultsTitle').textContent='نتائج البحث ('+list.length+')';$('#globalResults').innerHTML=list.length?list.map((q,i)=>card(q,i+1,true)).join(''):'<div class="empty">ما لقينا سؤال مطابق.</div>';}
 let deferred;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('#install').hidden=false;});$('#install').onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;$('#install').hidden=true;}};if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'));
 
