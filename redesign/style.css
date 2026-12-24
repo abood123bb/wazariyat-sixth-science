@@ -259,3 +259,9 @@ body.booklet-mode .category-filters{top:132px;margin-top:0;background:#fffefa}
 .drawings-list{display:grid;grid-template-columns:1fr;gap:10px}
 .drawings-list .q-card{margin:0}
 @media(max-width:560px){.chapter-chip{font-size:10px;padding:8px 9px;max-width:220px}.chapter-filter-wrap{top:68px}body.booklet-mode .category-filters{top:126px}.chapter-drawings{padding:10px}}
+
+.chapter-filter-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.chapter-filter-head .filter-caption{margin:7px 0}
+.chapter-test-button{border:1px solid #d9e3ee;background:#f1f5f9;color:#1b426b;border-radius:10px;padding:7px 11px;font:inherit;font-size:10px;font-weight:900;white-space:nowrap;min-height:34px;cursor:pointer}
+.chapter-test-button:active{transform:scale(.98)}
+.quiz-scope-label{margin:10px 0 2px;color:#1b426b;font-size:12px;font-weight:900}
