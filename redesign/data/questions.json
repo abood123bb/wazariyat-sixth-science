@@ -20682,7 +20682,7 @@
       "id": "wahid-biology-6a50d195",
       "subject": "biology",
       "concept": "الخلية — الجسيمات الحالة",
-      "question": "ما هي الجسيمات الحالة وما وظائفها؟ (أو) عرّف الجسيمات الحالة.",
+      "question": "عرّف الجسيمات الحالة واذكر وظائفها.",
       "answer": "الجسيمات الحالة حويصلات محاطة بغشاء أحادي الطبقة وتحتوي أعداداً كبيرة من الإنزيمات الهاضمة (أكثر من 40 إنزيماً) المسؤولة عن الهضم داخل الخلية.\\nوظائفها: تخليص السايتوبلازم من الدقائق الغذائية وقطع المايتوكوندريا والأحياء المجهرية، والمساهمة في التحول الشكلي، وتحطيم الخلايا عند موت الكائن، وتدوير العناصر في الطبيعة.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
@@ -24145,14 +24145,14 @@
       "id": "wahid-biology-c046b519",
       "subject": "biology",
       "concept": "التكوين الجنيني — نظرية التكوين المسبق",
-      "question": "علّل: في الوقت الحالي يمكن قبول نظرية التكوين المسبق.",
-      "answer": "لأن المعلومات الخاصة بتشكيل الجنين محددة سلفاً ومحمولة في الحامض النووي DNA.",
+      "question": "علّل: يمكن قبول نظرية التكوين المسبق ونظرية التكوين التراكمي حالياً.",
+      "answer": "يمكن قبول نظرية التكوين المسبق لأن المعلومات الخاصة بتشكيل الجنين محددة سلفاً ومحمولة في DNA، كما يمكن قبول نظرية التكوين التراكمي لأن أعضاء الجنين المختلفة تتكون بطريقة تراكمية وبالتدريج.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2015–2024",
+        "questionCount": 7,
+        "yearsPresent": 4,
+        "yearRange": "2014–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/c046b519",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -24179,9 +24179,33 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/c046b519"
+        },
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5c9c5428"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5c9c5428"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5c9c5428"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/5c9c5428"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "7 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
     },
     {
@@ -25348,6 +25372,190 @@
       ],
       "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-9a7ea705",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — القزم الجنيني",
+      "question": "عرّف القزم الجنيني.",
+      "answer": "جنين مصغر افترض مؤيدو نظرية التكوين المسبق وجوده داخل البيضة، أو في رأس النطفة، وأن أجزاءه تكبر عند التنبيه بالسائل المنوي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/9a7ea705",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/9a7ea705",
+      "answerSource": "https://wahid.ai/q/biology/9a7ea705",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9a7ea705"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9a7ea705"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9a7ea705"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/9a7ea705"
+        }
+      ],
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-2ad8ff0b",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التفلج",
+      "question": "عرّف التفلج.",
+      "answer": "سلسلة من الانقسامات الخيطية المتكررة تبدأ من البيضة المخصبة؛ فتنقسم إلى خليتين ثم أربع فلجات ثم ثمانٍ، وتتكرر الانقسامات حتى تتكون كرة من الخلايا تسمى الأريمة.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/2ad8ff0b",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/2ad8ff0b",
+      "answerSource": "https://wahid.ai/q/biology/2ad8ff0b",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2ad8ff0b"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2ad8ff0b"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2ad8ff0b"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/2ad8ff0b"
+        }
+      ],
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-c1c7aecf",
+      "subject": "biology",
+      "concept": "الانقسام الاختزالي — تكوين التصالبات",
+      "question": "في أي دور أو طور يحدث تكوين التصالبات؟",
+      "answer": "يحدث في الدور الانفراجي من الطور التمهيدي الأول للانقسام الاختزالي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 3,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/c1c7aecf",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/c1c7aecf",
+      "answerSource": "https://wahid.ai/q/biology/c1c7aecf",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1c7aecf"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1c7aecf"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1c7aecf"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/c1c7aecf"
+        }
+      ],
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-f1c808f5",
+      "subject": "biology",
+      "concept": "التنفس اللاهوائي — التخمر الكحولي واللبني",
+      "question": "قارن بين مصير الهيدروجين الناتج من التحلل السكري في التخمر الكحولي والتخمر اللبني، مع المعادلات.",
+      "answer": "التخمر الكحولي: يُنزع CO₂ من الحامض البايروفي فيتكون الأسيتالديهايد، ثم يختزل بالهيدروجين إلى كحول إثيلي.\\n2CH₃COCOOH → 2CH₃CHO + 2CO₂؛ ثم 2CH₃CHO + 2H → 2CH₃CH₂OH.\\nالتخمر اللبني: يختزل الحامض البايروفي مباشرة بالهيدروجين إلى حامض لبني.\\n2CH₃COCOOH + 2H → 2CH₃CHOHCOOH.\\nوينتج التحلل السكري صافياً 2 ATP.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f1c808f5",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f1c808f5",
+      "answerSource": "https://wahid.ai/q/biology/f1c808f5",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f1c808f5"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f1c808f5"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "comparison"
     }
   ],
   "syllabusUpdate": {
