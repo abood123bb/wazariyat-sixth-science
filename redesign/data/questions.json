@@ -22902,6 +22902,99 @@
       ],
       "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
       "questionType": "fill_blank"
+    },
+    {
+      "id": "wahid-biology-528dc699",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات — بذور ذوات الفلقة والفلقتين",
+      "question": "قارن بين بذور ذوات الفلقة الواحدة وبذور ذوات الفلقتين؟",
+      "answer": "بذور ذوات الفلقة الواحدة: الجنين له فلقة واحدة، وغالباً ما تبقى السويداء في البذرة الناضجة.\\n\\nبذور ذوات الفلقتين: الجنين له فلقتان، وغالباً ما تخلو البذرة الناضجة من السويداء لأن الجنين يستهلكها.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/528dc699",
+        "basis": "ظهور واحد موثق ضمن 2014–2026؛ بقية الظهورات في المصدر أقدم من 2014 أو خارج نطاق النسخ المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/528dc699",
+      "answerSource": "https://wahid.ai/q/biology/528dc699",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/528dc699"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-0716647b",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات — نتيجة التلقيح الخلطي",
+      "question": "ما نتيجة التلقيح الخلطي في النباتات؟",
+      "answer": "تكون الثمار والبذور الناتجة أكبر حجماً وأكثر عدداً وأسرع نمواً.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/0716647b",
+        "basis": "ظهور واحد موثق ضمن 2014–2026؛ بقية الظهورات في المصدر أقدم من 2014 أو خارج نطاق النسخ المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/0716647b",
+      "answerSource": "https://wahid.ai/q/biology/0716647b",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/0716647b"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-f82a69b6",
+      "subject": "biology",
+      "concept": "التكاثر في النباتات الزهرية — تركيب المتك",
+      "question": "اكتب عن تركيب المتك؟",
+      "answer": "يتألف المتك من فصين متطاولين يربط بينهما نسيج حشوي يمتد من قاعدة المتك حتى قمته ويحيط به حزمة وعائية. يتألف كل فص من كيسين لقاحيين (حافظتين للأبواغ الصغيرة) يحتويان على حبوب اللقاح. عند نضج المتك تتحلل خلايا النسيج الرابط بين الكيسين فينفتح المتك طولياً وتنتشر حبوب اللقاح.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/f82a69b6",
+        "basis": "ظهور واحد موثق ضمن 2014–2026؛ بقية الظهورات في المصدر أقدم من 2014 أو خارج نطاق النسخ المطلوبة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/f82a69b6",
+      "answerSource": "https://wahid.ai/q/biology/f82a69b6",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور غير محدد في المصدر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f82a69b6"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "short_answer"
     }
   ],
   "syllabusUpdate": {
