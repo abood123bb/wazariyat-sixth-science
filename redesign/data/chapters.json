@@ -64,14 +64,14 @@
           "id": "grammar",
           "label": "القواعد",
           "kind": "section",
-          "questionCount": 21,
+          "questionCount": 24,
           "diagramCount": 0
         },
         {
           "id": "literature",
           "label": "الأدب والنصوص",
           "kind": "section",
-          "questionCount": 26,
+          "questionCount": 28,
           "diagramCount": 0
         },
         {
@@ -902,6 +902,11 @@
     "wahid-arabic-53c01d4c": "literature",
     "wahid-arabic-6c16fde2": "literature",
     "wahid-arabic-878c3320": "grammar",
-    "wahid-arabic-69ae43eb": "literature"
+    "wahid-arabic-69ae43eb": "literature",
+    "wahid-arabic-7a402eb7": "literature",
+    "wahid-arabic-16d962c8": "literature",
+    "wahid-arabic-80c9c33c": "grammar",
+    "wahid-arabic-41d542dc": "grammar",
+    "wahid-arabic-5d80d939": "grammar"
   }
 }
