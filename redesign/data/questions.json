@@ -24705,37 +24705,53 @@
       "id": "wahid-biology-f2caad88",
       "subject": "biology",
       "concept": "الخلية — وظائف الجسيمات الحالة",
-      "question": "اذكر وظائف الجسيمات الحالة.",
-      "answer": "1) تخليص السايتوبلازم من دقائق الغذاء وقطع المايتوكوندريا والأحياء المجهرية والشوائب. 2) المساهمة في التحول الشكلي. 3) تحطيم الخلايا عند موت الكائن الحي. 4) تدوير العناصر في الطبيعة عبر التحلل الذاتي.",
+      "question": "ما هي الجسيمات الحالة؟ وما هي وظائفها؟",
+      "answer": "الجسيمات الحالة: حويصلات محاطة بغشاء أحادي الطبقة، وتحتوي أعداداً كبيرة من الإنزيمات المحللة (أكثر من 40 إنزيماً)، وتكون مسؤولة عن عملية الهضم داخل الخلية.\n\nوظائفها:\n1. تخلّص سايتوبلازم الخلية من بعض دقائق الغذاء وقطع المايتوكوندريا والأحياء المجهرية والشوائب.\n2. تؤدي دوراً مهماً في عملية التحول الشكلي، مثل اختفاء ذنب دعاميص الضفادع عند تحولها إلى ضفادع بالغة.\n3. تعمل على تحطيم الخلايا المكوِّنة لها عند موت الكائن الحي.\n4. تساهم في تدوير العناصر في الطبيعة من خلال عملية التحلل الذاتي.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2016–2023",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2023",
         "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/biology/f2caad88",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+        "sourceUrl": "https://wahid.ai/q/biology/6a50d195",
+        "basis": "دمج صيغتين متقاربتين للسؤال نفسه بعد مطابقة الإجابة مع الكتاب المنهجي وقوائم الظهورات التفصيلية في صفحتي المصدر."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://wahid.ai/q/biology/f2caad88",
-      "answerSource": "https://wahid.ai/q/biology/f2caad88",
+      "questionSource": "https://wahid.ai/q/biology/6a50d195",
+      "answerSource": "https://wahid.ai/q/biology/6a50d195",
       "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6a50d195",
+          "questionVariant": "ما هي الجسيمات الحالة؟ وما هي وظائفها؟"
+        },
         {
           "year": 2016,
           "round": "الدور الثاني خارج القطر",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/f2caad88"
+          "source": "https://wahid.ai/q/biology/f2caad88",
+          "questionVariant": "ما وظائف الجسيمات الحالة؟"
+        },
+        {
+          "year": 2021,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6a50d195",
+          "questionVariant": "ما هي الجسيمات الحالة؟ وما هي وظائفها؟"
         },
         {
           "year": 2023,
           "round": "الدور الثالث",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/biology/f2caad88"
+          "source": "https://wahid.ai/q/biology/f2caad88",
+          "questionVariant": "ما وظائف الجسيمات الحالة؟"
         }
       ],
-      "frequencyNote": "مخفي عن العرض: صيغة مدمجة في البطاقة wahid-biology-6a50d195 لتوحيد سؤال تعريف الجسيمات الحالة ووظائفها دون تكرار.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026، بصيغتين متقاربتين: السؤال عن التعريف والوظائف، والسؤال عن الوظائف فقط.",
       "questionType": "list"
     },
     {
