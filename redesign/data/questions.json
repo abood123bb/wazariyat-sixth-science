@@ -16446,7 +16446,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/005f91ca",
         "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/005f91ca",
       "answerSource": "https://wahid.ai/q/biology/005f91ca",
@@ -16488,7 +16488,7 @@
           "source": "https://wahid.ai/q/biology/005f91ca"
         }
       ],
-      "frequencyNote": "تكرار موثق: 6 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "definition"
     },
     {
@@ -16672,7 +16672,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/7baaa001",
         "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/7baaa001",
       "answerSource": "https://wahid.ai/q/biology/7baaa001",
@@ -16702,7 +16702,7 @@
           "source": "https://wahid.ai/q/biology/7baaa001"
         }
       ],
-      "frequencyNote": "تكرار موثق: 4 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "short_answer"
     },
     {
@@ -18569,7 +18569,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/e685cbb7",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/e685cbb7",
       "answerSource": "https://wahid.ai/q/biology/e685cbb7",
@@ -18599,7 +18599,7 @@
           "source": "https://wahid.ai/q/biology/e685cbb7"
         }
       ],
-      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "definition"
     },
     {
@@ -18759,7 +18759,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/68d0de22",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/68d0de22",
       "answerSource": "https://wahid.ai/q/biology/68d0de22",
@@ -18789,7 +18789,7 @@
           "source": "https://wahid.ai/q/biology/68d0de22"
         }
       ],
-      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "comparison"
     },
     {
@@ -19201,7 +19201,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/9de554d5",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/9de554d5",
       "answerSource": "https://wahid.ai/q/biology/9de554d5",
@@ -19219,7 +19219,7 @@
           "source": "https://wahid.ai/q/biology/9de554d5"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "short_answer"
     },
     {
@@ -19238,7 +19238,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/56cc2a6e",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/56cc2a6e",
       "answerSource": "https://wahid.ai/q/biology/56cc2a6e",
@@ -19262,7 +19262,7 @@
           "source": "https://wahid.ai/q/biology/56cc2a6e"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "short_answer"
     },
     {
@@ -20228,7 +20228,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/ce956783",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/ce956783",
       "answerSource": "https://wahid.ai/q/biology/ce956783",
@@ -20252,7 +20252,7 @@
           "source": "https://wahid.ai/q/biology/ce956783"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "definition"
     },
     {
@@ -20652,12 +20652,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2019–2021",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2019–2025",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/fdf6cdba",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ الخاصة غير المشمولة والسنوات السابقة للنطاق."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -20675,9 +20675,21 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/fdf6cdba"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/f81ad11d"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25bi6/"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -21183,7 +21195,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/2175bebc",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/2175bebc",
       "answerSource": "https://wahid.ai/q/biology/2175bebc",
@@ -21201,7 +21213,7 @@
           "source": "https://wahid.ai/q/biology/2175bebc"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "definition"
     },
     {
@@ -22682,17 +22694,17 @@
       "id": "wahid-biology-2e852f5f",
       "subject": "biology",
       "concept": "التنفس الخلوي — حساب ATP من أكسدة الكلوكوز",
-      "question": "أثبت أن الطاقة المتحررة من أكسدة جزيء غرامي واحد من الكلوكوز أكسدة تامة تقدر بـ38 جزيئة ATP.",
+      "question": "أحسب أو أثبت عدد جزيئات ATP الناتجة من أكسدة جزيء غرامي واحد من الكلوكوز أكسدة تامة.",
       "answer": "1) ربح الطاقة في التحلل السكري = 2 ATP.\\n2) من تحول جزيئتي الحامض البايروفي إلى أستيل كو-A = 6 ATP.\\n3) من نواتج التحلل السكري بعد مرورها بسلسلة نقل الإلكترونات = 6 ATP.\\n4) من دورتي كريبس = 24 ATP.\\nالمجموع = 38 ATP.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2014–2014",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2025",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/2e852f5f",
-        "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ الخاصة غير المشمولة والسنوات السابقة للنطاق."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -22704,9 +22716,21 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/2e852f5f"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a25c3ecf"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t252bi/"
         }
       ],
-      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "problem"
     },
     {
@@ -22725,7 +22749,7 @@
         "sourceUrl": "https://wahid.ai/q/biology/d4d75cac",
         "basis": "ظهور وزاري واحد على الأقل ضمن 2014–2026، مع استبعاد النسخ السابقة."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/biology/d4d75cac",
       "answerSource": "https://wahid.ai/q/biology/d4d75cac",
@@ -22737,7 +22761,7 @@
           "source": "https://wahid.ai/q/biology/d4d75cac"
         }
       ],
-      "frequencyNote": "1 ظهور موثق ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "مخفي عن العرض الحالي: موضوع محذوف من طبعة كتاب الأحياء المعتمدة 2025–2027 (الفصل الثالث، الصفحات 119–132). محفوظ في البيانات كسجل تاريخي.",
       "questionType": "comparison"
     },
     {
@@ -23327,6 +23351,277 @@
       ],
       "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-6150560e",
+      "subject": "biology",
+      "concept": "التكاثر في البدائيات — موقع عامل الخصوبة",
+      "question": "ما موقع عامل الخصوبة (F factor)؟",
+      "answer": "يوجد في سايتوبلازم الخلية البكتيرية المعطية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/6150560e",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/6150560e",
+      "answerSource": "https://wahid.ai/q/biology/6150560e",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6150560e"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6150560e"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/6150560e"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25bi6/"
+        }
+      ],
+      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-ef14e6b5",
+      "subject": "biology",
+      "concept": "الخلية — تضاعف DNA",
+      "question": "في أي طور يحدث تضاعف DNA؟",
+      "answer": "يحدث في الطور البيني، قبل بدء الانقسام الخلوي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/ef14e6b5",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/ef14e6b5",
+      "answerSource": "https://wahid.ai/q/biology/ef14e6b5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25bi6/"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-331cf401",
+      "subject": "biology",
+      "concept": "الخلية — البلازم النووي",
+      "question": "عرّف البلازم النووي.",
+      "answer": "سائل هلامي عديم اللون يملأ النواة، وتتوزع فيه المحتويات النووية مثل النوية والشبكة الكروماتينية.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/331cf401",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/331cf401",
+      "answerSource": "https://wahid.ai/q/biology/331cf401",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/331cf401"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25bi6/"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-00922605",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — الأرومة الليفية",
+      "question": "ما وظيفة الأرومة الليفية؟",
+      "answer": "تكوين جميع أنواع الألياف في النسيج الضام.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/00922605",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/00922605",
+      "answerSource": "https://wahid.ai/q/biology/00922605",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/00922605"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/00922605"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25bi6/"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-3ae8d353",
+      "subject": "biology",
+      "concept": "الانقسام الاختزالي — طور حدوث التعابر",
+      "question": "في أي دور أو طور يحدث التعابر (العبور)؟",
+      "answer": "يحدث في الدور التغلظي من الطور التمهيدي الأول للانقسام الاختزالي.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2022–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/3ae8d353",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/3ae8d353",
+      "answerSource": "https://wahid.ai/q/biology/3ae8d353",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3ae8d353"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/3ae8d353"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25bi6/"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "short_answer"
+    },
+    {
+      "id": "wahid-biology-0c0a9c13",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — النسيج الظهاري المتحول",
+      "question": "علّل: النسيج الظهاري المتحول مناسب للأعضاء القابلة للتمدد والانكماش.",
+      "answer": "لأنه يسمح للأعضاء بالتمدد والانكماش دون حدوث تلف أو تمزق في الخلايا.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/0c0a9c13",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/0c0a9c13",
+      "answerSource": "https://wahid.ai/q/biology/0c0a9c13",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25bi/"
+        }
+      ],
+      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-701312dd",
+      "subject": "biology",
+      "concept": "التكوين الجنيني — التحريض الجنيني",
+      "question": "عرّف التحريض الجنيني.",
+      "answer": "قابلية نسيج معين على التمايز بعد استلام إشارات تحريضية من نسيج آخر، مثل تحول الأديم الظاهر إلى صفيحة عصبية بفعل الإشارات المحفزة من النسيج الواقع تحته.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2019–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/701312dd",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة والنسخ الخاصة غير المشمولة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/701312dd",
+      "answerSource": "https://wahid.ai/q/biology/701312dd",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/701312dd"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25bi/"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
     }
   ],
   "syllabusUpdate": {
