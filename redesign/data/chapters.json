@@ -200,7 +200,7 @@
           "id": "ch3",
           "label": "الفصل الثالث · تطبيقات التفاضل",
           "kind": "chapter",
-          "questionCount": 15,
+          "questionCount": 12,
           "diagramCount": 0
         },
         {
@@ -214,7 +214,7 @@
           "id": "ch5",
           "label": "الفصل الخامس · المعادلات التفاضلية",
           "kind": "chapter",
-          "questionCount": 0,
+          "questionCount": 3,
           "diagramCount": 0
         },
         {
@@ -417,7 +417,7 @@
     "math-critical-point-parameters": "ch3",
     "physics-young-underwater": "ch5",
     "biology-plasma-membrane-selective-permeability": "ch1",
-    "math-differential-equation-separable": "ch3",
+    "math-differential-equation-separable": "ch5",
     "math-area-cubic-minus-x": "ch4",
     "math-trig-integral-cos4x": "ch4",
     "physics-black-body": "ch6",
@@ -648,8 +648,8 @@
     "wahid-math-4b2e2a88": "ch3",
     "wahid-math-50b6ad88": "ch2",
     "wahid-math-1672de67": "ch2",
-    "wahid-math-b95771f3": "ch3",
-    "wahid-math-5487c777": "ch3",
+    "wahid-math-b95771f3": "ch5",
+    "wahid-math-5487c777": "ch5",
     "wahid-math-b5d5324b": "ch3",
     "wahid-math-e560c1e5": "ch3",
     "wahid-math-087eaa3a": "ch4",
