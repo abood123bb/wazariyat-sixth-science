@@ -16605,17 +16605,17 @@
       "id": "wahid-biology-974ef51b",
       "subject": "biology",
       "concept": "هيكل الخلية — الخيوط الدقيقة",
-      "question": "ما موقع وأهمية (وظيفة) الخيوط الدقيقة؟",
-      "answer": "الموقع: لوحظت بوضوح لأول مرة في الخلايا العضلية.\\nالأهمية: مسؤولة عن قدرة الخلية على التقلص والانبساط.",
+      "question": "عرّف الخيوط الدقيقة، واذكر موقعها وأهميتها.",
+      "answer": "الخيوط الدقيقة تراكيب رقيقة ومستقيمة تتكون من خيوط الأكتين وخيوط المايوسين. لوحظت بوضوح في الخلايا العضلية، وهي مسؤولة عن قدرة الخلية على التقلص والانبساط.",
       "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 6,
-        "yearsPresent": 6,
-        "yearRange": "2015–2026",
+        "questionCount": 9,
+        "yearsPresent": 8,
+        "yearRange": "2014–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/974ef51b",
-        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة وغير الداخلة في نطاق العلمي. أضيف ظهور 2026 بعد مطابقته مع ورقة الامتحان المنشورة."
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -16657,9 +16657,27 @@
           "round": "الدور الثاني — س1/ب",
           "track": "العلمي",
           "source": "https://mlazemna.com/t262bi/"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/19a9a9d7"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/19a9a9d7"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/19a9a9d7"
         }
       ],
-      "frequencyNote": "6 ظهورات وزارية موثقة ضمن 2014–2026 بحسب قوائم الظهور وورقة 2026.",
+      "frequencyNote": "9 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -24157,9 +24175,9 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2024–2024",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2018–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/60b37035",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -24174,23 +24192,35 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/60b37035"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a8b58abd"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/a8b58abd"
         }
       ],
-      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
     },
     {
       "id": "wahid-biology-ec628e20",
       "subject": "biology",
       "concept": "التكاثر في الفيروسات — اعتماد الفيروس على الخلايا الحية",
-      "question": "علّل: تستطيع الفيروسات التكاثر والنمو داخل الخلايا الحية لكنها تفقد هذه القدرة خارجها.",
+      "question": "علّل: لا تمتلك الفيروسات القابلية على البقاء بصورة مستقلة، ولا تتكاثر خارج الخلايا الحية.",
       "answer": "لأنها لا تمتلك العضيات الخلوية، بما فيها الأجهزة الإنزيمية الضرورية للتنفس وبناء البروتين ومضاعفة الحامض النووي.",
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2024–2024",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/ec628e20",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -24205,9 +24235,15 @@
           "round": "الدور الأول — نظام المحاولات",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/ec628e20"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/da69b01d"
         }
       ],
-      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
     },
     {
@@ -24887,6 +24923,43 @@
       ],
       "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "reasoning"
+    },
+    {
+      "id": "wahid-biology-351b3da1",
+      "subject": "biology",
+      "concept": "الخلية — مقارنة الخلية الحيوانية والخلية النباتية",
+      "question": "قارن بين الخلية الحيوانية والخلية النباتية.",
+      "answer": "الخلية الحيوانية: لا تحتوي على جدار سليلوزي ولا بلاستيدات، وتوجد فيها جسيمات مركزية في معظم الخلايا، وفجواتها كثيرة وصغيرة، ويحدث تخصر للسايتوبلازم من الخارج إلى الداخل عند الانقسام.\\nالخلية النباتية: لها جدار سليلوزي وقد تحتوي على بلاستيدات، ولا توجد جسيمات مركزية إلا في بعض النباتات البدائية، وفجواتها قليلة وكبيرة، وتتكون صفيحة خلوية من المركز إلى الخارج عند الانقسام.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2020",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/351b3da1",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/351b3da1",
+      "answerSource": "https://wahid.ai/q/biology/351b3da1",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني — أسئلة الموصل",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/351b3da1"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/351b3da1"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "comparison"
     }
   ],
   "syllabusUpdate": {
