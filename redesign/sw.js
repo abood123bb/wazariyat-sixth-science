@@ -1,5 +1,5 @@
-const CACHE='wazariyat-sixth-v79';
-const FILES=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./data/questions.json','./data/sources.json','./icons/logo.svg'];
+const CACHE='wazariyat-sixth-v80';
+const FILES=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./data/questions.json','./data/chapters.json','./data/sources.json','./icons/logo.svg'];
 
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
