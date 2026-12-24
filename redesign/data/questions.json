@@ -16604,12 +16604,12 @@
       "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
-        "yearRange": "2015–2024",
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/974ef51b",
-        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة وغير الداخلة في نطاق العلمي. أضيف ظهور 2026 بعد مطابقته مع ورقة الامتحان المنشورة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -16645,9 +16645,15 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/974ef51b"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س1/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t262bi/"
         }
       ],
-      "frequencyNote": "تكرار موثق: 5 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "frequencyNote": "6 ظهورات وزارية موثقة ضمن 2014–2026 بحسب قوائم الظهور وورقة 2026.",
       "questionType": "short_answer"
     },
     {
@@ -18458,12 +18464,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 4,
-        "yearRange": "2014–2023",
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/f590dd82",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة وغير الداخلة في نطاق العلمي. أضيف ظهور 2026 بعد مطابقته مع ورقة الامتحان المنشورة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -18493,9 +18499,15 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/f590dd82"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س6/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t26bi/"
         }
       ],
-      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "5 ظهورات وزارية موثقة ضمن 2014–2026 بحسب قوائم الظهور وورقة 2026.",
       "questionType": "short_answer"
     },
     {
@@ -19852,12 +19864,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2022–2024",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2022–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/8a42c20e",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة وغير الداخلة في نطاق العلمي. أضيف ظهور 2026 بعد مطابقته مع ورقة الامتحان المنشورة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -19875,9 +19887,15 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/8a42c20e"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س6/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t26bi/"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026 بحسب قوائم الظهور وورقة 2026.",
       "questionType": "short_answer"
     },
     {
@@ -20289,12 +20307,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2016–2018",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/6b30f6d8",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة وغير الداخلة في نطاق العلمي. أضيف ظهور 2026 بعد مطابقته مع ورقة الامتحان المنشورة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -20312,9 +20330,15 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/6b30f6d8"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س1/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t26bi/"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026 بحسب قوائم الظهور وورقة 2026.",
       "questionType": "definition"
     },
     {
@@ -20702,12 +20726,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2021–2023",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2021–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/cd8665d4",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة وغير الداخلة في نطاق العلمي. أضيف ظهور 2026 بعد مطابقته مع ورقة الامتحان المنشورة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -20725,9 +20749,15 @@
           "round": "الدور الثالث",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/cd8665d4"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س3/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t26bi/"
         }
       ],
-      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026 بحسب قوائم الظهور وورقة 2026.",
       "questionType": "reasoning"
     },
     {
@@ -23174,6 +23204,129 @@
       ],
       "frequencyNote": "ظهور وزاري واحد موثق في ورقة 2026؛ الجواب يحتاج مراجعة لاحقة مقابل ملف الأجوبة النموذجية.",
       "questionType": "comparison"
+    },
+    {
+      "id": "wahid-biology-ad7a4b69",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — المخاطين الغضروفي",
+      "question": "عرّف المخاطين الغضروفي.",
+      "answer": "المخاطين الغضروفي: مركب يوجد في المادة بين الخلوية للغضروف، ويكسب النسيج الغضروفي صلابة ومقاومة للضغط والشد.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2026",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/ad7a4b69",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الداخلة في نطاق العلمي، مع إضافة ورقة 2026 المطابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/ad7a4b69",
+      "answerSource": "https://wahid.ai/q/biology/ad7a4b69",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/ad7a4b69"
+        },
+        {
+          "year": 2020,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/ad7a4b69"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س1/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t26bi/"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-e8aac202",
+      "subject": "biology",
+      "concept": "الخلية — الجسيم الحركي",
+      "question": "عرّف الجسيم الحركي (الجسيم القاعدي).",
+      "answer": "تركيب يشبه المريكزات في تركيبه، يوجد عند قاعدة الهدب أو السوط في الخلايا التي تحتوي أهداباً أو أسواطاً، وله دور مهم في حركتها.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2026",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/e8aac202",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الداخلة في نطاق العلمي، مع إضافة ورقة 2026 المطابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/e8aac202",
+      "answerSource": "https://wahid.ai/q/biology/e8aac202",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e8aac202"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني التكميلي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/e8aac202"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س1/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t26bi/"
+        }
+      ],
+      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "definition"
+    },
+    {
+      "id": "wahid-biology-018251d9",
+      "subject": "biology",
+      "concept": "الأنسجة الحيوانية — الهستامين في الخلية البدينة",
+      "question": "علّل: وجود الهستامين في الخلية البدينة في النسيج الضام.",
+      "answer": "لأن الهستامين يسبب تقلص العضلات الملساء في القصيبات الرئوية، كما يوسع الشعيرات الدموية لزيادة قابليتها للنضوح.",
+      "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2026",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/biology/018251d9",
+        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الداخلة في نطاق العلمي، مع إضافة ورقة 2026 المطابقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/biology/018251d9",
+      "answerSource": "https://wahid.ai/q/biology/018251d9",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/biology/018251d9"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س2/أ/1",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t262bi/"
+        }
+      ],
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "questionType": "reasoning"
     }
   ],
   "syllabusUpdate": {
