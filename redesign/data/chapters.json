@@ -104,7 +104,7 @@
           "id": "unit3",
           "label": "Unit 3 · Vocational Training",
           "kind": "unit",
-          "questionCount": 0,
+          "questionCount": 5,
           "diagramCount": 0
         },
         {
@@ -925,6 +925,11 @@
     "math-spatial-theorem8": "ch6",
     "math-spatial-linear-angle-plane": "ch6",
     "math-spatial-projection-example": "ch6",
-    "math-spatial-circle-planes": "ch6"
+    "math-spatial-circle-planes": "ch6",
+    "english-vocational-reported-speech": "unit3",
+    "english-reported-question-job": "unit3",
+    "english-writing-study-uk": "unit3",
+    "english-hotel-manager-definition": "unit3",
+    "english-working-freelance-definition": "unit3"
   }
 }
