@@ -26796,6 +26796,370 @@
       "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
       "questionType": "problem",
       "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-math-a89d0923",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — فصل المتغيرات مع شرط ابتدائي",
+      "question": "حل المعادلة التفاضلية: y′ − x√y = 0، إذا كان x = 2 عندما y = 9.",
+      "answer": "نفصل المتغيرات: dy/√y = x dx. بالتكامل: 2√y = x²/2 + C. نعوّض x=2 وy=9: 6 = 2 + C، إذن C=4. لذلك 2√y = x²/2 + 4، أو √y = x²/4 + 2.",
+      "answerType": "حل تعليمي من Wahid.AI تمت مراجعته بالتعويض والتكامل، وليس جواباً رسمياً",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/math/a89d0923",
+        "basis": "الظهورات التفصيلية: 2016 الدور الأول، 2017 الدور الأول التطبيقي، 2022 التمهيدي الأحيائي، 2025 التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://wahid.ai/q/math/a89d0923",
+      "questionSource": "https://wahid.ai/q/math/a89d0923",
+      "answerSource": "https://wahid.ai/q/math/a89d0923",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a89d0923",
+          "answerSource": "https://wahid.ai/q/math/a89d0923",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a89d0923",
+          "answerSource": "https://wahid.ai/q/math/a89d0923",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a89d0923",
+          "answerSource": "https://wahid.ai/q/math/a89d0923",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/math/a89d0923",
+          "answerSource": "https://wahid.ai/q/math/a89d0923",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهورات بين 2016 و2025.",
+      "questionType": "problem",
+      "verificationNote": "الحل راجعته بالتكامل والتعويض بالشرط الابتدائي. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-spatial-theorem9",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — إنشاء مستوى وحيد عمودي على مستوى معلوم",
+      "question": "من مستقيم غير عمودي على مستوى معلوم، يوجد مستوى وحيد عمودي على المستوى المعلوم ويحتوي ذلك المستقيم. برهن ذلك.",
+      "answer": "نأخذ نقطة A على المستقيم AB، ونرسم من A العمود AC على المستوى X. بما أن AB ليس عمودياً على X، فإن AB وAC مستقيمان متقاطعان، فيحددان مستوى وحيداً Y. ولأن AC⊂Y وAC⊥X، فإن Y⊥X. وللوحدانية، أي مستوى آخر Z يحوي AB ويعامد X لا بد أن يحتوي العمود الوحيد AC المرسوم من A على X؛ وبما أن AB وAC متقاطعان فالمستوى الذي يحويهما وحيد، إذن Z=Y.",
+      "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2021–2025",
+        "sourceName": "مدرّسي + كتاب الوزارة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=230",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · س5/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=230",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي · س5/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=230",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول · س2/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=230",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرار بصيغ متقاربة: 3 ظهورات موثقة ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "البرهان مشتق من مبرهنتي 8 و9 في كتاب الوزارة (الفصل السادس، ص229–230). الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
+    },
+    {
+      "id": "math-spatial-theorem7",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — المستقيم العمودي على مستقيم التقاطع",
+      "question": "إذا تعامد مستويان، فإن المستقيم المرسوم في أحدهما والعمودي على مستقيم تقاطعهما يكون عمودياً على المستوى الآخر. برهن ذلك.",
+      "answer": "ليكن المستويان X وY متعامدين ويتقاطعان في المستقيم AB، وليكن CD⊂Y وCD⊥AB عند D. نرسم في X المستقيم DE المار بـD والعمودي على AB. الزاوية CDE هي الزاوية المستوية العائدة للزاوية الزوجية بين المستويين، وبما أن المستويين متعامدان فهي قائمة؛ إذن CD⊥DE. وبما أن CD⊥AB أيضاً، وAB وDE مستقيمان متقاطعان في المستوى X، نستنتج أن CD⊥X.",
+      "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 4,
+        "yearRange": "2021–2025",
+        "sourceName": "مدرّسي + كتاب الوزارة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — التطبيقي · س4/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س2/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي · س2/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س2/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س3/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرار بصيغ متقاربة: 5 ظهورات موثقة ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "البرهان إعادة صياغة مبرهنة 7 في كتاب الوزارة (ص228) مع مطابقة الأدوار من فهرس مدرّسي. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
+    },
+    {
+      "id": "math-spatial-theorem8",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — تعامد مستويين",
+      "question": "برهن أن المستويين يتعامدان إذا احتوى أحدهما على مستقيم عمودي على المستوى الآخر.",
+      "answer": "ليكن AB مستقيماً محتوى في المستوى Y وعمودياً على المستوى X. ليتقاطع المستويان في CD، ونأخذ نقطة B على CD ونرسم في X المستقيم BE العمودي على CD. بما أن AB⊥X فهو عمودي على CD وBE. إذن الزاوية ABE، وهي الزاوية المستوية العائدة للزاوية الزوجية بين X وY، قائمة؛ لذلك المستويان X وY متعامدان.",
+      "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "مدرّسي + كتاب الوزارة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=229",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س3/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=229",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثالث · س3/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=229",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=229",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرار بصيغ متقاربة: 3 ظهورات موثقة ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "البرهان مشتق من مبرهنة 8 في كتاب الوزارة (ص229)؛ تم استبعاد نسخ المتميزين من قائمة الظهورات. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
+    },
+    {
+      "id": "math-spatial-linear-angle-plane",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — مستوى الزاوية المستوية العائدة",
+      "question": "برهن أن مستوى الزاوية المستوية العائدة لزاوية زوجية يكون عمودياً على حرفها.",
+      "answer": "ليكن AB حرف الزاوية الزوجية، ومن نقطة A عليه نرسم شعاعين AC وAD في وجهي الزاوية، وكل منهما عمودي على AB. المستقيم AB عمودي على مستقيمين متقاطعين AC وAD ينتميان إلى المستوى الذي يحتوي الزاوية المستوية العائدة؛ لذلك يكون AB عمودياً على ذلك المستوى، أي إن مستوى الزاوية المستوية العائدة عمودي على حرف الزاوية الزوجية.",
+      "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "مدرّسي + كتاب الوزارة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثالث · س6/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول · س6/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرار بصيغ متقاربة: 2 ظهورات موثقة ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "البرهان مشتق من تعريف الزاوية المستوية العائدة في كتاب الوزارة (ص226) وقاعدة تعامد المستقيم على مستوى. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
+    },
+    {
+      "id": "math-spatial-projection-example",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — الإسقاط العمودي ومبرهنة الأعمدة الثلاثة",
+      "question": "ليكن ABC مثلثاً، وAF⊥(ABC)، وBD⊥CF، وBE⊥CA. برهن أن BE⊥(CAF) وأن ED⊥CF.",
+      "answer": "بما أن AF⊥(ABC) وAF محتوى في المستوى (CAF)، فإن (CAF)⊥(ABC) وفق مبرهنة تعامد المستويين. والمستقيمان CA وBE في المستوى (ABC)، وBE⊥CA؛ لذلك BE⊥(CAF) وفق مبرهنة 7. وبما أن BD⊥CF، فإن ED⊥CF وفق نتيجة مبرهنة الأعمدة الثلاثة.",
+      "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2024",
+        "sourceName": "مدرّسي + كتاب الوزارة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=233",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي · س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=233",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول · س6/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=233",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرار بصيغ متقاربة: 2 ظهورات موثقة ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "الحل مستند إلى مثال 2 في كتاب الوزارة (ص233)، مع مطابقة الظهورين في فهرس مدرّسي. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
+    },
+    {
+      "id": "math-spatial-circle-planes",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — تعامد مستويين باستعمال قطر الدائرة",
+      "question": "دائرة قطرها AB، وAC عمودي على مستوى الدائرة، وD نقطة على الدائرة. برهن أن المستويين (CDA) و(CDB) متعامدان.",
+      "answer": "بما أن AB قطر في الدائرة وD نقطة عليها، فإن ∠ADB=90°، أي AD⊥BD. ولأن AC عمودي على مستوى الدائرة، فهو عمودي على AD وBD. إذن BD عمودي على المستقيمين المتقاطعين AD وAC في المستوى (CDA)، فيكون BD⊥(CDA). وبما أن BD محتوى في المستوى (CDB)، فإن (CDB)⊥(CDA).",
+      "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + كتاب الوزارة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س6/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي · س6/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
+          "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرار بصيغ متقاربة: 2 ظهورات موثقة ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "الحل مشتق من نظرية طاليس وتعريف تعامد المستويين ومبرهنة 8 في كتاب الوزارة؛ الظهوران من فهرس مدرّسي. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
     }
   ],
   "syllabusUpdate": {
