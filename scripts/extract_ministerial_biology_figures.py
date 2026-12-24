@@ -29,13 +29,13 @@ def main():
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     for name, (page_no, box) in FIGURES.items():
-        pix = doc[page_no - 1].get_pixmap(matrix=fitz.Matrix(2.4, 2.4), alpha=False)
+        pix = doc[page_no - 1].get_pixmap(matrix=fitz.Matrix(3.2, 3.2), alpha=False)
         image = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
         x0, y0, x1, y1 = box
         crop = image.crop((int(image.width*x0), int(image.height*y0),
                            int(image.width*x1), int(image.height*y1)))
-        crop.thumbnail((1200, 1000), Image.Resampling.LANCZOS)
-        crop.save(out / name, "WEBP", quality=90, method=6)
+        crop.thumbnail((1800, 1600), Image.Resampling.LANCZOS)
+        crop.save(out / name, "WEBP", quality=94, method=6)
         print(f"{name}: original textbook page {page_no}, {crop.width}x{crop.height}")
     print(f"Generated {len(FIGURES)} original textbook crops.")
 if __name__ == "__main__":
