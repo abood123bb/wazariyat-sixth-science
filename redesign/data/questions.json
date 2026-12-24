@@ -27378,6 +27378,592 @@
       "frequencyNote": "تكرار موثق: 4 ظهورات في 2017 و2022–2025.",
       "questionType": "reading",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-workaholics-definition",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Reading",
+      "question": "Complete: “Workaholics are those people who ………… .”",
+      "questionArabic": "أكمل: «مدمنو العمل هم الأشخاص الذين …………».",
+      "answer": "are addicted to work and feel that they cannot stop working.",
+      "answerArabic": "مدمنون على العمل ويشعرون أنهم لا يستطيعون التوقف عن العمل.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأحيائي · Q1/B/6",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الثاني — الأحيائي · Q1/B/6.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-ifonly-park",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — If only… / Regrets",
+      "question": "You decided not to go to the park with your friends. Now you regret it. (Regret: use “If only”.)",
+      "questionArabic": "قررت ألا تذهب إلى الحديقة مع أصدقائك، وأنت الآن نادم على ذلك. عبّر عن الندم باستعمال If only.",
+      "answer": "If only I had gone to the park with my friends.",
+      "answerArabic": "ليتني ذهبت إلى الحديقة مع أصدقائي.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأحيائي · Q2/A/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q2/A/6",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-workaholic-word",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Vocabulary",
+      "question": "A person who works too much is often called a ………… .",
+      "questionArabic": "الشخص الذي يعمل أكثر من اللازم يُسمّى غالباً ………… .",
+      "answer": "workaholic.",
+      "answerArabic": "مدمن عمل.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q3/A/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q3/A/5.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-company-email",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — Rashid & Rana Designs / Writing",
+      "question": "Write an e-mail of 100–120 words telling a friend about a company you have recently set up with a friend or relative. It could produce jewellery, cosmetics, perfume, food or footwear.",
+      "questionArabic": "اكتب رسالة إلكترونية من 100 إلى 120 كلمة تخبر فيها صديقاً عن شركة أسستها مؤخراً مع صديق أو قريب. يمكن أن تنتج مجوهرات أو مستحضرات تجميل أو عطراً أو طعاماً أو أحذية.",
+      "answer": "Dear friend, I hope you are well. I want to tell you about a small company I have recently set up with my cousin. We make handmade cosmetics using natural ingredients. We started with a few products, such as soap and skin cream, and sell them online and at local markets. My cousin is responsible for production, while I manage advertising and customer orders. We chose this business because many people prefer natural products. At first, we had some difficulties finding good packaging, but we solved the problem by contacting a local designer. The business is still small, but we hope to expand it soon. Write back and tell me your news. Best wishes.",
+      "answerArabic": "عزيزي صديقي، أتمنى أن تكون بخير. أريد أن أخبرك عن شركة صغيرة أسستها مؤخراً مع ابن عمي. نحن نصنع مستحضرات تجميل يدوية باستخدام مكونات طبيعية. بدأنا ببعض المنتجات مثل الصابون وكريم البشرة، ونبيعها عبر الإنترنت وفي الأسواق المحلية. يتولى ابن عمي مسؤولية الإنتاج، بينما أدير أنا الإعلانات وطلبات الزبائن. اخترنا هذا المشروع لأن كثيراً من الناس يفضلون المنتجات الطبيعية. في البداية واجهتنا صعوبات في العثور على تغليف جيد، لكننا حللنا المشكلة بالتواصل مع مصمم محلي. ما زالت الشركة صغيرة، لكننا نأمل أن نوسعها قريباً. اكتب لي وأخبرني بأخبارك. مع أطيب التمنيات.",
+      "answerType": "نموذج إنشاء أصلي من 114 كلمة، ضمن موضوع Unit 4 الحالي",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "writing",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-bad-day-email",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — If only… / Writing",
+      "question": "Write an e-mail of 100–120 words about a really bad day out when everything went wrong. Start: “Dear …, I had a terrible day last Saturday.”",
+      "questionArabic": "اكتب رسالة إلكترونية من 100 إلى 120 كلمة عن يوم نزهة سيئ جداً حدثت فيه أمور خاطئة. ابدأ بعبارة: «عزيزي…، لقد قضيت يوماً سيئاً جداً يوم السبت الماضي».",
+      "answer": "Dear friend, I had a terrible day last Saturday. I went to the beach with my cousins, but everything went wrong. First, we missed the bus because we left home late. Then it started to rain, and we could not sit outside. We decided to visit a museum, but it was closed. After that, I dropped my phone and its screen broke. We were hungry, so we went to a café, but I had forgotten my wallet. My cousin paid for the food, and we finally took a taxi home. I wish I had stayed in bed that morning. I hope next weekend will be better. Best wishes.",
+      "answerArabic": "عزيزي صديقي، قضيت يوماً سيئاً جداً يوم السبت الماضي. ذهبت إلى الشاطئ مع أبناء عمي، لكن كل شيء سار بشكل خاطئ. أولاً فاتتنا الحافلة لأننا غادرنا المنزل متأخرين. ثم بدأ المطر، ولم نتمكن من الجلوس في الخارج. قررنا زيارة متحف، لكنه كان مغلقاً. بعد ذلك أسقطت هاتفي وانكسرت شاشته. شعرنا بالجوع فذهبنا إلى مقهى، لكنني نسيت محفظتي. دفع ابن عمي ثمن الطعام، وأخيراً استقللنا سيارة أجرة إلى المنزل. تمنيت لو بقيت في السرير ذلك الصباح. آمل أن تكون عطلة نهاية الأسبوع القادمة أفضل. مع أطيب التمنيات.",
+      "answerType": "نموذج إنشاء أصلي من 108 كلمات، ضمن موضوع Unit 4 الحالي",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي · Q5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الثاني — التطبيقي · Q5/A.",
+      "questionType": "writing",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-missed-bus-regret",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — If only… / Regrets",
+      "question": "Unfortunately, I didn’t wake up early. That’s why I missed my bus. (Regret: use “If only”.)",
+      "questionArabic": "للأسف لم أستيقظ مبكراً، ولهذا فاتتني الحافلة. عبّر عن الندم باستعمال If only.",
+      "answer": "If only I had woken up early.",
+      "answerArabic": "ليتني استيقظت مبكراً.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث · Q2/A/10",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثالث · Q2/A/10.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-lock-car-regret",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — If only… / Regrets",
+      "question": "You didn’t lock the car and a thief stole some valuable things from it. (Regret: use “If only”.)",
+      "questionArabic": "لم تقفل السيارة، وسرق لص بعض الأشياء الثمينة منها. عبّر عن الندم باستعمال If only.",
+      "answer": "If only I had locked the car.",
+      "answerArabic": "ليتني أغلقت السيارة.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · Q2/A/7",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الأحيائي · Q2/A/7.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-lost-address-regret",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — If only… / Regrets",
+      "question": "Unfortunately, she lost their address. That’s why she couldn’t write to them. (Regret: use “If only”.)",
+      "questionArabic": "للأسف فقدت عنوانهم، ولهذا لم تستطع الكتابة إليهم. عبّر عن الندم باستعمال If only.",
+      "answer": "If only she hadn’t lost their address.",
+      "answerArabic": "ليتها لم تفقد عنوانهم.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثالث · Q2/A/6",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الثالث · Q2/A/6.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-father-lift",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — If only… / Regrets",
+      "question": "If only my father had (gave / given) me a lift.",
+      "questionArabic": "ليت أبي أوصلني بالسيارة. اختر الصيغة الصحيحة بين gave وgiven.",
+      "answer": "given.",
+      "answerArabic": "given هي الصحيحة؛ لأن had يأتي بعدها التصريف الثالث للفعل.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q2/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q2/B/4.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-supervise-test",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Vocabulary",
+      "question": "If you pass this test, you have more responsibility and you (investigate / supervise) other people.",
+      "questionArabic": "إذا اجتزت هذا الاختبار، فستكون لديك مسؤولية أكبر وستقوم بـ(التحقيق مع / الإشراف على) الآخرين. اختر الكلمة الصحيحة.",
+      "answer": "supervise.",
+      "answerArabic": "تشرف على الآخرين.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/B/1.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-supervise-manager",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Vocabulary",
+      "question": "If you are a manager, you have to ………… other employees. (Box: mandatory, supervise, medication, burnt, healthy, level)",
+      "questionArabic": "إذا كنت مديراً، فعليك أن ………… الموظفين الآخرين. (من صندوق الكلمات).",
+      "answer": "supervise.",
+      "answerArabic": "تشرف على الموظفين الآخرين.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q3/A/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · Q3/A/3.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-ambitious",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Vocabulary",
+      "question": "Match “ambitious” with its definition.",
+      "questionArabic": "صل كلمة ambitious بمعناها الصحيح.",
+      "answer": "wanting to be successful and achieve something.",
+      "answerArabic": "طموح؛ يرغب بقوة في النجاح وتحقيق الأهداف.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q3/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q3/B/4.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-efficient",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — People didn’t use to work out at home / Vocabulary",
+      "question": "Match “efficient” with its definition.",
+      "questionArabic": "صل كلمة efficient بمعناها الصحيح.",
+      "answer": "working quickly and well without wasting time.",
+      "answerArabic": "يعمل بسرعة وبشكل جيد من دون إضاعة الوقت؛ كفوء.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q3/B/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q3/B/5.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-immature",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Vocabulary",
+      "question": "I can’t believe Taha has hidden my phone again. He’s so ………… . (Box: Underground, turn off, stressful, immature, workaholic, seafront)",
+      "questionArabic": "لا أصدق أن طه أخفى هاتفي مرة أخرى. إنه ………… جداً. (اختر من صندوق الكلمات).",
+      "answer": "immature.",
+      "answerArabic": "غير ناضج.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q3/A/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q3/A/1.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u4-interested",
+      "subject": "english",
+      "chapter": "unit4",
+      "concept": "Unit 4 — How to be the best! / Grammar",
+      "question": "She is not very (interested / interesting) in fashion.",
+      "questionArabic": "هي ليست مهتمة كثيراً بالموضة. اختر بين interested وinteresting.",
+      "answer": "interested.",
+      "answerArabic": "مهتمة؛ لأن interested تصف شعور الشخص، أما interesting فتصف الشيء الذي يثير الاهتمام.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 4 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 4."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات · Q2/B/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-4",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 4"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني — المحاولات · Q2/B/5.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
     }
   ],
   "syllabusUpdate": {
