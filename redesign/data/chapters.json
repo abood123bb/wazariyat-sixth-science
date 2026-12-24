@@ -186,28 +186,28 @@
           "id": "ch1",
           "label": "الفصل الأول · الأعداد المركبة",
           "kind": "chapter",
-          "questionCount": 1,
+          "questionCount": 3,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني · القطوع المخروطية",
           "kind": "chapter",
-          "questionCount": 4,
+          "questionCount": 5,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث · تطبيقات التفاضل",
           "kind": "chapter",
-          "questionCount": 14,
+          "questionCount": 15,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع · التكامل",
           "kind": "chapter",
-          "questionCount": 9,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
@@ -911,6 +911,12 @@
     "wahid-arabic-cd6e0d7f": "literature",
     "wahid-arabic-db32b730": "grammar",
     "wahid-arabic-d5fa481e": "grammar",
-    "wahid-arabic-ccea06c9": "grammar"
+    "wahid-arabic-ccea06c9": "grammar",
+    "wahid-math-9bbe2659": "ch1",
+    "wahid-math-8b61d87f": "ch2",
+    "wahid-math-d409e8fe": "ch4",
+    "wahid-math-ff04fab8": "ch3",
+    "wahid-math-21b23b9c": "ch4",
+    "wahid-math-8ee2eada": "ch1"
   }
 }
