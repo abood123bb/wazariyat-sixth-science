@@ -26049,6 +26049,216 @@
       "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
       "questionType": "literature",
       "verificationNote": "موضوع مدرسة الشعر الحر وارد في منهج العربي الحالي 2026–2027؛ راجع فهرس المنهج الحالي. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-7a402eb7",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — النثر وفنونه / المقالة",
+      "question": "عرّف المقالة، واذكر أنواعها.",
+      "answer": "المقالة: قطعة نثرية قصيرة تعالج موضوعاً محدداً من وجهة نظر الكاتب. أنواعها: ذاتية (أدبية)، وموضوعية (علمية).",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/7a402eb7",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/7a402eb7",
+      "answerSource": "https://wahid.ai/q/arabic/7a402eb7",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/7a402eb7",
+          "answerSource": "https://wahid.ai/q/arabic/7a402eb7",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/7a402eb7",
+          "answerSource": "https://wahid.ai/q/arabic/7a402eb7",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "المقالة من موضوعات منهج العربي الحالي في الجزء الثاني؛ مصدر فهرس الكتاب الحالي. الإجابة التعليمية من Wahid.AI وليست جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-16d962c8",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الأدب العربي الحديث",
+      "question": "اعتاد مؤرخو الأدب أن يجعلوا عام 1798م بداية للأدب العربي الحديث. علّل ذلك.",
+      "answer": "لأنها السنة التي دخل فيها نابليون بونابرت مصر، وكان ذلك باعثاً على إيقاظ شعور الإنسان العربي بوجوب النهضة في مختلف ميادين حياته الاجتماعية والسياسية والحضارية.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/16d962c8",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/16d962c8",
+      "answerSource": "https://wahid.ai/q/arabic/16d962c8",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/16d962c8",
+          "answerSource": "https://wahid.ai/q/arabic/16d962c8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/16d962c8",
+          "answerSource": "https://wahid.ai/q/arabic/16d962c8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "صفحة المصدر تربط الجواب بكتاب اللغة العربية، صفحة 33. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-80c9c33c",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام وإعراب من",
+      "question": "قال تعالى: ﴿قُل لِمَن مَّا فِي السَّمَاوَاتِ وَالْأَرْضِ قُل لِلَّهِ﴾. أعرب اسم الاستفهام «مَن» وبيّن السبب.",
+      "answer": "«مَن»: اسم استفهام مبني على السكون في محل جر بحرف الجر اللام؛ لأنه سبق بحرف جر.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2019–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/80c9c33c",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/80c9c33c",
+      "answerSource": "https://wahid.ai/q/arabic/80c9c33c",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/80c9c33c",
+          "answerSource": "https://wahid.ai/q/arabic/80c9c33c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/80c9c33c",
+          "answerSource": "https://wahid.ai/q/arabic/80c9c33c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "إجابة منشورة في صفحة السؤال مع تحديد الظهورين الوزاريين؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-41d542dc",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "قال تعالى: ﴿وَيَقُولُونَ مَتَىٰ هَٰذَا الْوَعْدُ إِن كُنتُمْ صَادِقِينَ﴾. دلّ على المتقدم، وبيّن نوعه وحكم تقديمه وعلّله.",
+      "answer": "المتقدم «متى»: خبر مقدم وجوباً؛ لأنه من أسماء الاستفهام التي لها الصدارة في الكلام.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/41d542dc",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/41d542dc",
+      "answerSource": "https://wahid.ai/q/arabic/41d542dc",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/41d542dc",
+          "answerSource": "https://wahid.ai/q/arabic/41d542dc",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/41d542dc",
+          "answerSource": "https://wahid.ai/q/arabic/41d542dc",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "إجابة منشورة في صفحة السؤال مع تحديد الظهورين الوزاريين؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "wahid-arabic-5d80d939",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام وتصدّر الهمزة",
+      "question": "قال تعالى: ﴿أَوَلَيْسَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ بِقَادِرٍ عَلَىٰ أَن يَخْلُقَ مِثْلَهُمْ﴾. ما سبب تقدم همزة الاستفهام على حرف العطف؟",
+      "answer": "لأن همزة الاستفهام لها الصدارة في الكلام، فتتقدم على أحرف العطف، وقد دخلت هنا على جملة منفية.",
+      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2024",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/5d80d939",
+        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/5d80d939",
+      "answerSource": "https://wahid.ai/q/arabic/5d80d939",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/5d80d939",
+          "answerSource": "https://wahid.ai/q/arabic/5d80d939",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/5d80d939",
+          "answerSource": "https://wahid.ai/q/arabic/5d80d939",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "إجابة منشورة في صفحة السؤال مع تحديد الظهورين الوزاريين؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     }
   ],
   "syllabusUpdate": {
