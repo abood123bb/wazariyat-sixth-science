@@ -23832,9 +23832,9 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 7,
-        "yearsPresent": 5,
-        "yearRange": "2015–2024",
+        "questionCount": 8,
+        "yearsPresent": 6,
+        "yearRange": "2015–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/e99feeb4",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -23885,9 +23885,18 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/e99feeb4"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س3/ب",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/311/",
+          "paperSource": "https://darwinedu.net/exam/311/",
+          "questionSource": "https://darwinedu.net/exam/311/",
+          "questionVariant": "ما موقع وأهمية الجزء المركزي؟"
         }
       ],
-      "frequencyNote": "7 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "8 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
@@ -24960,9 +24969,9 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومقارن بالكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2021–2021",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2025",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/69af366e",
         "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد السنوات السابقة والنسخ الخاصة المستثناة."
@@ -24977,9 +24986,19 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/69af366e"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول — س1/أ",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/303/",
+          "paperSource": "https://darwinedu.net/exam/303/",
+          "questionSource": "https://darwinedu.net/exam/303/",
+          "questionVariant": "عرّف التشجرات.",
+          "answerVariant": "نتوءات أو بروزات من جسم الخلية العصبية، توصل الإشارات أو الحوافز العصبية إلى جسم الخلية."
         }
       ],
-      "frequencyNote": "1 ظهورات وزارية موثقة ضمن 2014–2026.",
+      "frequencyNote": "2 ظهورات وزارية موثقة ضمن 2014–2026.",
       "questionType": "short_answer"
     },
     {
