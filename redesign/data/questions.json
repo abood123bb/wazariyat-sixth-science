@@ -29882,6 +29882,1224 @@
       "questionType": "reading",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
       "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-smoking-health",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — My friends were all watching / Health",
+      "question": "Smoking is ………… . (Choose the correct completion: a dirty habit / a very expensive habit / destroying a lot of people’s health)",
+      "questionArabic": "التدخين ………… . اختر الإكمال الصحيح: عادة قذرة / عادة مكلفة جداً / يدمّر صحة كثير من الناس.",
+      "answer": "destroying a lot of people’s health.",
+      "answerArabic": "يدمّر صحة كثير من الناس.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص · Q1/B/7",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص · Q1/B/7.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-while-shower",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — My toe is bleeding / Past continuous and past simple",
+      "question": "While Ali (have) a shower, somebody (knock) at the front door. (Put one verb in the past continuous and one in the past simple.)",
+      "questionArabic": "بينما كان علي (يستحم)، طرق شخص ما الباب الأمامي. ضع فعلاً بالماضي المستمر وآخر بالماضي البسيط.",
+      "answer": "While Ali was having a shower, somebody knocked at the front door.",
+      "answerArabic": "بينما كان علي يستحم، طرق شخص ما الباب الأمامي.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q2/A/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q2/A/3.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-hair-used-to",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Take some exercise every day / Used to",
+      "question": "Was your hair this short last year? (Rewrite using “used to”.)",
+      "questionArabic": "هل كان شعرك بهذا القصر في السنة الماضية؟ أعد الكتابة باستعمال used to.",
+      "answer": "Did your hair use to be this short last year?",
+      "answerArabic": "هل اعتاد شعرك أن يكون بهذا القصر في السنة الماضية؟",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q2/A/7",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q2/A/7.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-purse-not-looking",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — My toe is bleeding / Past continuous",
+      "question": "My sister (hide) my purse under the bed while I (not look). (Correct the verbs.)",
+      "questionArabic": "أخفت أختي محفظتي تحت السرير بينما لم أكن أنظر. صحح الفعلين.",
+      "answer": "My sister hid my purse under the bed while I wasn’t looking.",
+      "answerArabic": "أخفت أختي محفظتي تحت السرير بينما لم أكن أنظر.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص · Q2/A/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص · Q2/A/6.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-haircut-used-to",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Take some exercise every day / Used to",
+      "question": "He (have) his hair cut at the hairdresser’s, but now his wife (cut) it for him. (Use “used to” and the present simple.)",
+      "questionArabic": "كان يقص شعره عند الحلاق، لكن زوجته الآن تقصه له. استعمل used to والمضارع البسيط.",
+      "answer": "He used to have his hair cut at the hairdresser’s, but now his wife cuts it for him.",
+      "answerArabic": "كان يقص شعره عند الحلاق، لكن زوجته الآن تقصه له.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص · Q2/A/9",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص · Q2/A/9.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-water-imperative",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Most smokers take it up as teenagers / Giving advice",
+      "question": "Use an imperative to give this advice: “At least a litre and a half every day. Tea, coffee and soft drinks are NOT water.”",
+      "questionArabic": "استعمل صيغة الأمر لتقديم النصيحة الآتية: «لتر ونصف على الأقل كل يوم. الشاي والقهوة والمشروبات الغازية ليست ماءً».",
+      "answer": "Drink at least a litre and a half of water every day.",
+      "answerArabic": "اشرب لتراً ونصفاً على الأقل من الماء كل يوم.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · Q2/A/11.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-much-exercise",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Most smokers take it up as teenagers / Much and many",
+      "question": "How (many / much) exercise does he take a week?",
+      "questionArabic": "كم مقدار التمارين التي يمارسها في الأسبوع؟ اختر many أو much.",
+      "answer": "much.",
+      "answerArabic": "much؛ لأن exercise هنا اسم غير معدود.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الأحيائي · Q2/B/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q2/B/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-lifeguard",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Vocabulary / Health and safety",
+      "question": "A ………… is someone who is responsible for the safety of swimmers.",
+      "questionArabic": "……… هو شخص مسؤول عن سلامة السباحين.",
+      "answer": "lifeguard.",
+      "answerArabic": "منقذ سباحة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · Q3/A/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · Q3/A/6.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-broken-arm",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Vocabulary / Injuries",
+      "question": "She can’t play tennis. She has ………… her right arm. (Complete from the word box.)",
+      "questionArabic": "لا تستطيع لعب التنس. لقد ………… ذراعها اليمنى. أكمل من صندوق الكلمات.",
+      "answer": "broken.",
+      "answerArabic": "كسرت.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q3/A/4",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الأول — التطبيقي · Q3/A/4.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-sneezes",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Vocabulary / Health",
+      "question": "We often say “Bless you” when somebody ………… .",
+      "questionArabic": "غالباً ما نقول «يرحمك الله» عندما يقوم شخص ما بـ……… .",
+      "answer": "sneezes.",
+      "answerArabic": "يعطس.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q3/A/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الأول — التطبيقي · Q3/A/2.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-used-to-going-out",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Take some exercise every day / Used to",
+      "question": "He (like) going out, but now he always wants to stay at home. (Use “used to”.)",
+      "questionArabic": "كان يحب الخروج، لكنه الآن يريد البقاء في المنزل دائماً. استعمل used to.",
+      "answer": "He used to like going out, but now he always wants to stay at home.",
+      "answerArabic": "كان يحب الخروج، لكنه الآن يريد البقاء في المنزل دائماً.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q2/A/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثالث · Q2/A/12",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-nurse-definition",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Health service / Definitions",
+      "question": "Define a nurse. Use: “look after sick people and help doctors”.",
+      "questionArabic": "عرّف الممرضة أو الممرض باستعمال: «يعتني بالمرضى ويساعد الأطباء».",
+      "answer": "A nurse is someone who looks after sick people and helps doctors.",
+      "answerArabic": "الممرض هو شخص يعتني بالمرضى ويساعد الأطباء.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · Q2/A/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي · Q2/A/2.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-sleep-imperative",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Most smokers take it up as teenagers / Giving advice",
+      "question": "“An average of eight hours a night is about right.” (Use an imperative to give advice.)",
+      "questionArabic": "«معدل ثماني ساعات من النوم كل ليلة مناسب». استعمل صيغة الأمر لتقديم النصيحة.",
+      "answer": "Get an average of eight hours’ sleep a night.",
+      "answerArabic": "احصل على معدل ثماني ساعات من النوم كل ليلة.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2024",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · Q2/A/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات · Q2/A/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-pills",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — Vocabulary / Medicine",
+      "question": "Take two ………… with water after each meal. (Complete from the word box.)",
+      "questionArabic": "تناول حبتين من ………… مع الماء بعد كل وجبة. أكمل من صندوق الكلمات.",
+      "answer": "pills.",
+      "answerArabic": "الحبوب / الأقراص.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/A/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/A/2.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u1-keep-it-on",
+      "subject": "english",
+      "chapter": "unit1",
+      "concept": "Unit 1 — My friends were all watching / Phrasal verbs",
+      "question": "How long will I have to / keep on / it? (Put the verb and object in the correct order.)",
+      "questionArabic": "كم من الوقت سأضطر إلى إبقائه مشغلاً؟ رتّب الفعل والمفعول به بصورة صحيحة.",
+      "answer": "How long will I have to keep it on?",
+      "answerArabic": "كم من الوقت سأضطر إلى إبقائه مشغلاً؟",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q2/A/1",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-1",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q2/A/1.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-radar-shape",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — A safety brochure / True or false",
+      "question": "Some radar guns are shaped a bit like guns. (True / False)",
+      "questionArabic": "بعض أجهزة قياس السرعة بالرادار يكون شكلها مشابهاً قليلاً لشكل المسدسات. صح أم خطأ؟",
+      "answer": "True.",
+      "answerArabic": "صح.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q1/B/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q1/B/2.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-laptop-request",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — A police officer’s duties / Polite requests",
+      "question": "(you / your bag / take / Could / out of / your laptop / please / ?) Put the words in the correct order.",
+      "questionArabic": "رتّب الكلمات لتكوين طلب مهذب: هل يمكنك إخراج حاسوبك المحمول من حقيبتك، من فضلك؟",
+      "answer": "Could you take your laptop out of your bag, please?",
+      "answerArabic": "هل يمكنك إخراج حاسوبك المحمول من حقيبتك، من فضلك؟",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q2/A/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q2/A/5.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-malik-military",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Applying for a job / Have to",
+      "question": "It’s necessary for Malik to join the military service when he turns 18. (Use “has”.)",
+      "questionArabic": "من الضروري أن يلتحق مالك بالخدمة العسكرية عندما يبلغ 18 عاماً. أعد الكتابة باستعمال has.",
+      "answer": "Malik has to join the military service when he turns 18.",
+      "answerArabic": "على مالك الالتحاق بالخدمة العسكرية عندما يبلغ 18 عاماً.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q2/A/9",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q2/A/9.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-security-guard",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Law and order / Should",
+      "question": "There are security cameras in the building. The security guard (should / shouldn’t) see if anyone comes in.",
+      "questionArabic": "توجد كاميرات أمنية في المبنى. ينبغي لحارس الأمن أن يرى إذا دخل أي شخص. اختر should أو shouldn’t.",
+      "answer": "should.",
+      "answerArabic": "ينبغي.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q2/B/1",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q2/B/1.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-fingerprints-spelling",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Military jobs / Spelling",
+      "question": "Complete the missing letters: Evidence: fngrprnts → ………… .",
+      "questionArabic": "أكمل الحروف الناقصة: الدليل: fngrprnts → ………… .",
+      "answer": "fingerprints.",
+      "answerArabic": "بصمات الأصابع.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q3/C/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q3/C/3.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-lawyer-definition",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Airport security / Definitions",
+      "question": "Define a lawyer. Use: “give advice to people about the law”.",
+      "questionArabic": "عرّف المحامي باستعمال: «يقدم النصيحة للناس بشأن القانون».",
+      "answer": "A lawyer is someone who gives advice to people about the law.",
+      "answerArabic": "المحامي هو شخص يقدم النصيحة للناس بشأن القانون.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2024–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — المحاولات · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2026,
+          "round": "النسخة الخاصة · Q2/A/7",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-pack-bags",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — A police officer’s duties / Word order",
+      "question": "pack / You / yourself / should / bags / always / your / . (Put the words in the correct order.)",
+      "questionArabic": "رتّب الكلمات: يجب عليك دائماً أن تحزم حقائبك بنفسك.",
+      "answer": "You should always pack your bags yourself.",
+      "answerArabic": "يجب عليك دائماً أن تحزم حقائبك بنفسك.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "النسخة الخاصة · Q2/A/8",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 النسخة الخاصة · Q2/A/8.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-expectation-military",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Applying for a job / Expectation",
+      "question": "They learnt a lot in the military, so I don’t think they’ll have trouble getting a job. (Use “should” to express expectation.)",
+      "questionArabic": "لقد تعلموا الكثير في الجيش، لذلك لا أعتقد أنهم سيواجهون صعوبة في الحصول على عمل. استعمل should للتعبير عن التوقع.",
+      "answer": "They should have no trouble getting a job.",
+      "answerArabic": "من المفترض ألا يواجهوا صعوبة في الحصول على عمل.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "النسخة الخاصة · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 النسخة الخاصة · Q2/A/11.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-pay-fine",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Law and order / Vocabulary",
+      "question": "You must ………… a fine when you get a ticket. (Box: screen, pay, canteen, sneezes, title, broken)",
+      "questionArabic": "يجب أن ………… غرامة عندما تحصل على مخالفة. اختر من صندوق الكلمات.",
+      "answer": "pay.",
+      "answerArabic": "تدفع.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q3/A/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الأول — التطبيقي · Q3/A/5.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-took-him-away",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Law and order / Phrasal verbs",
+      "question": "The police arrested the thief and (took away / him). Put the verb and object in the correct order.",
+      "questionArabic": "اعتقلت الشرطة اللص و(أخذته بعيداً). رتّب الفعل والمفعول به بصورة صحيحة.",
+      "answer": "The police arrested the thief and took him away.",
+      "answerArabic": "اعتقلت الشرطة اللص واقتادته بعيداً.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · Q2/A/7",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · Q2/A/7.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-ticket-request",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — A police officer’s duties / May",
+      "question": "Use “May” to make a polite request: (see your ticket).",
+      "questionArabic": "استعمل May لتكوين طلب مهذب: (رؤية تذكرتك).",
+      "answer": "May I see your ticket, please?",
+      "answerArabic": "هل يمكنني رؤية تذكرتك، من فضلك؟",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث · Q2/A/7",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q2/A/9",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-broken-lights",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Road Safety / Modal verbs",
+      "question": "The car mustn’t (have / has) broken lights.",
+      "questionArabic": "يجب ألا تكون للسيارة أضواء مكسورة. اختر have أو has.",
+      "answer": "have.",
+      "answerArabic": "have؛ لأن الفعل يأتي بصيغته الأساسية بعد mustn’t.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث · Q2/B/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثالث · Q2/B/3.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-join-military",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — Applying for a job / Vocabulary",
+      "question": "You must be 18 years old to (belong / join) the military.",
+      "questionArabic": "يجب أن يكون عمرك 18 سنة لكي (تنتمي / تلتحق) بالجيش. اختر الكلمة الصحيحة.",
+      "answer": "join.",
+      "answerArabic": "تلتحق.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/B/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/B/5.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-seat-belt",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — A robbery / Must",
+      "question": "When you get in a car, you (must / don’t have to) put on your seat belt.",
+      "questionArabic": "عندما تركب السيارة، (يجب / ليس من الضروري) أن تضع حزام الأمان. اختر الإجابة الصحيحة.",
+      "answer": "must.",
+      "answerArabic": "يجب.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث · Q2/B/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث · Q2/B/5.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u2-radar-avoid-mistakes",
+      "subject": "english",
+      "chapter": "unit2",
+      "concept": "Unit 2 — A safety brochure / Reading",
+      "question": "How could the police avoid mistakes when using radar speed guns?",
+      "questionArabic": "كيف يمكن للشرطة تجنب الأخطاء عند استخدام أجهزة قياس السرعة بالرادار؟",
+      "answer": "By using the equipment correctly and training police officers to use it properly.",
+      "answerArabic": "باستخدام الأجهزة بصورة صحيحة وتدريب ضباط الشرطة على استعمالها بشكل سليم.",
+      "answerType": "حل تعليمي مراجع من أسئلة المنهج الحالي — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الوحدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q1/B/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-2",
+          "sourceType": "SwiftLlama — فهرس وزاري حسب الوحدة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q1/B/5.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
     }
   ],
   "syllabusUpdate": {
