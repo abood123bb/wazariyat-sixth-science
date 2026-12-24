@@ -1,4 +1,4 @@
-const CACHE='wazariyat-sixth-v92';
+const CACHE='wazariyat-sixth-v93';
 const FILES=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./data/questions.json','./data/chapters.json','./data/sources.json','./icons/logo.svg'];
 
 self.addEventListener('install',event=>{
