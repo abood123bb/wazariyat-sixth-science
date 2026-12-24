@@ -118,7 +118,7 @@
           "id": "unit5",
           "label": "Unit 5 · Holidays",
           "kind": "unit",
-          "questionCount": 12,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
@@ -132,14 +132,14 @@
           "id": "unit7",
           "label": "Unit 7 · Further Education",
           "kind": "unit",
-          "questionCount": 0,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
           "id": "unit8",
           "label": "Unit 8 · The Environment",
           "kind": "unit",
-          "questionCount": 0,
+          "questionCount": 9,
           "diagramCount": 0
         },
         {
@@ -956,7 +956,26 @@
     "english-u5-honestly-holiday": "unit5",
     "english-u5-for-20-minutes": "unit5",
     "english-u5-taxi-airport": "unit5",
-    "english-u5-term-begins": "unit5",
-    "english-u5-holidays-chance": "unit5"
+    "english-u5-term-begins": "unit7",
+    "english-u5-holidays-chance": "unit5",
+    "english-u7-library-careers": "unit7",
+    "english-u7-study-while-working": "unit7",
+    "english-u7-library-tests": "unit7",
+    "english-u7-enrol-course": "unit7",
+    "english-u7-enrolled-course": "unit7",
+    "english-u7-work-it-out": "unit7",
+    "english-u7-computers-software": "unit7",
+    "english-u7-volunteer-training": "unit7",
+    "english-u7-catalogue-classes": "unit7",
+    "english-u7-course-fees": "unit7",
+    "english-u8-wind-renewable": "unit8",
+    "english-u8-wind-used": "unit8",
+    "english-u8-clean-energy": "unit8",
+    "english-u8-wind-efficient": "unit8",
+    "english-u8-petrol-nonrenewable": "unit8",
+    "english-u8-renewable-resources": "unit8",
+    "english-u8-pollution-definition": "unit8",
+    "english-u8-waste-burnt": "unit8",
+    "english-u8-environment-fill-blanks": "unit8"
   }
 }
