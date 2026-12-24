@@ -221,41 +221,35 @@
       "answerType": "حل لغوي مراجع — ليس جواباً رسمياً من الوزارة",
       "matchType": "concept",
       "reportedStats": {
-        "questionCount": 19,
-        "yearsPresent": 7,
-        "yearRange": "2020–2026",
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
         "sourceName": "مدرّسي",
-        "sourceUrl": "https://mudarsi.com/lessons/s6-english/3-4",
-        "basis": "أسئلة هذا الدرس من الامتحانات عبر السنوات والأدوار",
-        "statKind": "lesson_volume"
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+        "basis": "السؤال نفسه يظهر في 2026 الدور الأول Q2/A/12. صيغة 2025 مختلفة ولا تُحتسب لهذا النص."
       },
-      "frequencyEligible": false,
+      "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/lessons/s6-english/3-4",
-      "answerSource": "https://mudarsi.com/lessons/s6-english/3-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
       "appearances": [
         {
           "year": 2026,
-          "round": "الدور الأول",
+          "round": "الدور الأول · Q2/A/12",
           "track": "العلمي",
-          "source": "https://mudarsi.com/lessons/s6-english/3-4",
-          "answerSource": "https://mudarsi.com/lessons/s6-english/3-4",
-          "sourceType": "question text indexed by Mudarsi; answer independently checked"
-        },
-        {
-          "year": 2025,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/lessons/s6-english/3-4",
-          "sourceType": "another reported-question form from the same lesson"
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3؛ الإجابة مطابقة لتمرين كتاب النشاط"
         }
       ],
-      "frequencyNote": "19 سؤالاً ضمن الدرس خلال 7 سنوات بحسب مدرّسي؛ ليست 19 إعادة حرفية للجملة نفسها. تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
-      "frequencyReviewNote": "مخفي مؤقتاً من بنك التكرارات لأن ملخص المصدر يذكر عدداً أكبر من قائمة الظهورات التفصيلية المتاحة؛ لا يُعرض رقم التكرار حتى توثيق بقية النسخ.",
-      "questionType": "writing",
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول. صيغة 2025 من الدرس نفسه مختلفة، لذلك لم تُدمج كظهور لهذا السؤال.",
+      "frequencyReviewNote": "حُسم الإخفاء السابق: تم فصل حجم أسئلة الدرس عن تكرار نص السؤال نفسه، واحتُسب ظهور 2026 الأول فقط.",
+      "questionType": "grammar",
       "questionArabic": "سأل المحاور فيصل: «هل لديك خبرة في هذا المجال؟» أكمل الجملة بتحويل السؤال المباشر إلى غير المباشر.",
       "answerArabic": "سأل المحاور فيصل عمّا إذا كانت لديه خبرة في ذلك المجال.",
-      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ.",
+      "chapter": "unit3",
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3"
     },
     {
       "id": "english-cigarette-advertising",
@@ -27160,6 +27154,230 @@
       "frequencyNote": "تكرار بصيغ متقاربة: 2 ظهورات موثقة ضمن 2014–2026.",
       "questionType": "problem",
       "verificationNote": "الحل مشتق من نظرية طاليس وتعريف تعامد المستويين ومبرهنة 8 في كتاب الوزارة؛ الظهوران من فهرس مدرّسي. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
+    },
+    {
+      "id": "english-reported-question-job",
+      "subject": "english",
+      "chapter": "unit3",
+      "concept": "Unit 3 — Reported questions",
+      "question": "“Do you still like the job?” She asked me …………… . (Reported question)",
+      "questionArabic": "«هل ما زلت تحب العمل؟» سألتني …………… . (حوّل السؤال إلى سؤال منقول).",
+      "answer": "She asked me if / whether I still liked the job.",
+      "answerArabic": "سألتني إن كنت ما زلت أحب العمل.",
+      "answerType": "حل قواعد لغوي مراجع — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2023–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+        "basis": "الظهورات المحددة: 2023 الدور الثالث، 2024 الدور الأول، 2024 الدور الثاني."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q2/A/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q2/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات في نسخ 2023–2024.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-writing-study-uk",
+      "subject": "english",
+      "chapter": "unit3",
+      "concept": "Unit 3 — Writing / Learn English in the UK",
+      "question": "Write 100–120 words on: “The advantages of studying English in Britain.”",
+      "questionArabic": "اكتب من 100 إلى 120 كلمة عن: «مزايا دراسة اللغة الإنجليزية في بريطانيا».",
+      "answer": "Studying English in Britain has many benefits. Students can hear native speakers every day and learn how English is used in real situations. They have many chances to practise speaking in shops, schools and with host families. This helps them improve their pronunciation, listening and confidence. They can also watch television, read newspapers and notices, and learn new expressions. Living in Britain gives students the chance to meet people from different countries and understand British culture. They may visit famous places and learn outside the classroom. In my opinion, studying English in Britain is an excellent way to develop language skills and enjoy a useful cultural experience.",
+      "answerArabic": "لدراسة اللغة الإنجليزية في بريطانيا فوائد كثيرة. يستطيع الطلاب سماع الناطقين باللغة الإنجليزية كل يوم، وتعلّم كيفية استعمالها في مواقف الحياة الحقيقية. وتتوفر لهم فرص كثيرة لممارسة التحدث في المتاجر والمدارس ومع العائلات المضيفة. وهذا يساعدهم على تحسين النطق والاستماع والثقة بالنفس. ويمكنهم أيضاً مشاهدة التلفاز وقراءة الصحف والإعلانات واللافتات وتعلّم تعبيرات جديدة. كما تتيح لهم الإقامة في بريطانيا التعرف على أشخاص من بلدان مختلفة وفهم الثقافة البريطانية. وقد يزورون أماكن مشهورة ويتعلمون خارج الصف. برأيي، دراسة الإنجليزية في بريطانيا طريقة ممتازة لتطوير المهارات اللغوية والاستمتاع بتجربة ثقافية مفيدة.",
+      "answerType": "نموذج إنشاء أصلي ضمن 100–120 كلمة، مطابق لموضوع الكتاب والنص الوزاري",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 3,
+        "yearRange": "2020–2025",
+        "sourceName": "مدرّسي + كتاب النشاط",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+        "basis": "الظهورات المحددة: 2020 الدور الثالث، 2024 الدور الأول، 2025 الأدوار الأول والثاني والثالث. الموضوع موجود في كتاب النشاط الحالي Unit 3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثالث · Q5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1093553021/كتاب-النشاط-السادس-الاعدادي-261017-195846-pdf",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 5 ظهورات في 2020 و2024–2025.",
+      "questionType": "writing",
+      "translationSource": "ترجمة تعليمية عربية مضافة؛ نموذج الإنشاء بالإنكليزية من صياغة جديدة."
+    },
+    {
+      "id": "english-hotel-manager-definition",
+      "subject": "english",
+      "chapter": "unit3",
+      "concept": "Unit 3 — Vocational training / Definitions",
+      "question": "Define a hotel manager. (Use “responsible for running a hotel”.)",
+      "questionArabic": "عرّف مدير الفندق، مستخدماً العبارة: «مسؤول عن إدارة فندق».",
+      "answer": "A hotel manager is responsible for running a hotel.",
+      "answerArabic": "مدير الفندق هو الشخص المسؤول عن إدارة الفندق.",
+      "answerType": "إجابة كتابية قصيرة من موضوع Unit 3",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+        "basis": "ظهور واحد محدد: 2023 الدور الثالث، Q2/A/5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث · Q2/A/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        }
+      ],
+      "frequencyNote": "ظهور موثق: نسخة واحدة في 2023 الدور الثالث.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-working-freelance-definition",
+      "subject": "english",
+      "chapter": "unit3",
+      "concept": "Unit 3 — Learn English in the UK / Working freelance",
+      "question": "What does “working freelance” mean?",
+      "questionArabic": "ماذا يعني «العمل الحر»؟",
+      "answer": "It means working independently, only when you want and for the organisation you choose to work for.",
+      "answerArabic": "يعني العمل بصورة مستقلة، وأن تعمل عندما تريد وللجهة التي تختار العمل معها.",
+      "answerType": "إجابة من نص الكتاب وملخص مراجعة، وليست جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2017–2025",
+        "sourceName": "مدرّسي + ملخصات مراجعة",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+        "basis": "الظهورات المفصلة: 2017 الدور الأول، 2022 التمهيدي، 2023 التمهيدي، 2025 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+      "answerSource": "https://www.scribd.com/document/1078249370/ملزمة-مراجعة-مركزة-انكليزي-محمد-حسين-السادس-الاعدادي-2025-العلمي",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/607486262/English-Language-Exercises-for-Students",
+          "sourceType": "فهرس وزاري وملخصات مراجعة"
+        },
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/607486262/English-Language-Exercises-for-Students",
+          "sourceType": "فهرس وزاري وملخصات مراجعة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/607486262/English-Language-Exercises-for-Students",
+          "sourceType": "فهرس وزاري وملخصات مراجعة"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q1/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-3",
+          "answerSource": "https://www.scribd.com/document/1078249370/ملزمة-مراجعة-مركزة-انكليزي-محمد-حسين-السادس-الاعدادي-2025-العلمي",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 3"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 4 ظهورات في 2017 و2022–2025.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
     }
   ],
   "syllabusUpdate": {
