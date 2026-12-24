@@ -214,14 +214,14 @@
           "id": "ch5",
           "label": "الفصل الخامس · المعادلات التفاضلية",
           "kind": "chapter",
-          "questionCount": 3,
+          "questionCount": 4,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس · الهندسة الفضائية",
           "kind": "chapter",
-          "questionCount": 0,
+          "questionCount": 6,
           "diagramCount": 0
         }
       ]
@@ -918,6 +918,13 @@
     "wahid-math-ff04fab8": "ch3",
     "wahid-math-21b23b9c": "ch4",
     "wahid-math-8ee2eada": "ch1",
-    "math-cubic-integral": "ch4"
+    "math-cubic-integral": "ch4",
+    "wahid-math-a89d0923": "ch5",
+    "math-spatial-theorem9": "ch6",
+    "math-spatial-theorem7": "ch6",
+    "math-spatial-theorem8": "ch6",
+    "math-spatial-linear-angle-plane": "ch6",
+    "math-spatial-projection-example": "ch6",
+    "math-spatial-circle-planes": "ch6"
   }
 }
