@@ -1,51 +1,9 @@
 const subjects=[['islamic','التربية الإسلامية','☾','القرآن والتفسير والحديث والأحكام'],['arabic','اللغة العربية','أ','الأدب والنصوص والقواعد والإنشاء'],['english','اللغة الإنكليزية','A','Grammar • Reading • Writing'],['math','الرياضيات','∑','المسائل والحلول الرياضية'],['physics','الفيزياء','ϟ','القوانين والتجارب والتعاليل'],['chemistry','الكيمياء','⚗','المعادلات والتفاعلات والتجارب'],['biology','الأحياء','✳','الفراغات والتعاريف والرسومات']];
-let all=[],sources=null,active='',activeType='all',activeYear='all';
+let all=[],active='',activeType='all',activeYear='all';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const visible=()=>all.filter(q=>q.verified&&q.frequencyEligible!==false&&q.answer&&q.question);
-Promise.all([fetch('./data/questions.json').then(r=>r.json()),fetch('./data/sources.json').then(r=>r.json())]).then(([d,s])=>{all=d.questions||[];sources=s;$('#verifiedCount').textContent=visible().length;renderSubjects();renderSources();$('#globalSearch').disabled=false;}).catch(()=>{$('#subjects').innerHTML='<p class="empty">تعذر تحميل الأسئلة. حدّث الصفحة.</p>';});
-function source(id){return sources?.subjects?.find(x=>x.id===id)}
-function items(id){return visible().filter(q=>q.subject===id)}
-function renderSubjects(){const box=$('#subjects');box.innerHTML='';subjects.forEach((s,i)=>{const b=document.createElement('button');b.className='subject';b.innerHTML='<span class="subject-no">0'+(i+1)+'</span><span class="subject-symbol">'+esc(s[2])+'</span><span class="subject-copy"><b>'+esc(s[1])+'</b><small>'+esc(s[3])+'</small><em>'+items(s[0]).length+' سؤال/موضوع متاح حالياً</em></span><span class="chev">‹</span>';b.onclick=()=>openSubject(s[0],s[1]);box.append(b);});}
-function sourceLinks(s){
- const links=[
-  ['نسخ المادة مع الأجوبة',s.indexUrl],
-  ['أرشيف جميع السنوات والأدوار',s.archiveUrl],
-  ['أرشيف السادس العلمي 2014',s.archive2014Url],
-  ['أرشيف السادس العلمي 2015',s.archive2015Url],
-  ['فهرس التكرارات',s.repeatIndexUrl],
-  ['ملف التكرارات PDF',s.repeatPdfUrl],
-  ['أجوبة مركز الفحص 2014–2021',s.answerArchiveUrl],
-  [s.answerBundleLabel||'أرشيف الأجوبة النموذجية — مركز الفحص',s.answerBundleUrl],
-  ['أرشيف 2021',s.year2021Url],
-  ['أرشيف 2022',s.year2022Url],
-  ['أرشيف 2023',s.year2023Url],
-  ['أرشيف 2025 حسب المادة',s.year2025Url],
-  ['أسئلة 2026 المتاحة',s.year2026Url],
-  ['ملازمنا',s.mlazemnaUrl],
-  ...(s.currentSyllabusLinks||[]).map(x=>[x.label,x.url])
- ];
- if(s.id==='islamic')links.push(
-  ['صورة ورقة الإسلامية 2014',s.year2014ScanImageUrl],
-  ['توثيق الإسلامية 2014',s.year2014DorarArchiveUrl],
-  ['منشور صورة الإسلامية 2015 (لم تُقرأ)',s.year2015FirstRoundFacebookPostUrl],
-  ['توثيق الإسلامية 2015 — الدور الثاني',s.year2015SecondRoundPaperUrl]
- );
- for(let year=2014;year<=2026;year++){const url=sources?.darwinVersionIndex?.yearPages?.[year];if(url)links.push(['أرشيف '+year+' — نسخ العلمي المتاحة',url]);}
- const seen=new Set();
- return links.filter(([label,url])=>url&&!seen.has(url)&&seen.add(url));
-}
-function linkButtons(links){
- return links.map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+' ↗</a>').join('');
-}
-function yearSourceDetails(s,year){
- const pages=s['year'+year+'ArchivePages']||[];
- return pages.length?'<details class="year-source"><summary>نسخ '+year+' المتاحة ('+pages.length+')</summary><div class="source-actions">'+linkButtons(pages.map(x=>[x.label,x.url]))+'</div></details>':'';
-}
-function sourcePanel(s){
- return '<details class="source-card active-source"><summary><b>مصادر '+esc(s.name)+'</b><small>'+esc(s.coverageNote||'')+'<br>'+esc(s.answerNote||'')+'</small></summary><div class="source-actions">'+linkButtons(sourceLinks(s))+'</div>'+[2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>yearSourceDetails(s,y)).join('')+'</details>';
-}
-function renderSources(){return;}
-function openSubject(id,name){active=id;activeType='all';document.body.classList.add('booklet-mode');$('#questionsPanel').hidden=false;$('#globalResultsPanel').hidden=true;$('#subjectTitle').textContent=name;$('#subjectCount').textContent=items(id).length+' سؤالاً موثقاً';$('#search').value='';activeYear='all';const s=source(id);renderCategoryFilters();renderYearFilters();renderQuestions();window.scrollTo({top:0,behavior:'smooth'});}
+fetch('./data/questions.json').then(r=>r.json()).then(d=>{all=d.questions||[];$('#verifiedCount').textContent=visible().length;renderSubjects();$('#globalSearch').disabled=false;updateStudyStats();}).catch(()=>{$('#subjects').innerHTML='<p class="empty">تعذر تحميل الأسئلة. حدّث الصفحة.</p>';});
+function openSubject(id,name){active=id;activeType='all';document.body.classList.add('booklet-mode');$('#questionsPanel').hidden=false;$('#globalResultsPanel').hidden=true;$('#subjectTitle').textContent=name;$('#subjectCount').textContent=items(id).length+' سؤالاً موثقاً';$('#search').value='';activeYear='all';renderCategoryFilters();renderYearFilters();renderQuestions();window.scrollTo({top:0,behavior:'smooth'});}
 $('#back').onclick=()=>{activeType='all';document.body.classList.remove('booklet-mode');$('#questionsPanel').hidden=true;window.scrollTo({top:0,behavior:'smooth'});};$('#search').oninput=renderQuestions;$('#globalSearch').oninput=renderGlobal;
 function text(q){return (q.question+' '+(q.questionArabic||'')+' '+(q.answer||'')+' '+(q.answerArabic||'')+' '+(q.concept||'')+' '+(q.appearances||[]).map(a=>a.year+' '+(a.round||'')).join(' ')).toLowerCase();}
 function info(q){if(q.recordKind==='curriculum-practice')return ['تدريب منهجي','ليس ظهوراً وزارياً','سؤال تدريبي من موضوعات المنهج الحالي، ولا يدخل في إحصاء التكرار الوزاري.'];const s=q.reportedStats||{},e=q.exactRepeatStats;if(s.statKind==='lesson_volume')return [s.questionCount+' سؤالاً في الدرس','إحصاء الدرس','هذا عدد أسئلة الدرس/الموضوع، وليس تكرار نص هذا السؤال.'];if(e?.count!=null)return ['تكرار حرفي: '+e.count+' ظهوراً','تكرار حرفي','العدد بحسب المصدر المستقل.'];if(s.questionCount==null)return ['عدد التكرار غير موثق','غير محسوب','المصدر لا يتيح عدداً واضحاً.'];if(Number(s.questionCount)===1)return ['ظهور موثق: نسخة واحدة','ظهور واحد','هذا السؤال موثق في نسخة واحدة، وليس تكراراً مثبتاً.'];if(q.matchType==='verbatim')return ['تكرار السؤال نفسه: '+s.questionCount+' ظهوراً','نص السؤال','العدد بحسب المصدر المذكور.'];if(q.matchType==='near-verbatim')return ['تكرار بصيغ متقاربة: '+s.questionCount+' ظهوراً','صياغات متقاربة','قد تختلف صياغة السؤال بين النسخ.'];return ['تكرار الفكرة: '+s.questionCount+' ظهوراً','تكرار الفكرة','العدد للفكرة أو النمط، وليس بالضرورة للنص نفسه.'];}
@@ -73,7 +31,7 @@ function card(q,n,global){
    answerMarkup='<section class="answer-block"><div class="answer-heading"><b>حل الفراغات</b></div>'+bank+'<div class="blank-list">'+blanks+'</div>'+'</section>';
  }else{
    const heading=kind==="fill_blank"?"مفاتيح الفراغات":kind==="literature"?"جواب الأدب والنصوص":kind==="writing"?"نموذج الكتابة":kind==="grammar"?"الحل والتحويل":"الجواب";
-   answerMarkup='<section class="answer-block"><div class="answer-heading"><b>'+heading+'</b></div><div class="answer-body">'+esc(q.answer)+'</div>'+(q.answerArabic?'<div class="translation translation-answer"><b>ترجمة الجواب</b><p>'+esc(q.answerArabic)+'</p></div>':'')+(q.questionFormatNote?'<div class="format-note">'+esc(q.questionFormatNote)+'</div>':'')+'</section>';
+   answerMarkup='<section class="answer-block"><div class="answer-heading"><b>'+heading+'</b></div><div class="answer-body">'+esc(q.answer)+'</div>'+(q.answerArabic?'<div class="translation translation-answer"><b>ترجمة الجواب</b><p>'+esc(q.answerArabic)+'</p></div>':'')+'</section>';
  }
  return '<article class="q-card"><div class="q-top"><span class="q-number">'+String(n).padStart(2,'0')+'</span><span class="q-type">'+esc(kindLabel)+'</span><span class="repeat-badge"><b>'+esc(f[0])+'</b><small>تكرار موثق</small></span></div>'+(global?'<div class="q-meta subject-chip">'+esc(sub)+'</div>':'')+'<h3 class="q-title">'+esc(q.question)+'</h3>'+(q.questionArabic?'<div class="translation translation-question"><b>ترجمة السؤال</b><p>'+esc(q.questionArabic)+'</p></div>':'')+answerMarkup+weakButton(q)+'<div class="question-separator"><span>✦</span><i></i><span>✦</span></div></article>';
 }
