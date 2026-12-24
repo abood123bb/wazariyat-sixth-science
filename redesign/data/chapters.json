@@ -125,7 +125,7 @@
           "id": "unit6",
           "label": "Unit 6 · Banking and Finance",
           "kind": "unit",
-          "questionCount": 1,
+          "questionCount": 16,
           "diagramCount": 0
         },
         {
@@ -976,6 +976,21 @@
     "english-u8-renewable-resources": "unit8",
     "english-u8-pollution-definition": "unit8",
     "english-u8-waste-burnt": "unit8",
-    "english-u8-environment-fill-blanks": "unit8"
+    "english-u8-environment-fill-blanks": "unit8",
+    "english-u6-accounts-pay-interest": "unit6",
+    "english-u6-overdrawn-fee": "unit6",
+    "english-u6-savings-benefit": "unit6",
+    "english-u6-interest-timing": "unit6",
+    "english-u6-major-players": "unit6",
+    "english-u6-banker-communicator": "unit6",
+    "english-u6-business-banks": "unit6",
+    "english-u6-passive-decision": "unit6",
+    "english-u6-turn-it-down": "unit6",
+    "english-u6-transaction": "unit6",
+    "english-u6-devaluation": "unit6",
+    "english-u6-balance": "unit6",
+    "english-u6-open-account": "unit6",
+    "english-u6-assess-business": "unit6",
+    "english-u6-loan-decision": "unit6"
   }
 }
