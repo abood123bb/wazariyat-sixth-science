@@ -240,3 +240,22 @@ main{padding-top:20px}
 .quiz-empty,.quiz-finish{text-align:center;padding:36px 8px}.quiz-empty h2,.quiz-finish h2{color:#183451}.quiz-empty p,.quiz-finish p{color:#718096;font-size:12px;line-height:1.9}.quiz-finish .study-primary{margin-top:12px}
 .quiz-finish-icon{font-size:34px;color:#c99b45}
 @media(max-width:560px){.study-tools{display:block;padding:13px}.study-tools-copy b{font-size:13px}.study-tools-actions{display:grid;grid-template-columns:1fr 1fr;margin-top:12px}.study-tools-actions button{padding:10px 7px;font-size:10px}.quiz-sheet{padding:14px;border-radius:16px}.quiz-question h2{font-size:17px}.quiz-grade{grid-template-columns:1fr}}
+
+/* Textbook chapter and unit navigation */
+.filter-caption{font-size:11px;font-weight:900;color:#6d7e91;margin:14px 0 8px}
+.chapter-filter-wrap{position:sticky;top:68px;z-index:4;background:#fffefa;padding:8px 0 2px;border-bottom:1px solid #eee8dc}
+.chapter-filters{display:flex;gap:7px;overflow-x:auto;padding:3px 1px 10px;scrollbar-width:thin}
+.chapter-chip{flex:0 0 auto;display:flex;align-items:center;gap:8px;max-width:270px;border:1px solid #dce4ed;background:#f8fafc;border-radius:11px;padding:9px 11px;color:#31506e;font:inherit;font-size:11px;font-weight:800;cursor:pointer}
+.chapter-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chapter-chip b{display:inline-grid;place-items:center;min-width:22px;height:21px;padding:0 5px;border-radius:7px;background:#e8eef5;color:#53677e;font-size:10px}
+.chapter-chip.active{background:#173b65;border-color:#173b65;color:#fff}
+.chapter-chip.active b{background:#ffffff24;color:#f4d795}
+body.booklet-mode .category-filters{top:132px;margin-top:0;background:#fffefa}
+.type-filter-caption{margin-top:12px}
+.chapter-drawings{margin:15px 0 18px;padding:14px;background:#f8fbff;border:1px solid #dfe8f2;border-radius:15px}
+.chapter-drawings[hidden]{display:none}
+.drawings-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;color:#173b65}
+.drawings-head b{font-size:13px}.drawings-head span{font-size:10px;color:#78899c}
+.drawings-list{display:grid;grid-template-columns:1fr;gap:10px}
+.drawings-list .q-card{margin:0}
+@media(max-width:560px){.chapter-chip{font-size:10px;padding:8px 9px;max-width:220px}.chapter-filter-wrap{top:68px}body.booklet-mode .category-filters{top:126px}.chapter-drawings{padding:10px}}
