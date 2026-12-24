@@ -27964,6 +27964,546 @@
       "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني — المحاولات · Q2/B/5.",
       "questionType": "grammar",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم."
+    },
+    {
+      "id": "english-u5-advice-tourists",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Tourism / Writing",
+      "question": "Write a short article for a travel magazine of 100–120 words: “Advice to tourists in Iraq”.",
+      "questionArabic": "اكتب مقالاً قصيراً لمجلة سفر من 100 إلى 120 كلمة بعنوان: «نصائح للسياح في العراق».",
+      "answer": "Iraq is a country rich in history, beautiful places and welcoming people. Tourists can enjoy their visit more by planning carefully. Before travelling, check the latest travel advice and make sure your passport and visa are valid. Keep copies of important documents and carry some local money. Dress modestly, especially at religious sites, and ask permission before photographing people. Learn a few Arabic phrases to communicate politely. Use reliable transport and choose a licensed guide when necessary. Respect local customs and follow advice from local authorities. With good preparation, visitors can explore Iraq’s ancient cities and markets and enjoy a safe, memorable trip.",
+      "answerArabic": "العراق بلد غني بالتاريخ والأماكن الجميلة والناس المرحبين. يستطيع السياح الاستمتاع بزيارتهم أكثر إذا خططوا جيداً. قبل السفر، تحقق من أحدث إرشادات السفر وتأكد من صلاحية جواز سفرك وتأشيرتك. احتفظ بنسخ من الوثائق المهمة واحمل بعض العملة المحلية. ارتدِ ملابس محتشمة، خصوصاً عند زيارة الأماكن الدينية، واطلب الإذن قبل تصوير الناس. تعلّم بعض العبارات العربية للتواصل بأدب. استخدم وسائل نقل موثوقة واختر دليلاً مرخصاً عند الحاجة. احترم العادات المحلية واتبع إرشادات السلطات. مع الاستعداد الجيد، يمكن للزوار استكشاف المدن والأسواق القديمة في العراق والاستمتاع برحلة آمنة لا تُنسى.",
+      "answerType": "نموذج إنشاء أصلي من 103 كلمات، ضمن موضوع Unit 5 الحالي",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "writing",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-future-tourism",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Tourism / Writing",
+      "question": "Write an essay of 100–120 words titled “The future of tourism in Iraq”. Include accommodation, public transport, types of holidays, tours and your own topic.",
+      "questionArabic": "اكتب مقالاً من 100 إلى 120 كلمة بعنوان «مستقبل السياحة في العراق»، وتناول الإقامة والنقل العام وأنواع العطلات والجولات وموضوعاً من اختيارك.",
+      "answer": "Tourism in Iraq has a promising future because the country has many historical sites, beautiful rivers and welcoming people. To attract more visitors, hotels should offer clean and comfortable accommodation at fair prices. Public transport also needs to be safe, regular and easy to use. Tourists should be able to choose different holidays, such as cultural trips, religious visits and nature tours. Travel companies can organise guided tours to ancient cities, museums and archaeological sites. The government and local communities should protect these places and keep them clean. If Iraq improves its services and promotes its history, tourism can create jobs and support the economy.",
+      "answerArabic": "يمتلك قطاع السياحة في العراق مستقبلاً واعداً، لأن البلد يضم مواقع تاريخية كثيرة وأنهاراً جميلة وأناساً مضيافين. ولجذب المزيد من الزوار، ينبغي للفنادق توفير إقامة نظيفة ومريحة بأسعار مناسبة. كما يجب أن تكون وسائل النقل العامة آمنة ومنتظمة وسهلة الاستخدام. وينبغي أن يتمكن السياح من اختيار أنواع مختلفة من العطلات، مثل الرحلات الثقافية والزيارات الدينية والجولات الطبيعية. ويمكن لشركات السفر تنظيم جولات بإرشاد مختص إلى المدن القديمة والمتاحف والمواقع الأثرية. وعلى الحكومة والمجتمعات المحلية حماية هذه الأماكن والمحافظة على نظافتها. إذا حسّن العراق خدماته وروّج لتاريخه، فستوفر السياحة فرص عمل وتدعم الاقتصاد.",
+      "answerType": "نموذج إنشاء أصلي من 105 كلمات، مبني على محاور السؤال الوزاري",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · Q5/B.",
+      "questionType": "writing",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-since-graduated",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Present perfect / Since and for",
+      "question": "Have you worked here (since / for) you graduated?",
+      "questionArabic": "هل عملت هنا (منذ / لمدة) تخرجك؟ اختر الكلمة الصحيحة.",
+      "answer": "since.",
+      "answerArabic": "since؛ لأنها تشير إلى نقطة بداية زمنية، وهي التخرج.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q2/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول · Q2/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-phone-lost",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Present perfect / Correct the sentence",
+      "question": "I bought him a new mobile phone last week and he already lost it. (Correct the sentence.)",
+      "questionArabic": "اشتريت له هاتفاً جديداً الأسبوع الماضي، وقد فقده بالفعل. صحح الجملة.",
+      "answer": "I bought him a new mobile phone last week and he has already lost it.",
+      "answerArabic": "اشتريت له هاتفاً جديداً الأسبوع الماضي وقد فقده بالفعل.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2020–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي · Q2/A/8",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q2/A/7",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-jameel-restaurant",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Present perfect / Correct the sentence",
+      "question": "Let’s take Jameel to the new Chinese restaurant. He never went there. (Correct the sentence.)",
+      "questionArabic": "لنأخذ جميل إلى المطعم الصيني الجديد. هو لم يذهب إلى هناك من قبل. صحح الجملة.",
+      "answer": "Let’s take Jameel to the new Chinese restaurant. He has never been there.",
+      "answerArabic": "لنأخذ جميل إلى المطعم الصيني الجديد. فهو لم يذهب إليه من قبل.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأحيائي · Q2/A/8",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q2/A/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-pilot-question",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Present perfect / Form a question",
+      "question": "You meet a pilot. You ask: (how long / be a pilot?) Write a question using the present perfect simple or continuous.",
+      "questionArabic": "قابلت طياراً وتريد أن تسأله: (منذ متى / يكون طياراً؟) كوّن سؤالاً باستعمال المضارع التام البسيط أو المستمر.",
+      "answer": "How long have you been a pilot?",
+      "answerArabic": "منذ متى وأنت تعمل طياراً؟",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · Q2/A/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q2/A/11",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-ferry-board",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Vocabulary / Transport",
+      "question": "To cross the river we had to (sail / board) a ferry.",
+      "questionArabic": "لكي نعبر النهر كان علينا أن (نبحر / نصعد على متن) العبّارة. اختر الكلمة الصحيحة.",
+      "answer": "board.",
+      "answerArabic": "نصعد على متن العبّارة.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q3/B/6",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-honestly-holiday",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Vocabulary / Adverbs",
+      "question": "I can (honestly / absolutely) say that it was the best holiday I ever had.",
+      "questionArabic": "أستطيع أن أقول (بصدق / بشكل مطلق) إنها كانت أفضل عطلة قضيتها. اختر الكلمة الصحيحة.",
+      "answer": "honestly.",
+      "answerArabic": "بصدق؛ لأن التعبير الصحيح هو honestly say.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q3/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-for-20-minutes",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Present perfect / Since and for",
+      "question": "I have been waiting (since / for) 20 minutes.",
+      "questionArabic": "أنا أنتظر (منذ / لمدة) 20 دقيقة. اختر الكلمة الصحيحة.",
+      "answer": "for.",
+      "answerArabic": "for؛ لأنها تأتي مع مدة زمنية.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q2/B/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q2/B/5.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-taxi-airport",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Vocabulary / Infinitive",
+      "question": "Let’s (take / taking) a taxi to the airport.",
+      "questionArabic": "لنستقل سيارة أجرة إلى المطار. اختر الصيغة الصحيحة.",
+      "answer": "take.",
+      "answerArabic": "take؛ لأن الفعل يأتي بصيغته الأساسية بعد Let’s.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · Q2/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي · Q2/B/2.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-term-begins",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Present simple / Timetables",
+      "question": "The term (begins / is beginning) on September 3.",
+      "questionArabic": "يبدأ الفصل الدراسي في الثالث من أيلول. اختر الصيغة الصحيحة بين begins وis beginning.",
+      "answer": "begins.",
+      "answerArabic": "begins؛ لأن المضارع البسيط يُستخدم للمواعيد والجداول الثابتة.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q2/B/6",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q2/B/6.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u5-holidays-chance",
+      "subject": "english",
+      "chapter": "unit5",
+      "concept": "Unit 5 — Beautiful Kerkennah / Reading",
+      "question": "Holidays can give us a chance to ………… .",
+      "questionArabic": "يمكن للعطلات أن تمنحنا فرصة لكي ………… .",
+      "answer": "stop thinking about our problems.",
+      "answerArabic": "نتوقف عن التفكير في مشكلاتنا.",
+      "answerType": "حل تعليمي مراجع من أسئلة Unit 5 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "concept",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 5."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي · Q1/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q1/B/5",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/english/chapter/s6-english-5",
+          "sourceType": "مدرّسي — فهرس وزاري Unit 5"
+        }
+      ],
+      "frequencyNote": "ظهوران موثقان للفكرة بصيغتين متقاربتين في 2020 و2025.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "تمت مراجعة الجواب مع قاعدة اللغة/نص الوحدة الحالية؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
     }
   ],
   "syllabusUpdate": {
