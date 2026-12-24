@@ -94,7 +94,7 @@ const categoryLabels={
  math:{problem:"المسائل والحلول",proof:"البراهين والاشتقاق",direct:"أسئلة رياضية أخرى"},
  physics:{problem:"المسائل والحسابات",proof:"إثباتات القوانين",definition:"التعاريف",reasoning:"التعاليل",experiment:"التجارب والأنشطة",applications:"التطبيقات العملية",comparison:"المقارنات",diagram:"الرسومات والمخططات",direct:"المفاهيم والقوانين"},
  chemistry:{fill_blank:"الفراغات",problem:"المسائل والحسابات",equation:"المعادلات الكيميائية",experiment:"الكشف والتجارب",definition:"التعاريف",reasoning:"التعاليل",comparison:"المقارنات",diagram:"الرسومات",direct:"أسئلة كيميائية أخرى"},
- biology:{fill_blank:"الفراغات",definition:"التعاريف",comparison:"المقارنات",reasoning:"التعاليل",diagram:"الرسومات والتأشيرات",function_location:"الموقع والوظيفة",direct:"أسئلة أحيائية أخرى"}
+ biology:{fill_blank:"الفراغات",definition:"التعاريف",comparison:"المقارنات",reasoning:"التعاليل",diagram:"الرسومات والتأشيرات",function_location:"الموقع والوظيفة",problem:"المسائل الوراثية",direct:"أسئلة أحيائية أخرى"}
 };
 function categoryFor(q){
  const t=q.questionType||"short_answer", c=(q.concept||"")+" "+(q.question||""), s=q.subject;
@@ -158,6 +158,7 @@ function categoryFor(q){
   if(t==="comparison"||/قارن|الفروق بين/.test(c))return "comparison";
   if(t==="reasoning"||/علّل|علل|ما أسباب|أسباب استخدام/.test(c))return "reasoning";
   if(t==="diagram"||/ارسم|خطط|أشر على|تأشير/.test(c))return "diagram";
+  if(t==="problem")return "problem";
   if(/موقع ووظيفة|موقع واهمية|موقع وأهمية|موقع وأهمية|ما موقع|ما وظيفة/.test(c))return "function_location";
   return "direct";
  }
