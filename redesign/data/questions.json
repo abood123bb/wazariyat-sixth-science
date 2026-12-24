@@ -925,23 +925,23 @@
     {
       "id": "english-bank-withdrawal-letter",
       "subject": "english",
-      "concept": "Writing — complaint letter to a bank",
-      "question": "Write a letter to your bank to complain about a withdrawal shown on your statement that you didn't make. Write 100-120 words. اكتب رسالة إلى مصرفك للشكوى بشأن عملية سحب ظاهرة في كشف حسابك وأنت لم تقم بها. اكتب 100-120 كلمة.",
-      "answer": "Dear Mrs. Nada,  \nI am writing to inform you of a problem that I have discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements were sent to me for the first two months were without any mistakes. But last week I was surprised when I got the new bank statement saying that I have made a withdrawal of 100.000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.  \nI immediately informed the Customers Care Department and I was told that it was mere a print mistake and they would solve it within five days, but to no avail. It is really disappointing that the bank took so long time to solve such a simple mistake. I will be very grateful if you look into the problem yourself. Would you please be in touch with me to inform me with the updates?  \nYours sincerely,  \nNada Khalil.\n\nI am writing to inform you of a problem that I have discovered when I received my latest bank statement. I opened a new account in your bank three months ago. At the beginning everything went on properly and I even received my ATM card on the second day. The bank statements were sent to me for the first two months were without any mistakes. But last week I was surprised when I got the new bank statement saying that I have made a withdrawal of 100.000 IQD on the 5th. I am sure I didn't withdraw that sum from my balance.\n\nI immediately informed the Customers Care Department and I was told that it was mere a print mistake and they would solve it within five days, but to no avail. It is really disappointing that the bank took so long time to solve such a simple mistake. I will be very grateful if you look into the problem yourself. Would you please be in touch with me to inform me with the updates?\n\nYours sincerely,\n\nNada Khalil.",
-      "answerType": "نموذج إجابة من بنك Wahid.AI؛ ليس جواباً رسمياً صادراً عن الوزارة. النص المتاح في المعاينة مقتطف، لذا لا يُقدّم على أنه 100–120 كلمة مكتملة.",
+      "concept": "Unit 6 — A car loan / Writing a complaint letter",
+      "question": "Write a letter to your bank to complain about a withdrawal shown on your statement that you didn't make. Write 100–120 words.",
+      "answer": "Dear Sir/Madam, I am writing to complain about a withdrawal of 100,000 IQD on my latest bank statement. I did not make it, and I am worried there is a mistake with my account. I opened the account three months ago and have used it without problems. I contacted customer services last week, but the money has not been returned. Please investigate the transaction and check the ATM records. I would like you to correct my balance and send me an updated statement. I hope you can solve this problem soon. Please contact me if you need more information. I look forward to your reply. Thank you. Yours faithfully,",
+      "answerType": "نموذج إنشاء أصلي من 109 كلمات، ضمن المطلوب الوزاري 100–120 كلمة؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 16,
-        "yearsPresent": 10,
-        "yearRange": "2014–2024",
+        "questionCount": 15,
+        "yearsPresent": 9,
+        "yearRange": "2014–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/english/6a89827e",
-        "basis": "عدد الظهورات المفصلة بعد إزالة السجل المكرر واستبعاد النسخ خارج نطاق 2014–2026 والنسخ غير الداخلة في نطاق العلمي."
+        "basis": "قائمة الظهورات المفصلة تعرض 15 نسخة؛ استُبعدت نسخة 2024 الأدبي لأنها خارج السادس العلمي، واحتُسبت 14 نسخة علمية مفصلة. صفحة الفهرس تعرض إجمالياً 16، لكن ظهوراً إضافياً غير مفصل لم يُحتسب."
       },
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://wahid.ai/q/english/6a89827e",
-      "answerSource": "https://wahid.ai/q/english/6a89827e",
+      "answerSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
       "appearances": [
         {
           "year": 2014,
@@ -1032,19 +1032,15 @@
           "round": "الدور الثالث - تكميلي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/english/6a89827e"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الأول - ادبي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/english/6a89827e"
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 16 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "14 ظهوراً علمياً مفصلاً بعد استبعاد نسخة الأدبي؛ فهرس Wahid.AI يعرض إجمالياً 16 مع ظهور إضافي غير مفصل، لذلك لم يُحتسب.",
       "questionType": "writing",
-      "questionArabic": "اكتب رسالة إلى مصرفك للاعتراض على عملية سحب ظهرت في كشف حسابك ولم تقم بها. اكتب من 100 إلى 120 كلمة.",
-      "answerArabic": "السيدة ندى المحترمة، أكتب لإبلاغكم بمشكلة اكتشفتها عند استلام كشف حسابي الأخير. فتحت حساباً جديداً في مصرفكم قبل ثلاثة أشهر، وكانت الكشوفات السابقة خالية من الأخطاء. لكنني فوجئت بظهور عملية سحب بقيمة 100,000 دينار بتاريخ الخامس، وأنا متأكد أنني لم أسحب هذا المبلغ. أبلغت قسم خدمة الزبائن، وأخبروني أن الأمر خطأ مطبعي وسيُحل خلال خمسة أيام، لكن المشكلة لم تُحل. أرجو أن تنظروا في الأمر وتبلغوني بالتحديثات. مع التقدير، ندى خليل.",
-      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ."
+      "questionArabic": "اكتب رسالة إلى مصرفك للشكوى بشأن عملية سحب ظهرت في كشف حسابك وأنت لم تقم بها. اكتب من 100 إلى 120 كلمة.",
+      "answerArabic": "السيد/السيدة المحترم/ة، أكتب إليكم للشكوى من عملية سحب بقيمة 100,000 دينار ظهرت في كشف حسابي الأخير. أنا لم أقم بها، وأخشى وجود خطأ في حسابي. فتحت الحساب قبل ثلاثة أشهر واستخدمته من دون مشكلات. اتصلت بخدمة الزبائن الأسبوع الماضي، لكن المبلغ لم يُعد إلى الآن. أرجو التحقيق في العملية ومراجعة سجلات أجهزة الصراف الآلي. أطلب منكم تصحيح رصيدي وإرسال كشف حساب محدث. أتمنى حل المشكلة قريباً. يرجى التواصل معي إذا كنتم بحاجة إلى معلومات إضافية. أتطلع إلى ردكم. شكراً لكم. مع التقدير.",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم؛ النص الإنكليزي الأصلي محفوظ.",
+      "chapter": "unit6",
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6"
     },
     {
       "id": "math-critical-point-parameters",
@@ -29293,6 +29289,599 @@
       "questionType": "fill_blank",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
       "verificationNote": "تمت مراجعة الإجابة مع نص الوحدة الحالي؛ المصدر التعليمي ثانوي وليس جواباً رسمياً."
+    },
+    {
+      "id": "english-u6-accounts-pay-interest",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — What does it all mean? / Savings accounts",
+      "question": "Some accounts (cost / pay) more interest than others.",
+      "questionArabic": "بعض الحسابات (تكلّف / تدفع) فائدة أكثر من غيرها. اختر الكلمة الصحيحة.",
+      "answer": "pay.",
+      "answerArabic": "تدفع.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/B/4",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/B/4.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-overdrawn-fee",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Meet a banker / Bank fees",
+      "question": "Banks usually (pay / charge) a fee if you are overdrawn.",
+      "questionArabic": "عادةً ما (تدفع / تفرض) المصارف رسماً إذا تجاوزت رصيدك. اختر الكلمة الصحيحة.",
+      "answer": "charge.",
+      "answerArabic": "تفرض رسماً.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي · Q3/B/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي · Q3/B/6.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-savings-benefit",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — What does it all mean? / Reading",
+      "question": "Saving accounts benefit people who ………… .",
+      "questionArabic": "حسابات التوفير تفيد الأشخاص الذين ………… .",
+      "answer": "do not need to access this money.",
+      "answerArabic": "لا يحتاجون إلى الوصول إلى هذه الأموال.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأحيائي · Q1/B/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثاني — الأحيائي · Q1/B/2.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-interest-timing",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — What does it all mean? / Reading",
+      "question": "When do people get a lot of interest on their saving accounts?",
+      "questionArabic": "متى يحصل الناس على فائدة أكبر من حسابات التوفير؟",
+      "answer": "When they leave their money in the saving account for a long time.",
+      "answerArabic": "عندما يتركون أموالهم في حساب التوفير مدة طويلة.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-major-players",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Making more from your money / Reading",
+      "question": "Who are the major players in the game of investing in stocks and shares?",
+      "questionArabic": "من هم اللاعبون الرئيسيون في لعبة الاستثمار بالأسهم والحصص؟",
+      "answer": "The specialists.",
+      "answerArabic": "المتخصصون.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2022",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-banker-communicator",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Which account should I get? / True or false",
+      "question": "A banker needs to be a good communicator. (True / False)",
+      "questionArabic": "يحتاج المصرفي إلى أن يكون متواصلاً جيداً. (صح أم خطأ؟)",
+      "answer": "True.",
+      "answerArabic": "صح؛ لأن التواصل الجيد من المهارات المطلوبة للمصرفي.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — الأحيائي · Q1/B/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثاني — الأحيائي · Q1/B/6.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-business-banks",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Meet a banker / Reading",
+      "question": "Banks that work with large companies can ………… .",
+      "questionArabic": "المصارف التي تعمل مع الشركات الكبيرة يمكنها أن ………… .",
+      "answer": "help them improve and extend their businesses.",
+      "answerArabic": "تساعدها على تحسين أعمالها وتوسيعها.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "النسخة الخاصة · Q2/A/4",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 النسخة الخاصة · Q2/A/4.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-passive-decision",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Banking / Passive voice",
+      "question": "The decision (make) tomorrow by the bank manager. (Correct the verb.)",
+      "questionArabic": "سيتم اتخاذ القرار غداً من قبل مدير المصرف. صحح الفعل باستعمال المبني للمجهول.",
+      "answer": "The decision will be made tomorrow by the bank manager.",
+      "answerArabic": "سيتم اتخاذ القرار غداً من قبل مدير المصرف.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "النسخة الخاصة · Q2/A/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 النسخة الخاصة · Q2/A/5.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-turn-it-down",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Banking / Phrasal verbs",
+      "question": "Reorder the words: (I’ll / turn down / it / in a minute).",
+      "questionArabic": "رتّب الكلمات لتكوين جملة صحيحة: (I’ll / turn down / it / in a minute).",
+      "answer": "I’ll turn it down in a minute.",
+      "answerArabic": "سأرفضه بعد دقيقة.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "النسخة الخاصة · Q2/B/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 النسخة الخاصة · Q2/B/6.",
+      "questionType": "grammar",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-transaction",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Vocabulary / Definitions",
+      "question": "Match “transaction” with its meaning.",
+      "questionArabic": "صل كلمة transaction بمعناها الصحيح.",
+      "answer": "A business deal or an action carried out in a bank account.",
+      "answerArabic": "معاملة تجارية أو عملية تُجرى في حساب مصرفي.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q3/B/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q3/B/3.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-devaluation",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Vocabulary / Definitions",
+      "question": "Match “devaluation” with its meaning.",
+      "questionArabic": "صل كلمة devaluation بمعناها الصحيح.",
+      "answer": "A reduction in the value of a country’s currency.",
+      "answerArabic": "انخفاض قيمة العملة في بلد ما.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q3/B/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q3/B/2.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-balance",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Vocabulary / Definitions",
+      "question": "Match “balance” with its meaning in banking.",
+      "questionArabic": "صل كلمة balance بمعناها في المجال المصرفي.",
+      "answer": "The amount of money available in a bank account.",
+      "answerArabic": "مقدار المال المتاح في الحساب المصرفي.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · Q3/B/6",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · Q3/B/6.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-open-account",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Which account should I get? / Vocabulary",
+      "question": "My father (opened / made) an account for me when I was quite young.",
+      "questionArabic": "قام أبي (بفتح / بصنع) حساب لي عندما كنت صغيراً جداً. اختر الكلمة الصحيحة.",
+      "answer": "opened.",
+      "answerArabic": "فتح؛ لأن التعبير الصحيح هو open an account.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q2/B/2",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q2/B/2.",
+      "questionType": "vocabulary",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-assess-business",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Meet a banker / True or false",
+      "question": "The banker has to assess new business ideas. (True / False)",
+      "questionArabic": "على المصرفي تقييم أفكار الأعمال الجديدة. (صح أم خطأ؟)",
+      "answer": "True.",
+      "answerArabic": "صح.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q1/B/3",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · Q1/B/3.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "english-u6-loan-decision",
+      "subject": "english",
+      "chapter": "unit6",
+      "concept": "Unit 6 — Meet a banker / True or false",
+      "question": "Sometimes a banker can’t agree to give a loan. (True / False)",
+      "questionArabic": "أحياناً لا يستطيع المصرفي الموافقة على منح قرض. (صح أم خطأ؟)",
+      "answer": "True.",
+      "answerArabic": "صح؛ فقد لا تستوفي طلبات القروض الشروط المطلوبة.",
+      "answerType": "حل تعليمي مراجع من كتاب Unit 6 — ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "SwiftLlama",
+        "sourceUrl": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس Unit 6."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "questionSource": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+      "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · Q1/B/5",
+          "track": "العلمي",
+          "source": "https://swiftllama.net/ministerial/s6-scientific/english/chapter/s6-english-6",
+          "answerSource": "https://durusy.com/wp-content/uploads/2024/12/كتاب-الانكليزي-الطالب-السادس-الاعدادي.pdf#page=56",
+          "sourceType": "SwiftLlama — فهرس وزاري Unit 6"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · Q1/B/5.",
+      "questionType": "reading",
+      "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
+      "verificationNote": "الإجابة من نص Unit 6 الحالي أو قاعدة اللغة؛ المصدر التعليمي ثانوي."
     }
   ],
   "syllabusUpdate": {
