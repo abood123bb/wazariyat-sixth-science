@@ -64,7 +64,7 @@
           "id": "grammar",
           "label": "القواعد",
           "kind": "section",
-          "questionCount": 17,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
@@ -895,6 +895,8 @@
     "wahid-biology-c1c7aecf": "ch1",
     "wahid-biology-f1c808f5": "ch1",
     "wahid-biology-62196604": "ch2",
-    "wahid-biology-5a81dc71": "ch2"
+    "wahid-biology-5a81dc71": "ch2",
+    "wahid-arabic-2cd19d8a": "grammar",
+    "wahid-arabic-264f4026": "grammar"
   }
 }
