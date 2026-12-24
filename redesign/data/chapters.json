@@ -118,7 +118,7 @@
           "id": "unit5",
           "label": "Unit 5 · Holidays",
           "kind": "unit",
-          "questionCount": 0,
+          "questionCount": 12,
           "diagramCount": 0
         },
         {
@@ -945,6 +945,18 @@
     "english-u4-ambitious": "unit4",
     "english-u4-efficient": "unit4",
     "english-u4-immature": "unit4",
-    "english-u4-interested": "unit4"
+    "english-u4-interested": "unit4",
+    "english-u5-advice-tourists": "unit5",
+    "english-u5-future-tourism": "unit5",
+    "english-u5-since-graduated": "unit5",
+    "english-u5-phone-lost": "unit5",
+    "english-u5-jameel-restaurant": "unit5",
+    "english-u5-pilot-question": "unit5",
+    "english-u5-ferry-board": "unit5",
+    "english-u5-honestly-holiday": "unit5",
+    "english-u5-for-20-minutes": "unit5",
+    "english-u5-taxi-airport": "unit5",
+    "english-u5-term-begins": "unit5",
+    "english-u5-holidays-chance": "unit5"
   }
 }
