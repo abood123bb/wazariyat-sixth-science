@@ -16244,12 +16244,12 @@
       "answerType": "حل منشور في Wahid.AI ومطابق لمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 6,
-        "yearsPresent": 5,
-        "yearRange": "2016–2024",
+        "questionCount": 7,
+        "yearsPresent": 6,
+        "yearRange": "2016–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/bce0f1fa",
-        "basis": "عدد الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد ما قبل 2014 والنسخ غير الوزارية."
+        "basis": "قائمة الظهورات التفصيلية مع إضافة ورقة 2026 المؤرشفة من داروين."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -16291,9 +16291,15 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/bce0f1fa"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/311/"
         }
       ],
-      "frequencyNote": "تكرار موثق: 6 ظهوراً ضمن 2014–2026 بحسب قائمة النسخ المفصلة في المصدر.",
+      "frequencyNote": "7 ظهورات وزارية موثقة بحسب قائمة النسخ التفصيلية ومصدر ورقة 2026.",
       "questionType": "comparison"
     },
     {
@@ -17436,12 +17442,12 @@
       "answerType": "حل منشور في Wahid.AI ومسنود بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 4,
-        "yearRange": "2020–2024",
+        "questionCount": 6,
+        "yearsPresent": 5,
+        "yearRange": "2020–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/20ad8c8d",
-        "basis": "قائمة الظهورات الوزارية التفصيلية، بعد استبعاد النسخ السابقة لعام 2014."
+        "basis": "قائمة الظهورات التفصيلية مع إضافة ورقة 2026 المؤرشفة من داروين."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -17477,9 +17483,15 @@
           "round": "الدور الثاني نظام المحاولات",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/20ad8c8d"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/55/"
         }
       ],
-      "frequencyNote": "5 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "6 ظهورات وزارية موثقة بحسب قائمة النسخ التفصيلية ومصدر ورقة 2026.",
       "questionType": "short_answer"
     },
     {
@@ -17595,12 +17607,12 @@
       "answerType": "حل منشور في Wahid.AI ومسنود بمقتطف الكتاب المنهجي؛ مصدر تعليمي ثانوي وليس جواباً رسمياً من وزارة التربية",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 4,
-        "yearRange": "2016–2021",
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2016–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/d0c2641d",
-        "basis": "قائمة الظهورات الوزارية التفصيلية، بعد استبعاد النسخ السابقة لعام 2014."
+        "basis": "قائمة الظهورات التفصيلية مع إضافة ورقة 2026 المؤرشفة من داروين."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -17630,9 +17642,15 @@
           "round": "الدور الثاني التكميلي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/d0c2641d"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/311/"
         }
       ],
-      "frequencyNote": "4 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "5 ظهورات وزارية موثقة بحسب قائمة النسخ التفصيلية ومصدر ورقة 2026.",
       "questionType": "comparison"
     },
     {
@@ -19373,12 +19391,12 @@
       "answerType": "حل تعليمي منشور في Wahid.AI ومدعوم بمقتطف الكتاب المنهجي؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2016–2021",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–2026",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/biology/e6b60662",
-        "basis": "الظهورات الوزارية المفصلة ضمن 2014–2026 بعد استبعاد النسخ السابقة أو غير الوزارية."
+        "basis": "قائمة الظهورات التفصيلية مع إضافة ورقة 2026 المؤرشفة من داروين."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -19402,9 +19420,15 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://wahid.ai/q/biology/e6b60662"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/311/"
         }
       ],
-      "frequencyNote": "3 ظهورات وزارية موثقة ضمن 2014–2026 بحسب القائمة التفصيلية للمصدر.",
+      "frequencyNote": "4 ظهورات وزارية موثقة بحسب قائمة النسخ التفصيلية ومصدر ورقة 2026.",
       "questionType": "definition"
     },
     {
@@ -23087,6 +23111,68 @@
         }
       ],
       "frequencyNote": "ظهور وزاري موثق واحد ضمن 2014–2026 بحسب المصدر.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "biology-compare-atria-ventricles-2026",
+      "subject": "biology",
+      "concept": "جهاز الدوران — الأذين والبطين",
+      "question": "قارن بين الأذين والبطين في القلب.",
+      "answer": "الأذين: حجرة علوية رقيقة الجدار تستقبل الدم العائد إلى القلب من الأوردة. الأذين الأيمن يستقبل الدم غير المؤكسج من الجسم، والأذين الأيسر يستقبل الدم المؤكسج من الرئتين.\\n\\nالبطين: حجرة سفلية أكثر سمكاً، تضخ الدم خارج القلب؛ البطين الأيمن يضخ الدم إلى الرئتين عبر الشريان الرئوي، والبطين الأيسر يضخ الدم إلى جميع أجزاء الجسم عبر الأبهر، لذلك جداره أكثر سمكاً.",
+      "answerType": "حل تعليمي مستنتج من مفاهيم كتاب الأحياء؛ صفحة داروين توثق ورقة السؤال، ولم يُتحقق بعد من رابط ملف الجواب الرسمي داخل الصفحة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "DarwinEdu — ورقة 2026",
+        "sourceUrl": "https://darwinedu.net/exam/311/",
+        "basis": "ورقة السادس العلمي العام الممسوحة، بعد استبعاد نسخ المتميزين والتركماني."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/311/",
+      "answerSource": "https://darwinedu.net/exam/311/",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/311/"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري واحد موثق في ورقة 2026؛ الجواب يحتاج مراجعة لاحقة مقابل ملف الأجوبة النموذجية.",
+      "questionType": "comparison"
+    },
+    {
+      "id": "biology-compare-isotonic-hypotonic-neuron-2026",
+      "subject": "biology",
+      "concept": "الخلية — تأثير المحاليل على الخلية العصبية",
+      "question": "قارن بين المحلول متعادل التركيز والمحلول واطئ التركيز بالنسبة لتركيز سايتوبلازم الخلية العصبية.",
+      "answer": "المحلول متعادل التركيز: يكون تركيز المذاب خارج الخلية مساوياً تقريباً لتركيزه داخلها، فلا يحدث انتقال صافٍ للماء ويبقى حجم الخلية طبيعياً.\\n\\nالمحلول واطئ التركيز: يكون تركيز المذاب خارج الخلية أقل من داخلها، فيدخل الماء إلى الخلية العصبية بالخاصية الأسموزية فتنتفخ وقد تتضرر أو تتمزق.",
+      "answerType": "حل تعليمي مستنتج من مفاهيم كتاب الأحياء؛ صفحة داروين توثق ورقة السؤال، ولم يُتحقق بعد من رابط ملف الجواب الرسمي داخل الصفحة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026",
+        "sourceName": "DarwinEdu — ورقة 2026",
+        "sourceUrl": "https://darwinedu.net/exam/311/",
+        "basis": "ورقة السادس العلمي العام الممسوحة، بعد استبعاد نسخ المتميزين والتركماني."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/311/",
+      "answerSource": "https://darwinedu.net/exam/311/",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/311/"
+        }
+      ],
+      "frequencyNote": "ظهور وزاري واحد موثق في ورقة 2026؛ الجواب يحتاج مراجعة لاحقة مقابل ملف الأجوبة النموذجية.",
       "questionType": "comparison"
     }
   ],
