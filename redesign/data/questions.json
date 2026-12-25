@@ -8105,49 +8105,6 @@
       "questionType": "definition"
     },
     {
-      "id": "arabic-restrictive-emphasis-2019",
-      "subject": "arabic",
-      "concept": "القواعد — التوكيد بالقصر",
-      "question": "قال تعالى: ﴿إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ﴾. استخرج أسلوب القصر وبيّن طريقته.",
-      "answer": "أسلوب القصر: «إنْ هو إلا وحي». طريقته: النفي والاستثناء؛ إذ نُفي الحكم بـ«إنْ» وجاء الاستثناء بـ«إلا».",
-      "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2016–2019",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/401e7a76",
-        "basis": "الظهورات المفصلة داخل 2014–2026 فقط"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/arabic/401e7a76",
-      "answerSource": "https://wahid.ai/q/arabic/401e7a76",
-      "appearances": [
-        {
-          "year": 2016,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/401e7a76"
-        },
-        {
-          "year": 2018,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/401e7a76"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/401e7a76"
-        }
-      ],
-      "frequencyNote": "أُدرجت النسخ العلمية داخل 2014–2026 فقط؛ الأحيائي والتطبيقي مدمجان تحت العلمي.",
-      "questionType": "grammar"
-    },
-    {
       "id": "chemistry-fill-extensive-intensive",
       "subject": "chemistry",
       "concept": "الثرموداينمك — الخواص العامة للمواد",
