@@ -39443,8 +39443,8 @@
       "subject": "arabic",
       "concept": "القواعد — التعجب / تحويل السماعي إلى قياسي",
       "question": "حوّل التعجب السماعي «يا لك من ليل!» إلى تعجب قياسي بصيغة الجملة الاسمية.",
-      "answer": "«ما أطولَ الليلَ!»؛ وهي صيغة التعجب القياسي «ما أفعل»، وجملتها اسمية: «ما» التعجبية مبتدأ، وجملة «أطول الليل» خبره.",
-      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "answer": "«ما أطولَ الليلَ!». الإعراب: «ما» تعجبية نكرة تامة مبنية على السكون في محل رفع مبتدأ؛ «أطولَ» فعل ماضٍ جامد لإنشاء التعجب مبني على الفتح، وفاعله ضمير مستتر وجوباً تقديره «هو» يعود على «ما»؛ «الليلَ» مفعول به منصوب بالفتحة. والجملة الفعلية من الفعل والفاعل والمفعول به في محل رفع خبر المبتدأ «ما».",
+      "answerType": "تصحيح نحوي مراجع — صيغة ما أفعل؛ ليس جواباً رسمياً من الوزارة",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 1,
@@ -39457,7 +39457,7 @@
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://uomustansiriyah.edu.iq/media/lectures/12/12_2022_12_20%2104_18_20_PM.pdf#page=1",
       "appearances": [
         {
           "year": 2024,
