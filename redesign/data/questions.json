@@ -32628,6 +32628,1858 @@
       "frequencyNote": "تكرر 5 مرات ضمن 2014–2026؛ استُبعد ظهور 2013 من العد.",
       "questionType": "definition",
       "verificationNote": "الإجابة مطابقة لشروط الموجات المتشاكهة في كتاب الفيزياء؛ المصدر تعليمي ثانوي."
+    },
+    {
+      "id": "chem-eq-kc-temperature-2026",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — تأثير الحرارة في Kc",
+      "question": "للتفاعل 2SO₃(g) ⇌ 2SO₂(g)+O₂(g)، عند 35°C كانت تراكيز الاتزان [SO₃]=0.003 M و[SO₂]=0.09 M و[O₂]=0.01 M. وعند تبريد التفاعل إلى 10°C أصبحت Kc=5. بيّن هل التفاعل الأمامي باعث أم ماص للحرارة.",
+      "answer": "Kc عند 35°C = [SO₂]²[O₂]/[SO₃]² = (0.09)²(0.01)/(0.003)² = 9. عند التبريد أصبحت Kc=5، أي إن Kc تقل بانخفاض الحرارة وتزداد بارتفاعها؛ لذلك يكون التفاعل الأمامي ماصاً للحرارة.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س2/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س2/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-pressure-cooling-pbs",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — قاعدة لو شاتليه",
+      "question": "للتفاعل المتزن الباعث للحرارة 2PbS(s)+3O₂(g) ⇌ 2PbO(s)+2SO₂(g)، وضح تأثير زيادة الضغط المسلط على التفاعل وتبريد إناء التفاعل على موضع الاتزان وثابت الاتزان.",
+      "answer": "زيادة الضغط تُزيح الاتزان نحو اليمين، لأن جهة النواتج تحتوي مولين غازيين مقابل 3 مولات غازية في المتفاعلات. التبريد يُزيح الاتزان نحو اليمين أيضاً لأن الاتجاه الأمامي باعث للحرارة. قيمة Kc لا تتغير بتغيير الضغط، لكنها تزداد عند التبريد للتفاعل الباعث للحرارة.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س3/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س3/B/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-add-so2-temp",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — تأثير التركيز والحرارة",
+      "question": "في التفاعل المتزن SO₂Cl₂(g)+طاقة ⇌ SO₂(g)+Cl₂(g)، علّل: ترتفع درجة حرارة التفاعل عند إضافة SO₂ إلى خليط الاتزان.",
+      "answer": "إضافة SO₂، وهو من النواتج، تُزيح الاتزان نحو اليسار لاستهلاك جزء من المادة المضافة. الاتجاه العكسي طارد للحرارة، فتتحرر حرارة وترتفع درجة حرارة الخليط.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س6/B/ثانياً/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س6/B/ثانياً/1.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-catalyst-no-shift",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — تأثير العامل المساعد",
+      "question": "علّل: إضافة العامل المساعد إلى تفاعل انعكاسي بكميات قليلة لا تؤثر على موضع حالة الاتزان.",
+      "answer": "لأن العامل المساعد يزيد سرعة التفاعل الأمامي والعكسي بالمقدار نفسه، فيسرّع الوصول إلى حالة الاتزان فقط، ولا يغيّر موضع الاتزان أو قيمة ثابت الاتزان Kc.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س6/A/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س6/A/1.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-withdraw-nf2",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — قاعدة لو شاتليه",
+      "question": "للتفاعل الماص للحرارة N₂F₄(g) ⇌ 2NF₂(g)، ما تأثير سحب كمية من NF₂ من خليط الاتزان؟",
+      "answer": "ينزاح الاتزان نحو اليمين لتعويض النقص في NF₂ المسحوب، فتزداد كمية الناتج NF₂.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س3/B/1/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س3/B/1/أولاً.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-ammonia-initial-moles",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — حساب ثابت الاتزان",
+      "question": "للتفاعل N₂+3H₂ ⇌ 2NH₃ في وعاء حجمه 1 L، استُهلك عند الاتزان 0.3 mol من H₂ وبقي 0.2 mol من N₂، وكانت Kc=200. احسب عدد مولات H₂ وN₂ قبل التفاعل.",
+      "answer": "من المعادلة: استهلاك 0.3 mol من H₂ يقابله استهلاك 0.1 mol من N₂ وتكوّن 0.2 mol من NH₃. بما أن المتبقي من N₂ يساوي 0.2 mol، فالكمية الابتدائية N₂=0.2+0.1=0.3 mol. عند الاتزان [NH₃]=0.2 M و[N₂]=0.2 M و[H₂]=x−0.3. Kc=0.2²/[0.2(x−0.3)³]=200؛ ومنه (x−0.3)³=0.001، فيكون x=0.4 mol. إذن الابتدائي H₂=0.4 mol وN₂=0.3 mol.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س4/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س4/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-kp-kc-relation",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — العلاقة بين Kp وKc",
+      "question": "اكتب العلاقة الرياضية التي تربط بين Kp وKc، وبيّن اعتمادها على التغير في عدد مولات الغازات Δng.",
+      "answer": "العلاقة: Kp=Kc(RT)^Δng، حيث Δng يساوي مجموع معاملات المواد الغازية في النواتج مطروحاً منه مجموع معاملات المواد الغازية في المتفاعلات. إذا كان Δng=0 فإن Kp=Kc.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س1/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · س6/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-co2-kc-calculation",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — حساب Kc",
+      "question": "للتفاعل 2CO₂(g) ⇌ 2CO(g)+O₂(g)، وضع 1.6 mol من CO₂ في وعاء حجمه 2 L. عند الاتزان وجد أن ربع كمية CO₂ قد تفككت. احسب Kc.",
+      "answer": "الكمية المتفككة من CO₂=1.6/4=0.4 mol. من المعادلة 2CO₂ ⇌ 2CO+O₂ يتكون 0.4 mol من CO و0.2 mol من O₂. عند الاتزان: n(CO₂)=1.2 mol، n(CO)=0.4 mol، n(O₂)=0.2 mol. التراكيز: [CO₂]=0.6 M، [CO]=0.2 M، [O₂]=0.1 M. إذن Kc=[CO]²[O₂]/[CO₂]²=(0.2²×0.1)/(0.6²)=0.0111.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س2/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · س2/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-dynamic-equilibrium",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — الاتزان الديناميكي",
+      "question": "تظهر التفاعلات التي تصل إلى حالة الاتزان وكأنها توقفت. وضّح ذلك.",
+      "answer": "لأن التفاعل عند الاتزان يستمر بالاتجاهين الأمامي والعكسي، لكن سرعتيهما تتساويان. لذلك تبقى تراكيز المتفاعلات والنواتج ثابتة مع الزمن، فيبدو التفاعل وكأنه متوقف رغم استمرار التفاعلين.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2020–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س2/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · س3/C/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول — الأحيائي · س4/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-pure-solids-omitted",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — تعبير ثابت الاتزان",
+      "question": "علّل: تُحذف تراكيز المواد الصلبة والسوائل النقية من علاقة ثابت الاتزان.",
+      "answer": "لأن فعالية وتركيز المادة الصلبة النقية أو السائل النقي تبقى ثابتة أثناء التفاعل، فتُدمج قيمتها الثابتة ضمن ثابت الاتزان ولا تظهر في تعبير Kc.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س1/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي · س1/B/1.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-eq-temperature-effect",
+      "subject": "chemistry",
+      "chapter": "ch2",
+      "concept": "الاتزان الكيميائي — تأثير درجة الحرارة",
+      "question": "ما تأثير تغير درجة الحرارة في حالة الاتزان للتفاعلات الماصة والباعثة للحرارة؟",
+      "answer": "رفع درجة الحرارة يُزيح الاتزان باتجاه التفاعل الماص للحرارة، وخفضها يُزيحه باتجاه التفاعل الباعث للحرارة. كما أن رفع الحرارة يزيد Kc للتفاعل الماص ويقلله للتفاعل الباعث، والعكس عند التبريد.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2020–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س5/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الأول — الأحيائي · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-2",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-fe-factor-2026",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الوزني — المعامل الوزني للحديد",
+      "question": "احسب المعامل الوزني للحديد (MFe=56 g/mol) في أكسيد الحديد الثلاثي Fe₂O₃ (M=160 g/mol).",
+      "answer": "يحتوي مول واحد من Fe₂O₃ على مولين من الحديد؛ كتلة الحديد=2×56=112 g. المعامل الوزني=كتلة العنصر/كتلة المركب=112/160=0.70.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س4/C/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س4/C/1.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-hio3-titration-2026",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — معايرة حامض اليوديك",
+      "question": "تمت معايرة 48 mL من محلول HIO₃ (M=176 g/mol) بمحلول NaOH القياسي تركيزه 0.15 N، وكان حجم القاعدة عند نقطة النهاية 40 mL. احسب عيارية الحامض وكتلته بالغرام.",
+      "answer": "باستعمال N₁V₁=N₂V₂: N(HIO₃)=0.15×40/48=0.125 N. حامض HIO₃ أحادي البروتون، لذا M=0.125 mol/L. عدد مولاته في 48 mL=0.125×0.048=0.006 mol. كتلته=0.006×176=1.056 g.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-standard-solution-types",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — المحاليل القياسية",
+      "question": "ما المحلول القياسي؟ وما أنواعه؟",
+      "answer": "المحلول القياسي هو محلول معلوم التركيز بدقة ويستعمل في التحليل الحجمي. أنواعه: محلول قياسي أولي يُحضّر مباشرة من مادة قياسية أولية عالية النقاوة، ومحلول قياسي ثانوي يُحدّد تركيزه بدقة عن طريق معايرته بمحلول قياسي أولي.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س3/B/2.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-sulfuric-molarity-normality",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — المولارية والعيارية",
+      "question": "احسب مولارية وعيارية محلول H₂SO₄ (M=98 g/mol) المحضّر بإذابة 4.9 g منه في 2.5 L من المحلول.",
+      "answer": "عدد المولات=4.9/98=0.05 mol. المولارية M=0.05/2.5=0.02 mol/L. ولأن H₂SO₄ ثنائي البروتون في تفاعل التعادل، فالعيارية N=2M=0.04 N.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س5/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-precipitate-purification",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الوزني — تنقية الراسب",
+      "question": "كيف يمكن تحويل الراسب إلى مادة نقية ذات صيغة كيميائية معلومة وثابتة؟",
+      "answer": "يُترك الراسب لعملية الهضم أو التعتيق لتحسين حجم بلوراته، ثم يُرشّح ويُغسل لإزالة الشوائب والأيونات الممتزة، وبعدها يُجفف أو يُحرق حسب نوعه حتى يصل إلى صيغة كيميائية ثابتة وكتلة ثابتة.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س5/C/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س5/C/2.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-organic-combustion-percent",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الكمي — تقدير الكاربون والهيدروجين",
+      "question": "عند حرق 6 mg من مركب عضوي نتج 14.8 mg من CO₂ و2.7 mg من بخار الماء. احسب النسبة المئوية للكاربون والهيدروجين في المركب.",
+      "answer": "كتلة الكاربون=14.8×12/44=4.036 mg؛ النسبة المئوية للكاربون=4.036/6×100≈67.27%. كتلة الهيدروجين=2.7×2/18=0.3 mg؛ النسبة المئوية للهيدروجين=0.3/6×100=5%. وإذا كان المركب يحتوي C وH وO فقط، فنسبة الأوكسجين بالفرق≈27.73%.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-naoh-titration",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — معايرة هيدروكسيد الصوديوم",
+      "question": "عُيّر 28 mL من محلول NaOH بمحلول H₂SO₄ تركيزه 0.04 M، وكان حجم الحامض عند نقطة النهاية 36 mL. احسب مولارية NaOH ثم كتلة NaOH في 400 mL من المحلول.",
+      "answer": "عيارية الحامض N=2×0.04=0.08 N. باستعمال N₁V₁=N₂V₂: N(NaOH)=0.08×36/28=0.10286 N. ولأن NaOH أحادي التكافؤ فمولاريته 0.10286 M. الكتلة في 0.4 L=0.10286×0.4×40≈1.646 g.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س6/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · س6/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-acetic-acid-purity",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — النسبة المئوية لحامض الخليك",
+      "question": "تمت معايرة 0.88 g من عينة تحتوي CH₃COOH (M=60 g/mol) بمحلول NaOH تركيزه 0.24 N، وكان حجم القاعدة 32.6 mL. احسب النسبة المئوية لحامض الخليك في العينة.",
+      "answer": "حامض الخليك أحادي البروتون، لذا عدد مولاته=0.24×0.0326=0.007824 mol. كتلته=0.007824×60=0.46944 g. النسبة المئوية=0.46944/0.88×100≈53.35%.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س2/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي · س2/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-dichromate-mass",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — تحضير محلول ثنائي كرومات البوتاسيوم",
+      "question": "ما الكتلة اللازمة من K₂Cr₂O₇ (M=294 g/mol) لتحضير 1.5 L من محلول تركيزه 0.16 N ليستعمل كعامل مؤكسد في الوسط الحامضي؟",
+      "answer": "في الوسط الحامضي يكتسب أيون ثنائي الكرومات 6 إلكترونات، لذا الوزن المكافئ=294/6=49 g/eq. عدد المكافئات=N×V=0.16×1.5=0.24 eq. الكتلة=0.24×49=11.76 g.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س6/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الإحيائي · س6/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-barium-hydroxide-titration",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — معايرة هيدروكسيد الباريوم",
+      "question": "عُيّر 28 mL من HCl تركيزه 0.12 N بمحلول Ba(OH)₂، وكان حجم القاعدة عند نقطة النهاية 24 mL. احسب عيارية ومولارية Ba(OH)₂ وكتلته في 30 mL، علماً أن كتلته المولية 171 g/mol.",
+      "answer": "عيارية Ba(OH)₂=0.12×28/24=0.14 N. لأنه ثنائي الهيدروكسيد فمولاريته=0.14/2=0.07 M. الكتلة في 30 mL=0.07×0.03×171=0.3591 g.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — الإحيائي · س3/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — الإحيائي · س3/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-silver-iron-separation",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الوصفي — فصل أيونات الفضة والحديد",
+      "question": "كيف يمكن الفصل بين أيونات Ag⁺ وأيونات Fe³⁺ الموجودة في محلول واحد؟",
+      "answer": "نضيف حامض الهيدروكلوريك المخفف؛ فيترسب أيون الفضة على هيئة AgCl أبيض غير ذائب، بينما يبقى Fe³⁺ في المحلول على هيئة كلوريد الحديديك الذائب. نرشح لفصل الراسب عن المحلول.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — التطبيقي · س4/B/ثانياً/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — التطبيقي · س4/B/ثانياً/2.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-sulfuric-molarity-2021",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — حساب المولارية والعيارية",
+      "question": "ما مولارية وعيارية محلول H₂SO₄ (M=98 g/mol) المحضّر بإذابة 5 g منه في 500 mL من الماء المقطر؟",
+      "answer": "عدد المولات=5/98=0.05102 mol. المولارية=0.05102/0.5=0.10204 M. ولأن الحامض ثنائي البروتون فالعيارية=2×0.10204=0.20408 N.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — التطبيقي · س6/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — التطبيقي · س6/B/1.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-analysis-oxalic-acid-purity",
+      "subject": "chemistry",
+      "chapter": "ch6",
+      "concept": "التحليل الحجمي — النسبة المئوية لحامض الأوكزاليك",
+      "question": "سُحّح 0.2 g من عينة غير نقية من H₂C₂O₄ (M=90 g/mol) مع 40 mL من NaOH تركيزه 0.09 M. احسب النسبة المئوية لحامض الأوكزاليك.",
+      "answer": "المعادلة H₂C₂O₄+2NaOH→Na₂C₂O₄+2H₂O. مولات NaOH=0.09×0.040=0.0036 mol. مولات الحامض=0.0036/2=0.0018 mol. كتلة الحامض=0.0018×90=0.162 g. النسبة المئوية=0.162/0.2×100=81%.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — التطبيقي · س2/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-6",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — التطبيقي · س2/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-fehling-test",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الألديهايدات والكيتونات — كاشف فهلنك",
+      "question": "يُستعمل كاشف فهلنك للتمييز بين أي نوعين من المركبات؟",
+      "answer": "يُستعمل للتمييز بين الألديهايدات الأليفاتية والكيتونات الاعتيادية؛ إذ يختزل الألديهايد أيونات النحاس عند التسخين مكوّناً راسباً أحمر طوبياً من Cu₂O، بينما لا يعطي الكيتون الاعتيادي هذا الراسب.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س5/B/3.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ethyl-ethanoate-preparation",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الاسترات — تحضير إيثيل إيثانوات",
+      "question": "مبتدئاً بكلوريد الأسيتيل، حضّر إيثيل إيثانوات.",
+      "answer": "يتفاعل كلوريد الأسيتيل مع الإيثانول: CH₃COCl+C₂H₅OH→CH₃COOC₂H₅+HCl. الناتج هو إيثيل إيثانوات (إيثيل أسيتات).",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س1/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س1/B/4.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-propanol-oxidation",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الكحولات — الأكسدة التامة",
+      "question": "ما ناتج الأكسدة التامة لـ 1-بروبانول؟",
+      "answer": "ينتج حامض البروبانويك CH₃CH₂COOH عند الأكسدة التامة للكحول الأولي 1-بروبانول، مروراً بالألديهايد الوسطي بروبانال.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س1/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — الإحيائي · س3/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ethylamine-from-iodide",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الأمينات — تحضير إيثيل أمين",
+      "question": "حضّر إيثيل أمين من يوديد الإيثيل.",
+      "answer": "يُسخّن يوديد الإيثيل مع فائض من الأمونيا الكحولية: C₂H₅I+2NH₃→C₂H₅NH₂+NH₄I. استعمال فائض الأمونيا يقلل تكوّن الأمينات الثانوية والثالثية.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س5/B/3.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-amines-lewis-base",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الأمينات — قواعد لويس",
+      "question": "علّل: تُعد الأمينات من قواعد لويس.",
+      "answer": "لأن ذرة النتروجين في الأمين تمتلك زوجاً إلكترونياً حراً يمكنها منحه إلى مادة تستقبل زوجاً إلكترونياً؛ لذلك تعمل الأمينات كقواعد لويس.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س6/A/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س6/A/3.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-esters-boiling-point",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الاسترات — درجات الغليان",
+      "question": "علّل: درجة غليان الأسترات أقل مما هي عليه في الحوامض الكاربوكسيلية المقابلة.",
+      "answer": "لأن جزيئات الحوامض الكاربوكسيلية تكوّن روابط هيدروجينية قوية فيما بينها وقد تتجمع على هيئة ثنائيات، بينما لا تمتلك جزيئات الأستر رابطة O–H لتكوين روابط هيدروجينية مماثلة بين جزيئاتها؛ لذلك تكون قوى التجاذب ودرجات الغليان أقل.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س3/C/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س3/C/2.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-bromopropane-koh",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "هاليدات الألكيل — تأثير KOH الكحولي والمائي",
+      "question": "ما ناتج تفاعل بروموبروبان مرة مع محلول KOH الكحولي ومرة مع محلوله المائي؟",
+      "answer": "مع KOH الكحولي يحدث حذف HBr ويتكون البروبين CH₃CH=CH₂. أما مع KOH المائي فيحدث إحلال وتستبدل ذرة البروم بمجموعة OH فيتكون 1-بروبانول CH₃CH₂CH₂OH.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س1/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثالث — الإحيائي · س2/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-lucas-reagent",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الكحولات — كاشف لوكاس",
+      "question": "ما كاشف لوكاس؟ ولأي الأغراض يُستخدم؟",
+      "answer": "كاشف لوكاس هو مزيج من حامض الهيدروكلوريك المركز وكلوريد الخارصين اللامائي. يُستخدم للتمييز بين الكحولات الأولية والثانوية والثالثية حسب سرعة تكوّن العكارة؛ فالثالثي يعطي عكارة فوراً، والثانوي بعد دقائق، والأولي لا يعطي عكارة في درجة حرارة الغرفة عادةً.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الإحيائي · س5/B/3.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-hcl-2methylbutene",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "هاليدات الألكيل — إضافة HCl للألكينات",
+      "question": "ما ناتج تفاعل إضافة HCl إلى 2-مثيل-1-بيوتين؟",
+      "answer": "تتم الإضافة وفق قاعدة ماركوفنيكوف، فيتكون 2-كلورو-2-مثيل بيوتان: CH₂=C(CH₃)CH₂CH₃ + HCl → CH₃C(Cl)(CH₃)CH₂CH₃.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي · س3/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الإحيائي · س3/B/1.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-bromoethane-koh",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "هاليدات الألكيل — تفاعل بروموإيثان",
+      "question": "ما ناتج تفاعل بروموإيثان مرة مع محلول KOH المائي ومرة مع محلول KOH الكحولي؟",
+      "answer": "مع KOH المائي يحدث إحلال ويتكون الإيثانول: C₂H₅Br+KOH(aq)→C₂H₅OH+KBr. ومع KOH الكحولي يحدث حذف ويتكون الإيثين: C₂H₅Br+KOH(alc)→CH₂=CH₂+KBr+H₂O.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س1/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الإحيائي · س1/B/2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ethoxyethane",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الإيثرات — تحضير إيثوكسي إيثان",
+      "question": "من الإيثانول وما تحتاج إليه، حضّر إيثوكسي إيثان.",
+      "answer": "نُسخّن الإيثانول بوجود حامض الكبريتيك المركز عند نحو 140°C، فيحدث نزع ماء بين جزيئَي إيثانول: 2C₂H₅OH→C₂H₅OC₂H₅+H₂O. الناتج إيثوكسي إيثان (ثنائي إيثيل إيثر).",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س3/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الإحيائي · س3/B/3.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-alcohol-boiling",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الكحولات — درجات الغليان",
+      "question": "علّل: تكون درجات غليان الكحولات عالية جداً نسبةً إلى الألكانات المقابلة لها.",
+      "answer": "لأن جزيئات الكحولات تحتوي مجموعة O–H وتكوّن فيما بينها روابط هيدروجينية قوية، بينما تقتصر قوى التجاذب بين جزيئات الألكانات على قوى لندن الضعيفة؛ لذلك تحتاج الكحولات طاقة أكبر للغليان.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي · س2/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ether-water-solubility",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الإيثرات — الذوبانية في الماء",
+      "question": "علّل: الإيثرات قليلة الذوبان في الماء.",
+      "answer": "لأن جزيئات الإيثر لا تحتوي رابطة O–H لتكوين روابط هيدروجينية فيما بينها، كما أن مجاميع الألكيل غير قطبية وكارهة للماء. يستطيع الأوكسجين استقبال رابطة هيدروجينية من الماء، لكن هذا لا يكفي لزيادة ذوبانية الإيثرات الأعلى بصورة كبيرة.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثالث — الإحيائي · س5/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-lucas-isomers",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الكحولات — متشابهات C₃H₈O واختبار لوكاس",
+      "question": "ما الصيغ البنائية المحتملة للكحولات ذات الكتلة المولية 60 g/mol؟ ثم ميّز بينها باستخدام كاشف لوكاس.",
+      "answer": "الصيغتان للكحولين هما 1-بروبانول CH₃CH₂CH₂OH و2-بروبانول CH₃CHOHCH₃. عند إضافة كاشف لوكاس لا يظهر تعكر سريع مع الكحول الأولي 1-بروبانول في درجة حرارة الغرفة، بينما يظهر التعكر بعد عدة دقائق مع الكحول الثانوي 2-بروبانول.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — الإحيائي · س6/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — الإحيائي · س6/B/2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-alkylhalide-solubility",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "هاليدات الألكيل — الذوبانية",
+      "question": "علّل: لا تذوب هاليدات الألكيل في الماء لكنها تذوب في المذيبات العضوية.",
+      "answer": "هاليدات الألكيل لا تكوّن روابط هيدروجينية مع الماء، ولا تستطيع التغلب على الروابط الهيدروجينية القوية بين جزيئات الماء، لذلك تكون قليلة الذوبان فيه. وتذوب في كثير من المذيبات العضوية لتقارب طبيعة قوى التجاذب بينها وبين تلك المذيبات.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س1/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · س1/B/4.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ester-hydrolysis",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الاسترات — التحلل المائي الحامضي والقاعدي",
+      "question": "اكتب تفاعلات التحلل المائي لإيثيل إيثانوات مرة في وسط حامضي ومرة في وسط قاعدي.",
+      "answer": "في الوسط الحامضي: CH₃COOC₂H₅+H₂O ⇌ CH₃COOH+C₂H₅OH. في الوسط القاعدي: CH₃COOC₂H₅+NaOH → CH₃COONa+C₂H₅OH. التحلل القاعدي يعطي ملح الحامض وكحولاً.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · س3/B/2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-2propanol-tbutanol-lucas",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الكحولات — التمييز بكاشف لوكاس",
+      "question": "ميّز كيميائياً بين 2-بروبانول و2-مثيل-2-بروبانول.",
+      "answer": "نستعمل كاشف لوكاس (HCl مركز وZnCl₂ لامائي). 2-مثيل-2-بروبانول كحول ثالثي، فيعطي عكارة فوراً. أما 2-بروبانول فهو كحول ثانوي، فتظهر العكارة بعد عدة دقائق.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س1/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س1/B/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ethoxypropane",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الإيثرات — تحضير إيثوكسي بروبان",
+      "question": "حضّر إيثوكسي بروبان من الإيثانول.",
+      "answer": "نحوّل الإيثانول إلى إيثوكسيد الصوديوم بتفاعله مع الصوديوم، ثم نجري تفاعل وليامسون مع 1-بروموبروبان: C₂H₅ONa+CH₃CH₂CH₂Br→C₂H₅OCH₂CH₂CH₃+NaBr. الناتج إيثوكسي بروبان.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س1/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س1/B/3.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-ethyl-ether-hydrolysis",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الإيثرات — تفاعلات إيثوكسي إيثان",
+      "question": "اكتب تفاعلي إيثوكسي إيثان مع حامض الكبريتيك المخفف الساخن ومع حامض الكبريتيك المركز البارد.",
+      "answer": "مع H₂SO₄ المخفف الساخن يتحلل الإيثر إلى إيثانول: C₂H₅OC₂H₅+H₂O→2C₂H₅OH. ومع H₂SO₄ المركز البارد يتكون إيثيل هيدروجين سلفات: C₂H₅OC₂H₅+H₂SO₄→C₂H₅OSO₃H+C₂H₅OH.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س4/C/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س4/C/2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-bio-soap-calcium-magnesium",
+      "subject": "chemistry",
+      "chapter": "ch8",
+      "concept": "الكيمياء الحياتية — الصابون",
+      "question": "لا يُستخدم الكالسيوم أو المغنيسيوم بديلاً عن الصوديوم أو البوتاسيوم في صناعة الصابون. وضّح ذلك.",
+      "answer": "الصابون هو ملح الصوديوم أو البوتاسيوم لحامض دهني ويكون ذائباً بما يكفي في الماء. أما أملاح الكالسيوم والمغنيسيوم للحوامض الدهنية فشحيحة الذوبان وتترسب، فلا تؤدي وظيفة التنظيف بكفاءة؛ لذلك لا تصلح بديلاً عن أملاح الصوديوم أو البوتاسيوم.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س3/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س3/B/1.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-bio-enzymes-definition-properties",
+      "subject": "chemistry",
+      "chapter": "ch8",
+      "concept": "الكيمياء الحياتية — الإنزيمات",
+      "question": "ما الإنزيمات؟ وما خواصها؟",
+      "answer": "الإنزيمات مواد غالباً بروتينية تنتجها الخلايا الحية وتعمل عوامل حفازة حياتية؛ تزيد سرعة التفاعلات داخل الكائن الحي من خلال خفض طاقة التنشيط، ولا تُستهلك أثناء التفاعل. تمتاز بالتخصص تجاه تفاعل أو مادة معينة، ويتأثر نشاطها بدرجة الحرارة ودرجة الحموضة.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2021–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س2/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي · س4/C/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثالث — الإحيائي · س2/C/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-bio-enzyme-types",
+      "subject": "chemistry",
+      "chapter": "ch8",
+      "concept": "الكيمياء الحياتية — أنواع الإنزيمات",
+      "question": "ما الإنزيمات؟ وما أنواعها الرئيسية؟",
+      "answer": "الإنزيمات عوامل حفازة حياتية، ومعظمها بروتينات. تُصنّف بحسب نوع التفاعل الذي تحفزه إلى ست فئات رئيسية: إنزيمات الأكسدة والاختزال، والناقلة، والمحللة مائياً، واللياز، والمتماكبة، والليغاز.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س4/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · س4/B/2.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-bio-soap-action",
+      "subject": "chemistry",
+      "chapter": "ch8",
+      "concept": "الكيمياء الحياتية — آلية عمل الصابون",
+      "question": "علامَ يتوقف عمل الصابون؟",
+      "answer": "يعتمد عمل الصابون على تركيب جزيئه ذي الطرفين: ذيل هيدروكاربوني غير قطبي ينجذب إلى الدهون والأوساخ، ورأس أيوني قطبي ينجذب إلى الماء. تتجمع الجزيئات حول قطيرات الدهن مكوّنة مذيلات، فتُبعثر الدهون في الماء ويمكن غسلها.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — الإحيائي · س2/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س6/C/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-bio-proteins-amphoteric",
+      "subject": "chemistry",
+      "chapter": "ch8",
+      "concept": "الكيمياء الحياتية — البروتينات الأمفوتيرية",
+      "question": "البروتينات مواد ذات صفات حامضية وقاعدية، أي إنها مواد أمفوتيرية. وضّح ذلك.",
+      "answer": "لأن البروتينات تحتوي مجاميع قابلة للتأين ذات سلوك حامضي مثل مجموعة الكاربوكسيل (–COOH)، ومجاميع ذات سلوك قاعدي مثل الأمين (–NH₂). لذلك يمكنها منح البروتون أو استقباله بحسب قيمة pH للوسط.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س2/B/4",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س2/B/4.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-bio-iodine-saponification-numbers",
+      "subject": "chemistry",
+      "chapter": "ch8",
+      "concept": "الكيمياء الحياتية — الدهون والليبيدات",
+      "question": "أكمل: رقم اليود هو ............ ورقم التصبن هو ............",
+      "answer": "رقم اليود: عدد غرامات اليود التي تمتصها 100 g من الدهن أو الزيت، ويُستعمل للدلالة على درجة عدم التشبع. رقم التصبن: عدد مليغرامات هيدروكسيد البوتاسيوم اللازمة لتصبن 1 g من الدهن أو الزيت.",
+      "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س3/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-8",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي · س3/B/1.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
     }
   ],
   "syllabusUpdate": {
