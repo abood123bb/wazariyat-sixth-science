@@ -7292,14 +7292,14 @@
       "id": "arabic-literature-autobiography-biography-2024",
       "subject": "arabic",
       "concept": "الأدب والنصوص — وزاريات 2024",
-      "question": "ما الفرق بين السيرة والترجمة؟",
-      "answer": "السيرة تعرض حياة الشخص بإسهاب وتفصيل، أما الترجمة فتقدم عادةً نظرة موجزة إلى جانب معين من حياة الشخص المترجَم له.",
+      "question": "عرّف فن السيرة، وما الفرق بينها وبين الترجمة؟",
+      "answer": "فن السيرة نوع من النثر يجمع بين القصة والتاريخ، ويعرض حياة شخص وأحداثها وصفاته ومواقفه. السيرة الذاتية يكتب فيها الشخص عن حياته بنفسه، أما الترجمة (السيرة الغيرية) فيكتب فيها شخص آخر عن حياة صاحب الترجمة.",
       "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية.",
-      "matchType": "verbatim",
+      "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2024",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
         "sourceName": "مدرّسي / مصادر تعليمية",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
         "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
@@ -7314,9 +7314,17 @@
           "round": "الدور الأول",
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول — س4/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/5-3",
+          "sourceType": "مدرّسي — أرشيف وزاري ودرس فن السيرة"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول. الحل من مصدر تعليمي ثانوي، وليس مفتاح الوزارة الرسمي.",
+      "frequencyNote": "ظهوران موثقان: 2024 الدور الأول و2025 الدور الأول.",
       "questionType": "literature"
     },
     {
@@ -9517,14 +9525,14 @@
       "id": "arabic-allahumma-2025-r2",
       "subject": "arabic",
       "concept": "القواعد — النداء ولفظ اللهم",
-      "question": "ما أصل كلمة (اللهمّ)؟ وكيف توجّه إعرابها؟",
-      "answer": "الأصل الأشهر: «يا الله»، حُذفت ياء النداء وعُوّض عنها بالميم المشددة. الإعراب: «اللهمّ»: منادى لفظ الجلالة مبني على الضم في محل نصب، والميم المشددة عوض عن حرف النداء في التوجيه الأشهر. وقد ورد توجيه نحوي آخر، لذلك يُذكر هذا بوصفه الجواب المدرسي الشائع.",
+      "question": "كيف تنادي لفظ الجلالة بطريقتين مختلفتين؟ وما أصل كلمة «اللهمّ» وكيف تُعرب؟",
+      "answer": "يُنادى لفظ الجلالة بطريقتين: 1) بإثبات أداة النداء: «يا اللهُ ارحمنا». 2) بحذف أداة النداء والتعويض عنها بميم مشددة في آخره: «اللهمَّ ارحمنا». أصل «اللهمّ»: «يا الله»، حُذفت ياء النداء وعُوّض عنها بالميم المشددة. الإعراب: لفظ الجلالة منادى مبني على الضم في محل نصب، والميم المشددة عوض عن حرف النداء لا محل لها من الإعراب.",
       "answerType": "الحل من مدرّسي ومراجع تعليمياً، وليس جواباً رسمياً من الوزارة.",
-      "matchType": "verbatim",
+      "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2025–2026",
         "sourceName": "مدرّسي — أرشيف وزاريات 2025",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
         "basis": "السؤال معروض ضمن الدور المحدد في أرشيف 2025"
@@ -9540,9 +9548,17 @@
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "sourceType": "question and teacher-reviewed answer"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س2/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "مدرّسي — أرشيف وزاري وشرح درس النداء"
         }
       ],
-      "frequencyNote": "ظهور موثق في نسخة واحدة من 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "تكررت الفكرة بصيغتين موثقتين: 2025 الدور الثاني و2026 الدور الثاني.",
       "questionType": "grammar"
     },
     {
@@ -35979,6 +35995,770 @@
       "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول — س7/1.",
       "questionType": "writing",
       "verificationNote": "السؤال من ورقة 2024 الدور الأول؛ الجواب نموذج إنشائي تدريبي يستند إلى محور التعبير في المنهج."
+    },
+    {
+      "id": "arabic-nida-bayian-2026-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / المنادى الشبيه بالمضاف",
+      "question": "قال الشاعر (ابن زيدون): «يا بائعاً حظّةً مني ولو بُذلت لي الحياة بحظّي منه لم أبع». ما دلالة أداة النداء؟ ثم استخرج المنادى وبيّن نوعه.",
+      "answer": "أداة النداء «يا» لطلب الإقبال والتنبيه، وتستعمل للبعيد والقريب بحسب المقام. المنادى: «بائعاً»، وهو منادى شبيه بالمضاف منصوب بالفتحة؛ لأنه اسم فاعل اتصل بمعموله «حظّةً».",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س1/هـ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س1/هـ.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال من أرشيف الدور الأول 2026؛ إعراب «بائعاً» شبيه بالمضاف وفق قاعدة المنادى."
+    },
+    {
+      "id": "arabic-nida-maryam-2026-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / المنادى العلم والمضاف",
+      "question": "قال تعالى: ﴿قَالُوا يَا مَرْيَمُ لَقَدْ جِئْتِ شَيْئًا فَرِيًّا ۝ يَا أُخْتَ هَارُونَ﴾. في النص مناديان؛ عيّنهما وأعرب الأول.",
+      "answer": "المناديان: «مريمُ» و«أختَ هارون». «مريمُ»: منادى علم مفرد مبني على الضم في محل نصب. «أختَ»: منادى مضاف منصوب بالفتحة، وهو مضاف و«هارون» مضاف إليه مجرور.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س2/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س2/أ.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال من الآية في ورقة 2026؛ الإعراب وفق أقسام المنادى في درس النداء."
+    },
+    {
+      "id": "arabic-nida-ghulam-2026-special",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / النكرة المقصودة",
+      "question": "في الحديث: «يا غلامُ، سمّ الله وكل بيمينك وكل مما يليك». عيّن المنادى وبيّن نوعه وإعرابه.",
+      "answer": "المنادى: «غلامُ». نوعه: نكرة مقصودة؛ لأن الخطاب موجّه إلى غلام معيّن. إعرابه: منادى مبني على الضم في محل نصب.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص — س1/ب.",
+      "questionType": "grammar",
+      "verificationNote": "الدور الخاص مدرج ضمن أوراق العلمي في فهرس الفصل، وليس مسار المتميزين أو التركماني."
+    },
+    {
+      "id": "arabic-nida-aya-atiba-2026-special",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / دلالة أيا والمنادى الشبيه بالمضاف",
+      "question": "قال الشاعر (أبو فراس الحمداني): «أيا عاتباً لا أحمل الدهر عتبةً / عليّ ولا عندي لأنعمه جحدُ». ما دلالة أداة النداء؟ وما نوع المنادى؟",
+      "answer": "«أيا» أداة نداء تستعمل لنداء البعيد. المنادى «عاتباً»، وهو منادى شبيه بالمضاف منصوب بالفتحة؛ لأنه اتصل بما يتمم معناه من جملة بعده.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص — س2/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص — س2/ب/3.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من الدور الخاص 2026؛ الإعراب مبني على نوع المنادى الشبيه بالمضاف."
+    },
+    {
+      "id": "arabic-nida-al-definite-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / نداء الاسم المعرّف بأل",
+      "question": "كيف تنادي الاسم المعرّف بـ(أل)؟ مع المثال.",
+      "answer": "يُنادى الاسم المعرّف بـ«أل» بوساطة «أيُّها» للمذكر و«أيّتُها» للمؤنث، مثل: «يا أيُّها الطالبُ» و«يا أيّتُها الطالبةُ». ويجوز استعمال اسم الإشارة، مثل: «يا هذا الرجلُ».",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س2/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س2/ج/2.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال محلول في صفحة أرشيف الفصل، مع إعراب أمثلة النداء."
+    },
+    {
+      "id": "arabic-nida-zakariya-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / المنادى العلم المقصور",
+      "question": "قال تعالى: ﴿يَا زَكَرِيَّا إِنَّا نُبَشِّرُكَ بِغُلَامٍ اسْمُهُ يَحْيَىٰ﴾. استخرج أداة النداء، وبيّن نوع المنادى وأعربه.",
+      "answer": "أداة النداء: «يا». المنادى: «زكريّا»، وهو علم مفرد مبني على الضم المقدّر على الألف منع من ظهوره التعذّر، في محل نصب.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س3/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي، س3/أ/1.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال من ورقة التطبيقي 2023؛ إعراب العلم المقصور وفق قاعدة المنادى العلم المفرد."
+    },
+    {
+      "id": "arabic-nida-ya-layl-2023-r3",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / النكرة المقصودة",
+      "question": "قال الشاعر (الرافعي): «يا ليلُ هيّجت أشواقاً أداريها فسل بها البدر إنّ البدر يدريها». استخرج المنادى وبيّن نوعه وإعرابه.",
+      "answer": "المنادى: «ليلُ». نوعه نكرة مقصودة؛ لأن الشاعر يخاطب الليل كأنه شخص حاضر. إعرابه: منادى مبني على الضم في محل نصب.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثالث — س1/د.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من الدور الثالث 2023؛ الإعراب وفق قاعدة النكرة المقصودة."
+    },
+    {
+      "id": "arabic-fadwa-qurban-2025-r3",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فدوى طوقان / صلاة إلى العام الجديد",
+      "question": "ماذا كانت قرابين فدوى طوقان في قصيدتها «صلاة إلى العام الجديد»؟",
+      "answer": "قرابين فدوى طوقان هي أشواق الشعب الجديدة، وتسابيحه وألحانه الفريدة التي تهديها للعام الجديد غناءً؛ فهي صورة مجازية للمشاعر والآمال والأغاني التي تقدمها للعام الجديد.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س6/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-4",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س6/ج.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة محلولة خطوة بخطوة في أرشيف الفصل؛ يوضح المصدر أن القرابين صورة مجازية وليست قرابين بشرية."
+    },
+    {
+      "id": "arabic-fadwa-poetry-2024-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فدوى طوقان / شعر المرأة والمقاومة",
+      "question": "ماذا مثّل شعر فدوى طوقان؟ وكيف عاشت الأحداث مع شعراء المقاومة؟",
+      "answer": "مثّل شعرها أساساً قوياً للتجارب الأنثوية في الحب والثورة واحتجاج المرأة على المجتمع. وعاشت الأحداث التي عصفت بفلسطين والأمة العربية، وكانت جنباً إلى جنب مع شعراء المقاومة في تبنّي القضية الفلسطينية والدفاع عن الأرض.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://www.dvyou.net/2022/07/fadwa-tuqan.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س5/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://www.dvyou.net/2022/07/fadwa-tuqan.html",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني — س5/ب/3.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة متطابقة مع شرح درس فدوى طوقان المنشور؛ نص السؤال من أرشيف الفصل."
+    },
+    {
+      "id": "arabic-palestinian-poetry-2021-2022",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — شعر القضية الفلسطينية / خصائصه",
+      "question": "ماذا غلب على الشعر الفلسطيني؟ وبمَ تميّز؟",
+      "answer": "غلب على الشعراء الشعور بالخيبة والحزن والألم لفقدان الوطن والحقوق. وتميّز شعر المقاومة بالروح الوطنية العالية والحماس والكفاح من أجل الخلاص، والإيمان بالشعب والثقة بقدرته على مقاومة الظلم، وطلب الحرية للفرد والوطن، وتكريم الشهادة وإبراز التضحيات.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "2 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://www.scribd.com/document/1054772621/ملزمة-مراجعة-القواعد-والأدب-2025-للأستاذ-مناضل-الحمداني-السادس-العلمي-موقع-سطور",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — التطبيقي",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://www.scribd.com/document/1054772621/ملزمة-مراجعة-القواعد-والأدب-2025-للأستاذ-مناضل-الحمداني-السادس-العلمي-موقع-سطور",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثاني — س4/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://www.scribd.com/document/1054772621/ملزمة-مراجعة-القواعد-والأدب-2025-للأستاذ-مناضل-الحمداني-السادس-العلمي-موقع-سطور",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "السؤال ورد بصيغتين في 2021 و2022؛ الجواب مركب من شرح خصائص شعر المقاومة في ملزمة مراجعة ثانوية."
+    },
+    {
+      "id": "arabic-darwish-distinction-2023-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محمود درويش / خصائص شعره",
+      "question": "بمَ تميّز الشاعر محمود درويش من غيره من شعراء المقاومة؟",
+      "answer": "تميّز محمود درويش بغزارة الإنتاج، وسهولة العبارة، وشمولية المضمون، وعمق الفكرة.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://www.albyatii.com/2023/04/ 2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س4/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://www.albyatii.com/2023/04/ 2023.html",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الإحيائي، س4/ج/2.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة واردة في مرشحات الأدب للمنهج؛ نص السؤال من أرشيف الفصل."
+    },
+    {
+      "id": "arabic-theater-history-2023-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / نشأتها عند العرب",
+      "question": "متى عرف العرب المسرحية؟ ومن أول من كتب فيها؟ وما عنوان مسرحيته؟",
+      "answer": "عرف العرب شيئاً عن المسرحية الشعرية في القرن التاسع عشر، واطّلع عليها مارون نقاش في إيطاليا وحاول نقلها إلى بلاده. وأول من نظم مسرحية هو الشاعر اللبناني خليل اليازجي، ومسرحيته «المروءة والوفاء» سنة 1876م.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://data2.derasaty.net/lesson/7218/الدرس_الرابع_الأدب_المسرحية",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س4/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://data2.derasaty.net/lesson/7218/الدرس_الرابع_الأدب_المسرحية",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي، س4/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة متوافقة مع شرح درس المسرحية في دراستي ومدرّسي."
+    },
+    {
+      "id": "arabic-theater-dialogue-language-2021-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / الحوار واللغة",
+      "question": "كيف أدار محمد علي الخفاجي الحوار في مسرحيته «ثانية يجيء الحسين»؟ وكيف كانت لغتها؟",
+      "answer": "أدار الخفاجي الحوار بين الشخصيتين بطريقة الحوار الخارجي، بسلاسة وتدفّق في تتابع الأحداث من غير انقطاع. وكانت لغتها مسرحية سهلة واضحة تفصح عن الفكرة، وانتقى تعابيره بعناية لتصوير اللقاء وصدق المشاعر وتصميم الإمام الحسين على إمضاء أمر الله.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — التطبيقي، س6/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثاني — التطبيقي، س6/ب.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة مأخوذة من شرح أدبي ثانوي، وليست مفتاحاً رسمياً من الوزارة."
+    },
+    {
+      "id": "arabic-theater-varying-meter-2020-r3",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / تنوع الأوزان والقوافي",
+      "question": "علّل: تتنوع الأوزان والقوافي في الشعر المسرحي.",
+      "answer": "تتنوع الأوزان والقوافي لتلائم اختلاف الشخصيات والمواقف والانفعالات وتنوع الحوار، فتمنح المسرحية حيوية وتبعد الرتابة، لأن كل شخصية تعبّر عن موقفها وحالتها بما يناسب السياق.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://www.youtube.com/watch?v=TedcnvA49mw",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثالث — س5/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://www.youtube.com/watch?v=TedcnvA49mw",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الثالث — س5/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة تفسير تعليمي مستند إلى طبيعة الحوار المسرحي وتعدد الشخصيات."
+    },
+    {
+      "id": "arabic-theater-ahmed-shawqi-pioneer-2022-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / أحمد شوقي رائد الشعر المسرحي",
+      "question": "علّل: يُعدّ أحمد شوقي رائداً للشعر المسرحي.",
+      "answer": "لأنه نقل المسرحية الشعرية العربية إلى تجربة فنية ناضجة، بعد اطلاعه على المسرحيات الأوروبية في باريس، وقدّم عدداً من المسرحيات الشعرية البارزة مثل «مجنون ليلى» و«عنترة» و«مصرع كليوباترا» و«علي بك الكبير».",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://www.dvyou.net/2022/07/almasrahia.html",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س6/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://www.dvyou.net/2022/07/almasrahia.html",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — التطبيقي، س6/ب/3.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة مبنية على درس المسرحية وسيرة أحمد شوقي في المصادر التعليمية."
+    },
+    {
+      "id": "arabic-theater-author-disappears-2020-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / اختفاء المؤلف",
+      "question": "لماذا يختفي الشاعر في الشعر المسرحي تماماً؟",
+      "answer": "لأن الأحداث تُعرض من خلال حوار الشخصيات وأفعالها على المسرح؛ فلا يظهر المؤلف راوياً أو متحدثاً نيابة عنها، بل يترك للشخصيات أن تكشف الأحداث والأفكار بصوتها وحركتها.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://data2.derasaty.net/lesson/7218/الدرس_الرابع_الأدب_المسرحية",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س4/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://data2.derasaty.net/lesson/7218/الدرس_الرابع_الأدب_المسرحية",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2020 الدور الثاني — التطبيقي، س4/ب/ثانياً.",
+      "questionType": "literature",
+      "verificationNote": "الجواب وفق الصفة الأساسية للمسرحية: قدرة المؤلف على الاختفاء."
+    },
+    {
+      "id": "arabic-novel-dialogue-language-2026-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الرواية / الحوار واللغة",
+      "question": "من عناصر الرواية (الحوار واللغة): ما المقصود بالحوار؟ وما أنواعه؟ وكيف تكون لغته؟",
+      "answer": "الحوار هو الكلام المتبادل بين شخصيات الرواية، ويكشف أفكارها وطباعها ويدفع الأحداث إلى الأمام. نوعاه: حوار مباشر، تُنقل فيه أقوال الشخصيات كما صدرت عنها؛ وحوار غير مباشر، ينقل فيه الراوي مضمون كلام الشخصية بصياغته. وتكون لغته واضحة وطبيعية وملائمة للشخصية ومستواها وموقفها، وتخدم الحدث والفكرة.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/3-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س6/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/3-3",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الثاني — س6/ب.",
+      "questionType": "literature",
+      "verificationNote": "نص السؤال من أرشيف 2026؛ الجواب من مصطلحات درس الرواية وعناصره."
+    },
+    {
+      "id": "arabic-novel-idea-2025-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الرواية / عنصر الفكرة",
+      "question": "من عناصر الرواية (الفكرة)، وضّح ذلك.",
+      "answer": "الفكرة هي الموضوع أو القضية الأساسية التي تدور حولها أحداث الرواية، وتحمل المعنى أو الرسالة التي يريد الكاتب إيصالها إلى القارئ. وهي التي توحّد الأحداث والشخصيات وتمنح العمل اتجاهه.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/3-3",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س6/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/3-3",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س6/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "السؤال من أرشيف 2025؛ الجواب يشرح عنصر الفكرة في بناء الرواية."
+    },
+    {
+      "id": "arabic-novel-author-attribution-2025-r3",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الرواية / نسبة الأعمال إلى مؤلفيها",
+      "question": "انسب الروايات الآتية إلى مؤلفيها: (نادية، في سبيل الزواج، شجرة الدر).",
+      "answer": "نادية: يوسف السباعي. في سبيل الزواج: محمود أحمد السيد. شجرة الدر: جرجي زيدان.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+      "answerSource": "https://quizlet.com/1239570229/arabic-adab-unit-2-part-2-flash-cards/",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س4/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-3",
+          "answerSource": "https://quizlet.com/1239570229/arabic-adab-unit-2-part-2-flash-cards/",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س4/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "نسبة الروايات إلى مؤلفيها مثبتة في ملخص أدب السادس العلمي؛ لا تُخلط «شجرة الدر» بروايات جرجي زيدان الأخرى."
+    },
+    {
+      "id": "arabic-shortstory-mahmoud-taimour-2021-2024",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — القصة القصيرة / محمود تيمور",
+      "question": "على يد أي كاتب شهدت القصة القصيرة مرحلة متقدمة؟ وكيف كانت قصصه؟ وبم تميزت؟",
+      "answer": "شهدت القصة القصيرة مرحلة متقدمة على يد الكاتب المصري محمود تيمور. كانت قصصه متعددة الموضوعات، كل قصة قائمة بنفسها، ونشرها في صحيفة «السفور». حاول أن يتعايش مع الطبقات الشعبية ويدرس أفكارها ورغباتها ونقائصها ليجعل قصصه صورة صادقة وحية ومقنعة للحياة.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2024",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "2 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — س5/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س4/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "الصيغتان متقاربتان في محور محمود تيمور؛ الإجابة من ملزمة أدبية ثانوية تشرح نص المنهج."
+    },
+    {
+      "id": "arabic-shortstory-journalism-2022-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — القصة القصيرة / دور الصحافة",
+      "question": "هل كان للصحافة دور في نشر القصة القصيرة؟ وضّح ذلك.",
+      "answer": "نعم، كان للصحافة دور مهم في نشر القصة القصيرة؛ إذ أتاحت الصحف والمجلات مساحة لنشر القصص ووصولها إلى القراء، وساعدت على تعريف الجمهور بهذا الفن وتشجيع الكتّاب على التجربة والتطوير.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-3",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — س5/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-3",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الثاني — س5/ب/أولاً.",
+      "questionType": "literature",
+      "verificationNote": "السؤال من أرشيف 2022؛ الجواب تلخيص تعليمي لدور الصحافة في نشأة القصة القصيرة وانتشارها."
+    },
+    {
+      "id": "arabic-shortstory-dhunnoon-2021-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — القصة القصيرة / ذو النون أيوب",
+      "question": "القاص (ذو النون أيوب)، كيف كانت قصصه؟ وبمَ امتاز أسلوبه؟ وماذا هاجم؟",
+      "answer": "كانت قصصه واقعية تصوّر مشكلات الحياة وترسم صور الإقطاع وبؤس الفلاحين. وامتاز أسلوبه بالتهكم والفكاهة في بعض قصصه، وهاجم الفوضى والفساد.",
+      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي، س5/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي، س5/ب/أولاً.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة محلولة خطوة بخطوة في أرشيف الفصل، مع التنبيه إلى أن التهكم والفكاهة في بعض قصصه لا جميعها."
     }
   ],
   "syllabusUpdate": {
