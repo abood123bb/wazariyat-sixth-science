@@ -550,6 +550,244 @@
       "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
     },
     {
+      "id": "arabic-2025-prelim-emphasis-warning",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد بالحروف الزائدة والتحذير",
+      "question": "من التمهيدي 2025: 1) في ﴿وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم مِّن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ مَا لَكَ مِنَ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ﴾ استخرج حرفي التوكيد وبيّن نوعهما. 2) في «إيّاكم والجلوسَ في الطرقات» سمِّ الأسلوب وصورته، واذكر حكم حذف الفعل.",
+      "answer": "1) «مِن» الزائدة و«لا» الزائدة للتوكيد، وكلاهما توكيد بالحرف الزائد وفق نموذج الإجابة المصوّر. 2) الأسلوب أسلوب تحذير؛ صورته بالضمير المنفصل «إياكم» مع المعطوف عليه بالواو، وحذف فعل التحذير واجب.",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
+      "id": "arabic-2025-prelim-negation",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا وما وليس",
+      "question": "من التمهيدي 2025: 1) في «لا القومُ راحوا بأخبارٍ ولا جاءوا» بيّن سبب إهمال «لا»، ثم اجعلها عاملة وأعرب اسمها. 2) في «ما كنتُ ألقاها» عيّن أداة النفي ونوعها وزمنها المنفي، ثم استبدل بها أداة أخرى. 3) في «ليس منا من شكا» عيّن فعـل النفي واذكر معموليْه.",
+      "answer": "1) أُهملت «لا» لدخولها على اسم معرفة «القوم»؛ ولجعلها عاملة نقول: «لا قومَ راحوا بأخبار»، و«قومَ» اسم «لا» مبني على الفتح في محل نصب. 2) «ما» نافية غير عاملة، تنفي الماضي؛ ويمكن استبدالها بـ«لم»: «لم أكن ألقاها». 3) «ليس» فعل ماضٍ ناقص، اسمها «مَن» الموصولة، وخبرها شبه الجملة «منا» مقدّم.",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
+      "id": "arabic-2025-prelim-interrogative",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أين وخصائص هل",
+      "question": "من التمهيدي 2025: 1) في «إلى أينَ مرمى قصدها» استخرج اسم الاستفهام وأعربه. 2) في الجملة المنفية التي وردت مع «هل» في سؤال نازك الملائكة، هل يصح استبدال الهمزة بها؟ ولماذا؟",
+      "answer": "1) «أين» اسم استفهام مبني على الفتح في محل جر بحرف الجر «إلى». 2) لا يجوز استبدال «هل» بالهمزة في ذلك الموضع؛ لأن «هل» لا تدخل على الجملة المنفية.",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
+      "id": "arabic-2025-prelim-ala-taajjub",
+      "subject": "arabic",
+      "concept": "القواعد — ألا الاستفتاحية والعرض والتعجب",
+      "question": "من التمهيدي 2025: 1) في «ألا إن الحق منتصر» ما معنى «ألا»؟ ولماذا؟ ثم استعملها في جملة تفيد العرض. 2) دلّ على التعجب في بيت جميل بثينة وبيّن نوعه وصيغته. 3) تعجّب قياسياً من «لا يشتم المؤمن أخاه» بصيغة الجملة الاسمية.",
+      "answer": "1) «ألا» حرف استفتاح وتنبيه؛ لأنها جاءت في أول الجملة. مثال العرض: «ألا تساعدُ المحتاج؟». 2) التعجب في صيغة «أحببْ بذاك» تعجب قياسي على صيغة «أفعلْ به». 3) «ما أجملَ ألّا يشتمَ المؤمنُ أخاه!»؛ تعجب قياسي غير مباشر بفعل مساعد ومصدر مؤول، لأن الفعل منفي.",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
+      "id": "arabic-2025-prelim-fronting-nida",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير والنداء",
+      "question": "من التمهيدي 2025: 1) في «ما مهلك الأوطان إلا الإرهاب» عيّن المتقدم وبيّن حكم تقديمه وسببه. 2) في «يا أبانا» عيّن المنادى ونوعه وإعرابه. 3) حوّل «يا رافعاً راية النصر» إلى منادى مضاف، ثم مثّل للمنادى المرخّم.",
+      "answer": "1) «مهلك الأوطان» خبر مقدّم وجوباً، و«الإرهاب» مبتدأ مؤخر؛ لأن المبتدأ محصور بالنفي والاستثناء. 2) «أبانا» منادى مضاف منصوب بالألف لأنه من الأسماء الخمسة، و«نا» ضمير متصل في محل جر بالإضافة. 3) «يا رافعَ رايةِ النصرِ»؛ ومثال الترخيم: «يا فاطمُ» من «فاطمة».",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
+      "id": "arabic-2025-prelim-rain",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — بدر شاكر السياب / أنشودة المطر",
+      "question": "في التمهيدي 2025: ما الذي رسمه بدر شاكر السياب في قصيدته «أنشودة المطر»؟ وما دلالة تكرار كلمة «مطر»؟",
+      "answer": "رسم السياب لوحةً للطبيعة العراقية ومعاناة الإنسان، وجعل المطر رمزاً للخصب والحياة والأمل والتجدد. وتكرار «مطر» يوحي بتوالي القطرات واشتداد التطلع إلى الخلاص والتغيير.",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "literature",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
+      "id": "arabic-2025-prelim-haziran",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محمود درويش / يوميات جرح فلسطيني",
+      "question": "في التمهيدي 2025: ما دلالة كلمة «حزيران» في قصيدة محمود درويش «يوميات جرح فلسطيني»؟ وضّح ذلك.",
+      "answer": "ترمز «حزيران» إلى نكسة حزيران 1967 وما خلّفته من هزيمة واحتلال وانكسار، وتستحضر الجرح الفلسطيني وما ارتبط به من فقدٍ وتشريد.",
+      "answerType": "نموذج إجابة مصوّر منشور مع ورقة التمهيدي 2025؛ يلزم الرجوع للصورة عند اختلاف القراءة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "ورقة العربي التمهيدي 2025 + نموذج الإجابة المصوّر",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهور واحد موثق: 2025 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة ورقة وزارية ونموذج إجابة مصوّر منشور"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور التمهيدي.",
+      "questionType": "literature",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
+    },
+    {
       "id": "english-vocational-reported-speech",
       "subject": "english",
       "concept": "Unit 3 — If you could choose any job… (reported questions)",
@@ -37820,17 +38058,17 @@
       "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "single-appearance",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2026–2026",
-        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
-        "basis": "1 ظهور موثق ضمن 2014–2026."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2025–2026",
+        "sourceName": "نموذج إجابة التمهيدي 2025 + مدرّسي 2026",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهوران موثقان: 2025 الدور التمهيدي، و2026 الدور الأول."
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
-      "answerSource": "https://derasaty.net/lesson/7219/محمد_علي_الخفاجي",
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
       "appearances": [
         {
           "year": 2026,
@@ -37839,9 +38077,17 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
           "answerSource": "https://derasaty.net/lesson/7219/محمد_علي_الخفاجي",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي — س6/ج",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة سؤال ونموذج إجابة مصوّر"
         }
       ],
-      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س6/ب.",
+      "frequencyNote": "ظهوران موثقان: 2025 الدور التمهيدي و2026 الدور الأول.",
       "questionType": "literature",
       "verificationNote": "الإجابة من شرح دراستي لدرس محمد علي الخفاجي، وتتضمن دلالة الكرسي والتفاعل بين القاعة والمسرح."
     },
@@ -45204,22 +45450,22 @@
       "id": "arabic-sira-types-2019-r2",
       "subject": "arabic",
       "concept": "الأدب والنصوص — فن السيرة",
-      "question": "ما نوع السيرة؟ وما أبرز سماتها وكتابها؟",
-      "answer": "من أنواعها السيرة الذاتية والسيرة الغيرية. السيرة الذاتية يروي فيها الكاتب حياته وتجربته بضمير المتكلم، ومن أبرز سماتها الصدق والاعتراف بالتجربة الشخصية وتسلسل الأحداث وربطها بالبيئة والعصر. ومن أشهر كتبها «الأيام» لطه حسين.",
+      "question": "ما نوعا السيرة؟ وما أبرز خصائص كلٍّ منهما؟",
+      "answer": "نوعا السيرة: السيرة الذاتية والسيرة الغيرية. السيرة الذاتية يروي فيها الكاتب حياته وتجربته بضمير المتكلم، ومن خصائصها الصدق والاعتراف بالتجربة الشخصية وتسلسل الأحداث وربطها بالبيئة والعصر. أما السيرة الغيرية فيكتبها شخص آخر عن صاحب السيرة، ومن خصائصها التوثيق والدقة والموضوعية والاعتماد على المصادر.",
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2019–2019",
-        "sourceName": "العراق إديو — نسخة وزارية 2019",
-        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
-        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س5/ب/أولاً."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2019–2025",
+        "sourceName": "العراق إديو + نموذج إجابة التمهيدي 2025",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+        "basis": "ظهوران موثقان: 2019 الدور الثاني، و2025 الدور التمهيدي."
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
-      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "questionSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
       "appearances": [
         {
           "year": 2019,
@@ -45228,9 +45474,17 @@
           "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
           "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
           "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي — س5/ب",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2025/01/2025-2025.html",
+          "sourceType": "صورة سؤال ونموذج إجابة مصوّر"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س5/ب/أولاً.",
+      "frequencyNote": "ظهوران موثقان: 2019 الدور الثاني و2025 الدور التمهيدي.",
       "questionType": "literature"
     },
     {
