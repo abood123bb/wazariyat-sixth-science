@@ -64,28 +64,28 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 18,
+          "questionCount": 20,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 26,
+          "questionCount": 29,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 16,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 9,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 14,
+          "questionCount": 15,
           "diagramCount": 0
         },
         {
@@ -1267,6 +1267,17 @@
     "arabic-taajjub-ma-aqbah-2026-special": "ch6",
     "arabic-madh-habdha-2025-r1": "ch7",
     "arabic-madh-habdha-qawm-2025-r3": "ch7",
-    "arabic-madh-salam-2025-r2": "ch7"
+    "arabic-madh-salam-2025-r2": "ch7",
+    "arabic-nafy-ma-aman-2026-r1": "ch2",
+    "arabic-nafy-lasta-adri-2026-r1": "ch2",
+    "arabic-nafy-lam-juhud-2026-r1": "ch2",
+    "arabic-hamza-negative-2026-r2": "ch1",
+    "arabic-kayfa-asbaha-qatili-2026-r2": "ch1",
+    "arabic-object-iyah-rmat-2026-r2": "ch3",
+    "arabic-tawkeed-lam-nun-2026-r2": "ch4",
+    "arabic-complaint-romanticism-2026-r2": "ch4",
+    "arabic-madh-love-homeland-2026-r2": "ch7",
+    "arabic-predicate-li-bilmallah-2025-r2": "ch3",
+    "arabic-predicate-dam-muqla-2025-r3": "ch3"
   }
 }
