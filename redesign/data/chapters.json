@@ -85,7 +85,7 @@
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 21,
+          "questionCount": 20,
           "diagramCount": 0
         },
         {
@@ -593,7 +593,6 @@
     "math-definite-integral-cubic": "ch4",
     "math-related-rate-parabola": "ch3",
     "chemistry-state-function-definition": "ch1",
-    "arabic-restrictive-emphasis-2019": "ch4",
     "chemistry-fill-extensive-intensive": "ch1",
     "chemistry-fill-strong-electrolytes": "ch3",
     "chemistry-fill-system-properties": "ch1",
