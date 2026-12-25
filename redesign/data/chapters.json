@@ -1627,9 +1627,6 @@
     "math-2025-r1-q4b-car-return-time-acceleration": "ch3",
     "math-2025-r1-q4c-parabola-hyperbola-foci": "ch2",
     "math-2025-r1-q5a-absolute-extrema-trig": "ch3",
-    "math-2025-r1-q5c1-integral-radical": "ch4",
-    "math-2025-r1-q5c2-integral-trig-definite": "ch4",
-    "math-2025-r1-q5c3-integral-sec-exponential": "ch4",
     "math-2025-r1-q6a-max-product-numbers-75": "ch3",
     "math-2025-r1-q6b-complex-square-roots": "ch1",
     "math-2025-r2-q1a-complex-fraction-identity": "ch1",
@@ -1644,6 +1641,10 @@
     "math-2025-r2-q5b-absolute-integral": "ch4",
     "math-2025-r2-q6a-max-product-sum-75": "ch3",
     "math-2025-r2-q6b-complex-quadratic-roots": "ch1",
-    "math-2025-r2-q6c-min-perimeter-rectangle": "ch3"
+    "math-2025-r2-q6c-min-perimeter-rectangle": "ch3",
+    "math-2025-r1-q5b1-integral-radical": "ch4",
+    "math-2025-r1-q5b2-integral-trig-definite": "ch4",
+    "math-2025-r1-q5b3-integral-sec-exponential": "ch4",
+    "math-2025-r1-q5c-verify-implicit-differential-equation": "ch5"
   }
 }
