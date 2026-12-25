@@ -1631,6 +1631,19 @@
     "math-2025-r1-q5c2-integral-trig-definite": "ch4",
     "math-2025-r1-q5c3-integral-sec-exponential": "ch4",
     "math-2025-r1-q6a-max-product-numbers-75": "ch3",
-    "math-2025-r1-q6b-complex-square-roots": "ch1"
+    "math-2025-r1-q6b-complex-square-roots": "ch1",
+    "math-2025-r2-q1a-complex-fraction-identity": "ch1",
+    "math-2025-r2-q1b-unity-roots-fraction": "ch1",
+    "math-2025-r2-q2a-area-cos2x": "ch4",
+    "math-2025-r2-q2b-hyperbola-parameter-focus": "ch2",
+    "math-2025-r2-q4a-cubic-inflection-tangent": "ch3",
+    "math-2025-r2-q5a-exponential-differential-initial": "ch5",
+    "math-2025-r2-q5c-volume-parabola-revolution": "ch4",
+    "math-2025-r2-q5b-integral-cos3x-square": "ch4",
+    "math-2025-r2-q5b-definite-log-integral": "ch4",
+    "math-2025-r2-q5b-absolute-integral": "ch4",
+    "math-2025-r2-q6a-max-product-sum-75": "ch3",
+    "math-2025-r2-q6b-complex-quadratic-roots": "ch1",
+    "math-2025-r2-q6c-min-perimeter-rectangle": "ch3"
   }
 }
