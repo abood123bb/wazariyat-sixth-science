@@ -48475,6 +48475,474 @@
       "frequencyNote": "ظهوران موثقان داخل نطاق 2014–2026: 2016 و2017.",
       "questionType": "grammar",
       "verificationNote": "أُعيد بناء نص الآية من سياقها القرآني الصحيح بعد فساد OCR في عنوان المصدر، مع الحفاظ على جواب القاعدة الوارد في صفحة السؤال."
+    },
+    {
+      "id": "math-2024-r1-q1a-complex-quadratic",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — تكوين معادلة تربيعية من الجذرين",
+      "question": "كوّن المعادلة التربيعية التي جذراها \\(\\frac{3i}{\\omega^2}\\) و\\(-\\frac{3\\omega^2}{i}\\)، حيث \\(\\omega^3=1\\) و\\(1+\\omega+\\omega^2=0\\).",
+      "answer": "بما أن \\(\\omega^3=1\\)، فإن \\(\\frac{1}{\\omega^2}=\\omega\\)، لذا الجذران هما \\(3i\\omega\\) و\\(3i\\omega^2\\).\\nمجموعهما: \\(3i(\\omega+\\omega^2)=-3i\\).\\nوحاصل ضربهما: \\(9i^2\\omega^3=-9\\).\\nإذن المعادلة: \\(x^2-(-3i)x-9=0\\)، أي \\(\\boxed{x^2+3ix-9=0}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-2-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-2-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q1b-sphere-radius-mvt",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التفاضل — التقريب باستخدام مبرهنة القيمة المتوسطة",
+      "question": "جد نصف قطر كرة حجمها \\(\\frac{260\\pi}{3}\\text{ cm}^3\\) بالتقريب، مستخدماً نتيجة مبرهنة القيمة المتوسطة.",
+      "answer": "من \\(V=\\frac{4}{3}\\pi r^3=\\frac{260\\pi}{3}\\) نحصل على \\(r^3=65\\)، أي \\(r=\\sqrt[3]{65}\\).\\nنقرّب باستعمال \\(f(x)=\\sqrt[3]{x}\\) حول \\(a=64\\)، حيث \\(f(64)=4\\) و\\(f'(64)=\\frac{1}{3\\sqrt[3]{64^2}}=\\frac{1}{48}\\).\\nوبما أن \\(h=1\\)، فإن \\(f(65)\\approx f(64)+hf'(64)=4+\\frac{1}{48}\\approx4.02\\).\\nإذن نصف القطر التقريبي \\(\\boxed{4.02\\text{ cm}}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-3-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-3-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q3a-sliding-ladder",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدلات التغير الزمنية للسلم",
+      "question": "سلم يستند طرفه الأسفل على أرض أفقية وطرفه الأعلى على حائط رأسي. إذا انزلق الطرف الأسفل مبتعداً عن الحائط بمعدل \\(2\\text{ m/s}\\)، فجد معدل انزلاق الطرف الأعلى عندما تكون الزاوية بين السلم والأرض \\(\\frac{\\pi}{3}\\).",
+      "answer": "لنفرض أن بعد أسفل السلم عن الحائط \\(x\\)، وارتفاع أعلاه عن الأرض \\(y\\)، وطول السلم ثابت \\(L\\).\\nمن \\(x^2+y^2=L^2\\)، بالتفاضل بالنسبة للزمن: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\).\\nوعند الزاوية \\(\\pi/3\\): \\(\\tan(\\pi/3)=y/x=\\sqrt3\\)، أي \\(y=\\sqrt3x\\).\\nوبالتعويض عن \\(dx/dt=2\\): \\(2x(2)+2(\\sqrt3x)\\frac{dy}{dt}=0\\)، ومنه \\(\\boxed{\\frac{dy}{dt}=-\\frac{2}{\\sqrt3}\\text{ m/s}}\\). الإشارة السالبة تعني أن الطرف الأعلى ينزلق إلى الأسفل.",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-6-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-6-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q4a-max-rectangle-semicircle",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — أكبر مساحة مستطيل داخل نصف دائرة",
+      "question": "جد بُعدَي أكبر مستطيل يمكن وضعه داخل نصف دائرة نصف قطرها \\(4\\sqrt2\\text{ cm}\\).",
+      "answer": "لنفرض أن نصف عرض المستطيل \\(x\\) وارتفاعه \\(y\\). من نصف الدائرة: \\(x^2+y^2=(4\\sqrt2)^2=32\\)، إذن \\(y=\\sqrt{32-x^2}\\).\\nمساحة المستطيل \\(A=2xy=2x\\sqrt{32-x^2}\\). وباشتقاقها ومساواة المشتقة بالصفر نحصل على \\(x=4\\)، ومن ثم \\(y=\\sqrt{32-16}=4\\).\\nإذن العرض الكامل \\(2x=8\\text{ cm}\\)، والارتفاع \\(4\\text{ cm}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-8-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-8-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q4b-area-trig-curves",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — المساحة بين منحنيين مثلثيين",
+      "question": "جد المساحة المحددة بالدالتين \\(f(x)=\\sin x\\cos x\\) و\\(g(x)=\\sin x\\) على الفترة \\([0,2\\pi]\\).",
+      "answer": "نقاط التقاطع تحقق \\(\\sin x(\\cos x-1)=0\\)، وهي \\(x=0,\\pi,2\\pi\\).\\nنقسم المساحة عند \\(\\pi\\):\\n\\(A_1=\\left|\\int_0^\\pi(\\sin x\\cos x-\\sin x)\\,dx\\right|=2\\).\\n\\(A_2=\\left|\\int_\\pi^{2\\pi}(\\sin x\\cos x-\\sin x)\\,dx\\right|=2\\).\\nإذن المساحة الكلية \\(\\boxed{A=4\\text{ وحدات مربعة}}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-9-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-9-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q4c-hyperbola-from-parabola-foci",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — القطع الزائد من بؤرتَي قطعين مكافئين",
+      "question": "إذا كانت \\(F_1\\) بؤرة القطع المكافئ \\(x^2+24y=0\\)، وكانت \\(F_2\\) بؤرة القطع المكافئ \\(y^2=32x\\)، فجد معادلة القطع الزائد الذي مركزه نقطة الأصل وإحدى بؤرتيه \\(F_2\\)، إذا كان طول محوره المرافق يساوي طول القطعة \\(\\overline{F_1F_2}\\).",
+      "answer": "من \\(x^2=-24y=4py\\) نحصل على \\(p=-6\\)، إذن \\(F_1=(0,-6)\\). ومن \\(y^2=32x=4px\\) نحصل على \\(p=8\\)، إذن \\(F_2=(8,0)\\).\\nالمسافة \\(F_1F_2=\\sqrt{8^2+6^2}=10\\)، وهي طول المحور المرافق؛ لذلك \\(2b=10\\) ومنه \\(b=5\\) و\\(b^2=25\\).\\nوبما أن \\(c=8\\)، فإن \\(c^2=a^2+b^2\\)، أي \\(64=a^2+25\\)، ومنه \\(a^2=39\\).\\nالمعادلة المطلوبة: \\(\\boxed{\\frac{x^2}{39}-\\frac{y^2}{25}=1}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-11-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-11-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q5a-quartic-stationary-point",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — إيجاد ثوابت من نقطة حرجة",
+      "question": "إذا كانت \\(f(x)=a-(x-b)^4\\)، وكانت النقطة \\((2,3)\\) نقطة حرجة للدالة، فجد قيمتي \\(a\\) و\\(b\\).",
+      "answer": "بما أن \\((2,3)\\) نقطة حرجة، فإن \\(f(2)=3\\) و\\(f'(2)=0\\).\\n\\(f'(x)=-4(x-b)^3\\)، ومن \\(f'(2)=0\\) نحصل على \\(b=2\\).\\nثم \\(3=f(2)=a-(2-2)^4=a\\)، إذن \\(\\boxed{a=3,\\ b=2}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-12-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-12-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q5b-complex-power",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — القوى الكسرية متعددة القيم",
+      "question": "إذا كان \\(z=\\sqrt3+i\\)، فجد جميع قيم \\(z^{-3/2}\\).",
+      "answer": "نكتب \\(z=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)\\).\\nإذن \\(z^{-3/2}=\\frac{1}{2\\sqrt2}\\left(\\cos\\left(-\\frac{\\pi}{4}-3\\pi k\\right)+i\\sin\\left(-\\frac{\\pi}{4}-3\\pi k\\right)\\right)\\)، حيث \\(k=0,1\\).\\nعند \\(k=0\\): \\(z_1=\\frac14-\\frac14i\\). وعند \\(k=1\\): \\(z_2=-\\frac14+\\frac14i\\).\\nإذن القيمتان هما \\(\\boxed{\\frac14-\\frac14i,\\ -\\frac14+\\frac14i}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-13-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-13-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q5c-differential-equation-root",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — فصل المتغيرات",
+      "question": "جد الحل العام للمعادلة التفاضلية \\(yy'=4\\sqrt{(1+y^2)^3}\\).",
+      "answer": "نكتب \\(y\\frac{dy}{dx}=4(1+y^2)^{3/2}\\)، ثم نفصل المتغيرات: \\(\\frac{y}{(1+y^2)^{3/2}}dy=4dx\\).\\nبالتكامل: \\(-\\frac{1}{\\sqrt{1+y^2}}=4x+C\\).\\nإذن الحل العام \\(\\boxed{-\\frac{1}{\\sqrt{1+y^2}}=4x+C}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-15-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-15-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q6a1-definite-integral-polynomial",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — تبسيط التكامل المحدد",
+      "question": "احسب قيمة التكامل المحدد \\(\\displaystyle\\int_1^3\\frac{(x^2-x)^4}{x^4}\\,dx\\).",
+      "answer": "نختصر: \\(\\frac{(x^2-x)^4}{x^4}=\\frac{[x(x-1)]^4}{x^4}=(x-1)^4\\).\\nإذن \\(\\int_1^3(x-1)^4dx=\\left[\\frac{(x-1)^5}{5}\\right]_1^3=\\frac{32}{5}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-16-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-16-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q6a2-definite-exponential-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — التعويض في التكامل المحدد",
+      "question": "احسب قيمة التكامل المحدد \\(\\displaystyle\\int_1^4\\frac{e^{\\sqrt{x}}}{2\\sqrt{x}}\\,dx\\).",
+      "answer": "نضع \\(u=\\sqrt{x}\\)، فيكون \\(du=\\frac{1}{2\\sqrt{x}}dx\\). وتتغير الحدود من \\(x=1,4\\) إلى \\(u=1,2\\).\\nإذن \\(\\int_1^4\\frac{e^{\\sqrt{x}}}{2\\sqrt{x}}dx=\\int_1^2e^u du=[e^u]_1^2=\\boxed{e^2-e=e(e-1)}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-17-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-17-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q6a3-indefinite-trig-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — تكامل قوة دالة مثلثية",
+      "question": "جد التكامل \\(\\displaystyle\\int\\cos^4(3x)\\,dx\\).",
+      "answer": "نستخدم \\(\\cos^2(3x)=\\frac{1+\\cos(6x)}2\\):\\n\\(\\cos^4(3x)=\\frac14[1+2\\cos(6x)+\\cos^2(6x)]\\).\\nوباستعمال \\(\\cos^2(6x)=\\frac{1+\\cos(12x)}2\\)، يصبح التكامل \\(\\int\\left(\\frac38+\\frac12\\cos6x+\\frac18\\cos12x\\right)dx\\).\\nإذن \\(\\boxed{\\frac38x+\\frac1{12}\\sin6x+\\frac1{96}\\sin12x+C}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-18-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-18-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q6c-verify-differential-equation",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — التحقق من حل معادلة من الرتبة الثانية",
+      "question": "إذا كان \\(\\ln|y|=x^2+C\\)، فتحقق أن \\(y\\) حل للمعادلة التفاضلية \\(y''=4x^2y+2y\\).",
+      "answer": "باشتقاق \\(\\ln|y|=x^2+C\\) نحصل على \\(\\frac{y'}y=2x\\)، أي \\(y'=2xy\\).\\nنشتق مرة ثانية باستعمال قاعدة الضرب: \\(y''=2y+2xy'\\).\\nوبالتعويض عن \\(y'=2xy\\): \\(y''=2y+4x^2y\\).\\nإذن \\(\\boxed{y''=4x^2y+2y}\\)، وبالتالي تتحقق المعادلة.",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-20-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-20-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
     }
   ],
   "syllabusUpdate": {
