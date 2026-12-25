@@ -49684,6 +49684,523 @@
       "frequencyNote": "ظهور واحد موثق في 2024 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثالث 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q1a-complex-polar-argand",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — الصيغة القطبية وتمثيل المرافق والسالب",
+      "question": "ليكن \\(z=-1+\\sqrt3i\\). جد الصيغة القطبية للعدد \\(z\\)، ثم مثّل الأعداد \\(z\\) و\\(-z\\) و\\(\\overline z\\) على مخطط أرجاند.",
+      "answer": "\\(r=|z|=\\sqrt{(-1)^2+(\\sqrt3)^2}=2\\). وبما أن النقطة في الربع الثاني، فإن \\(\\theta=\\frac{2\\pi}{3}\\).\\nإذن \\(\\boxed{z=2\\left(\\cos\\frac{2\\pi}{3}+i\\sin\\frac{2\\pi}{3}\\right)}\\).\\nإحداثيات النقاط: \\(z=(-1,\\sqrt3)\\)، و\\(-z=(1,-\\sqrt3)\\)، و\\(\\overline z=(-1,-\\sqrt3)\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-2-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-2-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q1b-ellipse-foci-perimeter",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — معادلة قطع ناقص من محيط مثلث البؤرتين",
+      "question": "جد معادلة القطع الناقص الذي مركزه نقطة الأصل وبؤرتاه \\(F_1=(4,0)\\) و\\(F_2=(-4,0)\\)، إذا كانت النقطة \\(Q\\) تنتمي إليه وكان محيط المثلث \\(QF_1F_2\\) يساوي \\(24\\) وحدة.",
+      "answer": "المسافة بين البؤرتين \\(F_1F_2=8\\). وبما أن محيط المثلث \\(QF_1F_2=24\\)، فإن \\(QF_1+QF_2=24-8=16=2a\\)، ومنه \\(a=8\\) و\\(a^2=64\\).\\nالمسافة البؤرية \\(c=4\\)، لذا \\(b^2=a^2-c^2=64-16=48\\).\\nالمعادلة المطلوبة: \\(\\boxed{\\frac{x^2}{64}+\\frac{y^2}{48}=1}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-3-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-3-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q2a-conical-tank-related-rate",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدل انخفاض الماء في مخروط",
+      "question": "مرشح مخروطي قاعدته أفقية ورأسه إلى الأسفل يتسرب منه الماء بمعدل \\(5\\text{ cm}^3/\\text{s}\\). نصف قطر قاعدة المرشح \\(10\\text{ cm}\\) وارتفاعه \\(20\\text{ cm}\\). جد معدل انخفاض الماء عندما يكون ارتفاع الماء \\(15\\text{ cm}\\).",
+      "answer": "من تشابه المثلثات: \\(\\frac r h=\\frac{10}{20}=\\frac12\\)، إذن \\(r=\\frac h2\\).\\nحجم الماء \\(V=\\frac13\\pi r^2h=\\frac13\\pi(\\frac h2)^2h=\\frac{\\pi h^3}{12}\\).\\nبالتفاضل: \\(\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\). وبما أن الماء يتسرب، \\(\\frac{dV}{dt}=-5\\). عند \\(h=15\\): \\(-5=\\frac{225\\pi}{4}\\frac{dh}{dt}\\).\\nإذن \\(\\boxed{\\frac{dh}{dt}=-\\frac4{45\\pi}\\text{ cm/s}}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-4-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-4-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q3a-quadratic-minimum-on-axis",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — إيجاد ثابت من نقطة النهاية الصغرى",
+      "question": "إذا كانت \\(f(x)=x^2-4x+k\\) ولها نقطة نهاية صغرى محلية تنتمي إلى محور السينات، فجد قيمة \\(k\\).",
+      "answer": "\\(f'(x)=2x-4=0\\Rightarrow x=2\\). وهذه نقطة صغرى لأن \\(f''(x)=2>0\\).\\nوبما أن النقطة تقع على محور السينات، فإن \\(f(2)=0\\): \\(4-8+k=0\\)، ومنه \\(\\boxed{k=4}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-6-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-6-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q3b-area-parabola-line-y4",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — المساحة بين قطع مكافئ ومستقيم",
+      "question": "بعد إيجاد \\(k\\) في الدالة \\(f(x)=x^2-4x+k\\) بحيث تكون نهايتها الصغرى على محور السينات، جد المساحة المحددة بمنحنى \\(y=f(x)\\) والمستقيم \\(y=4\\).",
+      "answer": "من الفرع السابق \\(k=4\\)، فتكون \\(f(x)=x^2-4x+4\\). نقاط التقاطع مع \\(y=4\\): \\(x^2-4x+4=4\\Rightarrow x(x-4)=0\\)، أي \\(x=0,4\\).\\nالمساحة \\(A=\\int_0^4[4-(x^2-4x+4)]dx=\\int_0^4(-x^2+4x)dx\\).\\n\\(A=[-\\frac{x^3}{3}+2x^2]_0^4=-\\frac{64}{3}+32=\\boxed{\\frac{32}{3}}\\) وحدة مربعة.",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-7-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-7-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q4a-no-local-maximum-rational",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — إثبات عدم وجود نهاية عظمى محلية",
+      "question": "لتكن \\(f(x)=x^2+\\frac ax\\)، حيث \\(a\\in\\mathbb R\\) و\\(x\\ne0\\). برهن أن الدالة لا تمتلك نهاية عظمى محلية.",
+      "answer": "إذا كان \\(a=0\\)، فالدالة \\(f(x)=x^2\\) ولها نهاية صغرى عند الصفر ولا تمتلك نهاية عظمى.\\nأما إذا كان \\(a\\ne0\\)، فإن \\(f'(x)=2x-\\frac a{x^2}\\). عند النقطة الحرجة \\(2x^3=a\\)، أي \\(x^3=\\frac a2\\).\\nالمشتقة الثانية \\(f''(x)=2+\\frac{2a}{x^3}\\). وبالتعويض عن \\(a/x^3=2\\): \\(f''(x)=2+4=6>0\\). إذن كل نقطة حرجة هي نقطة صغرى محلية، ولا توجد نهاية عظمى محلية.",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-10-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-10-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q4b-car-return-time-acceleration",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — السرعة والتعجيل والإزاحة",
+      "question": "تتحرك سيارة من السكون، وبعد \\(t\\) دقيقة من بدء الحركة أصبحت سرعتها \\(v(t)=50t-3t^2\\text{ km/min}\\). جد الزمن اللازم لعودة السيارة إلى موضعها الأول، ثم جد التعجيل عند ذلك الزمن.",
+      "answer": "الإزاحة \\(s(t)=\\int(50t-3t^2)dt=25t^2-t^3+C\\). وبما أن السيارة بدأت من موضعها الأصلي عند \\(t=0\\)، فإن \\(s(0)=0\\Rightarrow C=0\\).\\nللعودة إلى الموضع الأول: \\(25t^2-t^3=0\\Rightarrow t^2(25-t)=0\\)، والحل غير الصفري \\(t=25\\) دقيقة.\\nالتعجيل \\(a(t)=v'(t)=50-6t\\)، وعند \\(t=25\\): \\(\\boxed{a=-100\\text{ km/min}^2}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-11-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-11-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً.",
+      "additionalAnswerSources": [
+        "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-12-scaled.jpg"
+      ]
+    },
+    {
+      "id": "math-2025-r1-q4c-parabola-hyperbola-foci",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — إيجاد قطع مكافئ وقطع زائد من البؤر",
+      "question": "قطع زائد مركزه نقطة الأصل، والقيمة المطلقة لفرق بعدي أي نقطة فيه عن بؤرتيه تساوي \\(6\\) وحدات. إحدى بؤرتيه هي بؤرة قطع مكافئ رأسه نقطة الأصل، ويمر القطع المكافئ بالنقطتين \\((-1,2\\sqrt5)\\) و\\((-1,-2\\sqrt5)\\). جد معادلتي القطعين.",
+      "answer": "للقطع المكافئ ذي الرأس عند الأصل والصيغة \\(y^2=-4px\\)، وبالتعويض بالنقطة \\((-1,2\\sqrt5)\\): \\(20=4p\\Rightarrow p=5\\). إذن معادلته \\(\\boxed{y^2=-20x}\\)، وبؤرته \\((-5,0)\\).\\nفي القطع الزائد \\(2a=6\\Rightarrow a=3\\)، وإحدى البؤرتين \\((-5,0)\\). وبما أن مركزه الأصل، فالبؤرتان \\((\\pm5,0)\\)، أي \\(c=5\\).\\n\\(b^2=c^2-a^2=25-9=16\\). إذن معادلة القطع الزائد \\(\\boxed{\\frac{x^2}{9}-\\frac{y^2}{16}=1}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-13-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-13-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q5a-absolute-extrema-trig",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — القيم القصوى المطلقة لدالة مثلثية",
+      "question": "جد القيم القصوى المطلقة للدالة \\(f(x)=2\\sin x+\\cos2x\\) على الفترة \\([0,\\pi]\\).",
+      "answer": "\\(f'(x)=2\\cos x-2\\sin2x=2\\cos x(1-2\\sin x)\\). النقاط الحرجة داخل الفترة: \\(x=\\frac\\pi2,\\frac\\pi6,\\frac{5\\pi}6\\).\\nنحسب القيم: \\(f(0)=1\\)، \\(f(\\pi)=1\\)، \\(f(\\frac\\pi2)=1\\)، و\\(f(\\frac\\pi6)=f(\\frac{5\\pi}6)=\\frac32\\).\\nإذن القيمة العظمى المطلقة \\(\\boxed{\\frac32}\\) عند \\(x=\\frac\\pi6,\\frac{5\\pi}6\\)، والقيمة الصغرى المطلقة \\(\\boxed{1}\\) عند \\(x=0,\\frac\\pi2,\\pi\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-14-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-14-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً.",
+      "additionalAnswerSources": [
+        "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-15-scaled.jpg"
+      ]
+    },
+    {
+      "id": "math-2025-r1-q5c1-integral-radical",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — تعويض في تكامل جذري",
+      "question": "جد التكامل \\(\\displaystyle\\int\\frac{\\sqrt{\\sqrt{x}-x}}{\\sqrt[4]{x^3}}\\,dx\\).",
+      "answer": "نكتب \\(\\sqrt{\\sqrt{x}-x}=x^{1/4}\\sqrt{1-\\sqrt{x}}\\)، و\\(\\sqrt[4]{x^3}=x^{3/4}\\)، فيصبح التكامل \\(\\int x^{-1/2}(1-\\sqrt{x})^{1/2}dx\\).\\nنضع \\(u=1-\\sqrt{x}\\)، فيكون \\(du=-\\frac{1}{2\\sqrt{x}}dx\\). إذن الناتج \\(-2\\int u^{1/2}du=-\\frac43u^{3/2}+C\\).\\n\\(\\boxed{-\\frac43(1-\\sqrt{x})^{3/2}+C}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-16-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-16-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q5c2-integral-trig-definite",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تكامل مثلثي بالتعويض",
+      "question": "احسب \\(\\displaystyle\\int_{\\pi/6}^{\\pi/2}\\frac{\\cos x}{\\sqrt{\\sin x}}\\,dx\\).",
+      "answer": "نضع \\(u=\\sin x\\)، فيكون \\(du=\\cos x\\,dx\\).\\nالناتج \\(\\int u^{-1/2}du=2\\sqrt{u}\\)، ومنه \\(2[\\sqrt{\\sin x}]_{\\pi/6}^{\\pi/2}=2(1-\\sqrt{1/2})\\).\\nإذن \\(\\boxed{2-\\sqrt2}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-16-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-16-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q5c3-integral-sec-exponential",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — تكامل مجموع دالة مثلثية وأسية",
+      "question": "جد التكامل \\(\\displaystyle\\int\\frac{\\sec^3x+e^{\\sin x}}{\\sec x}\\,dx\\).",
+      "answer": "نقسم الحدود: \\(\\frac{\\sec^3x}{\\sec x}+\\frac{e^{\\sin x}}{\\sec x}=\\sec^2x+e^{\\sin x}\\cos x\\).\\nإذن التكامل \\(\\int\\sec^2x\\,dx+\\int e^{\\sin x}\\cos x\\,dx=\\boxed{\\tan x+e^{\\sin x}+C}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-17-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-17-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q6a-max-product-numbers-75",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — أكبر حاصل ضرب لعدد ومربع الآخر",
+      "question": "جد عددين موجبين مجموعهما \\(75\\)، بحيث يكون حاصل ضرب أحدهما في مربع الآخر أكبر ما يمكن.",
+      "answer": "لنفرض أن \\(x\\) هو العدد غير المربّع و\\(y\\) هو العدد الذي نربّعه. لدينا \\(x+y=75\\Rightarrow x=75-y\\).\\nنريد تعظيم \\(L=xy^2=(75-y)y^2=75y^2-y^3\\).\\n\\(L'=150y-3y^2=3y(50-y)\\)، والنقطة الداخلية الحرجة \\(y=50\\)، ومنه \\(x=25\\). وهي تعطي القيمة العظمى.\\nإذن العددان \\(\\boxed{25\\text{ و }50}\\)، وأكبر حاصل ضرب \\(\\boxed{62500}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-20-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-20-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً.",
+      "additionalAnswerSources": [
+        "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-21-scaled.jpg"
+      ]
+    },
+    {
+      "id": "math-2025-r1-q6b-complex-square-roots",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — الجذور التربيعية لعدد مركب",
+      "question": "اكتب العدد \\(Z=(\\sqrt2+\\sqrt2\\omega)^6+\\sqrt{-36}\\) بالصيغة العادية أولاً، ثم جد جذوره التربيعية، حيث \\(\\omega\\) جذر الوحدة التكعيبي غير الحقيقي.",
+      "answer": "بما أن \\(1+\\omega=-\\omega^2\\)، فإن \\(\\sqrt2+\\sqrt2\\omega=-\\sqrt2\\omega^2\\).\\nإذن \\((\\sqrt2+\\sqrt2\\omega)^6=(-\\sqrt2\\omega^2)^6=8\\omega^{12}=8\\)، ومع \\(\\sqrt{-36}=6i\\) نحصل على \\(Z=8+6i\\).\\nلنفرض \\(\\sqrt{8+6i}=x+yi\\). عند التربيع: \\(x^2-y^2=8\\)، و\\(2xy=6\\Rightarrow y=3/x\\). بالتعويض: \\(x^4-8x^2-9=0\\Rightarrow(x^2-9)(x^2+1)=0\\)، ومنه \\(x=\\pm3\\)، و\\(y=\\pm1\\) بالإشارة نفسها.\\nالجذران \\(\\boxed{3+i,\\ -3-i}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-22-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-22-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً.",
+      "additionalAnswerSources": [
+        "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-23-scaled.jpg",
+        "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-24-scaled.jpg"
+      ]
     }
   ],
   "syllabusUpdate": {
