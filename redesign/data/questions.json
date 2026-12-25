@@ -48241,6 +48241,40 @@
       "frequencyNote": "1 ظهورات موثقة داخل نطاق 2014–2026.",
       "questionType": "grammar",
       "verificationNote": "تمت مراجعة نص السؤال والجواب وسنوات الظهور من صفحة Wahid.AI؛ لا تُحتسب الظهورات السابقة لعام 2014."
+    },
+    {
+      "id": "wahid-arabic-baa7a44d",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر بسبب القصر",
+      "question": "قال تعالى: ﴿إِنَّمَا وَلِيُّكُمُ اللَّهُ وَرَسُولُهُ وَالَّذِينَ آمَنُوا﴾. دلّ على المتقدم حقه التأخير، واذكر حكم تقديمه معللاً.",
+      "answer": "المتقدم: «وليكم». نوعه: خبر مقدم وجوباً. السبب: الخبر مقصور على المبتدأ بـ«إنما».",
+      "answerType": "حل تعليمي من دراستي، مع مطابقة نص السؤال وسنوات ظهوره مع Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI + دراستي",
+        "sourceUrl": "https://wahid.ai/q/arabic/baa7a44d",
+        "basis": "تكرر مرتين تاريخياً: 2012 الدور الثاني و2017 الدور الثاني؛ يُحتسب ظهور 2017 فقط ضمن نطاق 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/baa7a44d",
+      "answerSource": "https://derasaty.net/question/19429/",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/baa7a44d",
+          "answerSource": "https://derasaty.net/question/19429/",
+          "sourceType": "Wahid.AI لتاريخ الظهور؛ دراستي للحل التعليمي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2017 الدور الثاني)؛ ظهور 2012 خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مطابقة ظهور 2017 الدور الثاني مع صفحة السؤال في Wahid.AI، والتحقق من الحل التعليمي المنشور في دراستي."
     }
   ],
   "syllabusUpdate": {
