@@ -26075,7 +26075,7 @@
       "subject": "arabic",
       "concept": "الأدب والنصوص — النثر وفنونه / المقالة",
       "question": "عرّف المقالة، واذكر أنواعها.",
-      "answer": "المقالة: قطعة نثرية قصيرة تعالج موضوعاً محدداً من وجهة نظر الكاتب. أنواعها: ذاتية (أدبية)، وموضوعية (علمية).",
+      "answer": "المقالة: فن من فنون النثر، وهي قطعة إنشائية طويلة تُكتب نثراً وتعالج موضوعاً معيناً من وجهة نظر الكاتب. أنواعها: مقالة ذاتية (أدبية)، ومقالة موضوعية (علمية).",
       "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -26110,7 +26110,7 @@
       ],
       "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
       "questionType": "literature",
-      "verificationNote": "المقالة من موضوعات منهج العربي الحالي في الجزء الثاني؛ مصدر فهرس الكتاب الحالي. الإجابة التعليمية من Wahid.AI وليست جواباً رسمياً من الوزارة."
+      "verificationNote": "تم تصحيح وصفها من «قطعة قصيرة» إلى «قطعة إنشائية طويلة» وفق نص درس المقالة في كتاب السادس العلمي الحالي."
     },
     {
       "id": "wahid-arabic-16d962c8",
@@ -35733,6 +35733,150 @@
       "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar",
       "verificationNote": "الجواب مستند إلى الحالات المنهجية لتقديم المفعول به وجوباً، ومثال السؤال وظهوراته موثقة في Wahid.AI."
+    },
+    {
+      "id": "arabic-article-definition-origin-2024-25",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المقالة",
+      "question": "عرّف المقالة، وفيم نشأت؟ وبمَ ارتبطت؟ ومتى ازدهرت؟",
+      "answer": "المقالة إحدى فنون النثر، وهي قطعة إنشائية طويلة تُكتب نثراً، وتعالج موضوعاً معيناً من وجهة نظر الكاتب. نشأت في الآداب الأوروبية الحديثة، وارتبطت ارتباطاً وثيقاً بالصحافة التي ازدهرت في عصر النهضة، مع تطور الأنشطة الفكرية والعلمية والثقافية والسياسية وتزايد الصحف والمجلات.",
+      "answerType": "حل تعليمي مراجع وفق درس المقالة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات ودرس الكتاب",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+        "basis": "2 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س5/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+          "sourceType": "مدرّسي — فهرس وزاري وشرح درس"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول — س4/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+          "sourceType": "مدرّسي — فهرس وزاري وشرح درس"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "السؤال ظهر بصيغتين في 2024 و2025؛ الإجابة مطابقة لدرس المقالة في الكتاب."
+    },
+    {
+      "id": "arabic-article-arab-known-2024-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المقالة",
+      "question": "متى عرف العرب فن المقالة؟ وكيف انتشر؟",
+      "answer": "عرف العرب فن المقالة في نهاية القرن التاسع عشر ومطلع القرن العشرين، بعد إنشاء الصحف والمجلات، وتزايد النشاط السياسي، وظهور الحركات المناهضة للاستعمار، وانتشار التعليم والبعثات والاتصال بالغرب.",
+      "answerType": "حل تعليمي مراجع وفق درس المقالة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف الوزاريات ودرس الكتاب",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س5/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+          "sourceType": "مدرّسي — فهرس وزاري وشرح درس"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني — س5/ب/2.",
+      "questionType": "literature",
+      "verificationNote": "الجواب من درس المقالة؛ يحدد الزمن والعوامل التي ساعدت على انتشارها."
+    },
+    {
+      "id": "arabic-article-literary-condition-2021-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المقالة",
+      "question": "عرّف المقالة الأدبية، وما شرطها الأول؟",
+      "answer": "المقالة الأدبية قطعة نثرية تعبّر عن ذات الكاتب ومشاعره وعواطفه وخياله، وتظهر فيها شخصيته. شرطها الأول الذاتية؛ أي أن تعكس شخصية الكاتب ووجدانه.",
+      "answerType": "حل تعليمي مراجع وفق درس المقالة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي — أرشيف الوزاريات ودرس الكتاب",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — التطبيقي، س4/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+          "sourceType": "مدرّسي — فهرس وزاري وشرح درس"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثاني — التطبيقي، س4/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "السؤال وارد في 2021 الدور الثاني التطبيقي؛ الإجابة وفق تعريف المقالة الأدبية وخصائصها في الدرس."
+    },
+    {
+      "id": "arabic-article-personal-style-2021-r3",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المقالة",
+      "question": "من خصائص المقالة (الأسلوب الخاص)، وضّح ذلك.",
+      "answer": "المقصود بالأسلوب الخاص أن تكون لكل كاتب طريقة مميزة في عرض أفكاره وصياغة عباراته واختيار ألفاظه وتراكيبه، تعكس ثقافته وشخصيته، وتميّزه عن غيره من الكتّاب.",
+      "answerType": "حل تعليمي مراجع وفق درس المقالة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي — أرشيف الوزاريات ودرس الكتاب",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — س5/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-4",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/4-4",
+          "sourceType": "مدرّسي — فهرس وزاري وشرح درس"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — س5/ب/أولاً.",
+      "questionType": "literature",
+      "verificationNote": "السؤال وارد في 2021 الدور الثالث؛ الجواب يشرح المقصود بالأسلوب الخاص في خصائص المقالة."
     }
   ],
   "syllabusUpdate": {
