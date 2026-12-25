@@ -38219,13 +38219,6 @@
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الأول — الإحيائي، س1/ب",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
-          "sourceType": "أرشيف وزاري؛ نص السؤال"
         }
       ],
       "frequencyNote": "ظهر النمط بصيغتين متقاربتين في 2023 الدور الأول الإحيائي و2025 الدور الأول؛ المطلوب في كليهما تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة.",
@@ -39918,6 +39911,31 @@
       "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س4/ب/ثانياً.",
       "questionType": "literature",
       "verificationNote": "فُصل هذا السؤال عن سؤال 2021 لأن نص المطلوب مختلف، مع الإبقاء على جواب السؤال وفق نص الكتاب."
+    },
+    {
+      "id": "arabic-fronting-zakat-2023-r1-bio",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "قال رسول الله (ص): «لكل شيء زكاة، وزكاة الجسد الصوم». عيّن المتقدّم، وبيّن حكم تقديمه والسبب.",
+      "answer": "المتقدّم هو شبه الجملة «لكل شيء»، وهو خبر مقدّم وجوباً، و«زكاة» مبتدأ مؤخر؛ لأن المبتدأ نكرة غير مخصّصة ولا مسوّغ للابتداء بها.",
+      "answerType": "حل تعليمي مراجع وفق قاعدة التقديم والتأخير؛ ليس جواباً رسمياً من الوزارة",
+      "matchType": "near-verbatim",
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/3-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/3-2",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق ضمن الدور الأول الإحيائي لعام 2023؛ أُبقي الفرع ضمن العلمي وفق نطاق المشروع.",
+      "questionType": "grammar"
     }
   ],
   "syllabusUpdate": {
