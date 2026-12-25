@@ -26650,7 +26650,7 @@
       "reportedStats": {
         "questionCount": 3,
         "yearsPresent": 3,
-        "yearRange": "2016–الدور الثالث — س4/ج",
+        "yearRange": "2016–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/69ae43eb",
         "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
@@ -26677,14 +26677,15 @@
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         },
         {
-          "year": "الدور الثالث — س4/ج",
-          "round": "https://mlazemna.com/s243ara/",
+          "year": 2024,
+          "round": "الدور الثالث — س4/ج",
           "track": "العلمي",
-          "source": "https://mlazemna.com/s243arag/",
-          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/s243ara/",
+          "answerSource": "https://mlazemna.com/s243arag/",
+          "sourceType": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "3 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
+      "frequencyNote": "3 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "تمت مطابقة الظهورين 2016 و2019 مع فهرس Wahid.AI، وإضافة الدور الثالث 2024 بعد مراجعة ورقة الامتحان ومفتاح إجابة مركز الفحص المنشور. المصدر الثانوي ليس بديلاً عن أصل الوزارة."
     },
@@ -26699,7 +26700,7 @@
       "reportedStats": {
         "questionCount": 3,
         "yearsPresent": 3,
-        "yearRange": "2017–الدور التمهيدي — س4/أ",
+        "yearRange": "2017–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/7a402eb7",
         "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
@@ -26726,14 +26727,15 @@
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         },
         {
-          "year": "الدور التمهيدي — س4/أ",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س4/أ",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "3 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
+      "frequencyNote": "3 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "تم تصحيح وصفها من «قطعة قصيرة» إلى «قطعة إنشائية طويلة» وفق نص درس المقالة في كتاب السادس العلمي الحالي."
     },
@@ -26748,7 +26750,7 @@
       "reportedStats": {
         "questionCount": 4,
         "yearsPresent": 4,
-        "yearRange": "2016–الدور التمهيدي — س5/ب",
+        "yearRange": "2016–2025",
         "sourceName": "Wahid.AI + مدرّسي",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
         "basis": "ثلاثة ظهورات بصيغتين متقاربتين: 2016 التمهيدي، 2018 الدور الأول، و2025 الدور الثاني س5/ب/2."
@@ -26783,14 +26785,15 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         },
         {
-          "year": "الدور التمهيدي — س5/ب",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س5/ب",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "4 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
+      "frequencyNote": "4 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "صفحة المصدر تربط الجواب بكتاب اللغة العربية، صفحة 33. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
@@ -37216,7 +37219,7 @@
       "reportedStats": {
         "questionCount": 2,
         "yearsPresent": 2,
-        "yearRange": "2021–الدور الثالث — س5/ب",
+        "yearRange": "2021–2024",
         "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
         "basis": "2 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
@@ -37235,14 +37238,15 @@
           "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
         },
         {
-          "year": "الدور الثالث — س5/ب",
-          "round": "https://mlazemna.com/s243ara/",
+          "year": 2024,
+          "round": "الدور الثالث — س5/ب",
           "track": "العلمي",
-          "source": "https://mlazemna.com/s243arag/",
-          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/s243ara/",
+          "answerSource": "https://mlazemna.com/s243arag/",
+          "sourceType": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "2 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
+      "frequencyNote": "2 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "الصيغتان متقاربتان في محور محمود تيمور؛ الإجابة من ملزمة أدبية ثانوية تشرح نص المنهج."
     },
@@ -46186,7 +46190,7 @@
       "reportedStats": {
         "questionCount": 2,
         "yearsPresent": 2,
-        "yearRange": "2017–الدور التمهيدي — س1/أ",
+        "yearRange": "2017–2024",
         "sourceName": "تميزك / داروين — أرشيف وزاري",
         "sourceUrl": "https://tamyazak.site/ministerial-questions",
         "basis": "ظهور واحد موثق: الدور الأول، س1/أ."
@@ -46205,14 +46209,15 @@
           "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
         },
         {
-          "year": "الدور التمهيدي — س1/أ",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س1/أ",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "2 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
+      "frequencyNote": "2 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "grammar"
     },
     {
@@ -47192,7 +47197,7 @@
       "reportedStats": {
         "questionCount": 3,
         "yearsPresent": 3,
-        "yearRange": "NaN–NaN",
+        "yearRange": "2016–2024",
         "sourceName": "Wahid.AI + ورقة/مفتاح إجابة منشور",
         "sourceUrl": "https://wahid.ai/q/arabic/a775688b",
         "basis": "3 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
@@ -47219,14 +47224,15 @@
           "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
         },
         {
-          "year": "الدور التمهيدي — س4/أ",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س4/أ",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "تكرر 3 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "frequencyNote": "3 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
     },
@@ -47535,7 +47541,7 @@
       "reportedStats": {
         "questionCount": 3,
         "yearsPresent": 3,
-        "yearRange": "NaN–NaN",
+        "yearRange": "2018–2024",
         "sourceName": "Wahid.AI + ورقة/مفتاح إجابة منشور",
         "sourceUrl": "https://wahid.ai/q/arabic/f14a3f13",
         "basis": "3 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
@@ -47562,14 +47568,15 @@
           "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
         },
         {
-          "year": "الدور الثالث — س4/أ",
-          "round": "https://mlazemna.com/s243ara/",
+          "year": 2024,
+          "round": "الدور الثالث — س4/أ",
           "track": "العلمي",
-          "source": "https://mlazemna.com/s243arag/",
-          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/s243ara/",
+          "answerSource": "https://mlazemna.com/s243arag/",
+          "sourceType": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "تكرر 3 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "frequencyNote": "3 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
     },
@@ -47595,14 +47602,15 @@
       "answerSource": "https://mlazemna.com/s243arag/",
       "appearances": [
         {
-          "year": "الدور الثالث — س5/أ",
-          "round": "https://mlazemna.com/s243ara/",
+          "year": 2024,
+          "round": "الدور الثالث — س5/أ",
           "track": "العلمي",
-          "source": "https://mlazemna.com/s243arag/",
-          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/s243ara/",
+          "answerSource": "https://mlazemna.com/s243arag/",
+          "sourceType": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "frequencyNote": "1 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "مطابق لورقة الدور الثالث 2024 ومفتاح إجابة مركز الفحص المنشور؛ الحل من صورة الإجابة."
     },
@@ -47628,14 +47636,15 @@
       "answerSource": "https://mlazemna.com/s243arag/",
       "appearances": [
         {
-          "year": "الدور الثالث — س5/ج",
-          "round": "https://mlazemna.com/s243ara/",
+          "year": 2024,
+          "round": "الدور الثالث — س5/ج",
           "track": "العلمي",
-          "source": "https://mlazemna.com/s243arag/",
-          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/s243ara/",
+          "answerSource": "https://mlazemna.com/s243arag/",
+          "sourceType": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "frequencyNote": "1 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "نص السؤال والجواب مأخوذان من ورقة الدور الثالث 2024 ومفتاح الإجابة المنشور."
     },
@@ -47661,14 +47670,15 @@
       "answerSource": "https://mlazemna.com/tm24ara6g/",
       "appearances": [
         {
-          "year": "الدور التمهيدي — س4/ب",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س4/ب",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2024 الدور التمهيدي.",
+      "frequencyNote": "1 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "مطابق لمفتاح إجابة التمهيدي 2024 المنشور؛ جواب مركز الفحص كما ورد في الصورة."
     },
@@ -47694,14 +47704,15 @@
       "answerSource": "https://mlazemna.com/tm24ara6g/",
       "appearances": [
         {
-          "year": "الدور التمهيدي — س5/أ",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س5/أ",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2024 الدور التمهيدي.",
+      "frequencyNote": "1 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "مطابق لنص مفتاح إجابة التمهيدي 2024 المنشور؛ تم الحفاظ على معنى الجواب المقروء من الصورة."
     },
@@ -47727,14 +47738,15 @@
       "answerSource": "https://mlazemna.com/tm24ara6g/",
       "appearances": [
         {
-          "year": "الدور التمهيدي — س5/ج",
-          "round": "https://mlazemna.com/tm24ara6/",
+          "year": 2024,
+          "round": "الدور التمهيدي — س5/ج",
           "track": "العلمي",
-          "source": "https://mlazemna.com/tm24ara6g/",
-          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+          "source": "https://mlazemna.com/tm24ara6/",
+          "answerSource": "https://mlazemna.com/tm24ara6g/",
+          "sourceType": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2024 الدور التمهيدي.",
+      "frequencyNote": "1 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "مطابق لمفتاح إجابة التمهيدي 2024 المنشور؛ الجواب مأخوذ من نص الصورة."
     }
