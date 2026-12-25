@@ -71,7 +71,7 @@
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 103,
+          "questionCount": 104,
           "diagramCount": 0
         },
         {
@@ -1584,6 +1584,7 @@
     "wahid-arabic-9affb147": "ch1",
     "wahid-arabic-2cca12bf": "ch2",
     "wahid-arabic-f6b16984": "ch1",
-    "wahid-arabic-22ac1162": "ch1"
+    "wahid-arabic-22ac1162": "ch1",
+    "wahid-arabic-6329b975": "ch2"
   }
 }
