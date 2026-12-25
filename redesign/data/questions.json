@@ -36567,9 +36567,9 @@
       "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
+        "questionCount": 1,
         "yearsPresent": 2,
-        "yearRange": "2021–2024",
+        "yearRange": "2021–2021",
         "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
         "basis": "2 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
@@ -36586,17 +36586,9 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
           "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
           "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني — س4/ب/ثانياً",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
-          "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
-          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
         }
       ],
-      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "ظهور موثق: 2021 الدور الثالث؛ بطاقة منفصلة لسؤال محمود تيمور في 2024 الدور الثاني لأن المطلوب والجواب مختلفان.",
       "questionType": "literature",
       "verificationNote": "الصيغتان متقاربتان في محور محمود تيمور؛ الإجابة من ملزمة أدبية ثانوية تشرح نص المنهج."
     },
@@ -39924,6 +39916,40 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س7/1.",
       "questionType": "writing"
+    },
+    {
+      "id": "arabic-shortstory-mahmoud-timour-2024-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — القصة القصيرة / محمود تيمور",
+      "question": "ماذا حاول محمود تيمور ليجعل قصصه صوراً حيّة للحياة؟ وكيف كان أسلوبه؟",
+      "answer": "حاول أن يتعايش مع الطبقات الشعبية، ويدرس أفكارها ورغباتها، ويتعرف من قرب إلى نقائصها ومعايبها؛ ليجعل من قصصه صورة صادقة للحياة حيّة مقنعة. وحلّل بإسهاب نفسيات الطبقة الدنيا من المصريين وأخلاقهم، وأبان أشياء كانت خفية بأسلوب شائق ولغة مبسطة.",
+      "answerType": "حل تعليمي مطابق لشرح الكتاب ومصدر تدريسي؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س4/ب/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://www.scribd.com/document/1052265743/الاسئله-الوزاريه-للأدب",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س4/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://www.scribd.com/document/1052265743/الاسئله-الوزاريه-للأدب",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مطابق للكتاب"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س4/ب/ثانياً.",
+      "questionType": "literature",
+      "verificationNote": "فُصل هذا السؤال عن سؤال 2021 لأن نص المطلوب مختلف، مع الإبقاء على جواب السؤال وفق نص الكتاب."
     }
   ],
   "syllabusUpdate": {
