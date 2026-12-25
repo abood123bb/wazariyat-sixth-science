@@ -48985,6 +48985,333 @@
       "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت قراءة حدود التكامل من ورقة السؤال ومطابقتها مع تفكيك التكامل في صورة نموذج الإجابة؛ أُعيد التحقق من قيمة التكامل ومن النتيجة 26 حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q1a-cube-roots-minus-one",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — جذور العدد المركب باستخدام ديموافر",
+      "question": "حل المعادلة \\(x^3+1=0\\) في مجموعة الأعداد المركبة باستخدام نتيجة مبرهنة ديموافر.",
+      "answer": "\\(x^3=-1=\\cos\\pi+i\\sin\\pi\\). إذن الجذور التكعيبية هي \\(x_k=\\cos\\frac{\\pi+2\\pi k}{3}+i\\sin\\frac{\\pi+2\\pi k}{3}\\)، حيث \\(k=0,1,2\\).\\nعند \\(k=0\\): \\(x_1=\\frac12+\\frac{\\sqrt3}{2}i\\). وعند \\(k=1\\): \\(x_2=-1\\). وعند \\(k=2\\): \\(x_3=\\frac12-\\frac{\\sqrt3}{2}i\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-3-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-3-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q1b-approx-sqrt-half",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التفاضل — تقريب الجذر التربيعي بمبرهنة القيمة المتوسطة",
+      "question": "جد بصورة تقريبية قيمة \\(\\sqrt{\\frac12}\\) باستخدام نتيجة مبرهنة القيمة المتوسطة.",
+      "answer": "نكتب \\(\\sqrt{\\frac12}=\\frac{\\sqrt{50}}{10}\\). نقرّب \\(\\sqrt{50}\\) باستعمال \\(f(x)=\\sqrt{x}\\) حول \\(a=49\\)، حيث \\(f(49)=7\\) و\\(f'(49)=\\frac{1}{2\\sqrt{49}}=\\frac1{14}\\).\\nوبما أن \\(h=1\\)، فإن \\(f(50)\\approx7+\\frac1{14}=7.0714\\).\\nإذن \\(\\sqrt{\\frac12}\\approx\\frac{7.0714}{10}=\\boxed{0.70714}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-4-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-4-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً.",
+      "additionalAnswerSources": [
+        "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-5-scaled.jpg"
+      ]
+    },
+    {
+      "id": "math-2024-r2-q2b-integral-upper-lower-sums",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تقريب التكامل بالمجموعتين العليا والسفلى",
+      "question": "باستخدام التقسيم \\(P=\\{2,3,4\\}\\)، قرّب قيمة التكامل \\(\\displaystyle\\int_2^4(3x^2-3)\\,dx\\) باستعمال متوسط المجموعتين العليا والسفلى.",
+      "answer": "لتكن \\(f(x)=3x^2-3\\). بما أن \\(f'(x)=6x>0\\) على \\([2,4]\\)، فالدالة متزايدة.\\nالمجموع السفلي: \\(L=f(2)(3-2)+f(3)(4-3)=9+24=33\\).\\nالمجموع العلوي: \\(U=f(3)(3-2)+f(4)(4-3)=24+45=69\\).\\nالتقريب بمتوسطهما: \\(\\frac{L+U}{2}=\\frac{33+69}{2}=\\boxed{51}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-7-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-7-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q3a-related-rate-constant-volume-box",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدل تغير ارتفاع متوازي المستطيلات",
+      "question": "متوازي مستطيلات قاعدته مربعة، يزداد طول ضلع قاعدته بمعدل \\(0.5\\text{ cm/s}\\)، ويبقى حجمه ثابتاً ويساوي \\(48\\text{ cm}^3\\). جد معدل تغير ارتفاعه عندما يكون طول ضلع القاعدة \\(4\\text{ cm}\\).",
+      "answer": "لنفرض أن طول ضلع القاعدة \\(x\\) والارتفاع \\(y\\). الحجم ثابت: \\(x^2y=48\\). عند \\(x=4\\): \\(16y=48\\)، إذن \\(y=3\\).\\nبالتفاضل بالنسبة للزمن: \\(2xy\\frac{dx}{dt}+x^2\\frac{dy}{dt}=0\\).\\nنعوّض \\(x=4\\)، \\(y=3\\)، و\\(\\frac{dx}{dt}=0.5\\): \\(12+16\\frac{dy}{dt}=0\\).\\nإذن \\(\\boxed{\\frac{dy}{dt}=-\\frac34\\text{ cm/s}}\\)، أي إن الارتفاع يتناقص بهذا المعدل.",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-8-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-8-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q3b-verify-sine-ode",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — التحقق من حل معادلة خطية من الرتبة الثانية",
+      "question": "إذا كان \\(xy=\\sin(5x)\\)، فتحقق أن \\(y\\) يحقق المعادلة التفاضلية \\(xy''+2y'+25xy=0\\).",
+      "answer": "نشتق \\(xy=\\sin(5x)\\): \\(y+xy'=5\\cos(5x)\\).\\nنشتق مرة ثانية: \\(2y'+xy''=-25\\sin(5x)\\).\\nوبما أن \\(\\sin(5x)=xy\\)، نحصل على \\(xy''+2y'+25xy=0\\). إذن المطلوب متحقق.",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-9-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-9-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q4b1-integral-power-root",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — التعويض في تكامل جبري",
+      "question": "جد التكامل \\(\\displaystyle\\int(8x+12)\\sqrt{2x+3}\\,dx\\).",
+      "answer": "نلاحظ أن \\(8x+12=4(2x+3)\\)، فيصبح التكامل \\(4\\int(2x+3)^{3/2}dx\\).\\nنضع \\(u=2x+3\\)، فيكون \\(du=2dx\\). إذن الناتج \\(2\\int u^{3/2}du=\\frac45u^{5/2}+C\\).\\n\\(\\boxed{\\frac45(2x+3)^{5/2}+C}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-11-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-11-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q4b3-integral-tan-sec2",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تكامل الدوال المثلثية",
+      "question": "احسب قيمة التكامل المحدد \\(\\displaystyle\\int_0^{\\pi/4}\\frac{\\tan x}{\\cos^2x}\\,dx\\).",
+      "answer": "نكتب \\(\\frac{\\tan x}{\\cos^2x}=\\tan x\\sec^2x\\). وبما أن \\(\\frac{d}{dx}(\\sec^2x)=2\\sec^2x\\tan x\\)، فإن المكاملة هي \\(\\frac12\\sec^2x\\).\\nإذن \\(\\left[\\frac12\\sec^2x\\right]_0^{\\pi/4}=\\frac12(2-1)=\\boxed{\\frac12}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-12-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-12-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q6a-parabola-parameter-focus",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — إيجاد ثابت وبؤرة قطع مكافئ",
+      "question": "إذا كان القطع المكافئ \\(hy^2-16x=0\\) يمر بالنقطة \\((2,4)\\)، فجد قيمة \\(h\\) وإحداثيات بؤرته.",
+      "answer": "نعوّض النقطة \\((2,4)\\) في المعادلة: \\(h(4)^2-16(2)=0\\)، أي \\(16h=32\\)، ومنه \\(h=2\\).\\nتصبح المعادلة \\(2y^2=16x\\)، أي \\(y^2=8x\\). وبمقارنتها مع \\(y^2=4px\\): \\(4p=8\\)، إذن \\(p=2\\).\\nإحداثيات البؤرة \\(\\boxed{F=(2,0)}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-20-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-20-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
+    },
+    {
+      "id": "math-2024-r2-q6c-differential-equation-initial-condition",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — فصل المتغيرات مع شرط ابتدائي",
+      "question": "حل المعادلة التفاضلية \\(\\frac{dy}{dx}=(x+1)(y-1)\\)، إذا كان \\(y=2\\) عندما \\(x=2\\).",
+      "answer": "نفصل المتغيرات: \\(\\frac{dy}{y-1}=(x+1)dx\\). بالتكامل: \\(\\ln|y-1|=\\frac{x^2}{2}+x+C\\).\\nنعوّض \\(x=2\\)، \\(y=2\\): \\(\\ln|2-1|=\\frac{4}{2}+2+C\\)، أي \\(0=4+C\\)، ومنه \\(C=-4\\).\\nإذن الحل الخاص \\(\\boxed{\\ln|y-1|=\\frac{x^2}{2}+x-4}\\). وبما أن \\(y(2)=2>1\\)، يمكن كتابته \\(\\boxed{y=1+e^{x^2/2+x-4}}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/s24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/s24mt/",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-22-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-22-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
     }
   ],
   "syllabusUpdate": {
