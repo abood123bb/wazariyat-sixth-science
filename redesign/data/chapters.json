@@ -1584,6 +1584,19 @@
     "wahid-arabic-2cca12bf": "ch2",
     "wahid-arabic-f6b16984": "ch1",
     "wahid-arabic-22ac1162": "ch1",
-    "wahid-arabic-6329b975": "ch2"
+    "wahid-arabic-6329b975": "ch2",
+    "math-2024-r1-q1a-complex-quadratic": "ch1",
+    "math-2024-r1-q1b-sphere-radius-mvt": "ch3",
+    "math-2024-r1-q3a-sliding-ladder": "ch3",
+    "math-2024-r1-q4a-max-rectangle-semicircle": "ch3",
+    "math-2024-r1-q4b-area-trig-curves": "ch4",
+    "math-2024-r1-q4c-hyperbola-from-parabola-foci": "ch2",
+    "math-2024-r1-q5a-quartic-stationary-point": "ch3",
+    "math-2024-r1-q5b-complex-power": "ch1",
+    "math-2024-r1-q5c-differential-equation-root": "ch5",
+    "math-2024-r1-q6a1-definite-integral-polynomial": "ch4",
+    "math-2024-r1-q6a2-definite-exponential-integral": "ch4",
+    "math-2024-r1-q6a3-indefinite-trig-integral": "ch4",
+    "math-2024-r1-q6c-verify-differential-equation": "ch5"
   }
 }
