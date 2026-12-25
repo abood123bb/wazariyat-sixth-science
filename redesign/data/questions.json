@@ -39997,6 +39997,765 @@
       "frequencyNote": "ظهر السؤال في 2018 الدور الثالث و2022 الدور الأول الإحيائي. الإعراب: «أيَّ» مفعول به مقدم وجوباً لأنها اسم استفهام، والفعل «تنكرون» لم يستوف مفعوله.",
       "questionType": "grammar",
       "verificationNote": "سنة 2018 وظهورها في الدور الثالث موثقان في Wahid.AI؛ وورقة 2022 تعرضه في الدور الأول الإحيائي س1/أ."
+    },
+    {
+      "id": "arabic-tawkeed-baroudi-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد",
+      "question": "قال محمود سامي البارودي: «إنّ الحياةَ لثوبٌ سوف تخلعه وكلُّ ثوبٍ إذا ما رثَّ ينخلعُ». دلّ على التوكيد الوارد في البيت، وبيّن طريقته ونوعه.",
+      "answer": "التوكيد في «إنّ الحياةَ لثوب»: «إنّ» حرف توكيد ونصب، واللام في «لثوب» لام الابتداء المزحلقة. كلاهما توكيد بالحرف لتقوية الحكم وتقريره.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/ج.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-madh-qinaah-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم",
+      "question": "اجعل «القناعة» مخصوصاً بالمدح جاعلاً فاعل فعل المدح ضميراً مستتراً، ثم أعرب المخصوص بالمدح.",
+      "answer": "«نِعْمَ صفةً القناعةُ». الفاعل ضمير مستتر وجوباً تقديره «هو»، و«صفةً» تمييز منصوب، و«القناعةُ» مخصوص بالمدح؛ ويُعرب مبتدأ مؤخراً مرفوعاً، أو خبراً لمبتدأ محذوف وجوباً تقديره «هي».",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/هـ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/هـ",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/هـ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-interrogative-kaifa-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام",
+      "question": "قال أحمد شوقي: «فقلت لقد ذقت الهوى ثم ذقته / فوالله ما أدري الهوى كيف يوصف». أعرب اسم الاستفهام مع ذكر السبب، ثم اجعل إعرابه في محل رفع.",
+      "answer": "«كيف»: اسم استفهام مبني على الفتح في محل نصب حال؛ لأنه تلاه فعل تام هو «يوصف». ولجعلها في محل رفع نقول: «كيف الوصفُ؟» فتكون خبراً مقدماً.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/و."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/و",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/و.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-fronting-ma-yumsik-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير",
+      "question": "قال تعالى: «وما يمسك فلا مرسل له من بعده وهو العزيز الحكيم». ما نوع المتقدم؟ وما حكم تقديمه والسبب؟",
+      "answer": "المتقدم: «ما»، اسم موصول في محل نصب مفعول به مقدم وجوباً؛ لأنه من الألفاظ التي لها الصدارة في الكلام.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س2/أ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س2/أ/1",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س2/أ/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-la-mursal-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا النافية للجنس",
+      "question": "في قوله تعالى: «وما يمسك فلا مرسل له من بعده»، ما نوع «لا»؟ وأعرب «مرسل».",
+      "answer": "«لا» نافية للجنس، تعمل عمل «إنّ». «مرسلَ»: اسم لا مبني على الفتح في محل نصب لأنه مفرد، وخبرها محذوف تقديره «موجود».",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س2/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س2/أ/2",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س2/أ/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-anḍar-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب",
+      "question": "قال الشاعر: «ما أنضرَ الروضَ إبّان الربيع وقد سقاه ماء الغوادي فهو ريّان». استخرج التعجب، وبيّن نوعه وصيغته، ثم أعرب «ما».",
+      "answer": "التعجب: «ما أنضرَ الروضَ». نوعه قياسي، وصيغته «ما أفعلَه». «ما»: تعجبية تامة مبنية على السكون في محل رفع مبتدأ، وجملة «أنضر الروض» في محل رفع خبرها.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س2/ب/أولاً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-yufham-2023-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب من الفعل المبني للمجهول",
+      "question": "تعجّب قياسياً وبصيغتي التعجب من جملة «يُفهَمُ الدرسُ».",
+      "answer": "«ما أجملَ أن يُفهَمَ الدرسُ!» و«أجمِلْ بأن يُفهَمَ الدرسُ!». التعجب غير مباشر؛ لأن الفعل مبني للمجهول، فنستخدم فعلاً مساعداً مستوفياً للشروط ثم مصدراً مؤولاً.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س3/ج/3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س3/ج/3",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س3/ج/3.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-literature-ihyaa-2023-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الإحياء",
+      "question": "اكتب عن نشوء مدرسة الإحياء.",
+      "answer": "نشأت مدرسة الإحياء في أواخر القرن التاسع عشر ومطلع القرن العشرين كردّ فعل على الضعف والجمود اللذين أصابا الشعر العربي. وماثلت النزعة الكلاسيكية الغربية، ودعت إلى إحياء التراث الشعري العربي ومحاكاة نماذجه القديمة منذ العصر الجاهلي حتى العباسي، مع المحافظة على عمود الشعر العربي. ومن أبرز روادها محمود سامي البارودي، وأحمد شوقي، وحافظ إبراهيم.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س4/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.scribd.com/document/821494784/كتاب-المصدر-في-الادب-٢٠٢٥",
+      "answerSource": "https://www.scribd.com/document/821494784/كتاب-المصدر-في-الادب-٢٠٢٥",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س4/ج/1",
+          "track": "العلمي",
+          "source": "https://www.scribd.com/document/821494784/كتاب-المصدر-في-الادب-٢٠٢٥",
+          "answerSource": "https://www.scribd.com/document/821494784/كتاب-المصدر-في-الادب-٢٠٢٥",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س4/ج/1.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-muhajir-groups-2023-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر",
+      "question": "ممّ تتألف مدرسة المهجر؟ وإلامَ انقسم شعراؤها؟ وضّح ذلك.",
+      "answer": "تتألف مدرسة المهجر من شعراء المهجر الشمالي والجنوبي. انقسم شعراؤها إلى الرابطة القلمية في أمريكا الشمالية، ومن أبرز أعلامها جبران خليل جبران؛ والعصبة الأندلسية في أمريكا الجنوبية، ومن أبرز أعلامها ميشيل معلوف.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س5/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س5/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س5/ب/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-sayyab-grief-2023-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر / السياب",
+      "question": "علّل: اتسمت قصيدة السياب بملامح الحزن.",
+      "answer": "لأنه رسم صورة للمجتمع العراقي بطبقاته وفئاته الاجتماعية، وحاول تصوير التفاوت الطبقي بين الناس بنبرة من الحزن والأسى.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س6/ب/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س6/ب/2",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س6/ب/2.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-nfy-ma-kafar-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النفي",
+      "question": "قال تعالى: «وما كفر سليمان ولكن الشياطين كفروا». دلّ على أداة النفي، وبيّن نوعها مع ذكر السبب.",
+      "answer": "أداة النفي: «ما»، وهي نافية غير عاملة؛ لأنها دخلت على فعل ماضٍ هو «كفر»، فلم تؤثر في إعرابه.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س1/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س1/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-tawkeed-kull-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد",
+      "question": "قال رسول الله ﷺ: «كل بني آدم خطّاء، وخير الخطّائين التوابون». علّل عدم إفادة «كل» التوكيد، وكيف تجعلها توكيداً معنوياً؟",
+      "answer": "«كل» في «كل بني آدم» لا تفيد التوكيد؛ لأنها لم تسبق بمؤكَّد، بل وقعت مبتدأً مضافاً. لجعلها توكيداً معنوياً نقول: «بنو آدم كلُّهم خطّاؤون»، فتكون «كلهم» توكيداً معنوياً تابعاً للمؤكَّد.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س1/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-laysa-maakhooth-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال الفرزدق: «ولستُ بمأخوذٍ بلغوٍ تقوله إذا لم تعمد عاقدات العزائم». استخرج الفعل الذي أفاد النفي، ودلّ على معموليْه.",
+      "answer": "الفعل الذي أفاد النفي: «ليس» في «لست». التاء ضمير متصل في محل رفع اسم ليس، وخبرها «بمأخوذ»؛ الباء زائدة، و«مأخوذ» مجرور لفظاً منصوب محلاً خبر ليس.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س1/د."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س1/د.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-tawkeed-huwa-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد اللفظي",
+      "question": "قال تعالى: «واستكبر هو وجنوده في الأرض بغير الحق». ما نوع اللفظ المكرر؟",
+      "answer": "«هو» ضمير منفصل جاء توكيداً لفظياً للضمير المستتر في الفعل «استكبر»، لتقوية المعنى وتوضيحه.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س2/أ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س2/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س2/أ/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-la-yurjaoon-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النفي",
+      "question": "في قوله تعالى: «وظنوا أنهم إلينا لا يرجعون»، ما نوع «لا»؟ ولماذا؟",
+      "answer": "«لا» نافية غير عاملة؛ لأنها دخلت على الفعل المضارع «يرجعون» ولم تجزمه، فبقي مرفوعاً بثبوت النون.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س2/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س2/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س2/أ/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-nfy-lam-naj3al-2023-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لم",
+      "question": "في قوله تعالى: «يا زكريا إنا نبشرك بغلام اسمه يحيى لم نجعل له من قبل سمياً»، ما الأثر الإعرابي والمعنوي لأداة النفي؟",
+      "answer": "«لم» حرف نفي وجزم وقلب؛ تجزم الفعل المضارع «نجعل» بالسكون، وتقلب زمنه إلى الماضي، فتنفي حصول الفعل في الزمن الماضي.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س3/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س3/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س3/أ/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-sayyab-balance-2023-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر / السياب",
+      "question": "استطاع السياب الموازنة الخلاقة بين منحنيين أدبيين؛ ما هما؟ وماذا يظهر فيهما؟",
+      "answer": "هما منحى «الفن للفن» ومنحى «الفن للمجتمع». وتظهر القصيدة الواقع الاجتماعي، وتعبّر عن إرادة الناس في الانعتاق من الظلم والاستغلال الطبقي، مع الارتقاء بشعور القارئ ودفعه إلى التأمل.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س6/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=13",
+      "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=13",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س6/ج/1",
+          "track": "العلمي",
+          "source": "https://www.stadiraq.com/PDF/1749363508.pdf#page=13",
+          "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=13",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س6/ج/1.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-tolerance-2023-applied",
+      "subject": "arabic",
+      "concept": "الإنشاء — العفو والتسامح",
+      "question": "اكتب موضوعاً عن العفو والتسامح بوصفهما طريقاً للعيش بسلام وأمان.",
+      "answer": "العفو والتسامح من أسمى الأخلاق التي دعا إليها الإسلام، فبهما تهدأ النفوس وتزول الأحقاد وتستقيم العلاقات بين الناس. وقد أمرنا الله تعالى بالعفو والصفح، وجعل كظم الغيظ والعفو عن الناس من صفات المحسنين.\n\nفالإنسان لا يخلو من الخطأ، وإذا قابلنا كل إساءة بإساءة اتسعت الخصومات وتفككت الروابط. أما العفو فيمنح المخطئ فرصة للإصلاح، ويزرع المحبة والثقة، ويجعل المجتمع أكثر أمناً وتماسكاً. ولا يعني التسامح قبول الظلم أو التنازل عن الحقوق، بل يعني معالجة الخلاف بالحكمة والعدل من دون حقد أو انتقام.\n\nلذلك علينا أن نعفو عند المقدرة، ونعتذر إذا أخطأنا، ونحسن التعامل مع الآخرين. فالعفو قوة في النفس، والتسامح طريق إلى السلام، وبهما يعيش الناس بكرامة وأمان.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي، س7/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — التطبيقي، س7/2.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-tawkeed-hayaa-2023-r3",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد / القصر",
+      "question": "قال رسول الله ﷺ: «الحياء لا يأتي إلا بخير». دلّ على التوكيد، وبيّن طريقته ونوعه.",
+      "answer": "التوكيد في أسلوب القصر «لا يأتي إلا بخير»؛ طريقته النفي والاستثناء، وهو توكيد معنوي يقصر الخير على الحياء في هذا السياق.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الثالث، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الثالث، س1/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-madh-samt-2023-r3",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم",
+      "question": "«نعم العونُ الصمتُ في مواطن كثيرة، وإن كنت فصيحاً». ما نوع فاعل فعل المدح؟ وما إعراب المخصوص؟",
+      "answer": "«نعم» فعل ماضٍ جامد للمدح، وفاعلها «العونُ» اسم معرف بـ«أل». المخصوص بالمدح «الصمتُ»، ويُعرب مبتدأ مؤخراً مرفوعاً، والجملة الفعلية «نعم العون» في محل رفع خبر مقدم.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الثالث، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث، س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الثالث، س1/ج.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-nafy-khansa-2023-r3",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / النفي الصريح",
+      "question": "قالت الخنساء: «أيا صخرُ هل يغني البكاء أو الأسى على ميت بالقبر أصبح ثاوياً». اجعل النفي الضمني نفياً ظاهراً بأداة تنفي الفعل في الماضي، ثم الحاضر، ثم المستقبل.",
+      "answer": "الماضي: «ما أغنى البكاءُ أو الأسى على ميتٍ». الحاضر: «لا يُغني البكاءُ أو الأسى على ميتٍ». المستقبل: «لن يُغني البكاءُ أو الأسى على ميتٍ». استُعملت «ما» لنفي الماضي، و«لا» لنفي الحاضر، و«لن» لنفي المستقبل.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الثالث، س3/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث، س3/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الثالث، س3/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-madh-hubda-2023-r3",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم",
+      "question": "«حبّذا مساعدةُ الآخرين». استبدل فعل المدح بفعل آخر يناظره.",
+      "answer": "«نِعْمَ الخُلُقُ مساعدةُ الآخرين». استُبدل فعل المدح «حبّ» بالفعل «نعم»، مع المحافظة على معنى المدح.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الثالث، س3/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث، س3/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الثالث، س3/ج/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-repeat-verb-2023-r1-alt",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد اللفظي",
+      "question": "في المثالين «قرأَ قرأَ المجتهدُ» و«اقرأْ اقرأْ يا مجتهدُ»، بيّن الاختلاف بين الجملتين مع ذكر السبب.",
+      "answer": "في المثال الأول تكرّر الفعل الماضي «قرأ» توكيداً لفظياً. وفي المثال الثاني تكرّر فعل الأمر «اقرأ» توكيداً لفظياً أيضاً؛ والاختلاف في نوع الفعل: ماضٍ في الأول وأمر في الثاني.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي — أرشيف وزاري 2023",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/ز — صيغة بديلة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/ز — صيغة بديلة",
+          "track": "العلمي",
+          "source": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "answerSource": "https://www.albyatii.com/2023/06/%20%2023.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2023 الدور الأول — الإحيائي، س1/ز — صيغة بديلة.",
+      "questionType": "grammar"
     }
   ],
   "syllabusUpdate": {
