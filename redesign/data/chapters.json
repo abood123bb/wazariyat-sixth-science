@@ -71,7 +71,7 @@
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 80,
+          "questionCount": 84,
           "diagramCount": 0
         },
         {
@@ -85,7 +85,7 @@
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 39,
+          "questionCount": 41,
           "diagramCount": 0
         },
         {
@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 24,
+          "questionCount": 26,
           "diagramCount": 0
         }
       ]
@@ -1484,6 +1484,14 @@
     "arabic-taajjub-ahlam-2019-pre": "ch6",
     "arabic-madh-ma-tuf3al-2019-pre": "ch7",
     "arabic-istithna-zor-2019-pre": "ch2",
-    "arabic-negation-lam-tarkab-2019-pre": "ch2"
+    "arabic-negation-lam-tarkab-2019-pre": "ch2",
+    "arabic-qasr-inn-kull-2018-r1": "ch4",
+    "arabic-ma-baaudah-2018-r1": "ch2",
+    "arabic-istithna-fariqan-2018-r2": "ch2",
+    "arabic-la-yahillu-2018-r2": "ch2",
+    "arabic-jawahiri-ya-dijla-2018-r1": "ch2",
+    "arabic-freeverse-meter-2018-r2": "ch4",
+    "arabic-writing-science-religion-2018": "writing",
+    "arabic-writing-youth-2018": "writing"
   }
 }
