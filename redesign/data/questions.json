@@ -38374,6 +38374,72 @@
       "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/ز.",
       "questionType": "grammar",
       "verificationNote": "السؤال من أرشيف 2025؛ الإجابة تطبق وجوب تقديم الخبر على المبتدأ النكرة غير المختصة."
+    },
+    {
+      "id": "arabic-fronting-kulli-shayin-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "قال رسول الله (ص): «لكل شيء دعامة، ودعامة المؤمن عقله». عيّن المتقدم، وبيّن حكم تقديمه والسبب.",
+      "answer": "المتقدم: شبه الجملة «لكل شيء» (الجار والمجرور)، وهو خبر مقدّم وجوباً، و«دعامةٌ» مبتدأ مؤخّر؛ لأن المبتدأ نكرة غير مخصّصة، ولا مسوّغ للابتداء بها، فتقدّم الخبر شبه الجملة عليها.",
+      "answerType": "حل تعليمي مراجع وفق قاعدة التقديم والتأخير؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الأول — س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س1/ب.",
+      "questionType": "grammar",
+      "verificationNote": "التمييز بين الخبر شبه الجملة والمبتدأ النكرة وفق قاعدة وجوب تقديم الخبر إذا كان المبتدأ نكرة غير مخصصة."
+    },
+    {
+      "id": "arabic-min-zayida-ma-kana-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / حرف الجر الزائد (من)",
+      "question": "قال تعالى: ﴿وَمَا كَانَ لَنَا عَلَيْكُم مِّن سُلْطَانٍ﴾. استخرج الحرف الزائد في النص الكريم، وبيّن شروط زيادته.",
+      "answer": "الحرف الزائد: «مِنْ» في قوله «مِنْ سلطان». زائدة لتوكيد النفي، و«سلطانٍ» مجرور لفظاً بـ«من» الزائدة، مرفوع محلاً على أنه اسم «كان» مؤخّر. ومن شروط زيادتها هنا: أن تسبق بنفي، وأن تدخل على نكرة.",
+      "answerType": "حل تعليمي مراجع وفق قاعدة حروف الجر الزائدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثالث — س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س1/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/أ.",
+      "questionType": "grammar",
+      "verificationNote": "الحرف الزائد «من» يجر الاسم لفظاً، ويكون الاسم في محل رفع اسم كان المؤخر؛ الزيادة للتوكيد لا تعني إلغاء الإعراب اللفظي."
     }
   ],
   "syllabusUpdate": {
