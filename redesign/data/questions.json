@@ -38421,7 +38421,7 @@
       "subject": "arabic",
       "concept": "القواعد — أسلوب لولا",
       "question": "قال المتنبي: «لولا العقولُ لكان أدنى ضيغمٍ أدنى إلى شرفٍ من الإنسان». أعرب «العقول» إعراباً مفصلاً.",
-      "answer": "«العقولُ»: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، وخبره محذوف وجوباً تقديره «موجود». و«لولا» حرف امتناع لوجود.",
+      "answer": "«العقولُ»: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، وخبره محذوف وجوباً تقديره «موجودة»؛ لأن «العقول» جمع غير عاقل، ويُعامل في المطابقة معاملة المفردة المؤنثة. و«لولا» حرف امتناع لوجود.",
       "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -38435,7 +38435,7 @@
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://apidspace.univ-oran1.dz/server/api/core/bitstreams/ad81b725-5b8c-400c-a888-79b0fc811d97/content#page=110",
       "appearances": [
         {
           "year": 2025,
