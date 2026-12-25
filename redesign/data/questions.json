@@ -41486,7 +41486,7 @@
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
         "yearRange": "2022–2022",
         "sourceName": "مدرّسي — أرشيف وزاري 2022",
@@ -41505,6 +41505,14 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الثاني — أسئلة خارج القطر، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ صيغة متكررة"
         }
       ],
       "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س1/ج."
@@ -43756,7 +43764,7 @@
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
         "yearRange": "2020–2020",
         "sourceName": "مدرّسي — أرشيف وزاري 2020",
@@ -43775,6 +43783,14 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول، 1/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ صيغة متكررة"
         }
       ],
       "frequencyNote": "ظهور واحد موثق: 2020 الدور الثالث، س2/أ/2."
@@ -45682,6 +45698,567 @@
       ],
       "frequencyNote": "ظهور واحد موثق: الدور الثاني، س7/2.",
       "questionType": "writing"
+    },
+    {
+      "id": "arabic-min-ayn-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / من أين",
+      "question": "قال الشاعر: «ولولا سبيلٌ سنّها الشعرُ ما درى بغاةُ العلا من أين تؤتى المكارم». أعرب اسم الاستفهام، ثم استبدل الأداة بأخرى تؤدي معناها.",
+      "answer": "«أين» اسم استفهام مبني على الفتح في محل جر بحرف الجر «من». ويمكن استبدال «من أين» بـ«أنّى» لأنها تأتي بمعنى «من أين»: «أنّى تؤتى المكارم؟».",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ayyu-qasida-2014-r3",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أيّ",
+      "question": "«أيُّ قصيدةٍ أنشدتَ؟» و«أيُّ قصيدةٍ أنشدتَها؟». كيف تضبط حركة «أي» في الحالتين؟ ولماذا؟",
+      "answer": "في «أيَّ قصيدةٍ أنشدتَ؟» تكون «أيَّ» مفعولاً به مقدماً منصوباً؛ لأن الفعل «أنشدت» لم يستوف مفعوله. وفي «أيُّ قصيدةٍ أنشدتَها؟» تكون «أيُّ» مبتدأ مرفوعاً؛ لأن الفعل استوفى مفعوله بالضمير «ها»، والجملة الفعلية خبر المبتدأ.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثالث، 3/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث، 3/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثالث، 3/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ayina-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أيّ",
+      "question": "قال تعالى: «ولتعلمنَّ أينا أشدُّ عذاباً وأبقى». أعرب اسم الاستفهام «أيّ» معللاً.",
+      "answer": "«أيّ» اسم استفهام معرب مبتدأ مرفوع بالضمة، وهو مضاف، و«نا» ضمير في محل جر مضاف إليه، و«أشد» خبر مرفوع؛ لأنه تلاه اسم تفضيل يصلح خبراً.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ayyu-waqt-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أيّ",
+      "question": "قال الشاعر: «إذا لم تحاول في شبابك غايةً فيا ليت شعري أيَّ وقتٍ تحاول». ما إعراب «أي» موثقاً بالقاعدة؟",
+      "answer": "«أيَّ» اسم استفهام معرب في محل نصب ظرف زمان؛ لأنها أضيفت إلى «وقت» ودلت على الزمن الذي يقع فيه الفعل «تحاول».",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-kam-faris-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / كم",
+      "question": "قال الشاعر: «كم بين حيطانها من فارسٍ بطل». اجعل «كم» الخبرية استفهامية، واختر لها تمييزاً مناسباً، ثم أعربها.",
+      "answer": "«كم فارساً بين حيطانها؟». «كم» اسم استفهام مبني على السكون في محل رفع مبتدأ، و«فارساً» تمييز منصوب، وشبه الجملة «بين حيطانها» خبر.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-hamza-aftal-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / الهمزة وأم",
+      "question": "قال تعالى: «أفطال عليكم العهد أم أردتم أن تحل عليكم غضبٌ من ربكم فأخلفتم موعدي». ما خصائص همزة الاستفهام الواردة؟",
+      "answer": "الهمزة للاستفهام التصوري؛ لاقترانها بـ«أم» المتصلة التي تطلب تعيين أحد الأمرين. ومن خصائصها الصدارة، وأنها تدخل على الجملة الاسمية والفعلية وعلى الإثبات والنفي، وتأتي للتصور والتصديق، بخلاف «هل» التي لا تستعمل مع «أم» المتصلة.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-hamza-kayfa-asghi-2014-r3",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / حذف الهمزة",
+      "question": "قال الشاعر: «كيف أُصغي لعاذلٍ لستُ أدري خطأً قال في الهوى أم صواباً». دلّ على خصيصة من خصائص الهمزة، ثم بيّن نوع الاستفهام.",
+      "answer": "همزة الاستفهام محذوفة للتخفيف لدلالة «أم» المتصلة عليها، والتقدير: «أخطأً قال في الهوى أم صواباً؟». والاستفهام تصوري؛ لأنه يطلب تعيين أحد الأمرين.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثالث، 3/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث، 3/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثالث، 3/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lat-saa3at-sabr-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لات",
+      "question": "قال الشاعر: «إن غاب طيفك عني فلات ساعةَ صبرٍ». هناك حذف في النص؛ قدّر المحذوف واذكر حكم حذفه.",
+      "answer": "المحذوف اسم «لات»، وتقديره «الحين» أو «الوقت»، والتقدير: «فلات الحينَ ساعةَ صبرٍ». يكثر حذف اسم «لات» مع بقاء خبرها، و«ساعة» خبرها منصوب.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-la-darra-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا الزائدة",
+      "question": "قال تعالى: «قل لا أملك لنفسي نفعاً ولا ضراً إلا ما شاء الله». ما نوع «لا» في «ولا ضراً»؟",
+      "answer": "«لا» الثانية زائدة لتوكيد النفي؛ لأنها سبقت بنفي «لا أملك»، ودخلت بين المعطوفين لتقوية النفي، و«ضراً» معطوف على «نفعاً» منصوب.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-la-mawji3at-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا الزائدة",
+      "question": "قال الشاعر: «وما كنت أدري قبل عزة ما البكا ولا موجعات القلب حتى تولّت». ما نوع «لا»؟ وما إعراب ما دخلت عليه؟",
+      "answer": "«لا» زائدة لتوكيد النفي؛ لأنها وقعت بعد أداة نفي «ما». «موجعات» معطوف على «البكا» في محل نصب مفعول به للفعل «أدري»، و«القلب» مضاف إليه.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-laysa-hayrat-2014-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال الشاعر: «أليس فيك من العشاق حيرتُهم فكيف لا يفهم العشاق نجواك؟». دلّ على معمولي «ليس».",
+      "answer": "«فيك»: شبه جملة خبر «ليس» مقدم. «حيرتُهم»: اسم «ليس» مؤخر مرفوع، وهو مضاف، و«هم» ضمير في محل جر بالإضافة.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 1/2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الأول، 1/2014",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 1/2014.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ma-nafy-emphasis-2015-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / توكيد ما",
+      "question": "قال الشاعر: «وما كنت أدري قبل عزة ما البكا ولا موجعات القلب حتى تولّت». كيف تؤكد نفي «ما» بصيغتين مختلفتين؟",
+      "answer": "يمكن توكيد النفي بإضافة ما يفيد الاستغراق: «ما كنت أدري قطُّ...» أو «ما كنت أدري أبداً...»، كما يمكن توكيده بالقسم: «والله ما كنت أدري...». «ما» نافية غير عاملة لدخولها على الفعل الماضي «كنت».",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الأول، 2/2015."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، 2/2015.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lam-juhud-asjad-2015-r2",
+      "subject": "arabic",
+      "concept": "القواعد — لام الجحود",
+      "question": "قال تعالى: «قال لم أكن لأسجدَ لبشرٍ خلقته من صلصال من حمإ مسنون». ما الذي أفادته اللام في «لأسجد»؟ وما إعراب الفعل بعدها؟",
+      "answer": "اللام في «لأسجد» لام الجحود؛ لأنها سبقت بكون منفي «لم أكن». أفادت توكيد النفي. «أسجد» فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود، وعلامة نصبه الفتحة.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثاني، 2/2015."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، 2/2015.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ma-ahad-hay-2015-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الحجازية",
+      "question": "قال الشاعر: «وما أحدٌ حيٌّ وإن عاش سالماً بأخلدَ ممن غيّبته المقابر». ما نوع «ما»؟ وما أثرها في الجملة؟",
+      "answer": "«ما» حجازية عاملة عمل «ليس»؛ تنفي اتصاف أحد بالحياة الخالدة. «أحدٌ» اسمها مرفوع، و«حيٌّ» خبرها مرفوع، و«إن عاش سالماً» جملة اعتراضية.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثاني، 2/2015."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، 2/2015.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ma-hum-minkum-2015-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الحجازية",
+      "question": "قال تعالى: «وتحلفون بالله إنهم لمنكم وما هم منكم ولكنهم قوم يفرقون». ما الأثر الإعرابي والمعنوي لأداة النفي؟",
+      "answer": "«ما» حجازية عاملة عمل «ليس»، تنفي نسبتهم إلى المؤمنين. «هم» ضمير منفصل في محل رفع اسمها، و«منكم» شبه جملة في محل نصب خبرها.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثاني، 2/2015."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، 2/2015.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ma-lilsani3a-2015-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما",
+      "question": "قال الشاعر: «فما للصنيعة مذهبٌ عنه ولا شأن لي بغيره». ما نوع «ما»؟ ولماذا؟",
+      "answer": "«ما» نافية حجازية عاملة عمل «ليس»؛ لأنها دخلت على جملة اسمية. «مذهبٌ» اسمها مؤخر مرفوع، وشبه الجملة «للصنيعة» خبرها مقدم، و«عنه» متعلق بـ«مذهب».",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثاني، 2/2015."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، 2/2015.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-hamza-ain-ta3jab-2015-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / خصائص الهمزة",
+      "question": "قال تعالى: «وإن تعجب فعجبٌ قولهم أإذا كنا تراباً أئنا لفي خلق جديد». دلّ على خصيصة انفردت بها الهمزة دون «هل».",
+      "answer": "من خصائص الهمزة التي لا تشاركها فيها «هل» تكرارها في الاستفهام الواحد؛ فقد تكررت في «أإذا كنا تراباً أئنا لفي خلق جديد»، وهي للاستفهام الإنكاري.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "سوتر — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://www.sotor.app/index.php/mq/16",
+        "basis": "ظهور واحد موثق: الدور الثاني، 2/2015."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.sotor.app/index.php/mq/16",
+      "answerSource": "https://www.sotor.app/index.php/mq/16",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني، 2/2015",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/index.php/mq/16",
+          "answerSource": "https://www.sotor.app/index.php/mq/16",
+          "sourceType": "بنك أسئلة وزارية؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، 2/2015.",
+      "questionType": "grammar"
     }
   ],
   "syllabusUpdate": {
