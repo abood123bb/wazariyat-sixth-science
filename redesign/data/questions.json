@@ -44102,6 +44102,592 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2020 الدور الثالث، س7/2.",
       "questionType": "writing"
+    },
+    {
+      "id": "arabic-laysa-qalbi-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال الشاعر: «طال البعاد وقلبي ليس يحتمل / ما عاد لي في الهوى من بعدكم أمل». دلّ على معمولي «ليس»، ثم أكّد نفيها.",
+      "answer": "اسم «ليس» ضمير مستتر تقديره «هو» يعود على «قلبي»، وخبرها الجملة الفعلية «يحتمل». ويؤكَّد النفي بزيادة الباء في الخبر عند إعادة الصياغة: «ليس قلبي بقادرٍ على الاحتمال».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س1/ب",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س1/ب."
+    },
+    {
+      "id": "arabic-istithna-siwa-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستثناء",
+      "question": "«لا شيء يستحق الانتظار سوى مواعيد الصلاة». بيّن حكم الاستثناء وأعرب «سوى».",
+      "answer": "الاستثناء تام منفي متصل؛ يجوز في المستثنى النصب على الاستثناء أو الإتباع على البدلية. «سوى»: مستثنى منصوب بفتحة مقدرة على الألف، وهو مضاف، و«مواعيد» مضاف إليه مجرور.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س1/هـ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س1/هـ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س1/هـ."
+    },
+    {
+      "id": "arabic-taajjub-kan-ataybah-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب من الفعل الناقص",
+      "question": "قال الشاعر: «سقياً لدهرٍ مضى ما كان أطيبه». استخرج التعجب، وبيّن نوعه وصيغته.",
+      "answer": "التعجب في «ما كان أطيبه». وهو تعجب قياسي غير مباشر؛ لأن «كان» فعل ناقص لا يصاغ منه التعجب مباشرة، وجاء على صيغة «ما أفعل» باستعمال الفعل المساعد «أطيب».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س1/و."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س1/و",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س1/و."
+    },
+    {
+      "id": "arabic-ma-yatmaloon-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الموصولة",
+      "question": "قال تعالى: «قل يا أهل الكتاب لم تكفرون بآيات الله والله شهيد على ما تعملون». ما نوع «ما» الواردة في النص؟",
+      "answer": "«ما» في «ما تعملون» اسم موصول مبني على السكون في محل جر بحرف الجر «على»، وصلته جملة «تعملون»، والعائد ضمير محذوف تقديره «به».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س2/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س2/أ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س2/أ."
+    },
+    {
+      "id": "arabic-madh-jannah-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم",
+      "question": "قال الشاعر: «نِعْمَتْ جزاءُ المتقين الجنةُ دارُ الأماني والمُنى والمِنّة». امدح ما أثنى عليه الشاعر بطريقة أخرى، ثم أعرب المخصوص بالمدح بعد الاستبدال.",
+      "answer": "«حبّذا الجنةُ جزاءً للمتقين». «حبّ»: فعل ماضٍ جامد للمدح، و«ذا» اسم إشارة في محل رفع فاعل، و«الجنةُ» مخصوص بالمدح مبتدأ مؤخر مرفوع، وجملة «حبذا» في محل رفع خبره.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س2/ب/أولاً."
+    },
+    {
+      "id": "arabic-ma-tanfiqun-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما العاملة والمهملة",
+      "question": "أوضح الفرق في إعراب «ما» في قوله تعالى: «وما تنفقون إلا ابتغاء وجه الله» وقوله: «وما لأحد عنده من نعمة تجزى إلا ابتغاء وجه ربه الأعلى»، معللاً.",
+      "answer": "في «وما تنفقون إلا ابتغاء وجه الله»: «ما» نافية مهملة؛ لأنها دخلت على الفعل المضارع. وفي «وما لأحد عنده من نعمة تجزى...»: «ما» نافية حجازية عاملة عمل «ليس»؛ «من نعمة» اسمها مؤخر مجرور لفظاً مرفوع محلاً، وشبه الجملة «لأحد عنده» خبرها مقدم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س2/ج/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س2/ج/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س2/ج/أولاً."
+    },
+    {
+      "id": "arabic-ma-khatbukun-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / ما",
+      "question": "قال تعالى: «قال ما خطبكن إذ راودتن يوسف عن نفسه». ما إعراب اسم الاستفهام الوارد في النص؟ علّل.",
+      "answer": "«ما»: اسم استفهام مبني على السكون في محل رفع مبتدأ، و«خطبكن» خبر مرفوع وهو مضاف، والكاف ضمير في محل جر بالإضافة؛ لأن اسم الاستفهام تلاه اسم معرفة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س3/أ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س3/أ/1",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س3/أ/1."
+    },
+    {
+      "id": "arabic-nafy-min-suu-2019-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / من الزائدة",
+      "question": "في قوله تعالى: «ما علمنا عليه من سوء»، استخرج أسلوب النفي، وبيّن أثر «من» إعرابياً ومعنوياً.",
+      "answer": "«ما» نافية غير عاملة؛ لأنها دخلت على الفعل الماضي «علمنا». «من» حرف جر زائد لتوكيد النفي، و«سوء» مجرور لفظاً منصوب محلاً مفعول به للفعل «علمنا».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س3/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س3/أ/2",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س3/أ/2."
+    },
+    {
+      "id": "arabic-mustafa-jamal-baghdad-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مصطفى جمال الدين",
+      "question": "للمصطفى جمال الدين قصيدة في منهجك المقرر؛ ما عنوانها؟ وما مناسبتها؟ وبم امتاز شعره؟",
+      "answer": "عنوان القصيدة «بغداد»، وهي تحية إلى المدينة الخالدة في عيدها الألفي. امتاز شعره بجودة الصياغة، ورصانة الأسلوب، وجمال الصورة، وطواعية المفردات الشعرية بين يديه، وما يوشّيها به من سحر البيان وروعة البديع.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س4/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://www.scribd.com/document/587223712/البصمة-المركزة-حيدر-سعدي",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س4/أ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://www.scribd.com/document/587223712/البصمة-المركزة-حيدر-سعدي",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س4/أ.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-khitaba-renaissance-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فن الخطابة",
+      "question": "بلغت الخطابة ذروتها في عصر النهضة الحديثة؛ وضّح ذلك.",
+      "answer": "بلغت الخطابة ذروتها لما شهدته الحياة من نهضة سياسية واجتماعية وفكرية، وظهور الحركات الوطنية والقضايا العامة التي احتاجت إلى خطاب مؤثر يوقظ الوعي ويعبّئ الرأي العام، فضلاً عن انتشار الصحافة والمنابر والتعليم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س4/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س4/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س4/ب/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-literature-tadween-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الأدب في عصر التدوين",
+      "question": "ما حال الأدب في عصر التدوين؟ وفيما تمثل أثر ذلك؟",
+      "answer": "اتجه الأدب في عصر التدوين إلى جمع الشعر والرواية وحفظهما وتصنيفهما، فبرزت حركة التدوين والتأليف وجمع اللغة والأخبار. وتمثل أثر ذلك في حفظ التراث العربي ونقله للأجيال، وظهور المصنفات والمعاجم، مع غلبة الجمع والرواية على الابتكار في بعض جوانبه.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س4/ب/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س4/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س4/ب/ثانياً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-fadwa-homeland-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فدوى طوقان",
+      "question": "كيف كان خطاب فدوى طوقان لوطنها؟ وما الملامح التي تجسده؟",
+      "answer": "خاطبت فدوى طوقان وطنها خطاباً مباشراً هادئاً، وحثّته على الصبر واستعمال القوى العقلية التي تكشف أن الحال لا يدوم وأن الظروف تتغير لصالح الخير. وغلب على قصيدتها حب الوطن، وابتعد أسلوبها عن التقرير والحماسة الداعية إلى القتال، وجاءت معانيها إنسانية مؤثرة قريبة من النثرية.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س4/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://www.scribd.com/document/624429755/الميسر-في-الادب-والنصوص-السادس-العلمي",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س4/ج/1",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://www.scribd.com/document/624429755/الميسر-في-الادب-والنصوص-السادس-العلمي",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س4/ج/1.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-vocab-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المفردات",
+      "question": "ما المدلول اللغوي للمفردات الآتية؟ (لثلاث فقط): القَدّ، الذات، الجور.",
+      "answer": "القَدّ: القوام أو تناسق القامة. الذات: النفس أو حقيقة الشيء. الجور: الظلم والميل عن الحق.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س5/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س5/أ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س5/أ.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-khudair-war-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محمد خضير",
+      "question": "تناول القاص محمد خضير الحرب في قصصه، ولاسيما في مجموعاته القصصية الثلاث الأولى. ما الآثار التي تركتها الحرب على الواقع؟",
+      "answer": "تركت الحرب آثاراً مدمرة في الواقع الإنساني والاجتماعي؛ فقد خلفت الخوف والفقد والتشرد والخراب، وأصابت الإنسان بآثار نفسية عميقة، ومزقت العلاقات وأضعفت الإحساس بالأمان والاستقرار.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س5/ج/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س5/ج/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س5/ج/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-plot-peak-ending-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الرواية / الحبكة",
+      "question": "ما المراد بـ«الذروة» و«الخاتمة» وفق دراستك لعناصر الحبكة في الرواية؟",
+      "answer": "الذروة: أعلى نقطة يصل إليها الصراع في الأحداث، حيث تبلغ العقدة أشد توترها. الخاتمة: المرحلة التي ينتهي فيها الصراع وتنكشف النتائج ويُحسم مصير الشخصيات والأحداث.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س5/ج/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س5/ج/ثانياً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س5/ج/ثانياً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-mahjar-north-south-2019-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر",
+      "question": "بم اختلفت جماعة المهجر الشمالي عن جماعة المهجر الجنوبي في موضوع التحرر والثورة؟",
+      "answer": "كانت جماعة المهجر الشمالي أكثر تحرراً وثورة على التقاليد الأدبية والقيود القديمة، ودعت إلى التجديد في الموضوع والشكل. أما جماعة المهجر الجنوبي فكانت أكثر اعتدالاً ومحافظة، ومالت إلى الأوزان والأشكال الموروثة مع الإفادة من التجديد.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س6/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س6/ب",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س6/ب.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-imam-ali-2019-r1",
+      "subject": "arabic",
+      "concept": "الإنشاء — الطموح والإرادة",
+      "question": "اكتب في أحد الموضوعين: «ما رام امرؤ شيئاً إلا وصل إليه أو دونه».",
+      "answer": "الإرادة والطموح أساس بلوغ الأهداف؛ فالإنسان لا يصل إلى غايته بالتمني، بل بالتخطيط والعمل والصبر. وكل نجاح يبدأ بفكرة يؤمن بها صاحبها، ثم يحولها إلى واقع بالاجتهاد ومواجهة العقبات.\n\nوقد يواجه الإنسان في طريقه الفشل أو التأخير، لكن ذلك لا ينبغي أن يثنيه عن مواصلة السعي؛ فالتجربة تعلمه وتزيده خبرة. ومن يجعل هدفه واضحاً، وينظم وقته، ويستثمر قدراته، يقترب كل يوم من النجاح.\n\nلذلك علينا أن نثق بقدراتنا، وأن نبتعد عن الكسل واليأس، وأن نجعل العلم والعمل طريقاً لتحقيق الطموح. فما رام امرؤ أمراً بصدق وإصرار إلا بلغ غايته أو بذل جهده حتى آخر الطريق.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س7/1",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-writing-pen-2019-r1",
+      "subject": "arabic",
+      "concept": "الإنشاء — القلم والكتابة",
+      "question": "اكتب في أحد الموضوعين: «كفى قلمَ الكتّاب عزاً ورفعةً مدى الدهر أن الله أقسم بالقلم».",
+      "answer": "القلم أداة العلم والمعرفة، ووسيلة حفظ الأفكار ونقل التجارب بين الأجيال. به تُكتب العلوم وتُدوّن الحضارات، وتصل أخبار الماضي إلى الحاضر، ويستطيع الإنسان أن يعبّر عن رأيه ويشارك في بناء المجتمع.\n\nوقد عظّم الله شأن القلم حين أقسم به في قوله تعالى: «ن والقلم وما يسطرون». فالقلم ليس أداة للكتابة فحسب، بل مسؤولية وأمانة؛ إذ يمكن أن ينشر الحق والوعي، كما يمكن أن يسيء إذا استُعمل في الكذب والتضليل.\n\nلذلك ينبغي للكاتب أن يتحرى الصدق، وأن يجعل قلمه في خدمة العلم والإنسان، وأن يكتب ما ينفع الناس ويهذب الفكر. فبالقلم تحفظ الأمم تراثها، وتبني حاضرها، وترسم مستقبلها.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الأول، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول، س7/2",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س7/2.",
+      "questionType": "writing"
     }
   ],
   "syllabusUpdate": {
