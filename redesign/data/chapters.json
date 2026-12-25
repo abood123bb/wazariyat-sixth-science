@@ -64,14 +64,14 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 30,
+          "questionCount": 31,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 43,
+          "questionCount": 44,
           "diagramCount": 0
         },
         {
@@ -85,14 +85,14 @@
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 27,
+          "questionCount": 28,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس: فلسطين",
           "kind": "chapter",
-          "questionCount": 16,
+          "questionCount": 17,
           "diagramCount": 0
         },
         {
@@ -1350,6 +1350,10 @@
     "arabic-madh-samt-2023-r3": "ch7",
     "arabic-nafy-khansa-2023-r3": "ch2",
     "arabic-madh-hubda-2023-r3": "ch7",
-    "arabic-repeat-verb-2023-r1-alt": "ch4"
+    "arabic-repeat-verb-2023-r1-alt": "ch4",
+    "arabic-tawkeed-hum-walghawoon-2025-r1": "ch4",
+    "arabic-interrogative-ayyi-qalb-2025-r1": "ch1",
+    "arabic-laysa-siraa-2025-r1": "ch2",
+    "arabic-nida-samer-alhay-2025-r1": "ch5"
   }
 }
