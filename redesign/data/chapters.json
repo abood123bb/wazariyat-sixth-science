@@ -301,7 +301,7 @@
           "id": "ch1",
           "label": "الفصل الأول · الثرموداينمك",
           "kind": "chapter",
-          "questionCount": 14,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
@@ -1114,6 +1114,11 @@
     "chem-organic-propanal-butanoic-acid": "ch7",
     "chem-organic-ethyl-methanoate-hydrolysis": "ch7",
     "chem-organic-propanone-reduction": "ch7",
-    "chem-organic-carbon-halogen-polarity": "ch7"
+    "chem-organic-carbon-halogen-polarity": "ch7",
+    "chem-thermo-co-combustion-dh": "ch1",
+    "chem-thermo-acetylene-formation": "ch1",
+    "chem-thermo-acetic-combustion": "ch1",
+    "chem-thermo-nh4cl-spontaneous": "ch1",
+    "chem-thermo-vaporization-entropy": "ch1"
   }
 }
