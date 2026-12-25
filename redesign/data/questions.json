@@ -38296,34 +38296,34 @@
       "subject": "arabic",
       "concept": "القواعد — النفي / ما النافية",
       "question": "في قوله تعالى: «ما اتخذ صاحبةً ولا ولداً»، ما نوع «ما»؟ علّل.",
-      "answer": "«ما» نافية غير عاملة؛ لأنها دخلت على الفعل الماضي «اتخذ»، فلم تعمل عمل «ليس»، والفعل بعدها باقٍ على بنائه.",
-      "answerType": "حل تعليمي مع تعارض في بعض المصادر الثانوية؛ ليس جواباً رسمياً متاحاً للتحقق.",
+      "answer": "«ما» نافية لا عمل لها؛ لأنها دخلت على الفعل الماضي «اتخذ»، فنفت وقوع اتخاذ الصاحبة والولد. «اتخذ»: فعل ماضٍ مبني على الفتح، وفاعله ضمير مستتر تقديره هو. «صاحبةً»: مفعول به منصوب، و«لا» نافية لتوكيد النفي، و«ولداً» معطوف على «صاحبةً».",
+      "answerType": "حل نحوي موثق بمرجع إعراب القرآن الكريم؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 1,
         "yearsPresent": 1,
         "yearRange": "2025–2025",
-        "sourceName": "مدرّسي — أرشيف وزاري 2025",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "sourceName": "أرشيف ورقة 2025 + إعراب القرآن الكريم",
+        "sourceUrl": "https://ntallem.com/wp-content/uploads/2025/06/photo_2025-06-17_08-26-33.jpg",
         "basis": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/2."
       },
       "frequencyEligible": true,
-      "verified": false,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://ntallem.com/حل-اسئلة-اللغة-العربيةالعربي-الدور-ال/",
+      "verified": true,
+      "questionSource": "https://ntallem.com/wp-content/uploads/2025/06/photo_2025-06-17_08-26-33.jpg",
+      "answerSource": "https://app.turath.io/book/86?page=2531",
       "appearances": [
         {
           "year": 2025,
           "round": "الدور الأول — س2/أ/2",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+          "source": "https://ntallem.com/wp-content/uploads/2025/06/photo_2025-06-17_08-26-33.jpg",
+          "answerSource": "https://app.turath.io/book/86?page=2531",
+          "sourceType": "صورة ورقة وزارية؛ جواب مدعوم بمرجع إعراب القرآن الكريم"
         }
       ],
-      "frequencyNote": "ظهور وزاري واحد موثق: 2025 الدور الأول — س2/أ/2؛ صحة الإجابة النهائية معلّقة بسبب تعارض الحلول المنشورة.",
+      "frequencyNote": "ظهور وزاري واحد موثق: 2025 الدور الأول — س2/أ/2؛ «ما» نافية لا عمل لها.",
       "questionType": "grammar",
-      "verificationNote": "توجد إجابتان متعارضتان في مصادر المدرسين: مصدر يذكر أن «ما» نافية غير عاملة لدخولها على الماضي، ومصدر آخر يذكر أنها موصولة بمعنى «الذي». لم أجد في هذه المراجعة نسخة مفتوحة قابلة للفحص من مفتاح مركز الفحص تحسم الخلاف؛ لذلك لا أعتبر الجواب نهائياً حتى تُراجع صورة الإجابة الرسمية."
+      "verificationNote": "حُسم تعارض المصادر في 2026-12-25 بمراجعة إعراب الآية 3 من سورة الجن في «إعراب القرآن الكريم»؛ نصّ المرجع صراحةً على أن «ما» نافية لا عمل لها، وهو ما يوافق دخولها على الفعل الماضي «اتخذ». كما روجعت صورة ورقة الدور الأول 2025 للتأكد من نص السؤال وموضعه."
     },
     {
       "id": "arabic-lola-uqul-2025-r1",
