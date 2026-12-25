@@ -7302,7 +7302,7 @@
         "yearRange": "2024–2025",
         "sourceName": "مدرّسي / مصادر تعليمية",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
-        "basis": "ظهور واحد موثق في نسخة 2024 الدور الأول؛ بطاقة تدريبية وليست سؤالاً متكرراً."
+        "basis": "ظهوران موثقان في ورقتين مختلفتين: 2024 الدور الأول و2025 الدور الثالث."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -7317,14 +7317,14 @@
         },
         {
           "year": 2025,
-          "round": "الدور الأول — س4/ب/أولاً",
+          "round": "الدور الثالث — س4/ب/أولاً",
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/5-3",
           "sourceType": "مدرّسي — أرشيف وزاري ودرس فن السيرة"
         }
       ],
-      "frequencyNote": "ظهوران موثقان: 2024 الدور الأول و2025 الدور الأول.",
+      "frequencyNote": "ظهوران موثقان: 2024 الدور الأول و2025 الدور الثالث.",
       "questionType": "literature"
     },
     {
@@ -12426,45 +12426,12 @@
       "verificationNote": "تم اعتماد عنوان الترجمة كما ورد في شرح المنهج: «مواقع الأفلاك في وقائع تليماك»، مع اسم المترجم وسنة الظهور 1867م."
     },
     {
-      "id": "arabic-literature-jawahiri-style-2025",
-      "subject": "arabic",
-      "concept": "الأدب والنصوص — الجواهري",
-      "question": "ما أهم ما يميز شعر الجواهري؟ وكيف كانت لغته الشعرية؟",
-      "answer": "تميّز شعره بالجدّ في الموقف والانسياب العاطفي القوي، ويمنحه التدفق العاطفي قوة إيقاعية تناسب اندفاعاته الغاضبة. أما لغته الشعرية فغنية، يختار مفرداتها بعناية ويوظفها بعفوية من غير تكلف أو إقحام.",
-      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
-      "matchType": "single-appearance",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025",
-        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=8",
-      "appearances": [
-        {
-          "year": 2025,
-          "round": "الدور الأول — س5/ب/1",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-          "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=8",
-          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
-        }
-      ],
-      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
-      "questionType": "literature"
-    },
-    {
       "id": "arabic-literature-muwashshah-structure-2025",
       "subject": "arabic",
       "concept": "الأدب والنصوص — الموشحة",
       "question": "ممّ تتألف الموشحة؟",
-      "answer": "تتألف من مطلع وأدوار (مقاطع)، ويتكون كل دور من أغصان يجمعها وزن وقافية، ثم تُختتم بقفل يكون خاتمة الموشحة.",
-      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
+      "answer": "تتألف الموشحة من مطلع وأدوار وأقفال؛ ويتكوّن كل دور من أغصان، وتُختتم الموشحة بالخرجة.",
+      "answerType": "حل تعليمي مراجع وفق درس الموشحة؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "single-appearance",
       "reportedStats": {
         "questionCount": 1,
@@ -12485,39 +12452,6 @@
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "answerSource": "https://www.scribd.com/document/1077194723/الادب-والنصوص-سادس-اعدادي-1",
-          "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
-        }
-      ],
-      "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
-      "questionType": "literature"
-    },
-    {
-      "id": "arabic-literature-haboubi-muqla-2025",
-      "subject": "arabic",
-      "concept": "الأدب والنصوص — الموشحة",
-      "question": "«إنّ في خدّك روضاً شغفاً / مقلةَ الرائي وكفَّ المجتني». من قائل البيت؟ وما معنى مفردة «مقلة»؟",
-      "answer": "قائل البيت: محمد سعيد الحبوبي. ومعنى «مُقلة»: العين.",
-      "answerType": "حل تعليمي من مصدر ثانوي؛ ليس جواباً رسمياً من وزارة التربية",
-      "matchType": "single-appearance",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025",
-        "sourceName": "مدرّسي مع مراجعة مصدر تعليمي مستقل",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-        "basis": "ظهور واحد موثق في ورقة وزارية من سنة 2025"
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://www.albyatii.com/2025/06/الأجوبة-النموذجية-للغة-العربية-2025.html",
-      "appearances": [
-        {
-          "year": 2025,
-          "round": "الدور الأول — س6/ج/2",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-          "answerSource": "https://www.albyatii.com/2025/06/الأجوبة-النموذجية-للغة-العربية-2025.html",
           "sourceType": "question indexed by Mudarsi; answer checked against secondary educational source"
         }
       ],
@@ -37454,7 +37388,7 @@
       "subject": "arabic",
       "concept": "الأدب والنصوص — الجواهري / خصائص شعره ولغته",
       "question": "ما أهم ما يميّز شعر الجواهري؟ وكيف كانت لغته الشعرية؟",
-      "answer": "يمتاز شعر الجواهري بقوة المعاني وعمقها، وجزالة الألفاظ ومتانة السبك، والقدرة على التعبير عن قضايا الوطن والإنسان. وكانت لغته الشعرية فصيحة رصينة قوية، ذات موسيقى مؤثرة وصور واضحة.",
+      "answer": "تميّز شعر الجواهري بعمق المعاني وجزالة الألفاظ ومتانة السبك، وبقوة التعبير عن قضايا الوطن والإنسان. لغته الشعرية فصيحة رصينة قوية، تجمع بين ثراء المفردات والعفوية من غير تكلّف.",
       "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -37463,19 +37397,19 @@
         "yearRange": "2025–2026",
         "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-        "basis": "1 ظهور موثق ضمن 2014–2026."
+        "basis": "ظهوران موثقان: 2025 الدور الأول و2026 الدور الأول؛ بطاقة واحدة للسؤال المتكرر."
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
       "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-5",
       "appearances": [
         {
           "year": 2025,
-          "round": "الدور الأول — الأدب والنصوص/س5/ب/1",
+          "round": "الدور الأول — س5/ب/1",
           "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-5",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://www.stadiraq.com/PDF/1749363508.pdf#page=8",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         },
         {
@@ -37487,16 +37421,16 @@
           "sourceType": "مدرّسي — أرشيف وزاري وشرح درس الجواهري"
         }
       ],
-      "frequencyNote": "ظهوران موثقان: 2025 الدور الأول و2026 الدور الأول.",
+      "frequencyNote": "تكرر السؤال في 2025 الدور الأول و2026 الدور الأول.",
       "questionType": "literature",
       "verificationNote": "السؤال من أرشيف 2025؛ الجواب يلخص خصائص شعر الجواهري ولغته كما في الدرس."
     },
     {
       "id": "arabic-muwashshah-muqla-2025-r1",
       "subject": "arabic",
-      "concept": "الأدب والنصوص — الموشحة / أجزاؤها ومفرداتها",
-      "question": "ممّ تتألف الموشحة؟ وفي قول الشاعر: «إن في خدك روضاً شغفاً / مقلة الرائي وكف المجتني»، ما معنى «مقلة»؟",
-      "answer": "تتألف الموشحة من: المطلع، والأدوار، والأقفال، والخرجة. و«مُقلة» تعني العين، وتطلق على شحمتها التي تجمع السواد والبياض.",
+      "concept": "الأدب والنصوص — الموشحة / قائل البيت ومعنى مفردة مقلة",
+      "question": "قال الشاعر في موشحته: «إنّ في خدّك روضاً شغفاً / مقلةَ الرائي وكفَّ المجتني». من قائل البيت؟ وما معنى مفردة «مُقلة»؟",
+      "answer": "قائل البيت هو محمد سعيد الحبوبي. ومعنى «مُقلة»: العين، وتُطلق أيضاً على شحمتها التي تجمع السواد والبياض.",
       "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -37505,7 +37439,7 @@
         "yearRange": "2025–2025",
         "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-        "basis": "1 ظهور موثق ضمن 2014–2026."
+        "basis": "ظهور واحد موثق: 2025 الدور الأول — س6/ج/2."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -37521,7 +37455,7 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/2 و س6/ج/2.",
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س6/ج/2. سؤال «ممّ تتألف الموشحة؟» محفوظ في بطاقة مستقلة.",
       "questionType": "literature",
       "verificationNote": "السؤالان وردا في الدور الأول 2025؛ جُمِعا في بطاقة واحدة لأنهما من الموشحة نفسها."
     },
@@ -38406,6 +38340,336 @@
       "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/أ.",
       "questionType": "grammar",
       "verificationNote": "الحرف الزائد «من» يجر الاسم لفظاً، ويكون الاسم في محل رفع اسم كان المؤخر؛ الزيادة للتوكيد لا تعني إلغاء الإعراب اللفظي."
+    },
+    {
+      "id": "arabic-lan-nushrik-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لن الناصبة",
+      "question": "قال تعالى: «فآمنا به ولن نشرك بربنا أحداً». عيّن أداة النفي الأولى، واذكر عملها والزمن الذي تنفيه.",
+      "answer": "أداة النفي: «لن». حرف نفي ونصب واستقبال؛ ينصب الفعل المضارع «نشرك» بالفتحة الظاهرة، وينفي وقوعه في المستقبل.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س2/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ma-ittakhadha-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما النافية",
+      "question": "في قوله تعالى: «ما اتخذ صاحبةً ولا ولداً»، ما نوع «ما»؟ علّل.",
+      "answer": "«ما» نافية غير عاملة؛ لأنها دخلت على الفعل الماضي «اتخذ»، فلم تعمل عمل «ليس»، والفعل بعدها باقٍ على بنائه.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س2/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lola-uqul-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب لولا",
+      "question": "قال المتنبي: «لولا العقولُ لكان أدنى ضيغمٍ أدنى إلى شرفٍ من الإنسان». أعرب «العقول» إعراباً مفصلاً.",
+      "answer": "«العقولُ»: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، وخبره محذوف وجوباً تقديره «موجود». و«لولا» حرف امتناع لوجود.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الأول — س3/ب/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س3/ب/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س3/ب/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lalla-ihtiram-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التمني والترجي",
+      "question": "رجِّ «احترام الكبير» بحرف مشبّه بالفعل على أن يكون اسمه ضمير مخاطب.",
+      "answer": "«لعلّكَ تحترمُ الكبيرَ». «لعلّ» حرف مشبّه بالفعل يفيد الترجي، والكاف ضمير متصل في محل نصب اسمها، وجملة «تحترم الكبير» في محل رفع خبرها.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الأول — س3/ب/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س3/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س3/ب/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lam-types-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — أنواع اللام",
+      "question": "في الشواهد: «لئن أشركت ليحبطن عملك»، و«فما كانوا ليؤمنوا بما كذبوا به من قبل»، عيّن أنواع اللام المطلوبة.",
+      "answer": "في «لئن»: اللام موطئة للقسم. وفي «ليحبطن»: لام جواب القسم. وفي «ليؤمنوا» بعد «ما كانوا»: لام الجحود، والمضارع بعدها منصوب بأن مضمرة وجوباً.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثاني — س2/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س2/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثاني — س2/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lam-li-ma-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / ما الاستفهامية",
+      "question": "قال علي بن الجهم: «يا قلبُ لِمَ عرّضتَ نفسَكَ للهوى؟». أعرب اسم الاستفهام، ثم اذكر خصائص الهمزة.",
+      "answer": "«ما» في «لِمَ» اسم استفهام مبني على السكون في محل جر بحرف الجر اللام، وحُذفت ألفها لدخول حرف الجر عليها. ومن خصائص همزة الاستفهام أنها أم أدوات الاستفهام، وتطلب التصور والتصديق، وتدخل على الإثبات والنفي، ولها الصدارة.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثاني — س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثاني — س2/ب/أولاً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-laytani-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / ليت",
+      "question": "قال تعالى: «يا ليتني مت قبل هذا». أعرب «ليتني».",
+      "answer": "«ليتَ»: حرف مشبّه بالفعل يفيد التمني، مبني على الفتح لا محل له من الإعراب. «النون»: نون الوقاية لا محل لها. «الياء»: ضمير متصل مبني في محل نصب اسم ليت.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثاني — س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثاني — س3/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-warning-alyaas-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التحذير",
+      "question": "«اليأسَ اليأسَ، فإنه طريق الندامة». ما اسم هذا الأسلوب؟ وما صورته؟",
+      "answer": "هذا أسلوب تحذير، وصورته تكرار الاسم؛ «اليأسَ» الأولى مفعول به لفعل محذوف وجوباً تقديره «احذر»، والثانية توكيد لفظي منصوب.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثاني — س3/ب/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س3/ب/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثاني — س3/ب/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-nida-mafool-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / المنادى اسم المفعول",
+      "question": "مثّل بجملة مفيدة يكون المنادى فيها اسم مفعول.",
+      "answer": "«يا محبوباً بين الناس، أحسنْ إلى الجميع». «محبوباً»: منادى شبيه بالمضاف منصوب بالفتحة؛ لأنه اسم مفعول اتصل به ما يتمم معناه.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثاني — س3/ب/3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س3/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثاني — س3/ب/3.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lalla-qareeb-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — التمني والترجي",
+      "question": "في قوله تعالى: «وما يدريك لعل الساعة قريب»، ما الذي أفادته «لعلّ»؟",
+      "answer": "أفادت «لعلّ» الترجي؛ أي توقع أمر محبوب ممكن الوقوع، وهو قرب الساعة.",
+      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري 2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ظهور واحد موثق: 2025 الدور الثالث — س3/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س3/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثالث — س3/أ/2.",
+      "questionType": "grammar"
     }
   ],
   "syllabusUpdate": {
