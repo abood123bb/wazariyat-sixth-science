@@ -64,7 +64,7 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 59,
+          "questionCount": 63,
           "diagramCount": 0
         },
         {
@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 26,
+          "questionCount": 30,
           "diagramCount": 0
         }
       ]
@@ -1492,6 +1492,14 @@
     "arabic-jawahiri-ya-dijla-2018-r1": "ch2",
     "arabic-freeverse-meter-2018-r2": "ch4",
     "arabic-writing-science-religion-2018": "writing",
-    "arabic-writing-youth-2018": "writing"
+    "arabic-writing-youth-2018": "writing",
+    "arabic-istifham-awalaysa-2017-r1": "ch1",
+    "arabic-istifham-kam-qail-2017-r2": "ch1",
+    "arabic-istifham-an3thar-layla-2017-r2": "ch1",
+    "arabic-hamza-feature-2018-r1": "ch1",
+    "arabic-writing-glory-2017-r1": "writing",
+    "arabic-writing-teacher-2017-r1": "writing",
+    "arabic-writing-friend-2017-r2": "writing",
+    "arabic-writing-ethics-2017-r2": "writing"
   }
 }
