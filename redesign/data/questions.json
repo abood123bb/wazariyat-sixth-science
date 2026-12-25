@@ -11167,7 +11167,11 @@
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار بصيغ متقاربة: 6 ظهورات موثقة داخل نطاق 2014–2026."
+      "frequencyNote": "تكرار بصيغ متقاربة: 6 ظهورات موثقة داخل نطاق 2014–2026.",
+      "additionalQuestionSources": [
+        "https://wahid.ai/q/math/3030c62b"
+      ],
+      "verificationNote": "دُمجت هنا البطاقة المطابقة wahid-math-3030c62b بعد تطابق نص المسألة والجواب والظهورات الستة؛ حُفظ رابطها كمصدر بديل حتى لا تظهر المسألة مرتين."
     },
     {
       "id": "wahid-physics-32777129",
@@ -14202,80 +14206,6 @@
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar",
       "verificationNote": "تمت مراجعة الإعراب وحكم التقديم نحوياً؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
-    },
-    {
-      "id": "wahid-math-3030c62b",
-      "subject": "math",
-      "concept": "تطبيقات التفاضل — إيجاد الثوابت من نقطة الانقلاب والنهاية المحلية",
-      "question": "إذا كانت f(x)=ax³+bx²+cx مقعّرة لأعلى عندما x>1 ومقعّرة لأسفل عندما x<1، وكانت لها نهاية عظمى محلية عند النقطة (−1, 5)، فجد قيم a وb وc.",
-      "answer": "بما أن x=1 نقطة انقلاب، فإن f″(1)=0، أي 6a+2b=0 ومنه b=−3a.\nومن f(−1)=5 نحصل على −a+b−c=5.\nولأن (−1,5) نقطة نهاية محلية، f′(−1)=0، أي 3a−2b+c=0.\nبحل المعادلات: a=1، b=−3، c=−9.",
-      "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 6,
-        "yearsPresent": 5,
-        "yearRange": "2015–2022",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/3030c62b",
-        "basis": "احتُسبت الظهورات التفصيلية ضمن 2014–2026 فقط، واستُبعدت النسخ الأدبية/المتميّزين/التركماني والمسارات غير الداخلة في العلمي، وأزيل التكرار الحرفي للظهور."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/math/3030c62b",
-      "answerSource": "https://wahid.ai/q/math/3030c62b",
-      "appearances": [
-        {
-          "year": 2015,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/3030c62b",
-          "answerSource": "https://wahid.ai/q/math/3030c62b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2016,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/3030c62b",
-          "answerSource": "https://wahid.ai/q/math/3030c62b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2017,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/3030c62b",
-          "answerSource": "https://wahid.ai/q/math/3030c62b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2017,
-          "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/3030c62b",
-          "answerSource": "https://wahid.ai/q/math/3030c62b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2019,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/3030c62b",
-          "answerSource": "https://wahid.ai/q/math/3030c62b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/3030c62b",
-          "answerSource": "https://wahid.ai/q/math/3030c62b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        }
-      ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 6 ظهورات ضمن 2014–2026.",
-      "questionType": "problem",
-      "verificationNote": "تمت مراجعة النظام الجبري والتعويض في الدالة ومشتقاتها؛ الحل مستقل التحقق وليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "wahid-math-4b2e2a88",
