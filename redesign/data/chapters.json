@@ -71,7 +71,7 @@
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 44,
+          "questionCount": 45,
           "diagramCount": 0
         },
         {
@@ -85,7 +85,7 @@
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 28,
+          "questionCount": 29,
           "diagramCount": 0
         },
         {
@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 25,
+          "questionCount": 26,
           "diagramCount": 0
         },
         {
@@ -1354,6 +1354,9 @@
     "arabic-tawkeed-hum-walghawoon-2025-r1": "ch4",
     "arabic-interrogative-ayyi-qalb-2025-r1": "ch1",
     "arabic-laysa-siraa-2025-r1": "ch2",
-    "arabic-nida-samer-alhay-2025-r1": "ch5"
+    "arabic-nida-samer-alhay-2025-r1": "ch5",
+    "arabic-hafiz-hasra-2025-r1": "ch2",
+    "arabic-sayyab-criticism-2025-r1": "ch4",
+    "arabic-fouad-bab-alakhar-2025-r1": "ch7"
   }
 }
