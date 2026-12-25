@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 4,
           "diagramCount": 0
         },
         {
@@ -120,7 +120,7 @@
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 0,
+          "questionCount": 5,
           "diagramCount": 0
         },
         {
@@ -959,7 +959,7 @@
     "wahid-arabic-6c16fde2": "ch2",
     "wahid-arabic-878c3320": "ch1",
     "wahid-arabic-69ae43eb": "ch4",
-    "wahid-arabic-7a402eb7": "ch7",
+    "wahid-arabic-7a402eb7": "ch9",
     "wahid-arabic-16d962c8": "ch1",
     "wahid-arabic-80c9c33c": "ch1",
     "wahid-arabic-41d542dc": "ch3",
@@ -1202,6 +1202,10 @@
     "arabic-diaspora-school-2016-2023": "ch3",
     "arabic-hafiz-hasra-2017-2019": "ch2",
     "arabic-rabbuka-command-object-2016": "ch3",
-    "arabic-makarem-object-fronting-2016-2017": "ch3"
+    "arabic-makarem-object-fronting-2016-2017": "ch3",
+    "arabic-article-definition-origin-2024-25": "ch9",
+    "arabic-article-arab-known-2024-r2": "ch9",
+    "arabic-article-literary-condition-2021-r2": "ch9",
+    "arabic-article-personal-style-2021-r3": "ch9"
   }
 }
