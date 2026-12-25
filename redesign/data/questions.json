@@ -170,17 +170,17 @@
       "id": "arabic-lam-juhud",
       "subject": "arabic",
       "concept": "القواعد — لام الجحود وتوكيد النفي",
-      "question": "قال تعالى: ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾. ما نوع اللام؟ وما شروطها؟ وما فائدتها؟",
-      "answer": "اللام في «لِيُهْلِكَ» و«لِيَغْفِرَ» لام الجحود؛ لأنها سبقت بكون منفي («ما كان» / «لم يكن»). فائدتها توكيد النفي. ومن شروطها أن تسبق بكون منفي وأن تدخل على الفعل المضارع.\nإعراب «يُهْلِكَ» أو «يَغْفِرَ»: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود، وعلامة نصبه الفتحة الظاهرة، والفاعل ضمير مستتر تقديره «هو». والمصدر المؤول من «أن» والفعل في محل جر باللام.",
+      "question": "قال تعالى: ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾. ما نوع اللام؟ وما شروطها وفائدتها؟ وأعرب الفعل المضارع بعدها.",
+      "answer": "اللام في «لِيُهْلِكَ» و«لِيَنفِرُوا» و«لِيَغْفِرَ» و«لَأَرْجُو» هي لام الجحود؛ لأنها تأتي بعد كون منفي مثل «ما كان» و«لم يكن». فائدتها توكيد النفي، ومن شروطها أن تُسبق بكون منفي وأن تدخل على الفعل المضارع.\nإعراب الفعل بعدها: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود؛ وعلامة نصبه الفتحة الظاهرة، أو المقدرة على الواو في «أرجو». والمصدر المؤول من «أن» والفعل في محل جر باللام، والجار والمجرور متعلقان بخبر «كان» المحذوف.",
       "answerType": "جواب منقول من بنك Wahid.AI المرتبط بالكتاب المنهجي — ليس جواباً وزارياً رسمياً",
-      "matchType": "near-verbatim",
+      "matchType": "concept",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2015–2022",
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2026",
         "sourceName": "Wahid.AI + مدرّسي",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-        "basis": "ثلاثة ظهورات ضمن نطاق التطبيق: 2015 الدور الثاني، 2017 التمهيدي، 2022 الدور الأول التطبيقي؛ يوجد ظهور أقدم في 2011 خارج النطاق."
+        "basis": "ستة ظهورات موثقة لمفهوم لام الجحود: 2015 الدور الثاني، 2017 التمهيدي، 2018 الدور الأول، 2022 الدور الأول التطبيقي، 2024 الدور الثاني، و2026 الدور الأول."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -200,15 +200,40 @@
           "source": "https://wahid.ai/q/arabic/c254cba5"
         },
         {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/db32b730",
+          "answerSource": "https://wahid.ai/q/arabic/db32b730",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
           "year": 2022,
           "round": "الدور الأول — التطبيقي، س2/أ/1",
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
           "sourceType": "أرشيف وزاري؛ نص السؤال"
+        },
+        {
+          "year": 2024,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/db32b730",
+          "answerSource": "https://wahid.ai/q/arabic/db32b730",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2026,
+          "round": "الدور الأول — س3/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "تكرر نمط لام الجحود في 2015 و2017 و2022. في 2022 طُلب إعراب المضارع بعد اللام؛ وهو منصوب بأن مضمرة وجوباً والمصدر المؤول في محل جر باللام.",
-      "questionType": "short_answer"
+      "frequencyNote": "تكرر مفهوم لام الجحود بصيغ وآيات مختلفة في 2015 و2017 و2018 و2022 و2024 و2026؛ الحكم واحد وإن اختلف المثال.",
+      "questionType": "short_answer",
+      "verificationNote": "جُمعت الصيغ التي تختبر القاعدة نفسها في بطاقة مفهومية واحدة؛ جواب 2022 و2026 يتضمن إعراب المضارع بعد اللام، أما بقية النسخ فتسأل عن نوعها وفائدتها."
     },
     {
       "id": "english-vocational-reported-speech",
@@ -10148,17 +10173,17 @@
       "subject": "arabic",
       "concept": "القواعد — تقديم المفعول به على فعله",
       "question": "قال تعالى: ﴿فَأَيَّ آيَاتِ اللَّهِ تُنكِرُونَ﴾. عيّن المفعول به المقدّم، وبيّن حكم تقديمه وسببه.",
-      "answer": "«أيَّ»: مفعول به مقدّم وجوباً، وهو مضاف، و«آياتِ» مضاف إليه؛ ووجب تقديمه لأنه اسم استفهام له الصدارة في الكلام، والفعل «تنكرون» متعدٍّ لم يستوف مفعوله.",
+      "answer": "«أيَّ»: مفعول به مقدّم وجوباً، وهو مضاف، و«آياتِ» مضاف إليه؛ ووجب تقديمه لأنه اسم استفهام له الصدارة في الكلام، والفعل «تنكرون» متعدٍّ لم يستوفِ مفعوله.",
       "answerType": "إجابة منشورة في بنك Wahid.AI — ليست نسخة جواب رسمي من مركز الفحص",
       "questionType": "grammar",
-      "matchType": "single-appearance",
+      "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2018–2018",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/f53c8679",
-        "basis": "عدد الظهورات الموثقة داخل نطاق 2014–2026 بعد استبعاد النسخ غير التابعة للسادس العلمي والنسخ التجارية/المهنية الواضحة. المصدر الأصلي يذكر 1 ظهوراً داخل هذا النطاق."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2022",
+        "sourceName": "Wahid.AI + مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهوران موثقان بصيغتين متقاربتين: 2018 الدور الثالث، و2022 الدور الأول الإحيائي س1/أ."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -10172,9 +10197,16 @@
           "source": "https://wahid.ai/q/arabic/f53c8679",
           "answerSource": "https://wahid.ai/q/arabic/f53c8679",
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س1/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
         }
       ],
-      "frequencyNote": "ظهور موثق: نسخة واحدة داخل نطاق 2014–2026. لا يُعرض كتكرار مثبت."
+      "frequencyNote": "تكرر سؤال تقديم اسم الاستفهام «أيّ» مفعولاً به في 2018 و2022."
     },
     {
       "id": "wahid-english-b2e9eced",
@@ -26008,21 +26040,21 @@
       "subject": "arabic",
       "concept": "الأدب والنصوص — الأدب العربي الحديث",
       "question": "اعتاد مؤرخو الأدب أن يجعلوا عام 1798م بداية للأدب العربي الحديث. علّل ذلك.",
-      "answer": "لأنها السنة التي دخل فيها نابليون بونابرت مصر، وكان ذلك باعثاً على إيقاظ شعور الإنسان العربي بوجوب النهضة في مختلف ميادين حياته الاجتماعية والسياسية والحضارية.",
+      "answer": "لأنها السنة التي دخلت فيها الحملة الفرنسية بقيادة نابليون بونابرت مصر، فكان ذلك باعثاً على الاحتكاك بالغرب وإيقاظ الوعي العربي بضرورة النهضة في مختلف الميادين الاجتماعية والسياسية والحضارية.",
       "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2016–2018",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/16d962c8",
-        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2025",
+        "sourceName": "Wahid.AI + مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+        "basis": "ثلاثة ظهورات بصيغتين متقاربتين: 2016 التمهيدي، 2018 الدور الأول، و2025 الدور الثاني س5/ب/2."
       },
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://wahid.ai/q/arabic/16d962c8",
-      "answerSource": "https://wahid.ai/q/arabic/16d962c8",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
       "appearances": [
         {
           "year": 2016,
@@ -26039,9 +26071,17 @@
           "source": "https://wahid.ai/q/arabic/16d962c8",
           "answerSource": "https://wahid.ai/q/arabic/16d962c8",
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الثاني — الأدب والنصوص/س5/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "frequencyNote": "تكرر سؤال بداية الأدب العربي الحديث بعام 1798 في 2016 و2018 و2025. السبب: الحملة الفرنسية على مصر وما أحدثته من احتكاك بالغرب وبداية النهضة.",
       "questionType": "literature",
       "verificationNote": "صفحة المصدر تربط الجواب بكتاب اللغة العربية، صفحة 33. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
@@ -26212,48 +26252,6 @@
       "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
       "questionType": "literature",
       "verificationNote": "تمت مراجعة الجواب مع نص السؤال في صفحة Wahid.AI؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
-    },
-    {
-      "id": "wahid-arabic-db32b730",
-      "subject": "arabic",
-      "concept": "القواعد — النفي / لام الجحود",
-      "question": "قال تعالى: ﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ﴾. ما نوع اللام؟ وما فائدتها؟",
-      "answer": "نوع اللام: لام الجحود. فائدتها: توكيد النفي.",
-      "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2018–2024",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/db32b730",
-        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://wahid.ai/q/arabic/db32b730",
-      "answerSource": "https://wahid.ai/q/arabic/db32b730",
-      "appearances": [
-        {
-          "year": 2018,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/db32b730",
-          "answerSource": "https://wahid.ai/q/arabic/db32b730",
-          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/db32b730",
-          "answerSource": "https://wahid.ai/q/arabic/db32b730",
-          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
-        }
-      ],
-      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
-      "questionType": "grammar",
-      "verificationNote": "إجابة منشورة في صفحة السؤال مع تحديد الظهورين الوزاريين؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
     {
       "id": "wahid-arabic-d5fa481e",
@@ -37908,40 +37906,6 @@
       "verificationNote": "اختير الفعل «ليس» لأنه فعل نفي وله اسمان/معمولان واضحان: الاسم والخبر."
     },
     {
-      "id": "arabic-nafy-lam-juhud-2026-r1",
-      "subject": "arabic",
-      "concept": "القواعد — النفي / لام الجحود",
-      "question": "قال عمر بن أبي ربيعة: «ما كنتُ أرجو أن يلمّ بأرضنا إلا تمنّيه كبير رجاء». أكّد النفي بحرف توافرت شروطه، مع إعراب ما يتصل به.",
-      "answer": "التوكيد بلام الجحود: «ما كنتُ لأرجو أن يلمّ بأرضنا إلا تمنّيه». اللام: لام الجحود، حرف جر مبني على الكسر لا محل له من الإعراب، دخلت بعد «ما كنت» وهي كون منفي. «أرجو»: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود، وعلامة نصبه الفتحة المقدرة على الواو، والفاعل ضمير مستتر تقديره أنا. والمصدر المؤول من «أن» والفعل في محل جر باللام، والجار والمجرور متعلقان بخبر «كان» المحذوف، وتقديره «مريداً». ولام الجحود تفيد توكيد النفي.",
-      "answerType": "حل تعليمي مراجع وفق الكتاب وقواعده؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "single-appearance",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2026",
-        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-        "basis": "ظهور موثق واحد: 2026 الدور الأول — س3/ج."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
-      "appearances": [
-        {
-          "year": 2026,
-          "round": "الدور الأول — س3/ج",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
-          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
-        }
-      ],
-      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س3/ج.",
-      "questionType": "grammar",
-      "verificationNote": "رُوجعت صياغة الإعراب: لام الجحود حرف جر عند البصريين، والمضارع منصوب بأن مضمرة وجوباً، والمصدر المؤول في محل جر باللام؛ واللام تفيد توكيد النفي. مصادر المراجعة النحوية: https://almustashar.ksaa.gov.sa/bank/5911 وhttps://lib.rafed.net/view.php?b_id=1950&page=149&type=c_fbook ."
-    },
-    {
       "id": "arabic-hamza-negative-2026-r2",
       "subject": "arabic",
       "concept": "القواعد — الاستفهام / خصيصة الهمزة مع النفي",
@@ -38222,12 +38186,12 @@
       "answerType": "حل تعليمي مراجع وفق قاعدة التقديم والتأخير؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
+        "questionCount": 2,
+        "yearsPresent": 2,
         "yearRange": "2022–2025",
         "sourceName": "مدرّسي — أرشيف وزاري",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-        "basis": "ثلاثة ظهورات بصيغ متقاربة في تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة: 2022 الدور الثاني س1/ب، 2023 الدور الأول الإحيائي س1/ب، و2025 الدور الأول س1/ب."
+        "basis": "ظهوران بصيغتين متقاربتين: 2022 الدور الثاني س1/ب، و2025 الدور الأول س1/ب. سؤال 2023 «لكل شيء زكاة» محفوظ في بطاقة مستقلة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -38242,13 +38206,6 @@
           "sourceType": "أرشيف وزاري؛ نص السؤال"
         },
         {
-          "year": 2023,
-          "round": "الدور الأول — الإحيائي، س1/ب",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
-          "sourceType": "أرشيف وزاري؛ نص السؤال"
-        },
-        {
           "year": 2025,
           "round": "الدور الأول — س1/ب",
           "track": "العلمي",
@@ -38256,7 +38213,7 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "ظهر نمط تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة في 2022 الدور الثاني، و2023 الدور الأول الإحيائي، و2025 الدور الأول، بصيغ شعرية/حديثية متقاربة.",
+      "frequencyNote": "ظهر نمط تقديم الخبر شبه الجملة على مبتدأ نكرة في 2022 و2025؛ سؤال 2023 بصيغته المختلفة محفوظ ببطاقة مستقلة.",
       "questionType": "grammar",
       "verificationNote": "التمييز بين الخبر شبه الجملة والمبتدأ النكرة وفق قاعدة وجوب تقديم الخبر إذا كان المبتدأ نكرة غير مخصصة."
     },
@@ -38690,39 +38647,6 @@
       "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س6/ب.",
       "questionType": "literature",
       "verificationNote": "الأجوبة المنشورة في أرشيف الدور الأول تشرح الخطابة والمهجر الجنوبي؛ تعريف المعلقات صياغة تعليمية موجزة. السؤال يطلب تعريف اثنين فقط."
-    },
-    {
-      "id": "arabic-modern-1798-2025-r2",
-      "subject": "arabic",
-      "concept": "الأدب والنصوص — الأدب العربي الحديث",
-      "question": "لماذا اعتاد مؤرخو الأدب أن يجعلوا عام 1798م بداية للأدب العربي الحديث؟",
-      "answer": "لأن الحملة الفرنسية على مصر بقيادة نابليون سنة 1798م فتحت باب الاحتكاك الواسع بالغرب، وأسهمت في تنبيه الحياة الفكرية والثقافية والاجتماعية، ومهّدت لعصر النهضة الحديثة.",
-      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025–2025",
-        "sourceName": "مدرّسي — أرشيف وزاري 2025",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-        "basis": "ظهور واحد موثق: 2025 الدور الثاني — الأدب والنصوص/س5/ب/2."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "appearances": [
-        {
-          "year": 2025,
-          "round": "الدور الثاني — الأدب والنصوص/س5/ب/2",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق: 2025 الدور الثاني — الأدب والنصوص/س5/ب/2.",
-      "questionType": "literature"
     },
     {
       "id": "arabic-tawkeed-types-2025-r2",
@@ -39971,46 +39895,6 @@
       ],
       "frequencyNote": "ظهور واحد موثق ضمن الدور الأول الإحيائي لعام 2023؛ أُبقي الفرع ضمن العلمي وفق نطاق المشروع.",
       "questionType": "grammar"
-    },
-    {
-      "id": "arabic-fay-ayaat-fronting-2018-2022",
-      "subject": "arabic",
-      "concept": "القواعد — التقديم والتأخير / تقديم المفعول به",
-      "question": "قال تعالى: ﴿فَأَيَّ آيَاتِ اللَّهِ تُنكِرُونَ﴾. عيّن المتقدم، وبيّن حكم تقديمه والسبب.",
-      "answer": "المتقدم: «أيَّ آياتِ اللهِ»، وهو مفعول به مقدّم وجوباً؛ لأنه اسم استفهام له الصدارة في الكلام، وتلاه فعل متعدٍّ لم يستوفِ مفعوله «تُنكرون».",
-      "answerType": "حل تعليمي مراجع وفق قاعدة تقديم أسماء الاستفهام؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2018–2022",
-        "sourceName": "Wahid.AI + مدرّسي",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-        "basis": "ظهوران موثقان ضمن نطاق التطبيق: 2018 الدور الثالث، و2022 الدور الأول الإحيائي س1/أ."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-      "answerSource": "https://wahid.ai/q/arabic/f53c8679",
-      "appearances": [
-        {
-          "year": 2018,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/arabic/f53c8679",
-          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
-        },
-        {
-          "year": 2022,
-          "round": "الدور الأول — الإحيائي، س1/أ",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-          "sourceType": "أرشيف وزاري؛ نص السؤال"
-        }
-      ],
-      "frequencyNote": "ظهر السؤال في 2018 الدور الثالث و2022 الدور الأول الإحيائي. الإعراب: «أيَّ» مفعول به مقدم وجوباً لأنها اسم استفهام، والفعل «تنكرون» لم يستوف مفعوله.",
-      "questionType": "grammar",
-      "verificationNote": "سنة 2018 وظهورها في الدور الثالث موثقان في Wahid.AI؛ وورقة 2022 تعرضه في الدور الأول الإحيائي س1/أ."
     },
     {
       "id": "arabic-tawkeed-baroudi-2023-r1",
@@ -41397,38 +41281,6 @@
         }
       ],
       "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س1/د."
-    },
-    {
-      "id": "arabic-lam-juhud-2022-applied",
-      "subject": "arabic",
-      "concept": "القواعد — لام الجحود",
-      "question": "قال تعالى: «إنّ الذين كفروا وظلموا لم يكن الله ليغفر لهم ولا ليهديهم طريقاً إلا طريق جهنم». ما نوع اللام الأولى؟ وما فائدتها؟ وما إعراب الفعل المتصل بها؟",
-      "answer": "اللام في «ليغفر» لام الجحود؛ لأنها سبقت بكون منفي «لم يكن». فائدتها توكيد النفي. «يغفر»: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود، وعلامة نصبه الفتحة الظاهرة، والفاعل ضمير مستتر تقديره هو.",
-      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "near-verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2022–2022",
-        "sourceName": "مدرّسي — أرشيف وزاري 2022",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/أ/1."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-      "appearances": [
-        {
-          "year": 2022,
-          "round": "الدور الأول — التطبيقي، س2/أ/1",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/أ/1."
     },
     {
       "id": "arabic-la-karihan-2022-applied",
