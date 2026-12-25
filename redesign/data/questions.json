@@ -42716,6 +42716,908 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2021 الدور الثالث، س7/1.",
       "questionType": "writing"
+    },
+    {
+      "id": "arabic-hamza-2020-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / همزة الاستفهام",
+      "question": "قال الشاعر: «ألا يا حمام الأيك مالك باكياً أفارقتَ إلفاً أم جفاك خليلُ». بماذا اختصت الهمزة؟ وهل يجوز استبدال «هل» بها؟ ولماذا؟",
+      "answer": "اختصت الهمزة بطلب التصور هنا؛ لأنها دخلت على جملة فيها «أم» المتصلة التي تعيّن أحد الأمرين. لا يصح استبدال «هل» بها في هذا الاستعمال؛ لأن «هل» تطلب التصديق فقط ولا تأتي مع «أم» المتصلة لطلب التعيين.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س1/ز."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الإحيائي، س1/ز",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س1/ز."
+    },
+    {
+      "id": "arabic-ma-types-2020-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / أنواع ما",
+      "question": "قال تعالى: «وما أدري ما يُفعل بي ولا بكم إن أتبع إلا ما يوحى إليّ وما أنا إلا نذير مبين». بيّن نوع ثلاث من «ما» الواردة في النص.",
+      "answer": "1) «ما» في «وما أدري»: نافية غير عاملة. 2) «ما» في «ما يُفعل بي»: اسم استفهام مبني في محل نصب مفعول به للفعل «أدري». 3) «ما» في «ما يوحى إليّ»: اسم موصول. 4) «ما» في «وما أنا إلا نذير»: نافية مهملة دخلت على جملة اسمية وجاء بعدها أسلوب قصر.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س2/أ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الإحيائي، س2/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س2/أ/1."
+    },
+    {
+      "id": "arabic-inna-nafy-2020-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / إن النافية",
+      "question": "في قوله تعالى: «إن أتبع إلا ما يوحى إليّ»، ما نوع «إن»؟ علّل.",
+      "answer": "«إنْ» نافية مهملة بمعنى «ما»، دخلت على الفعل المضارع «أتبع»، وجاء بعدها الاستثناء بـ«إلا» لتوكيد النفي والقصر.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س2/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الإحيائي، س2/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س2/أ/2."
+    },
+    {
+      "id": "arabic-khayr-fronting-2020-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير",
+      "question": "قال رسول الله ﷺ: «خيرٌ ممن نوى الخير فاعلُه، وشرٌّ ممن نوى الشر مرتكبُه». دلّ على الخبر المقدم، وبيّن حكم تقديمه والسبب.",
+      "answer": "الخبر المقدم: «خيرٌ» في الجملة الأولى و«شرٌّ» في الثانية، والمبتدأ المؤخر «فاعلُه» و«مرتكبُه». تقديم الخبر جائز؛ لأن المبتدأ معرفة بالإضافة إلى الضمير، ويجوز أن نقول: «فاعلُه خيرٌ ممن نوى الخير».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س2/جـ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الإحيائي، س2/جـ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س2/جـ/1."
+    },
+    {
+      "id": "arabic-law-yuakhidh-2020-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي الضمني",
+      "question": "قال تعالى: «ولو يؤاخذهم بما كسبوا لعجّل لهم العذاب». دلّ على النفي في الآية الكريمة مبيّناً أسلوبه.",
+      "answer": "النفي ضمني، وأسلوبه الشرط الامتناعي بـ«لو»؛ إذ تدل على امتناع وقوع جواب الشرط لامتناع شرطه، والمعنى أن الله لم يعاجلهم بالعذاب بما كسبوا.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الإحيائي، س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س3/أ."
+    },
+    {
+      "id": "arabic-kam-saiyan-2020-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / كم",
+      "question": "قال الشاعر: «فكم سعياً سعيتَ وأنت كفءٌ وقد كنتَ المكلّف بالسداد». ما نوع «كم»؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«كم» استفهامية؛ لأنها تسأل عن مقدار السعي. وهي اسم استفهام مبني على السكون في محل نصب مفعول مطلق نائب عن المصدر؛ لأنها تسأل عن مقدار الحدث «سعيت». «سعياً» تمييز منصوب بالفتحة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س3/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://www.swiftllama.net/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — الإحيائي، س3/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://www.swiftllama.net/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — الإحيائي، س3/ب/أولاً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-aina-awtan-2020-applied",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أين",
+      "question": "قال الشاعر: «ليت المنازل أخبرت مستخبراً أين استقرّ بأهلها الأوطان». أعرب اسم الاستفهام معللاً.",
+      "answer": "«أين»: اسم استفهام مبني على الفتح في محل نصب ظرف مكان؛ لأنه تلاه فعل تام هو «استقرّ»، ويسأل عن مكان الاستقرار.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س1/ج."
+    },
+    {
+      "id": "arabic-ladayna-hadara-2020-applied",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير",
+      "question": "نقول: «لدينا حضارةٌ عريقةٌ». ما حكم تقديم الخبر على المبتدأ؟ ولماذا؟ ثم أعد صياغة العبارة جاعلاً حكم التقديم مغايراً.",
+      "answer": "«لدينا»: شبه جملة خبر مقدم جوازاً؛ لأن المبتدأ «حضارة» نكرة مخصّصة بالصفة «عريقة». ولجعل التقديم واجباً نقول: «لدينا حضارةٌ» من دون تخصيص المبتدأ؛ لأنه نكرة غير مخصّصة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س1/د."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س1/د."
+    },
+    {
+      "id": "arabic-la-hqd-2020-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا",
+      "question": "قال الشاعر: «ولا أحمل الحقد القديم عليهم وليس كريم القوم يحمل الحقدا». ما الزمن الذي نفته «لا»؟ ثم انفِ الجملة بزمن الحاضر مرة وبزمن المستقبل مرة أخرى من دون قرينة.",
+      "answer": "«لا» في «لا أحمل» تنفي زمن الحاضر. نفي الحاضر: «لا أحملُ الحقدَ القديمَ عليهم». نفي المستقبل: «لن أحملَ الحقدَ القديمَ عليهم». «لا» نافية غير عاملة، و«لن» حرف نفي ونصب واستقبال.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س2/ج/أولاً/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س2/ج/أولاً/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س2/ج/أولاً/2."
+    },
+    {
+      "id": "arabic-anna-meanings-2020-applied",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أنّى",
+      "question": "أدخل «أنّى» في جملتين مفيدتين تدلّ على معنيين مختلفين، ثم اذكر معناها في كل جملة.",
+      "answer": "1) «أنّى لك هذا؟»؛ «أنّى» بمعنى «من أين». 2) «أنّى يكون هذا صحيحاً؟»؛ «أنّى» بمعنى «كيف».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س2/ج/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س2/ج/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س2/ج/ثانياً."
+    },
+    {
+      "id": "arabic-kayfa-abki-2020-applied",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / كيف",
+      "question": "قال الشاعر: «نفسي التي تملك الأشياء ذاهبةٌ فكيف أبكي على شيءٍ إذا ذهبا». ما إعراب «كيف»؟ ولماذا؟ وكيف تجعل إعرابها في محل رفع؟",
+      "answer": "«كيف»: اسم استفهام مبني على الفتح في محل نصب حال؛ لأنه تلاه فعل تام هو «أبكي». ولجعلها في محل رفع نقول: «فكيف البكاءُ على شيءٍ إذا ذهبا؟» فتكون خبراً مقدماً.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س3/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س3/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س3/ب/أولاً."
+    },
+    {
+      "id": "arabic-mikhail-title-2020-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر / ميخائيل نعيمة",
+      "question": "ما عنوان قصيدة ميخائيل نعيمة؟ اكتب مقطعاً منها.",
+      "answer": "عنوان القصيدة «أغمض جفونك تبصر». يُكتب المقطع المطلوب من نص الكتاب حفظاً؛ ويجب ضبط ألفاظه كما وردت في المنهج.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س6/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://data2.derasaty.net/lesson/1651/الدرس_العاشر_ميخائيل_نعيمة",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س6/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://data2.derasaty.net/lesson/1651/الدرس_العاشر_ميخائيل_نعيمة",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س6/أ.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-science-2020-applied",
+      "subject": "arabic",
+      "concept": "الإنشاء — العلم",
+      "question": "اكتب في أحد الموضوعين: «العلم أعلى من الأموال منزلة لأنه حافظ والمال محفوظ».",
+      "answer": "العلم أساس نهضة الأمم ورفعة الإنسان، فهو النور الذي يبدد ظلام الجهل، والسلاح الذي يواجه به المرء صعوبات الحياة. أما المال فقد يضيع أو يُسرق أو ينفد، بينما يبقى العلم في عقل صاحبه، ويزداد أثره كلما نفع به الآخرين.\n\nبالعلم تتقدم الدول في الطب والصناعة والزراعة والتقنية، وتُحل المشكلات وتُكتشف أسرار الكون. وقد رفع الإسلام منزلة العلم وأهله، ودعا إلى طلبه والعمل به. وليس المقصود بالعلم جمع المعلومات فحسب، بل تحويلها إلى سلوك نافع وخدمة للمجتمع.\n\nلذلك يجب على الطالب أن يجتهد في دراسته، ويحترم معلميه، ويستثمر وقته في التعلم والقراءة. فالعلم حافظ للإنسان، والمال محفوظ عنده؛ ومن جمع العلم والعمل ارتقى بنفسه وأسهم في بناء وطنه.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول — التطبيقي، س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الأول — التطبيقي، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-lima-ta3bud-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / لِمَ",
+      "question": "قال تعالى: «إذ قال لأبيه يا أبتِ لِمَ تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئاً». عيّن اسم الاستفهام وأعربه موضحاً السبب.",
+      "answer": "اسم الاستفهام «ما» في «لِمَ». وهي مبنية على السكون في محل جر بحرف الجر اللام، وحُذفت ألفها لدخول حرف الجر عليها.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الإحيائي، س1/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س1/أ."
+    },
+    {
+      "id": "arabic-laysa-safw-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الحجازية",
+      "question": "قال الشاعر: «أصفو وأكدر أحياناً لمختبري وليس مستحسناً صفوٌ بلا كدر». ضع «ما» بدل «ليس»، وبيّن ما يحدث من تغيير أو اتفاق في الإعراب مع ذكر السبب.",
+      "answer": "«ما مستحسناً صفوٌ بلا كدر». «ما» حجازية تعمل عمل «ليس»؛ فـ«صفوٌ» اسمها مؤخر مرفوع، و«مستحسناً» خبرها مقدم منصوب. لا يتغير عمل المعمولين؛ لأن «ما» الحجازية تعمل عمل «ليس».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س1/هـ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الإحيائي، س1/هـ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س1/هـ."
+    },
+    {
+      "id": "arabic-lan-yumin-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لن",
+      "question": "قال تعالى: «وأوحي إلى نوح أنه لن يؤمن من قومك إلا من قد آمن». عيّن أداة النفي، وبيّن أثرها المعنوي.",
+      "answer": "أداة النفي «لن»، وهي حرف نفي ونصب واستقبال؛ تنصب الفعل المضارع «يؤمن» بالفتحة الظاهرة، وتفيد نفي وقوع الإيمان في المستقبل.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س2/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الإحيائي، س2/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س2/أ/2."
+    },
+    {
+      "id": "arabic-ma-li-waqft-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / ما",
+      "question": "قال الشاعر: «ما لي وقفتُ على القبور مسلّماً قبرَ الحبيب فلم يردّ جوابي». ما إعراب اسم الاستفهام معللاً؟",
+      "answer": "«ما»: اسم استفهام مبني على السكون في محل رفع مبتدأ؛ لأنه تلاه شبه جملة جار ومجرور «لي» يقع خبراً له.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الإحيائي، س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س2/ب/أولاً."
+    },
+    {
+      "id": "arabic-maza-qal-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / ماذا",
+      "question": "قال تعالى: «قالوا ماذا قال ربكم قالوا الحق وهو العلي الكبير». ما إعراب اسم الاستفهام؟ موضحاً السبب.",
+      "answer": "«ماذا»: اسم استفهام مبني على السكون في محل نصب مفعول به مقدم وجوباً؛ لأنه تلاه فعل متعدٍّ «قال» لم يستوفِ مفعوله.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الإحيائي، س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س3/أ."
+    },
+    {
+      "id": "arabic-la-mishrata-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا العاطفة",
+      "question": "قال الشاعر: «فاجعل كلامك بلسماً فيه الشفا لا مشرطاً يدمي القلوب ويوجع». ما نوع «لا»؟ ولماذا؟",
+      "answer": "«لا» عاطفة؛ لأنها سبقت بكلام مثبت «بلسماً»، وجاءت بين مفردين «بلسماً» و«مشرطاً»، فأثبتت الأول ونفت الثاني.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س3/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الإحيائي، س3/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — الإحيائي، س3/ب/أولاً."
+    },
+    {
+      "id": "arabic-atadroon-ghiba-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / ما",
+      "question": "قال رسول الله ﷺ: «أتدرون ما الغيبة؟ قالوا: الله ورسوله أعلم». حدّد اسم الاستفهام وأعربه موضحاً السبب.",
+      "answer": "اسم الاستفهام «ما» في «ما الغيبة». وهي مبنية على السكون في محل رفع خبر مقدم، و«الغيبة» مبتدأ مؤخر مرفوع؛ لأن «ما» تلاها اسم معرفة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س1/ب."
+    },
+    {
+      "id": "arabic-kayfa-sabil-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / كيف",
+      "question": "قال الشاعر: «كيف السبيل وقد شطّت بنا الدار أم كيف أصبر والأحباب قد ساروا». وردت «كيف» مرتين؛ ما إعراب الثانية معللاً؟ وكيف تجعل إعرابها في محل رفع؟",
+      "answer": "«كيف» الثانية في محل نصب حال؛ لأنها تلاها فعل تام هو «أصبر». ولجعلها في محل رفع نقول: «أم كيف الصبرُ؟» فتكون خبراً مقدماً.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س1/ز."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س1/ز",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س1/ز."
+    },
+    {
+      "id": "arabic-ma-nahnu-bitaweel-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الحجازية",
+      "question": "قال تعالى: «وما نحن بتأويل الأحلام بعالمين». ما الأثر الإعرابي والمعنوي لأداة النفي؟ ثم اذكر معموليها.",
+      "answer": "«ما» حجازية عاملة عمل «ليس»؛ تنفي اتصاف المتكلمين بالعلم بتأويل الأحلام. «نحن» ضمير منفصل في محل رفع اسمها، و«بعالمين» خبرها منصوب محلاً مجرور لفظاً بالباء الزائدة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س2/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س2/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س2/أ."
+    },
+    {
+      "id": "arabic-ala-hamam-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / علام",
+      "question": "قال الشاعر: «ألا يا حمام الأيك إنك حاضر وغصنك ميّاد فعلامَ تنوح؟». حدّد اسم الاستفهام وأعربه مع ذكر السبب.",
+      "answer": "اسم الاستفهام «ما» في «علام». وهي مبنية على السكون في محل جر بحرف الجر «على»، وأصلها «على ما»، وحُذفت ألف «ما» لدخول حرف الجر عليها.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س2/ب/أولاً."
+    },
+    {
+      "id": "arabic-laysa-jalilan-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال الشاعر: «وليس جليلاً رزءُ مالٍ وفقدُه ولكن رزءُ الأكرمين جليل». دلّ على معمولي «ليس»، ثم ضع «ما» بدل «ليس» مبيّناً ما يحدث من تغيير أو اتفاق في الإعراب.",
+      "answer": "اسم «ليس» «رزءُ» مؤخر مرفوع، وخبرها «جليلاً» مقدم منصوب. وعند الاستبدال نقول: «وما جليلاً رزءُ مالٍ وفقدُه»؛ تعمل «ما» الحجازية عمل «ليس»، فيبقى «رزء» اسمها مرفوعاً و«جليلاً» خبرها منصوباً.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س3/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س3/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س3/ب/أولاً."
+    },
+    {
+      "id": "arabic-anna-yakhib-2020-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي الضمني",
+      "question": "قال الشاعر: «أنّى يخيب الذي يدعوك محتسباً وكيف يمسي الذي يرجوك حيراناً». دلّ على النفي الوارد في البيت، وبيّن نوعه وأسلوبه.",
+      "answer": "النفي ضمني، وأسلوبه الاستفهام الإنكاري؛ لأن الشاعر ينكر أن يخيب من يدعو الله محتسباً أو يمسي حيراناً من يرجوه.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س3/جـ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س3/جـ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س3/جـ/2."
+    },
+    {
+      "id": "arabic-theater-types-2020-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية",
+      "question": "ما نوعا المسرحية؟ ولماذا يختفي الشاعر في الشعر المسرحي تماماً؟",
+      "answer": "نوعا المسرحية: المأساة (التراجيديا) والملهاة (الكوميديا). ويختفي الشاعر لأن الأحداث والأفكار تُعرض من خلال حوار الشخصيات وأفعالها، فلا يظهر المؤلف راوياً أو متحدثاً نيابة عنها.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س4/ب/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س4/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س4/ب/ثانياً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-hafiz-woman-2020-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — حافظ إبراهيم",
+      "question": "بمَ شبّه حافظ إبراهيم المرأة؟ وهل وفّق في تشبيهه؟ وضّح ذلك.",
+      "answer": "شبّه الأم بالروض الأخضر المثمر؛ فإذا لم تتعهده اليد بالعناية والسقي ذبل وتداعى. وقد وفّق في تشبيهه؛ لما بين الأم والمدرسة من سمات التوجيه والتربية، بل إن الأم هي المدرسة الأولى والأكثر تأثيراً.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س5/جـ/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://fliphtml5.com/xfohh/pdeb/النموذجية_في_مراجعة_الادب_سادس_علمي_2020_-_أ._عمرعلاء_الجبوري_-_موقع_سطور/",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س5/جـ/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://fliphtml5.com/xfohh/pdeb/النموذجية_في_مراجعة_الادب_سادس_علمي_2020_-_أ._عمرعلاء_الجبوري_-_موقع_سطور/",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س5/جـ/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-cooperation-2020-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — التعاون والتآزر",
+      "question": "اكتب في أحد الموضوعين: «المؤمن للمؤمن كالبنيان يشدّ بعضه بعضاً». التعاون والتآزر بين البشر والتكاتف بحر من العطايا والخيرات.",
+      "answer": "التعاون والتآزر من أعظم القيم التي يقوم عليها المجتمع السليم، وقد شبّه الرسول ﷺ المؤمنين بالبنيان الذي يشدّ بعضه بعضاً؛ لأن قوة المجتمع تنبع من تعاون أفراده وتكافلهم.\n\nفبالتعاون تتوزع المسؤوليات، وتُنجز الأعمال الصعبة، ويقف القوي إلى جانب الضعيف، ويشعر كل فرد أنه جزء من جماعة تحميه وتعينه. وقد أمرنا الله تعالى بالتعاون على البر والتقوى، ونهانا عن التعاون على الإثم والعدوان.\n\nولا يقتصر التعاون على المال، بل يشمل الكلمة الطيبة والنصيحة والعلم ومساعدة المحتاج وإتقان العمل. فإذا تعاون الطلاب في دراستهم، والعمال في أعمالهم، والمواطنون في خدمة وطنهم، تقدّم المجتمع وازدهر.\n\nلذلك علينا أن نبتعد عن الأنانية، وأن نمد يد العون للآخرين؛ فالتعاون قوة، والتآزر رحمة، وبهما تُبنى الأوطان وتتحقق الحياة الكريمة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "مدرّسي — أرشيف وزاري 2020",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+        "basis": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الثاني — التطبيقي، س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2020",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2020 الدور الثاني — التطبيقي، س7/1.",
+      "questionType": "writing"
     }
   ],
   "syllabusUpdate": {
