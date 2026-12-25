@@ -13397,7 +13397,7 @@
         "sourceUrl": "https://wahid.ai/q/arabic/0164586f",
         "basis": "احتُسبت الظهورات التفصيلية ضمن 2014–2026 فقط، واستُبعدت النسخ الأدبية/المتميّزين/التركماني والمسارات غير الداخلة في العلمي، وأزيل التكرار الحرفي للظهور."
       },
-      "frequencyEligible": true,
+      "frequencyEligible": false,
       "verified": true,
       "questionSource": "https://wahid.ai/q/arabic/0164586f",
       "answerSource": "https://wahid.ai/q/arabic/0164586f",
@@ -13421,7 +13421,8 @@
       ],
       "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
       "questionType": "grammar",
-      "verificationNote": "تمت مراجعة الأداة ومعناها البلاغي؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+      "verificationNote": "تمت مراجعة الأداة ومعناها البلاغي؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة.",
+      "exclusionNote": "موقوف عن العرض في منهج السادس العلمي للعام الدراسي 2026–2027؛ موضوع التمني والترجي غير داخل ضمن موضوعات القواعد المقررة للفرع العلمي لهذا العام فقط، وفق خبر نقل كتاب وزارة التربية بتاريخ 2026-12-23. يُحتفظ به كسجل تاريخي ولا يدخل في عداد الأسئلة النشطة."
     },
     {
       "id": "wahid-arabic-90423a5d",
@@ -35344,6 +35345,394 @@
       "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q6/B.",
       "questionType": "problem",
       "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "arabic-islam-best-2026-r2",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام / دلالة وإعراب أيّ",
+      "question": "سُئِلَ رسول الله (ص): «أيُّ الإسلام خير؟ قال: تُطعم الطعام وتقرأ السلام على مَنْ عرفت ومَنْ لم تعرف». ما دلالة اسم الاستفهام؟ وما إعرابه؟ ولماذا؟",
+      "answer": "الدلالة: «أيّ» اسم استفهام يفيد تعيين واحد من بين أشياء، وهنا يُسأل عن أفضل خصال الإسلام، ودلالته على غير العاقل تبعاً لمضافه «الإسلام». الإعراب: «أيُّ» اسم استفهام معرب مبتدأ مرفوع بالضمة الظاهرة، وهو مضاف؛ «الإسلامِ» مضاف إليه مجرور؛ «خيرٌ» خبر المبتدأ مرفوع بالضمة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل/السنة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الثاني — س1/ب.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال والجواب منشوران ضمن أرشيف الدور الثاني 2026، مع شرح الإعراب في صفحة الفصل الأول."
+    },
+    {
+      "id": "arabic-alabwardi-kayfa-2026-r1",
+      "subject": "arabic",
+      "concept": "القواعد — أسلوب الاستفهام / إعراب كيف",
+      "question": "قال الشاعر (الأبيوردي): «فظلّ يُريني الخطبَ كيف اعتداؤهُ / وبتُّ أريه الصبرَ كيف يكون». وردت «كيف» مرتين؛ ما إعرابها في كل مرة معلّلاً؟",
+      "answer": "«كيف» الأولى في «كيف اعتداؤه»: اسم استفهام مبني على الفتح في محل رفع خبر مقدم؛ لأن تلاها اسم معرفة «اعتداؤه» وهو مبتدأ مؤخر. «كيف» الثانية في «كيف يكون»: اسم استفهام مبني على الفتح في محل نصب خبر الفعل الناقص «يكون» مقدّم؛ لأن الفعل الناقص لم يستوف خبره.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "answerSource": "https://www.megabizdir.com/IQ/Baghdad/144879395380975/%D9%85%D8%B9%D9%87%D8%AF-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81%D9%8A%D8%A9",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س2/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "answerSource": "https://www.megabizdir.com/IQ/Baghdad/144879395380975/%D9%85%D8%B9%D9%87%D8%AF-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81%D9%8A%D8%A9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل/السنة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س2/ج/1.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال من أرشيف 2026، وتفصيل الإعراب من شرح تعليمي منشور؛ تمت مطابقة نوع الخبر مع القاعدة."
+    },
+    {
+      "id": "arabic-min-yudlil-2026-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم اسم الشرط مفعولاً به",
+      "question": "قال تعالى: ﴿وَمَن يُضْلِلِ اللَّهُ فَمَا لَهُ مِن وَلِيٍّ مِّن بَعْدِهِ﴾. في النص مفعول به مقدّم؛ عيّنه وبيّن حكمه والسبب.",
+      "answer": "المفعول به المقدّم: «مَن» في «مَن يُضللِ اللهُ». إعرابها: اسم شرط جازم مبني على السكون في محل نصب مفعول به مقدّم للفعل «يُضلل». حكم تقديمه: واجب؛ لأن أسماء الشرط لها الصدارة في الكلام. «يُضلل» فعل مضارع مجزوم لأنه فعل الشرط، و«الله» فاعل مرفوع.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "answerSource": "https://www.megabizdir.com/IQ/Baghdad/144879395380975/%D9%85%D8%B9%D9%87%D8%AF-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81%D9%8A%D8%A9",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س3/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "answerSource": "https://www.megabizdir.com/IQ/Baghdad/144879395380975/%D9%85%D8%B9%D9%87%D8%AF-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81%D9%8A%D8%A9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل/السنة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س3/أ/1.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من ورقة 2026؛ تمت مراجعة الإعراب على قاعدة أسماء الشرط ذات الصدارة."
+    },
+    {
+      "id": "arabic-lamma-lam-2026-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / الفرق بين لمّا ولم",
+      "question": "قال تعالى: ﴿أَمْ حَسِبْتُمْ أَن تُتْرَكُوا وَلَمَّا يَعْلَمِ اللَّهُ الَّذِينَ جَاهَدُوا مِنكُمْ وَلَمْ يَتَّخِذُوا مِن دُونِ اللَّهِ وَلَا رَسُولِهِ وَلَا الْمُؤْمِنِينَ وَلِيجَةً﴾. وردت أداتا نفي؛ فرّق بينهما معنى وعملاً.",
+      "answer": "«لمّا»: حرف نفي وجزم وقلب، ينفي وقوع الفعل إلى زمن التكلم مع توقع حدوثه بعده؛ جزم الفعل المضارع «يعلم» وعلامة جزمه السكون. «لم»: حرف نفي وجزم وقلب، ينفي وقوع الفعل في الزمن الماضي؛ جزم «يتخذوا» وعلامة جزمه حذف النون لأنه من الأفعال الخمسة. كلاهما يجزم الفعل المضارع، والفرق بينهما في الدلالة الزمنية.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل/السنة"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الثاني — س3/أ.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال من أرشيف الدور الثاني 2026؛ الجواب مبني على قاعدة النفي في الكتاب، مع بيان علامة الجزم لكل فعل."
+    },
+    {
+      "id": "arabic-qasr-in-huwa-wahy-2016",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد بالقصر / النفي والاستثناء",
+      "question": "قال تعالى: ﴿إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ﴾. استخرج أسلوب القصر وبيّن طريقته.",
+      "answer": "أسلوب القصر: «إنْ هو إلا وحيٌ». طريقة القصر: النفي والاستثناء؛ إذ نُفي الحكم ثم أُثبت للمقصور عليه بأداة الاستثناء «إلا».",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/401e7a76",
+        "basis": "3 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/401e7a76",
+      "answerSource": "https://wahid.ai/q/arabic/401e7a76",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/401e7a76",
+          "answerSource": "https://wahid.ai/q/arabic/401e7a76",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/401e7a76",
+          "answerSource": "https://wahid.ai/q/arabic/401e7a76",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/401e7a76",
+          "answerSource": "https://wahid.ai/q/arabic/401e7a76",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال وطريقة القصر وسنوات الظهور موثقة في فهرس Wahid.AI؛ أُبقيت الظهورات الواقعة ضمن 2014–2026."
+    },
+    {
+      "id": "arabic-symbolism-2017-2023",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — النقد الأدبي الحديث / الرمزية",
+      "question": "عرّف (الرمزية)، واذكر أهم خصائصها.",
+      "answer": "الرمزية مذهب أدبي يعبّر عن الأفكار والمشاعر عن طريق الرمز والإيحاء غير المباشر بدلاً من التصريح. من خصائصها: الإيحاء، والغموض المقصود، والموسيقى اللفظية، وتراسل الحواس، وتوظيف الرمز.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/dd6df56d",
+        "basis": "2 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/dd6df56d",
+      "answerSource": "https://wahid.ai/q/arabic/dd6df56d",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/dd6df56d",
+          "answerSource": "https://wahid.ai/q/arabic/dd6df56d",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/dd6df56d",
+          "answerSource": "https://wahid.ai/q/arabic/dd6df56d",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "السؤال والجواب وسنتا الظهور موثقة في فهرس Wahid.AI؛ موضوع الرمزية موجود ضمن وحدات الكتاب الحالي."
+    },
+    {
+      "id": "arabic-diaspora-school-2016-2023",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر",
+      "question": "ما مدرسة المهجر؟ ومن أسسها؟ وما الجمعيات التي انبثقت عنها؟",
+      "answer": "مدرسة المهجر مدرسة شعرية أسسها الشعراء العرب الذين هاجروا إلى الأمريكتين في مطلع القرن العشرين. ومن جمعياتها: الرابطة القلمية في أمريكا الشمالية، والعصبة الأندلسية في أمريكا الجنوبية.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/a7b9889c",
+        "basis": "2 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/a7b9889c",
+      "answerSource": "https://wahid.ai/q/arabic/a7b9889c",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/a7b9889c",
+          "answerSource": "https://wahid.ai/q/arabic/a7b9889c",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/a7b9889c",
+          "answerSource": "https://wahid.ai/q/arabic/a7b9889c",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "السؤال والجواب والظهورات موثقة في فهرس Wahid.AI؛ أُبقيت نسخ العلمي فقط ضمن النطاق."
+    },
+    {
+      "id": "arabic-hafiz-hasra-2017-2019",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — حافظ إبراهيم / حسرة على فائت",
+      "question": "من الشاعر الذي أتقن اللغة الفرنسية واستطاع ترجمة رواية البؤساء؟ وما عنوان قصيدته؟ اكتب ثلاثة أبيات منها.",
+      "answer": "الشاعر: حافظ إبراهيم. عنوان القصيدة: «حسرة على فائت». ومن أبياتها: «لَم يَبقَ شَيءٌ مِنَ الدُنيا بِأَيدينا / إِلّا بَقِيَّةُ دَمعٍ في مَآقينا»، «كُنّا قِلادَةَ جيدِ الدَهرِ فَاِنفَرَطَت / وَفي يَمينِ العُلا كُنّا رَياحينا»، «كانَت مَنازِلُنا في العِزِّ شامِخَةً / لا تُشرِقُ الشَمسُ إِلّا في مَغانينا».",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/472f7889",
+        "basis": "2 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/472f7889",
+      "answerSource": "https://wahid.ai/q/arabic/472f7889",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/472f7889",
+          "answerSource": "https://wahid.ai/q/arabic/472f7889",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/472f7889",
+          "answerSource": "https://wahid.ai/q/arabic/472f7889",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "literature",
+      "verificationNote": "عنوان القصيدة والأبيات وسنوات الظهور موثقة في فهرس Wahid.AI؛ موضوع حافظ إبراهيم ضمن الفصل الثاني من المنهج الحالي."
+    },
+    {
+      "id": "arabic-rabbuka-command-object-2016",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم المفعول به مع فعل الأمر",
+      "question": "قال تعالى: ﴿يَا أَيُّهَا الْمُدَّثِّرُ ۝ قُمْ فَأَنذِرْ ۝ وَرَبَّكَ فَكَبِّرْ﴾. عيّن المفعول به المقدّم، وبيّن حكم تقديمه والسبب.",
+      "answer": "المفعول به المقدّم: «ربَّك» في قوله «وربَّك فكبِّر». حكم تقديمه: واجب؛ لأن فعله فعل أمر مقترن بالفاء، فسبق المفعول به فعله وجوباً.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/a7485048",
+        "basis": "1 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/a7485048",
+      "answerSource": "https://wahid.ai/q/arabic/a7485048",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/a7485048",
+          "answerSource": "https://wahid.ai/q/arabic/a7485048",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2016 الدور الأول.",
+      "questionType": "grammar",
+      "verificationNote": "المصدر يذكر الظهور في 2008 و2013 و2016؛ احتُسب ظهور 2016 وحده لأنه داخل نطاق الأرشيف المعتمد 2014–2026."
+    },
+    {
+      "id": "arabic-makarem-object-fronting-2016-2017",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم المفعول به وجوباً",
+      "question": "قال الشاعر: «دع المكارم لا ترحل لبغيتها / واقعد فإنك أنت الطاعم الكاسي». اجعل المفعول به واجب التقديم، واذكر وجهين للتقديم.",
+      "answer": "يجوز جعل المفعول به واجب التقديم بوجهين: 1) «أمّا المكارمَ فدَعْ»؛ لأن المفعول به وقع بعد «أمّا» الشرطية التفصيلية مباشرة، وفعله في جوابها. 2) «المكارمَ فدَعْ»؛ لأن فعل المفعول به فعل أمر مقترن بالفاء.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب ومصادر الأسئلة؛ ليس بالضرورة جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/0c9e29ec",
+        "basis": "2 ظهور موثق ضمن 2014–2026 بعد استبعاد النسخ خارج النطاق والمسارات غير المعتمدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/0c9e29ec",
+      "answerSource": "https://wahid.ai/q/arabic/0c9e29ec",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/0c9e29ec",
+          "answerSource": "https://wahid.ai/q/arabic/0c9e29ec",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/0c9e29ec",
+          "answerSource": "https://wahid.ai/q/arabic/0c9e29ec",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "الجواب مستند إلى الحالات المنهجية لتقديم المفعول به وجوباً، ومثال السؤال وظهوراته موثقة في Wahid.AI."
     }
   ],
   "syllabusUpdate": {
