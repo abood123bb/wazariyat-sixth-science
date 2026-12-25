@@ -64,28 +64,28 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 24,
+          "questionCount": 25,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 30,
+          "questionCount": 31,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 20,
+          "questionCount": 21,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 12,
+          "questionCount": 16,
           "diagramCount": 0
         },
         {
@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 16,
+          "questionCount": 17,
           "diagramCount": 0
         },
         {
@@ -120,7 +120,7 @@
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 6,
           "diagramCount": 0
         },
         {
@@ -1283,10 +1283,19 @@
     "arabic-lola-uqul-2025-r1": "ch1",
     "arabic-lalla-ihtiram-2025-r1": "ch1",
     "arabic-lam-types-2025-r2": "ch4",
-    "arabic-lam-li-ma-2025-r2": "ch1",
     "arabic-laytani-2025-r2": "ch5",
     "arabic-warning-alyaas-2025-r2": "ch7",
     "arabic-nida-mafool-2025-r2": "ch5",
-    "arabic-lalla-qareeb-2025-r3": "ch1"
+    "arabic-lalla-qareeb-2025-r3": "ch1",
+    "arabic-nun-emphasis-2025-r1": "ch4",
+    "arabic-kaifa-ibrahim-2025-r1": "ch1",
+    "arabic-literature-terms-2025-r1": "ch3",
+    "arabic-modern-1798-2025-r2": "ch9",
+    "arabic-tawkeed-types-2025-r2": "ch4",
+    "arabic-laysa-baytayn-2025-r2": "ch2",
+    "arabic-adonis-name-2025-r2": "ch4",
+    "arabic-warning-isaaa-2025-r3": "ch7",
+    "arabic-tawkeed-ajmaoon-2025-r3": "ch4",
+    "arabic-hamza-2025-r3": "ch1"
   }
 }
