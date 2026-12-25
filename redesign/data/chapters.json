@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 7,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
@@ -127,7 +127,7 @@
           "id": "ch10",
           "label": "الفصل العاشر: السيرة الحسنة",
           "kind": "chapter",
-          "questionCount": 2,
+          "questionCount": 4,
           "diagramCount": 0
         },
         {
@@ -1231,6 +1231,12 @@
     "arabic-novel-author-attribution-2025-r3": "ch8",
     "arabic-shortstory-mahmoud-taimour-2021-2024": "ch7",
     "arabic-shortstory-journalism-2022-r2": "ch7",
-    "arabic-shortstory-dhunnoon-2021-applied": "ch7"
+    "arabic-shortstory-dhunnoon-2021-applied": "ch7",
+    "arabic-taha-childhood-phase-2025-r1": "ch10",
+    "arabic-taha-third-phase-2025-r1": "ch10",
+    "arabic-shortstory-why-shorter-than-novel-2023": "ch7",
+    "arabic-shortstory-artistic-prose-2021": "ch7",
+    "arabic-shortstory-takarly-characters-2025": "ch7",
+    "arabic-shortstory-orators-2025": "ch7"
   }
 }
