@@ -64,7 +64,7 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 20,
+          "questionCount": 24,
           "diagramCount": 0
         },
         {
@@ -85,14 +85,14 @@
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 11,
+          "questionCount": 12,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس: فلسطين",
           "kind": "chapter",
-          "questionCount": 13,
+          "questionCount": 15,
           "diagramCount": 0
         },
         {
@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 15,
+          "questionCount": 16,
           "diagramCount": 0
         },
         {
@@ -127,7 +127,7 @@
           "id": "ch10",
           "label": "الفصل العاشر: السيرة الحسنة",
           "kind": "chapter",
-          "questionCount": 4,
+          "questionCount": 3,
           "diagramCount": 0
         },
         {
@@ -665,9 +665,7 @@
     "wahid-chemistry-03cc84d2": "ch3",
     "wahid-biology-9fdb75dd": "ch2",
     "arabic-literature-first-translated-novel-2025": "ch8",
-    "arabic-literature-jawahiri-style-2025": "ch2",
     "arabic-literature-muwashshah-structure-2025": "ch2",
-    "arabic-literature-haboubi-muqla-2025": "ch2",
     "arabic-literature-hafiz-fame-2025": "ch2",
     "english-current-lit-pride-author": "literature",
     "english-current-lit-pride-main-characters": "literature",
@@ -1279,6 +1277,16 @@
     "arabic-predicate-li-bilmallah-2025-r2": "ch3",
     "arabic-predicate-dam-muqla-2025-r3": "ch3",
     "arabic-fronting-kulli-shayin-2025-r1": "ch3",
-    "arabic-min-zayida-ma-kana-2025-r3": "ch2"
+    "arabic-min-zayida-ma-kana-2025-r3": "ch2",
+    "arabic-lan-nushrik-2025-r1": "ch2",
+    "arabic-ma-ittakhadha-2025-r1": "ch2",
+    "arabic-lola-uqul-2025-r1": "ch1",
+    "arabic-lalla-ihtiram-2025-r1": "ch1",
+    "arabic-lam-types-2025-r2": "ch4",
+    "arabic-lam-li-ma-2025-r2": "ch1",
+    "arabic-laytani-2025-r2": "ch5",
+    "arabic-warning-alyaas-2025-r2": "ch7",
+    "arabic-nida-mafool-2025-r2": "ch5",
+    "arabic-lalla-qareeb-2025-r3": "ch1"
   }
 }
