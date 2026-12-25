@@ -64,14 +64,14 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 79,
+          "questionCount": 83,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 101,
+          "questionCount": 103,
           "diagramCount": 0
         },
         {
@@ -1578,6 +1578,12 @@
     "wahid-arabic-a4caea0b": "ch3",
     "wahid-arabic-b66f73b1": "ch3",
     "wahid-arabic-b3e08c2b": "ch3",
-    "wahid-arabic-baa7a44d": "ch3"
+    "wahid-arabic-baa7a44d": "ch3",
+    "wahid-arabic-df3908de": "ch2",
+    "wahid-arabic-fb64f197": "ch1",
+    "wahid-arabic-9affb147": "ch1",
+    "wahid-arabic-2cca12bf": "ch2",
+    "wahid-arabic-f6b16984": "ch1",
+    "wahid-arabic-22ac1162": "ch1"
   }
 }
