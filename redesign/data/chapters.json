@@ -64,14 +64,14 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 57,
+          "questionCount": 59,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 77,
+          "questionCount": 80,
           "diagramCount": 0
         },
         {
@@ -85,7 +85,7 @@
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 35,
+          "questionCount": 39,
           "diagramCount": 0
         },
         {
@@ -99,14 +99,14 @@
           "id": "ch6",
           "label": "الفصل السادس: بالإصلاح تنهض الأمة",
           "kind": "chapter",
-          "questionCount": 21,
+          "questionCount": 22,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 28,
+          "questionCount": 30,
           "diagramCount": 0
         },
         {
@@ -127,14 +127,14 @@
           "id": "ch10",
           "label": "الفصل العاشر: السيرة الحسنة",
           "kind": "chapter",
-          "questionCount": 3,
+          "questionCount": 4,
           "diagramCount": 0
         },
         {
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 23,
+          "questionCount": 24,
           "diagramCount": 0
         }
       ]
@@ -1470,6 +1470,20 @@
     "arabic-plot-peak-ending-2019-r1": "ch9",
     "arabic-mahjar-north-south-2019-r1": "ch3",
     "arabic-writing-imam-ali-2019-r1": "writing",
-    "arabic-writing-pen-2019-r1": "writing"
+    "arabic-writing-pen-2019-r1": "writing",
+    "arabic-tawkeed-abrar-2019-r2": "ch4",
+    "arabic-qasr-shawq-2019-r2": "ch4",
+    "arabic-kam-tasadakht-2019-r2": "ch1",
+    "arabic-laysa-baghdad-2019-r2": "ch2",
+    "arabic-nun-taid-2019-r2": "ch4",
+    "arabic-sira-types-2019-r2": "ch10",
+    "arabic-plot-drama-2019-r2": "ch7",
+    "arabic-writing-tongue-2019-r2": "writing",
+    "arabic-lam-tarkab-2019-pre": "ch4",
+    "arabic-anna-laka-2019-pre": "ch1",
+    "arabic-taajjub-ahlam-2019-pre": "ch6",
+    "arabic-madh-ma-tuf3al-2019-pre": "ch7",
+    "arabic-istithna-zor-2019-pre": "ch2",
+    "arabic-negation-lam-tarkab-2019-pre": "ch2"
   }
 }
