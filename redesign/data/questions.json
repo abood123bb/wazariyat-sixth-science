@@ -788,6 +788,142 @@
       "verificationNote": "تمت مراجعة نص السؤال والجواب من صور الورقة ومفتاح الإجابة المنشورة؛ النص المطبوع في الصورة قد يحتاج ضبطاً إملائياً."
     },
     {
+      "id": "arabic-2024-r3-limen-interrogative",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب من",
+      "question": "قال رسول الله (ص): «الدين النصيحة»، قيل: لمن يا رسول الله؟ قال: لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم. حدّد اسم الاستفهام وأعربه مع ذكر السبب.",
+      "answer": "اسم الاستفهام «مَن» في «لِمَن»: مبني على السكون في محل جر بحرف الجر اللام؛ لأنه سبق بحرف جر، والجار والمجرور متعلقان بمحذوف تقديره «كائنة» أو «تكون».",
+      "answerType": "حل نحوي مستنبط ومراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "صورة ورقة العربي الدور الثالث 2024 + تدقيق نحوي",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+        "basis": "ظهور واحد موثق: 2024 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "sourceType": "صورة ورقة امتحانية منشورة؛ الحل تدقيق نحوي مستقل"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال ظاهر في صورة الورقة؛ الإعراب مستند إلى قاعدة أسماء الاستفهام المسبوقة بحرف الجر."
+    },
+    {
+      "id": "arabic-2024-r3-ma-hawadith-nafy",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الحجازية",
+      "question": "قال الشافعي: «ولا تجزعْ لحادثةِ الليالي فما لحوادثِ الدنيا بقاءٌ». استخرج أداة النفي، وبيّن نوعها وعملها.",
+      "answer": "أداة النفي «ما» حجازية تعمل عمل «ليس». «لحوادث الدنيا» شبه جملة في محل نصب خبر «ما» مقدّم، و«بقاءٌ» اسم «ما» مؤخر مرفوع بالضمة.",
+      "answerType": "حل نحوي مستنبط ومراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "صورة ورقة العربي الدور الثالث 2024 + تدقيق نحوي",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+        "basis": "ظهور واحد موثق: 2024 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "sourceType": "صورة ورقة امتحانية منشورة؛ الحل تدقيق نحوي مستقل"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال ظاهر في صورة الورقة؛ تم تدقيق عمل «ما» مع الخبر شبه الجملة المقدّم والاسم المؤخر."
+    },
+    {
+      "id": "arabic-2024-r3-harith-vocative",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / المنادى المرخّم",
+      "question": "قال حسان بن ثابت: «يا حارُ ...». عيّن المنادى ونوعه وإعرابه.",
+      "answer": "المنادى «حارُ» مرخّم من «حارث». وهو منادى علم مفرد مرخّم، مبني على الضم المقدّر على الحرف المحذوف على لغة من ينتظر المحذوف، في محل نصب.",
+      "answerType": "حل نحوي مستنبط ومراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "صورة ورقة العربي الدور الثالث 2024 + تدقيق نحوي",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+        "basis": "ظهور واحد موثق: 2024 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "sourceType": "صورة ورقة امتحانية منشورة؛ الحل تدقيق نحوي مستقل"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "questionType": "grammar",
+      "verificationNote": "الصورة تُظهر صيغة «يا حار»؛ رُبطت بحارث على أنها ترخيم، ويجب إعادة مطابقة اسم الشاعر/المنادى مع صورة أوضح قبل اعتمادها نهائياً."
+    },
+    {
+      "id": "arabic-2024-r3-taajjub-hadid",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / ما أفعله",
+      "question": "في قولهم «لا ينفع الضربُ في حديدٍ باردٍ»، تعجّب قياسياً من الفعل بصيغة الجملة الاسمية، ذاكراً طريقة التعجب والسبب.",
+      "answer": "ما أنفعَ الضربَ في حديدٍ باردٍ! الصيغة «ما أفعله»، وهي تعجّب قياسي مباشر؛ لأن «ينفع» فعل ثلاثي تام مثبت متصرف قابل للتفاوت ومبني للمعلوم.",
+      "answerType": "حل نحوي مستنبط ومراجع وفق القاعدة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "صورة ورقة العربي الدور الثالث 2024 + تدقيق نحوي",
+        "sourceUrl": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+        "basis": "ظهور واحد موثق: 2024 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "answerSource": "https://karraraliraqii.blogspot.com/2024/10/2024_30.html",
+          "sourceType": "صورة ورقة امتحانية منشورة؛ الحل تدقيق نحوي مستقل"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال ظاهر في صورة الورقة؛ الحل مبني على شروط صياغة التعجب القياسي."
+    },
+    {
       "id": "english-vocational-reported-speech",
       "subject": "english",
       "concept": "Unit 3 — If you could choose any job… (reported questions)",
