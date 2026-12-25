@@ -45418,6 +45418,270 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2018 الدور الثاني، س7/2.",
       "questionType": "writing"
+    },
+    {
+      "id": "arabic-istifham-awalaysa-2017-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / الهمزة",
+      "question": "قال تعالى: «أَوَلَيْسَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ بِقَادِرٍ عَلَى أَنْ يَخْلُقَ مِثْلَهُمْ بَلَى وَهُوَ الْخَلَّاقُ الْعَلِيمُ». ما نوع الاستفهام؟ وما الخصيصة التي تميزت بها أداته؟",
+      "answer": "الاستفهام تصديقي؛ لأن الجواب عنه يكون بالحرف «بلى». وخصيصة الهمزة أنها لها الصدارة في الكلام؛ إذ سبقت حرف العطف الواو، ودخلت على جملة منفية.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الأول، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول، س1/أ",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، س1/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-istifham-kam-qail-2017-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / الهمزة",
+      "question": "قال الشاعر: «وكم قائلٍ لي لستُ منتهياً عن ذا الهوى المضني قلتُ أجل». ما نوع الاستفهام؟ وما خصيصة أداته؟ وهل يمكن استعمال حرف استفهام آخر؟ ولماذا؟",
+      "answer": "الاستفهام تصديقي؛ لأن جوابه يكون بالحرف. الهمزة محذوفة للتخفيف، والتقدير «ألست منتهياً؟». لا يصح استعمال «هل»؛ لأن الجملة منفية.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الثاني، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني، س1/ب",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، س1/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-istifham-an3thar-layla-2017-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أم المتصلة",
+      "question": "قال الشاعر: «أَنَعذِرُ ليلى بالنوى أم نلومُها وليلى فدى نفسي التي لا ألومها». هل يصح استبدال «هل» بالهمزة؟ علّل. وإذا حذفت «أم» وما بعدها، فما جواب الاستفهام؟",
+      "answer": "لا يصح استبدال «هل» بالهمزة؛ لأن الاستفهام تصوري لوجود «أم» المتصلة التي تطلب تعيين أحد الأمرين. وإذا حُذفت «أم» وما بعدها صار الاستفهام تصديقياً، ويجاب عنه بـ«نعم» أو «لا».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الثاني، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني، س1/ج",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، س1/ج.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-hamza-feature-2018-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / حذف الهمزة",
+      "question": "قال الشاعر: «يقول أناسٌ لا يضيرك نأيُها بلى كلُّ ما شفَّ النفوسَ يضيرها». ما خصيصة الهمزة؟",
+      "answer": "حُذفت همزة الاستفهام للتخفيف، والتقدير: «ألا يضيرك نأيُها؟».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://darwinedu.net/exam/21/",
+        "basis": "ظهور واحد موثق: الدور الأول، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/21/",
+      "answerSource": "https://darwinedu.net/exam/21/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول، س1/ب",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/21/",
+          "answerSource": "https://darwinedu.net/exam/21/",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، س1/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-writing-glory-2017-r1",
+      "subject": "arabic",
+      "concept": "الإنشاء — المجد والعطاء",
+      "question": "اكتب موضوعاً عن المجد والعطاء وأثرهما في رفعة الإنسان والمجتمع.",
+      "answer": "المجد لا يُنال بالأماني، بل بالعمل والاجتهاد وخدمة الناس. فالإنسان العظيم هو الذي يجعل من علمه ووقته وجهده وسيلة لنفع الآخرين، ولا يحصر طموحه في مصلحته الخاصة.\n\nوالعطاء خلق كريم تتسع به القلوب وتقوى به المجتمعات؛ فقد يكون العطاء مالاً، أو علماً، أو نصيحة، أو مساعدة للمحتاج، أو عملاً مخلصاً يؤديه الإنسان بإتقان. وكلما أعطى المرء من خيره ازداد احترام الناس له، وترك أثراً طيباً يبقى بعد رحيله.\n\nلذلك علينا أن نجمع بين الطموح والعطاء، وأن نجعل نجاحنا سبباً في مساعدة غيرنا، فالمجد الحقيقي هو أن نرتقي بأنفسنا ونرفع مجتمعنا معنا.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الأول، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول، س7/1",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-writing-teacher-2017-r1",
+      "subject": "arabic",
+      "concept": "الإنشاء — المعلم",
+      "question": "اكتب موضوعاً عن المعلم ودوره في بناء الأجيال.",
+      "answer": "المعلم صاحب رسالة عظيمة، فهو الذي ينير العقول بالعلم، ويغرس في نفوس الطلاب القيم والأخلاق، ويهيئهم ليكونوا أفراداً نافعين في مجتمعهم. ولا تقتصر مهمته على شرح الدروس، بل تمتد إلى التربية والتوجيه واكتشاف المواهب وتنمية القدرات.\n\nفبفضل المعلم يتعلم الطبيب والمهندس والعالم والعامل، وكل واحد منهم يحمل أثراً من آثار من علمه وأرشده. والمعلم الناجح لا يكتفي بنقل المعلومات، بل يزرع حب المعرفة ويشجع على التفكير والاجتهاد واحترام الآخرين.\n\nلذلك يجب أن نحترم معلمينا ونقدر جهودهم، وأن نرد جميلهم بالجد في الدراسة والعمل الصالح. فالمعلم أساس نهضة الأمم، وبالعلم الذي يقدمه تُبنى الأوطان وتتقدم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الأول، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول، س7/2",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الأول، س7/2.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-writing-friend-2017-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — الصديق",
+      "question": "اكتب موضوعاً عن الصديق الصالح وأثره في حياة الإنسان.",
+      "answer": "الصديق الصالح نعمة عظيمة؛ فهو من يقف إلى جانب صديقه في الشدة قبل الرخاء، وينصحه إذا أخطأ، ويشجعه إذا تعب، ويفرح لنجاحه من غير حسد أو مصلحة.\n\nوالصداقة الحقيقية لا تقوم على كثرة اللقاء أو تبادل المصالح، بل على الصدق والوفاء والاحترام وحفظ السر. وقد قيل إن الصاحب ساحب، فالمرء يتأثر بأخلاق من يصاحبهم، لذلك ينبغي أن يختار أصدقاءه ممن يعينونه على الخير والعلم والعمل.\n\nفلنكن أصدقاء أوفياء، نصدق في القول، ونحفظ العهد، ونبتعد عن الغيبة والخيانة. فالصديق الصالح يخفف صعوبات الحياة، ويعين على النجاح، ويترك في النفس أثراً طيباً لا يزول.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الثاني، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني، س7/1",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-writing-ethics-2017-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — الأخلاق",
+      "question": "اكتب موضوعاً عن الأخلاق وأثرها في صلاح الفرد والمجتمع.",
+      "answer": "الأخلاق أساس صلاح الإنسان والمجتمع، وهي الميزان الذي تُقاس به قيمة المرء لا ماله أو مظهره. فبالصدق والأمانة والرحمة والتواضع تنتشر الثقة بين الناس، وتقل الخصومات، وتقوى الروابط الاجتماعية.\n\nوقد دعا الإسلام إلى مكارم الأخلاق، وجعل حسن المعاملة والوفاء بالعهد وكف الأذى من صفات المؤمن. فالإنسان حسن الخلق يحترم الكبير، ويرحم الصغير، ويساعد المحتاج، ويعترف بخطئه، ويبتعد عن الكذب والظلم والحسد.\n\nوإذا تحلى أفراد المجتمع بالأخلاق أصبح المجتمع آمناً متعاوناً، وتقدمت مؤسساته، وسادت فيه المحبة والعدالة. لذلك علينا أن نبدأ بإصلاح أنفسنا، وأن نجعل الأخلاق سلوكاً يومياً في البيت والمدرسة والعمل.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "تميزك / داروين — أرشيف وزاري",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "ظهور واحد موثق: الدور الثاني، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني، س7/2",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: الدور الثاني، س7/2.",
+      "questionType": "writing"
     }
   ],
   "syllabusUpdate": {
