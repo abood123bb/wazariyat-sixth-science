@@ -41106,6 +41106,884 @@
       "frequencyNote": "ظهور وزاري واحد موثق: 2025 الدور الأول — س6/أ.",
       "questionType": "literature",
       "verificationNote": "صياغة السؤال مختصرة من صورة الورقة؛ عنوان القصيدة والنص من صفحة الأجوبة المنشورة."
+    },
+    {
+      "id": "arabic-interrogative-ghiba-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام",
+      "question": "قال رسول الله ﷺ: «أتدرون ما الغيبة؟ قالوا: الله ورسوله أعلم، قال: ذكرك أخاك بما يكره». في النص استفهامان؛ دلّ عليهما وبيّن نوعهما، ثم أعرب الأداة الثانية.",
+      "answer": "الاستفهامان: الهمزة في «أتدرون» للاستفهام التصديقي، و«ما» في «ما الغيبة» اسم استفهام لغير العاقل. إعراب «ما»: اسم استفهام مبني على السكون في محل رفع خبر مقدم، و«الغيبة» مبتدأ مؤخر مرفوع.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س1/ب."
+    },
+    {
+      "id": "arabic-laysa-mu3tab-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال لبيد بن ربيعة: «فبرى عظامي بعد لحمي فقدهم / والدهرُ إن عاتبتُ ليس بمعتب». دلّ على معمولي «ليس»، ثم استبدلها بأداة عاملة عملها، مجرداً النفي من التوكيد.",
+      "answer": "«ليس»: فعل ماضٍ ناقص. اسمها ضمير مستتر تقديره «هو» يعود على «الدهر»، وخبرها «بمعتب»؛ الباء زائدة و«معتب» مجرور لفظاً منصوب محلاً. ويمكن استبدالها بـ«ما» الحجازية مع حذف الباء: «والدهرُ إن عاتبتُ ما الدهرُ مُعتباً»؛ اسم «ما» الدهر وخبرها «معتباً».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س1/ج."
+    },
+    {
+      "id": "arabic-ayyu-qulub-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / دلالة أيّ",
+      "question": "قال أبو تمام: «أيَّ القلوبِ عليكم ليس ينصدعُ / وأيَّ نومٍ عليكم ليس يمتنعُ». ما دلالة «أيّ» في الشطر الأول؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«أيّ» تدل هنا على غير العاقل؛ لأنها أضيفت إلى «القلوب». وهي اسم استفهام معرب مبتدأ مرفوع بالضمة، وهو مضاف، و«القلوب» مضاف إليه مجرور؛ وتكون جملة «ليس ينصدع» في محل رفع خبر.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س1/و."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س1/و",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س1/و."
+    },
+    {
+      "id": "arabic-hamza-izha-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / خصائص الهمزة",
+      "question": "قال تعالى: «أإذا ضللنا في الأرض أئنا لفي خلق جديد». ما خصائص الهمزة الواردة مرتين؟",
+      "answer": "الهمزتان للاستفهام الإنكاري في سياق إنكار البعث. ومن خصائص همزة الاستفهام أنها أم أدوات الاستفهام، ولها الصدارة، وتدخل على الجملتين الاسمية والفعلية، وعلى الإثبات والنفي، وتطلب التصور أو التصديق بحسب السياق.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://www.al-eman.com/الكتب/الجدول في إعراب القرآن/i410&n427&p1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://www.al-eman.com/الكتب/الجدول في إعراب القرآن/i410&n427&p1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س3/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ma-bal-ayni-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / ما",
+      "question": "قال أبو ذؤيب الهذلي: «ما بالُ عيني لا تجفّ دموعها / كثيرٌ تشكّيها قليلٌ هجوعها». ما نوع «ما»؟ وما إعرابها؟",
+      "answer": "«ما» اسم استفهام مبني على السكون في محل رفع مبتدأ، و«بالُ» خبر مرفوع وهو مضاف، و«عيني» مضاف إليه مجرور. والاستفهام هنا عن الحال والسبب.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س3/ب/أولاً/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س3/ب/أولاً/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س3/ب/أولاً/2."
+    },
+    {
+      "id": "arabic-nafy-hala-li-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي الضمني",
+      "question": "قال جميل بثينة: «فهل لي في كتمان حبّي راحةٌ / وهل تنفعني بوحةٌ لو أبوحها؟». ما نوع النفي الوارد في البيت؟ وما أسلوبه؟ ثم أظهر النفي في الشطر الثاني بأداة تنفي الفعل في الماضي المتصل بالحاضر.",
+      "answer": "النفي ضمني، وأسلوبه الاستفهام الإنكاري الذي يفيد النفي. ويُظهر في الشطر الثاني بـ«لم»: «لم تنفعني بوحةٌ لو أبوحها». «لم» حرف نفي وجزم وقلب، ينفي الفعل في الزمن الماضي.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س3/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س3/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س3/ج/1."
+    },
+    {
+      "id": "arabic-mahjar-story-conservatives-2022-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر والقصة القصيرة",
+      "question": "علّل لاثنتين فقط: 1) تُعدّ مدرسة المهجر من أسبق المدارس الشعرية في الدعوة إلى التجديد. 2) تُعدّ القصة القصيرة أكثر الأنواع الأدبية رواجاً. 3) تسمية مدرسة المحافظين بالمعتدلين.",
+      "answer": "1) لأنها جدّدت في الموضوع والأسلوب، وعبّرت عن الذات والوجدان والطبيعة، ودعت إلى الصدق والبساطة في التعبير. 2) لأنها تلائم روح العصر الحديث بما فيه من سرعة، وتعرض موضوعها بإيجاز وتركيز، فتستجيب لحاجة القارئ إلى نص يقرؤه في وقت محدود. 3) لأن المحافظين جمعوا بين المحافظة على أصول الشعر العربي والانتفاع ببعض مظاهر التجديد من غير خروج كامل عن النهج القديم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س6/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س6/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س6/ج/2.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-cooperation-2022-r1",
+      "subject": "arabic",
+      "concept": "الإنشاء — التعاون",
+      "question": "اكتب في أحد الموضوعين: «إنّ التعاون قوة علوية تبني الرجال وتبدع الأشياء». التعاون من أجمل الفضائل التي يحققها الإنسان في حياته.",
+      "answer": "التعاون من أعظم الفضائل التي تنهض بها الأمم، فهو اجتماع الجهود وتبادل الخبرات من أجل تحقيق هدف مشترك. وقد حثّ الإسلام عليه فقال تعالى: «وتعاونوا على البر والتقوى ولا تعاونوا على الإثم والعدوان». بالتعاون تتقوى الروابط بين الناس، وتُنجز الأعمال التي يعجز الفرد عن إنجازها وحده، وتنتشر المحبة والثقة والإيثار.\n\nوالمجتمع المتعاون مجتمع قوي؛ لأن أفراده يشعرون بمسؤوليتهم تجاه بعضهم وتجاه وطنهم. فالطالب يتعاون مع زملائه، والعامل مع فريقه، والمواطن مع أبناء بلده. أما الأنانية والتفرق فتضعف المجتمع وتؤخر تقدمه.\n\nلذلك علينا أن نجعل التعاون سلوكاً يومياً، فنساعد المحتاج، ونشارك في العمل النافع، ونحترم جهود الآخرين. فبالتعاون تُبنى الأوطان وتتحقق الحياة الكريمة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — الإحيائي، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-fronting-maqla-2022-applied",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير",
+      "question": "قال الشاعر: «لها مقلةٌ كحلاءُ نجلاءُ خلقةً كأنّ أباها الظبيُ أو أمّها مها». دلّ على المتقدم، وبيّن حكم تقديمه والسبب.",
+      "answer": "المتقدم: شبه الجملة «لها» خبر مقدم وجوباً، و«مقلة» مبتدأ مؤخر؛ لأن المبتدأ نكرة غير مخصّصة ولا مسوّغ للابتداء بها.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س1/د."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س1/د."
+    },
+    {
+      "id": "arabic-lam-juhud-2022-applied",
+      "subject": "arabic",
+      "concept": "القواعد — لام الجحود",
+      "question": "قال تعالى: «إنّ الذين كفروا وظلموا لم يكن الله ليغفر لهم ولا ليهديهم طريقاً إلا طريق جهنم». ما نوع اللام الأولى؟ وما فائدتها؟ وما إعراب الفعل المتصل بها؟",
+      "answer": "اللام في «ليغفر» لام الجحود؛ لأنها سبقت بكون منفي «لم يكن». فائدتها توكيد النفي. «يغفر»: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود، وعلامة نصبه الفتحة الظاهرة، والفاعل ضمير مستتر تقديره هو.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/أ/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س2/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/أ/1."
+    },
+    {
+      "id": "arabic-la-karihan-2022-applied",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا العاطفة",
+      "question": "قال الشاعر: «فارقتكم مكرهاً لا كارهاً ويدي أعضّها ندماً إذ لم أمت كمداً». ما نوع «لا»؟ علّل.",
+      "answer": "«لا» عاطفة؛ لأنها سبقت بكلام مثبت، وجاءت بين مفردين «مكرهاً» و«كارهاً»، فأثبتت الوصف الأول ونفت الثاني.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/ب/أولاً."
+    },
+    {
+      "id": "arabic-interrogative-fim-2022-applied",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / فيم",
+      "question": "قال الشاعر: «ألا يا حمامَ الأيكِ إلفُك حاضرٌ وغصنُك ميّادٌ ففيمَ تنوحُ؟». حدّد اسم الاستفهام وأعربه موضحاً السبب.",
+      "answer": "اسم الاستفهام «ما» في «فيم». وهي مبنية على السكون في محل جر بحرف الجر «في»، وحُذفت ألفها لدخول حرف الجر عليها. والاستفهام عن السبب أو الحال بحسب السياق.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://www.scribd.com/document/980459417/002-الاسئلة-الوزارية-اسلوب-الاستفهام-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س2/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://www.scribd.com/document/980459417/002-الاسئلة-الوزارية-اسلوب-الاستفهام-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س2/ج/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ayyu-munqalab-2022-applied",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أيّ",
+      "question": "قال تعالى: «وسيعلم الذين ظلموا أيَّ منقلبٍ ينقلبون». ما دلالة «أيّ»؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«أيّ» اسم استفهام يدل على نوع الانقلاب، وهو هنا مفعول مطلق منصوب بالفتحة؛ لأنه يبيّن نوع الفعل «ينقلبون»، وهو مضاف و«منقلب» مضاف إليه مجرور.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س3/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س3/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س3/ج."
+    },
+    {
+      "id": "arabic-literature-pre-renaissance-2022-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محاولات التجديد قبل النهضة",
+      "question": "ظلّ الشعر العربي في مجمله قبل عصر النهضة يدور في حلقة ضيّقة؛ وضّح ذلك.",
+      "answer": "ظل الشعر يدور في موضوعات ذاتية فردية محدودة لا تمسّ روح الشعر ولا حياة الناس وشؤونهم العامة، وغلب عليه شعر المناسبات والألغاز والتاريخ الشعري والمساجلات الارتجالية، وضعف فيه الخيال وصدق العاطفة وعمق التجربة والجمال الفني.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س5/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://derasaty.net/lesson/1612/الدرس_الثاني_محاولات_التجديد_في_الشعر_العربي_الحديث",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س5/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://derasaty.net/lesson/1612/الدرس_الثاني_محاولات_التجديد_في_الشعر_العربي_الحديث",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س5/ب/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-shukri-mentor-2022-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — جماعة الديوان / عبد الرحمن شكري",
+      "question": "ما يُعدّ عبد الرحمن شكري بالنسبة لزميليه العقاد والمازني؟",
+      "answer": "يُعدّ عبد الرحمن شكري الأستاذ والمعلم لزميليه العقاد والمازني في إرساء مبادئ جماعة الديوان، وكان له أثر كبير في تكوين رؤيتهما الأدبية والنقدية.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س5/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://cdnx.uobabylon.edu.iq/lectures/0BQ2Cj5Hki2BFSsb3qWg.pdf#page=1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س5/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://cdnx.uobabylon.edu.iq/lectures/0BQ2Cj5Hki2BFSsb3qWg.pdf#page=1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س5/ج/2.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-freeverse-early-poems-2022-applied",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر",
+      "question": "علّل: قصيدة السياب «هل كان حباً» وقصيدة نازك الملائكة «الكوليرا» لم تمثّلا الشعر الحر بكل سماته.",
+      "answer": "لأنهما اقتربتا كثيراً من غنائية الشعر العمودي وأغراضه، مع تجديدهما في الإيقاع؛ وقد كُتبتا على نظام الأسطر لا الأبيات وبقوافٍ متنوعة، فكانتا بداية التجربة ولم تستوفيا جميع سمات الشعر الحر.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س6/ب/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://www.dorar-aliraq.net/threads/663272-الأدب-وتطــوّره-الدرس-السادس-عشر-السادس-الاعدادي-درس-في-اللغة-العربية",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س6/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://www.dorar-aliraq.net/threads/663272-الأدب-وتطــوّره-الدرس-السادس-عشر-السادس-الاعدادي-درس-في-اللغة-العربية",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س6/ب/2.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-work-2022-applied",
+      "subject": "arabic",
+      "concept": "الإنشاء — العمل",
+      "question": "اكتب في أحد الموضوعين: العمل يبعد عنّا ثلاث آفات (الضجر، الشر، العوز).",
+      "answer": "العمل قيمة إنسانية ووسيلة لبناء الفرد والمجتمع؛ فهو يحفظ كرامة الإنسان ويمنحه الاستقلال والثقة بالنفس. ومن خلال العمل يستثمر الإنسان قدراته ويحقق أهدافه، ويبتعد عن الفراغ والضجر، وعن الحاجة التي قد تدفعه إلى سؤال الآخرين، كما يسهم في خدمة وطنه وتقدمه.\n\nوقد حثّ الدين على السعي والكسب الحلال، وجعل العمل الشريف باباً للرزق والعبادة. فالعامل الذي يؤدي واجبه بإخلاص ينفع نفسه وأسرته ومجتمعه، ويكون مثالاً للعطاء والمسؤولية.\n\nلذلك يجب أن نحترم كل عمل نافع، وأن نؤديه بإتقان وأمانة، وألا ننتظر النجاح من دون جهد. فالعمل يطرد الضجر، ويبعد الشر، ويصون الإنسان من العوز، وبه تُبنى الحياة الكريمة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س7/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س7/2.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-laysa-raees-2022-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال المقنع الكندي: «ولا أحمل الحقد القديم عليهمُ وليس رئيسُ القوم من يحمل الحقدا». استخرج فعل النفي واذكر معموليه.",
+      "answer": "فعل النفي «ليس»، وهو فعل ماضٍ ناقص. اسمها «رئيسُ» مرفوع وهو مضاف، و«القوم» مضاف إليه، وخبرها «مَن يحمل الحقد» اسم موصول في محل نصب خبر ليس.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س1/ج."
+    },
+    {
+      "id": "arabic-mataa-multaqa-2022-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / متى",
+      "question": "قال قيس بن الملوح: «أقول لها يوماً وقد شطّ بي النوى متى الملتقى؟ قالت قريب من الحشر». ما إعراب «متى» معللاً؟ وكيف تجعل إعرابها ظرفاً؟",
+      "answer": "«متى»: اسم استفهام مبني على السكون في محل رفع خبر مقدم؛ لأنه تلاه اسم معرفة هو «الملتقى». ولجعلها ظرفاً نقول: «متى نلتقي؟» فتكون ظرف زمان في محل نصب.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س2/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س2/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س2/ج/1."
+    },
+    {
+      "id": "arabic-lilhaqq-fronting-2022-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير",
+      "question": "اجعل كلمة «للحق» خبراً مقدماً وجوباً، وبأكثر من طريقة.",
+      "answer": "«للحقِّ رجالٌ»، و«للحقِّ أنصارٌ». في المثالين تقدّم الخبر شبه الجملة «للحق» وجوباً؛ لأن المبتدأ «رجال» و«أنصار» نكرتان غير مخصّصتين ولا مسوّغ للابتداء بهما.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س2/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س2/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س2/ج/2."
+    },
+    {
+      "id": "arabic-nafy-ma-massani-2022-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي الظاهر والضمني",
+      "question": "قال تعالى: «ولو كنت أعلم الغيب لاستكثرت من الخير وما مسني السوء إن أنا إلا نذير وبشير لقوم يؤمنون». بيّن ما ورد من نفي ظاهر أو ضمني، ووضّح أسلوب النفي الضمني.",
+      "answer": "النفي الظاهر: «ما مسني السوء» بأداة النفي «ما». وفي «إن أنا إلا نذير» نفي بـ«إنْ» النافية مع «إلا» بأسلوب القصر. والنفي الضمني في «لو كنت أعلم الغيب لاستكثرت من الخير»؛ لأن «لو» الامتناعية تدل على أن المتكلم لا يعلم الغيب، ولذلك لم يقع جواب الشرط.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س3/أ."
+    },
+    {
+      "id": "arabic-mahjar-split-2022-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر",
+      "question": "إلامَ انقسم شعراء المهجر؟ وضّح ذلك.",
+      "answer": "انقسم شعراء المهجر إلى قسمين: شعراء المهجر الشمالي في أمريكا الشمالية، ومن أبرز جمعياتهم الرابطة القلمية التي تأسست في نيويورك؛ وشعراء المهجر الجنوبي في أمريكا الجنوبية، ومن أبرز جمعياتهم العصبة الأندلسية التي تأسست في البرازيل.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س4/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س4/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س4/ب/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-palestinian-grief-2022-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — شعر القضية الفلسطينية",
+      "question": "ماذا غلب على الشعر الفلسطيني؟ وبمَ تميّز؟",
+      "answer": "غلب عليه الشعور بالخيبة والحزن والألم لفقدان الوطن والحقوق، وتميّز بالروح الوطنية العالية والحماس الشديد والكفاح من أجل الخلاص وإسناد المدافعين عن الأرض والكرامة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س4/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://derasaty.net/question/13659/لم_يكن_شعر_القضية_الفلسطينية_مقصورا_على_الشعراء_الفلسطيني",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س4/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://derasaty.net/question/13659/لم_يكن_شعر_القضية_الفلسطينية_مقصورا_على_الشعراء_الفلسطيني",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س4/ج/2.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-jawahiri-renewal-2022-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الجواهري",
+      "question": "كيف كان التجديد في شعر الجواهري؟",
+      "answer": "جاء التجديد في المعاني والأفكار ومواكبة قضايا الحياة والعصر، مع المحافظة على مقومات الفن الرفيع من وزن وقافية ولغة وموسيقى وجمال أداء.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س5/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://www.scribd.com/document/1042444370/الادب-بـ-11-ورقة-فقط-ضمان-الدرجة-الكاملة",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س5/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://www.scribd.com/document/1042444370/الادب-بـ-11-ورقة-فقط-ضمان-الدرجة-الكاملة",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س5/ج/1.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-mikhail-school-addressee-2022-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر / ميخائيل نعيمة",
+      "question": "إلى أي مدرسة تنتمي قصيدة ميخائيل نعيمة؟ ومن المخاطَب فيها؟",
+      "answer": "تنتمي قصيدة «أغمض جفونك تبصر» إلى مدرسة المهجر ذات النزعة الرومانسية. والمخاطَب هو الإنسان/قلبه وبصيرته الداخلية؛ إذ يدعوه الشاعر إلى تجاوز المظهر الخارجي وإدراك المعنى بالبصيرة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س6/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://journals.qu.edu.qa/index.php/tajseer/ar/article/download/4275/2825/14065#page=11",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س6/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://journals.qu.edu.qa/index.php/tajseer/ar/article/download/4275/2825/14065#page=11",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س6/ج/1.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-patriotism-2022-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — حب الوطن",
+      "question": "اكتب في أحد الموضوعين: «وطني لو شُغلتُ بالخلد عنه نازعتني إليه في الخلد نفسي». إن حب الوطن فطرة خلق بها الإنسان تبقى بداخله ووجدانه.",
+      "answer": "حب الوطن من أصدق المشاعر التي يحملها الإنسان؛ فهو الأرض التي نشأ عليها، وبين أهلها وذكرياتها تتكون هويته وانتماؤه. والوطن ليس مكاناً نعيش فيه فحسب، بل هو تاريخ وكرامة وأمان ومسؤولية.\n\nوقد عبّر الشعراء عن تعلقهم بأوطانهم، ومن ذلك قول الشاعر: «وطني لو شُغلتُ بالخلد عنه نازعتني إليه في الخلد نفسي». فحب الوطن يدفع الإنسان إلى الإخلاص في عمله، والمحافظة على ممتلكاته، واحترام قوانينه، والمشاركة في بنائه والدفاع عنه.\n\nولا يكون حب الوطن بالكلام وحده، بل بالعلم والعمل والأمانة والتعاون، وبالسعي إلى رفعته وخدمة أبنائه. لذلك علينا أن نجعل من حب الوطن عملاً يومياً، حتى يبقى عزيزاً آمناً مزدهراً.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-writing-ambition-2022-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — الطموح",
+      "question": "اكتب في أحد الموضوعين: «أبارك في الناس أهل الطموح ومن يستلذ ركوب الخطر».",
+      "answer": "الطموح قوة تدفع الإنسان إلى التقدم وتحقيق الأهداف، وهو الذي يجعل المرء ينظر إلى المستقبل بأمل ويعمل من أجل غد أفضل. فالإنسان الطموح لا يرضى بالكسل ولا يستسلم للعقبات، بل يضع هدفاً واضحاً ويخطط للوصول إليه بالصبر والاجتهاد.\n\nوقد قيل: «أبارك في الناس أهل الطموح ومن يستلذ ركوب الخطر». فالطموح لا يعني التمني وحده، بل يحتاج إلى علم وعمل وإرادة وتحمل للمسؤولية. وكل نجاح عظيم يبدأ بفكرة ثم يتحول إلى واقع بالجهد والمثابرة.\n\nلذلك ينبغي للشباب أن يثقوا بقدراتهم، وأن يستثمروا أوقاتهم في التعلم والعمل النافع، وألا يخافوا من الفشل؛ لأنه تجربة تقود إلى النجاح. فبالطموح ترتقي النفوس وتتقدم الأوطان.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري 2022",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهور واحد موثق: 2022 الدور الثاني، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني، س7/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2022 الدور الثاني، س7/2.",
+      "questionType": "writing"
     }
   ],
   "syllabusUpdate": {
