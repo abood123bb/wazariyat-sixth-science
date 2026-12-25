@@ -48495,6 +48495,48 @@
       "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2016 الدور الثالث).",
       "questionType": "grammar",
       "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
+    },
+    {
+      "id": "wahid-arabic-6329b975",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا المعترضة بين الناصب والمنصوب",
+      "question": "قال تعالى: ﴿وَمَا لَنَا أَلَّا نُقَاتِلَ فِي سَبِيلِ اللَّهِ وَقَدْ أُخْرِجْنَا مِن دِيَارِنَا وَأَبْنَائِنَا﴾. ما نوع «لا» في «ألا نقاتل»؟ وبيّن نوعها في «لئلا».",
+      "answer": "«لا» في «ألا نقاتل» و«لئلا» نافية غير عاملة، جاءت معترضة بين الناصب والمنصوب؛ فلا تعمل إعرابياً في الفعل المضارع بعدها.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/6329b975",
+        "basis": "ظهوران موثقان: 2016 الدور الثاني و2017 الدور الثاني."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/6329b975",
+      "answerSource": "https://wahid.ai/q/arabic/6329b975",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6329b975",
+          "answerSource": "https://wahid.ai/q/arabic/6329b975",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6329b975",
+          "answerSource": "https://wahid.ai/q/arabic/6329b975",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور"
+        }
+      ],
+      "frequencyNote": "ظهوران موثقان داخل نطاق 2014–2026: 2016 و2017.",
+      "questionType": "grammar",
+      "verificationNote": "أُعيد بناء نص الآية من سياقها القرآني الصحيح بعد فساد OCR في عنوان المصدر، مع الحفاظ على جواب القاعدة الوارد في صفحة السؤال."
     }
   ],
   "syllabusUpdate": {
