@@ -38199,14 +38199,14 @@
       "question": "قال رسول الله (ص): «لكل شيء دعامة، ودعامة المؤمن عقله». عيّن المتقدم، وبيّن حكم تقديمه والسبب.",
       "answer": "المتقدم: شبه الجملة «لكل شيء» (الجار والمجرور)، وهو خبر مقدّم وجوباً، و«دعامةٌ» مبتدأ مؤخّر؛ لأن المبتدأ نكرة غير مخصّصة، ولا مسوّغ للابتداء بها، فتقدّم الخبر شبه الجملة عليها.",
       "answerType": "حل تعليمي مراجع وفق قاعدة التقديم والتأخير؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
+      "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025–2025",
-        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-        "basis": "ظهور واحد موثق: 2025 الدور الأول — س1/ب."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2025",
+        "sourceName": "مدرّسي — أرشيف وزاري",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+        "basis": "ظهوران بصيغتين متقاربتين في تقديم الخبر على المبتدأ: 2023 الدور الأول الإحيائي س1/ب، و2025 الدور الأول س1/ب."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -38219,9 +38219,16 @@
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
         }
       ],
-      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س1/ب.",
+      "frequencyNote": "ظهر النمط بصيغتين متقاربتين في 2023 الدور الأول الإحيائي و2025 الدور الأول؛ المطلوب في كليهما تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة.",
       "questionType": "grammar",
       "verificationNote": "التمييز بين الخبر شبه الجملة والمبتدأ النكرة وفق قاعدة وجوب تقديم الخبر إذا كان المبتدأ نكرة غير مخصصة."
     },
