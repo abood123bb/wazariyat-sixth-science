@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 1,
+          "questionCount": 4,
           "diagramCount": 0
         }
       ]
@@ -1206,6 +1206,9 @@
     "arabic-article-definition-origin-2024-25": "ch9",
     "arabic-article-arab-known-2024-r2": "ch9",
     "arabic-article-literary-condition-2021-r2": "ch9",
-    "arabic-article-personal-style-2021-r3": "ch9"
+    "arabic-article-personal-style-2021-r3": "ch9",
+    "arabic-writing-cooperation-kindword-2026-r1": "writing",
+    "arabic-writing-work-patience-2026-r2": "writing",
+    "arabic-writing-mercy-prophet-2024-r1": "writing"
   }
 }
