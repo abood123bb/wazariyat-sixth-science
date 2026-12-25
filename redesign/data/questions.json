@@ -48089,6 +48089,158 @@
       "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2017 الدور الثاني)؛ تكراراته الأخرى خارج نطاق التطبيق.",
       "questionType": "grammar",
       "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-c671a258",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "قال الشاعر: «كيف الرشاد إذا ما كنت في نفرٍ لهم عن الرشد أغلال وأقياد». دلّ على أحد التقديمين في البيت، واذكر سبب تقديمه.",
+      "answer": "في البيت تقديمان، ويكفي ذكر أحدهما:\n1) «كيف الرشاد»: «كيف» اسم استفهام في محل رفع خبر مقدم وجوباً؛ لأن أسماء الاستفهام لها الصدارة.\n2) «لهم»: جار ومجرور في محل رفع خبر مقدم وجوباً، و«أغلال» مبتدأ مؤخر؛ لأن المبتدأ نكرة محضة.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/c671a258",
+        "basis": "ظهوران موثقان داخل النطاق: 2014 الدور الثالث و2016 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/c671a258",
+      "answerSource": "https://wahid.ai/q/arabic/c671a258",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/c671a258",
+          "answerSource": "https://wahid.ai/q/arabic/c671a258",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/c671a258",
+          "answerSource": "https://wahid.ai/q/arabic/c671a258",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "2 ظهورات موثقة داخل نطاق 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب وسنوات الظهور من صفحة Wahid.AI؛ لا تُحتسب الظهورات السابقة لعام 2014."
+    },
+    {
+      "id": "wahid-arabic-a4caea0b",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "قال تعالى: ﴿وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ﴾. دلّ على المتقدم حقه التأخير، وبيّن نوعه وسبب تقديمه.",
+      "answer": "المتقدم: «لهم». نوعه: شبه جملة في محل رفع خبر مقدم وجوباً. والمبتدأ المؤخر «عذابٌ»؛ لأنه نكرة محضة.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/a4caea0b",
+        "basis": "ظهور واحد داخل النطاق: 2015 الدور الثاني؛ الظهور الآخر في 1990 خارج نطاق التطبيق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/a4caea0b",
+      "answerSource": "https://wahid.ai/q/arabic/a4caea0b",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/a4caea0b",
+          "answerSource": "https://wahid.ai/q/arabic/a4caea0b",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "1 ظهورات موثقة داخل نطاق 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب وسنوات الظهور من صفحة Wahid.AI؛ لا تُحتسب الظهورات السابقة لعام 2014."
+    },
+    {
+      "id": "wahid-arabic-b66f73b1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم المفعول به",
+      "question": "قال الشاعر: «وإياك يهوى القلب مهما تطاولت مسافة غدر الدهر في كل جهة». بيّن نوع المتقدم وحكم تقديمه وعلّله.",
+      "answer": "المتقدم «إياك»: ضمير نصب منفصل في محل نصب مفعول به مقدم وجوباً؛ لأن ضمير النصب المنفصل يجب أن يتقدم على فعله.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/b66f73b1",
+        "basis": "ظهوران موثقان داخل النطاق: 2015 الدور الثاني و2017 الدور الثاني."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/b66f73b1",
+      "answerSource": "https://wahid.ai/q/arabic/b66f73b1",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/b66f73b1",
+          "answerSource": "https://wahid.ai/q/arabic/b66f73b1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/b66f73b1",
+          "answerSource": "https://wahid.ai/q/arabic/b66f73b1",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "2 ظهورات موثقة داخل نطاق 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب وسنوات الظهور من صفحة Wahid.AI؛ لا تُحتسب الظهورات السابقة لعام 2014."
+    },
+    {
+      "id": "wahid-arabic-b3e08c2b",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / الخبر المقدم",
+      "question": "قال تعالى: ﴿فِي قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ اللَّهُ مَرَضًا وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ﴾. دلّ على المتقدم حقه التأخير.",
+      "answer": "في الآية موضعان:\n1) «في قلوبهم»: شبه جملة خبر مقدم وجوباً، و«مرضٌ» مبتدأ مؤخر نكرة.\n2) «لهم»: شبه جملة خبر مقدم وجوباً، و«عذابٌ» مبتدأ مؤخر نكرة.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/b3e08c2b",
+        "basis": "ظهور واحد داخل النطاق: 2015 الدور الثاني؛ الظهور الآخر تاريخي وخارج نطاق التطبيق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/b3e08c2b",
+      "answerSource": "https://wahid.ai/q/arabic/b3e08c2b",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/b3e08c2b",
+          "answerSource": "https://wahid.ai/q/arabic/b3e08c2b",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "1 ظهورات موثقة داخل نطاق 2014–2026.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة نص السؤال والجواب وسنوات الظهور من صفحة Wahid.AI؛ لا تُحتسب الظهورات السابقة لعام 2014."
     }
   ],
   "syllabusUpdate": {
