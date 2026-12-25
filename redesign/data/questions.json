@@ -236,6 +236,82 @@
       "verificationNote": "جُمعت الصيغ التي تختبر القاعدة نفسها في بطاقة مفهومية واحدة؛ جواب 2022 و2026 يتضمن إعراب المضارع بعد اللام، أما بقية النسخ فتسأل عن نوعها وفائدتها."
     },
     {
+      "id": "arabic-anna-ghulam-2014-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / معنى أنى وإعرابها",
+      "question": "قال تعالى: ﴿قَالَ رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَقَدْ بَلَغَنِيَ الْكِبَرُ﴾. ما المعنى الذي أفادته «أنّى»؟ وكيف تُعرب؟",
+      "answer": "«أنّى» هنا بمعنى «كيف»، وهي اسم استفهام مبني على السكون في محل نصب حال. ويجوز في توجيه المعنى أن تأتي «أنّى» بمعنى «من أين»، لكن الجواب المدرسي الأشهر في هذا المثال: كيف، وفي محل نصب حال.",
+      "answerType": "حل نحوي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "الميسر في قواعد اللغة العربية + إعراب القرآن",
+        "sourceUrl": "https://www.docdroid.net/file/download/Qgv0xfF/g1-ryzan-algaf-pdf.pdf#page=76",
+        "basis": "سؤال موثق في بنك الأسئلة الوزارية بوصفه سؤال الدور الثاني 2014."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://www.docdroid.net/file/download/Qgv0xfF/g1-ryzan-algaf-pdf.pdf#page=76",
+      "answerSource": "https://lib.rafed.net/view.php?b_id=4055&page=627&type=c_fbook",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/6/",
+          "answerSource": "https://lib.rafed.net/view.php?b_id=4055&page=627&type=c_fbook",
+          "sourceType": "نص السؤال في بنك وزاريات؛ الجواب تدقيق نحوي من مصدر إعراب"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2014 الدور الثاني.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال مثبت في كتاب «الميسر في قواعد اللغة العربية» ضمن الأسئلة الوزارية، وموسوم بالدور الثاني 2014. الحل ليس من مركز الفحص."
+    },
+    {
+      "id": "arabic-bala-mishtaq-2014",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام المنفي وجواب بلى",
+      "question": "قال الشاعر: «بلى أنا مشتاقٌ وعندي لوعةٌ، ولكن مثلي لا يُذاع له سرّ». أنشئ سؤالاً تكون «بلى» جواباً له.",
+      "answer": "ألستَ مشتاقاً وعندكَ لوعة؟",
+      "answerType": "حل تعليمي من بنك أسئلة؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "تميزك — بنك الأسئلة الوزارية",
+        "sourceUrl": "https://tamyazak.site/ministerial-questions",
+        "basis": "يسجل المصدر ظهور السؤال في 2014 الدور الثاني والتمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://tamyazak.site/ministerial-questions",
+      "answerSource": "https://tamyazak.site/ministerial-questions",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "بنك أسئلة تعليمي يسجل سنة ودور الظهور"
+        },
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://tamyazak.site/ministerial-questions",
+          "answerSource": "https://tamyazak.site/ministerial-questions",
+          "sourceType": "بنك أسئلة تعليمي يسجل سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرر في نسختين مسجلتين لسنة 2014: الدور الثاني والتمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "مصدر ثانوي يذكر الظهورين؛ لم تُطابق صورة الورقة الأصلية بعد."
+    },
+    {
       "id": "english-vocational-reported-speech",
       "subject": "english",
       "concept": "Unit 3 — If you could choose any job… (reported questions)",
@@ -41317,22 +41393,22 @@
       "id": "arabic-ayyu-munqalab-2022-applied",
       "subject": "arabic",
       "concept": "القواعد — الاستفهام / أيّ",
-      "question": "قال تعالى: «وسيعلم الذين ظلموا أيَّ منقلبٍ ينقلبون». ما دلالة «أيّ»؟ وما إعرابها؟ ولماذا؟",
-      "answer": "«أيّ» اسم استفهام يدل على نوع الانقلاب، وهو هنا مفعول مطلق منصوب بالفتحة؛ لأنه يبيّن نوع الفعل «ينقلبون»، وهو مضاف و«منقلب» مضاف إليه مجرور.",
+      "question": "قال تعالى: «وسيعلم الذين ظلموا أيَّ منقلبٍ ينقلبون»، وقال الشاعر: «فلو اطلعت على تباريح الهوى لعلمت أيَّ دمٍ بحبك يهدر». ما دلالة «أيّ» في النصين؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«أيَّ منقلبٍ»: تدل على الحدث/نوع الانقلاب، وتعرب مفعولاً مطلقاً منصوباً؛ لأنها تبيّن نوع الفعل «ينقلبون»، وهي مضافة و«منقلب» مضاف إليه. «أيُّ دمٍ»: تدل على غير العاقل، وتعرب مبتدأ مرفوعاً؛ لأن بعدها فعلاً مبنياً للمجهول.",
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2022–2022",
-        "sourceName": "مدرّسي — أرشيف وزاري 2022",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-        "basis": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س3/ج."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2022",
+        "sourceName": "سوتر + مدرّسي",
+        "sourceUrl": "https://www.sotor.app/mqq/747",
+        "basis": "ظهوران موثقان: 2014 الدور الثاني، و2022 الدور الأول — التطبيقي، س3/ج."
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "questionSource": "https://www.sotor.app/mqq/747",
+      "answerSource": "https://www.sotor.app/mqq/747",
       "appearances": [
         {
           "year": 2022,
@@ -41341,9 +41417,17 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://www.sotor.app/mqq/747",
+          "answerSource": "https://www.sotor.app/mqq/747",
+          "sourceType": "بنك أسئلة يذكر 2014 الدور الثاني؛ حل تعليمي، وليس جواباً رسمياً"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2022 الدور الأول — التطبيقي، س3/ج."
+      "frequencyNote": "ظهوران موثقان: 2014 الدور الثاني و2022 الدور الأول التطبيقي. جُمعت صياغتا «أي منقلب» و«أي دم» في بطاقة واحدة لأنهما وردتا معاً في سؤال 2014."
     },
     {
       "id": "arabic-literature-pre-renaissance-2022-applied",
