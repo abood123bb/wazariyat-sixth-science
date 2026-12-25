@@ -171,16 +171,16 @@
       "subject": "arabic",
       "concept": "القواعد — لام الجحود وتوكيد النفي",
       "question": "قال تعالى: ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾. ما نوع اللام؟ وما شروطها؟ وما فائدتها؟",
-      "answer": "اللام في «لِيُهْلِكَ» لام الجحود. من شروطها أن تسبق بكون منفي، مثل «ما كان»، ويكون خبر كان محذوفاً وجوباً تقديره «مريداً»، وأن تدخل على الفعل المضارع. فائدتها توكيد النفي.",
+      "answer": "اللام في «لِيُهْلِكَ» و«لِيَغْفِرَ» لام الجحود؛ لأنها سبقت بكون منفي («ما كان» / «لم يكن»). فائدتها توكيد النفي. ومن شروطها أن تسبق بكون منفي وأن تدخل على الفعل المضارع.\nإعراب «يُهْلِكَ» أو «يَغْفِرَ»: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود، وعلامة نصبه الفتحة الظاهرة، والفاعل ضمير مستتر تقديره «هو». والمصدر المؤول من «أن» والفعل في محل جر باللام.",
       "answerType": "جواب منقول من بنك Wahid.AI المرتبط بالكتاب المنهجي — ليس جواباً وزارياً رسمياً",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2015–2017 ضمن نطاق التطبيق",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/c254cba5",
-        "basis": "عدد النسخ ضمن نطاق 2014–2026؛ المصدر يذكر ظهوراً ثالثاً في 2011 خارج النطاق"
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2015–2022",
+        "sourceName": "Wahid.AI + مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ثلاثة ظهورات ضمن نطاق التطبيق: 2015 الدور الثاني، 2017 التمهيدي، 2022 الدور الأول التطبيقي؛ يوجد ظهور أقدم في 2011 خارج النطاق."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -198,9 +198,16 @@
           "round": "التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/arabic/c254cba5"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س2/أ/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
         }
       ],
-      "frequencyNote": "المصدر يذكر 3 مرات إجمالاً بين 2011 و2017؛ احتسبنا هنا مرتين فقط لأن سنة 2011 خارج نطاق التطبيق المطلوب (2014–2026).",
+      "frequencyNote": "تكرر نمط لام الجحود في 2015 و2017 و2022. في 2022 طُلب إعراب المضارع بعد اللام؛ وهو منصوب بأن مضمرة وجوباً والمصدر المؤول في محل جر باللام.",
       "questionType": "short_answer"
     },
     {
@@ -38201,18 +38208,32 @@
       "answerType": "حل تعليمي مراجع وفق قاعدة التقديم والتأخير؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2023–2025",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2022–2025",
         "sourceName": "مدرّسي — أرشيف وزاري",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
-        "basis": "ظهوران بصيغتين متقاربتين في تقديم الخبر على المبتدأ: 2023 الدور الأول الإحيائي س1/ب، و2025 الدور الأول س1/ب."
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ثلاثة ظهورات بصيغ متقاربة في تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة: 2022 الدور الثاني س1/ب، 2023 الدور الأول الإحيائي س1/ب، و2025 الدور الأول س1/ب."
       },
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
       "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
+        },
         {
           "year": 2025,
           "round": "الدور الأول — س1/ب",
@@ -38221,7 +38242,7 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "ظهر النمط بصيغتين متقاربتين في 2023 الدور الأول الإحيائي و2025 الدور الأول؛ المطلوب في كليهما تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة.",
+      "frequencyNote": "ظهر نمط تقديم شبه الجملة خبراً وجوباً على مبتدأ نكرة غير مخصصة في 2022 الدور الثاني، و2023 الدور الأول الإحيائي، و2025 الدور الأول، بصيغ شعرية/حديثية متقاربة.",
       "questionType": "grammar",
       "verificationNote": "التمييز بين الخبر شبه الجملة والمبتدأ النكرة وفق قاعدة وجوب تقديم الخبر إذا كان المبتدأ نكرة غير مخصصة."
     },
@@ -39936,6 +39957,46 @@
       ],
       "frequencyNote": "ظهور واحد موثق ضمن الدور الأول الإحيائي لعام 2023؛ أُبقي الفرع ضمن العلمي وفق نطاق المشروع.",
       "questionType": "grammar"
+    },
+    {
+      "id": "arabic-fay-ayaat-fronting-2018-2022",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم المفعول به",
+      "question": "قال تعالى: ﴿فَأَيَّ آيَاتِ اللَّهِ تُنكِرُونَ﴾. عيّن المتقدم، وبيّن حكم تقديمه والسبب.",
+      "answer": "المتقدم: «أيَّ آياتِ اللهِ»، وهو مفعول به مقدّم وجوباً؛ لأنه اسم استفهام له الصدارة في الكلام، وتلاه فعل متعدٍّ لم يستوفِ مفعوله «تُنكرون».",
+      "answerType": "حل تعليمي مراجع وفق قاعدة تقديم أسماء الاستفهام؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2022",
+        "sourceName": "Wahid.AI + مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "ظهوران موثقان ضمن نطاق التطبيق: 2018 الدور الثالث، و2022 الدور الأول الإحيائي س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+      "answerSource": "https://wahid.ai/q/arabic/f53c8679",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/f53c8679",
+          "sourceType": "Wahid.AI — فهرس السؤال والظهورات"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي، س1/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
+        }
+      ],
+      "frequencyNote": "ظهر السؤال في 2018 الدور الثالث و2022 الدور الأول الإحيائي. الإعراب: «أيَّ» مفعول به مقدم وجوباً لأنها اسم استفهام، والفعل «تنكرون» لم يستوف مفعوله.",
+      "questionType": "grammar",
+      "verificationNote": "سنة 2018 وظهورها في الدور الثالث موثقان في Wahid.AI؛ وورقة 2022 تعرضه في الدور الأول الإحيائي س1/أ."
     }
   ],
   "syllabusUpdate": {
