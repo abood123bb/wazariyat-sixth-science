@@ -1645,6 +1645,10 @@
     "math-2025-r1-q5b1-integral-radical": "ch4",
     "math-2025-r1-q5b2-integral-trig-definite": "ch4",
     "math-2025-r1-q5b3-integral-sec-exponential": "ch4",
-    "math-2025-r1-q5c-verify-implicit-differential-equation": "ch5"
+    "math-2025-r1-q5c-verify-implicit-differential-equation": "ch5",
+    "math-2025-r3-q1b-rolle": "ch3",
+    "math-2025-r3-q3b-quadratic-local-minimum": "ch3",
+    "math-2025-r3-q4a-open-cylinder-min-area": "ch3",
+    "math-2025-r3-q5a-sliding-ladder": "ch3"
   }
 }
