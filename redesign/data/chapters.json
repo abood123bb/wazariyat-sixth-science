@@ -71,14 +71,14 @@
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 37,
+          "questionCount": 39,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 24,
+          "questionCount": 25,
           "diagramCount": 0
         },
         {
@@ -113,7 +113,7 @@
           "id": "ch8",
           "label": "الفصل الثامن: جائزة نوبل",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 6,
           "diagramCount": 0
         },
         {
@@ -1325,6 +1325,7 @@
     "arabic-freeverse-features-2024-r2": "ch4",
     "arabic-modern-poetry-map-2024-r2": "ch9",
     "arabic-writing-cooperation-2024-r2": "writing",
-    "arabic-shortstory-mahmoud-timour-2024-r2": "ch7"
+    "arabic-shortstory-mahmoud-timour-2024-r2": "ch7",
+    "arabic-fronting-zakat-2023-r1-bio": "ch3"
   }
 }
