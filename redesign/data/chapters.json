@@ -64,21 +64,21 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 73,
+          "questionCount": 79,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 98,
+          "questionCount": 101,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 48,
+          "questionCount": 49,
           "diagramCount": 0
         },
         {
@@ -1563,6 +1563,16 @@
     "arabic-2024-r3-theater-structure": "ch6",
     "arabic-2024-prelim-adonis-poem": "ch4",
     "arabic-2024-prelim-hafiz-topics": "ch2",
-    "arabic-2024-prelim-oratory-conditions": "ch7"
+    "arabic-2024-prelim-oratory-conditions": "ch7",
+    "wahid-arabic-5af5ad9e": "ch1",
+    "wahid-arabic-3288a88d": "ch1",
+    "wahid-arabic-26e91889": "ch1",
+    "wahid-arabic-b254ceaa": "ch2",
+    "wahid-arabic-02cc2841": "ch2",
+    "wahid-arabic-5a0c1aa8": "ch2",
+    "wahid-arabic-7c2ce17d": "ch1",
+    "wahid-arabic-763fb21e": "ch1",
+    "wahid-arabic-979951d2": "ch1",
+    "wahid-arabic-f937b619": "ch3"
   }
 }
