@@ -141,7 +141,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 30,
+          "questionCount": 34,
           "diagramCount": 0
         }
       ]
@@ -1544,6 +1544,10 @@
     "arabic-2024-r3-limen-interrogative": "grammar",
     "arabic-2024-r3-ma-hawadith-nafy": "grammar",
     "arabic-2024-r3-harith-vocative": "grammar",
-    "arabic-2024-r3-taajjub-hadid": "grammar"
+    "arabic-2024-r3-taajjub-hadid": "grammar",
+    "arabic-2024-r3-writing-sabr": "writing",
+    "arabic-2024-r3-writing-science": "writing",
+    "arabic-2025-prelim-writing-truth": "writing",
+    "arabic-2025-prelim-writing-knowledge": "writing"
   }
 }
