@@ -64,28 +64,28 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 38,
+          "questionCount": 43,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 52,
+          "questionCount": 59,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 33,
+          "questionCount": 40,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 32,
+          "questionCount": 34,
           "diagramCount": 0
         },
         {
@@ -120,7 +120,7 @@
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 10,
+          "questionCount": 12,
           "diagramCount": 0
         },
         {
@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 13,
+          "questionCount": 17,
           "diagramCount": 0
         }
       ]
@@ -1387,6 +1387,33 @@
     "arabic-jawahiri-renewal-2022-r2": "ch2",
     "arabic-mikhail-school-addressee-2022-r2": "ch3",
     "arabic-writing-patriotism-2022-r2": "writing",
-    "arabic-writing-ambition-2022-r2": "writing"
+    "arabic-writing-ambition-2022-r2": "writing",
+    "arabic-interrogative-lima-2021-r1": "ch1",
+    "arabic-fronting-ila-ayn-2021-r1": "ch3",
+    "arabic-fronting-minhum-shaqi-2021-r1": "ch3",
+    "arabic-nafy-ghayr-jamid-2021-r1": "ch2",
+    "arabic-hamza-alam-tar-2021-r1": "ch1",
+    "arabic-fronting-love-fuel-2021-r1": "ch3",
+    "arabic-ayyu-khalil-2021-r1": "ch1",
+    "arabic-freeverse-movements-2021-r1": "ch4",
+    "arabic-literary-terms-2021-r1": "ch9",
+    "arabic-writing-good-word-2021-r1": "writing",
+    "arabic-writing-youth-success-2021-r1": "writing",
+    "arabic-fronting-innama-2021-r2": "ch3",
+    "arabic-fronting-mafool-amal-2021-r2": "ch3",
+    "arabic-nafy-lam-raayt-2021-r2": "ch2",
+    "arabic-laysa-bidhi-qalbayn-2021-r2": "ch2",
+    "arabic-nafy-law-ruhi-2021-r2": "ch2",
+    "arabic-mahjar-renewal-2021-r2": "ch3",
+    "arabic-baroudi-culture-2021-r2": "ch9",
+    "arabic-jawahiri-youth-2021-r2": "ch2",
+    "arabic-writing-learn-work-2021-r2": "writing",
+    "arabic-interrogative-man-athlam-2021-r3": "ch1",
+    "arabic-nafy-ghayr-nazif-2021-r3": "ch2",
+    "arabic-fronting-amma-niam-2021-r3": "ch3",
+    "arabic-kam-khilan-2021-r3": "ch1",
+    "arabic-la-adri-2021-r3": "ch2",
+    "arabic-freeverse-vertical-2021-r3": "ch4",
+    "arabic-writing-good-manners-2021-r3": "writing"
   }
 }
