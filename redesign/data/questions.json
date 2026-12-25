@@ -162,16 +162,7 @@
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-      "appearances": [
-        {
-          "year": 2025,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
-          "sourceType": "teacher-reviewed solution"
-        }
-      ],
+      "appearances": [],
       "frequencyNote": "50 سؤالاً للدرس خلال 7 سنوات بحسب مدرّسي؛ هذا إحصاء موضوع/درس، وليس تكراراً حرفياً لنص «غير مشوب». تنبيه: الرقم هنا عدد أسئلة/تمارين الدرس أو الموضوع لدى المصدر، وليس عدد مرات تكرار نص هذا السؤال بعينه.",
       "questionType": "grammar"
     },
