@@ -47749,6 +47749,346 @@
       "frequencyNote": "1 ظهورات موثقة في سجل السنوات والأدوار؛ لا تُحتسب الظهورات خارج 2014–2026.",
       "questionType": "literature",
       "verificationNote": "مطابق لمفتاح إجابة التمهيدي 2024 المنشور؛ الجواب مأخوذ من نص الصورة."
+    },
+    {
+      "id": "wahid-arabic-5af5ad9e",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب كيف",
+      "question": "قال تعالى: ﴿أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ﴾. أعرب اسم الاستفهام «كيف».",
+      "answer": "«كيف»: اسم استفهام مبني على الفتح في محل نصب خبر مقدّم، تلاه فعل ناقص لم يستوفِ خبره.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/5af5ad9e",
+        "basis": "تكرر 3 مرات في الأرشيف التاريخي (1995–2015)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/5af5ad9e",
+      "answerSource": "https://wahid.ai/q/arabic/5af5ad9e",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/5af5ad9e",
+          "answerSource": "https://wahid.ai/q/arabic/5af5ad9e",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2015 الدور الأول)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-3288a88d",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب كيف",
+      "question": "قال تعالى: ﴿أَفَلَمْ يَنظُرُوا إِلَى السَّمَاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا وَزَيَّنَّاهَا وَمَا لَهَا مِن فُرُوجٍ﴾. أعرب اسم الاستفهام «كيف».",
+      "answer": "«كيف»: اسم استفهام مبني على الفتح في محل نصب حال؛ لأنه تلاه فعل تام.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/3288a88d",
+        "basis": "تكرر 3 مرات في الأرشيف التاريخي (2011–2017)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/3288a88d",
+      "answerSource": "https://wahid.ai/q/arabic/3288a88d",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/3288a88d",
+          "answerSource": "https://wahid.ai/q/arabic/3288a88d",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2017 الدور الأول)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-26e91889",
+      "subject": "arabic",
+      "concept": "القواعد — التمني / خروج هل إلى التمني",
+      "question": "قال الشاعر: «سَرَبَ القطا هل من يعير جناحه ... لعلي إلى من قد هويت أطير». ما أسلوب الطلب في «هل من يعير»؟ وما أداته؟",
+      "answer": "الأسلوب: التمني. أداته «هل»؛ خرجت عن معناها الأصلي إلى غرض مجازي هو التمني.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/26e91889",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2008–2016)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/26e91889",
+      "answerSource": "https://wahid.ai/q/arabic/26e91889",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/26e91889",
+          "answerSource": "https://wahid.ai/q/arabic/26e91889",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2016 الدور الأول)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-b254ceaa",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد / حرف الجر الزائد من",
+      "question": "قال تعالى: ﴿وَلَئِن زَالَتَا إِنْ أَمْسَكَهُمَا مِنْ أَحَدٍ مِن بَعْدِهِ﴾. ما نوع «من» في «من أحد»؟ وأعرب «أحد».",
+      "answer": "«من»: حرف جر زائد يفيد التوكيد. «أحد»: فاعل مجرور لفظاً بـ«من» الزائدة، مرفوع محلاً.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/b254ceaa",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2000–2015)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/b254ceaa",
+      "answerSource": "https://wahid.ai/q/arabic/b254ceaa",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/b254ceaa",
+          "answerSource": "https://wahid.ai/q/arabic/b254ceaa",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2015 الدور الثالث)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-02cc2841",
+      "subject": "arabic",
+      "concept": "القواعد — القصر / النفي والاستثناء",
+      "question": "قال الشاعر: «وما المالُ والأهلونَ إلا ودائعٌ ... ولا بدَّ يوماً أن تُرَدَّ الودائعُ». استخرج أسلوب القصر وبيّن طريقته.",
+      "answer": "أسلوب القصر في «ما المال والأهلون إلا ودائع»، وطريقته النفي والاستثناء.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2020–2020",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/02cc2841",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2010–2020)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/02cc2841",
+      "answerSource": "https://wahid.ai/q/arabic/02cc2841",
+      "appearances": [
+        {
+          "year": 2020,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/02cc2841",
+          "answerSource": "https://wahid.ai/q/arabic/02cc2841",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2020 الدور الأول)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-5a0c1aa8",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما النافية المهملة",
+      "question": "قال تعالى: ﴿مَا لَهُم بِهِ مِنْ عِلْمٍ إِلَّا اتِّبَاعَ الظَّنِّ﴾. ما نوع «ما»؟ ولماذا؟ وما إعراب «علم»؟",
+      "answer": "«ما»: نافية مهملة؛ لتقدّم الخبر «لهم» على المبتدأ. «علم»: مبتدأ مؤخر مجرور لفظاً بحرف الجر الزائد «من»، مرفوع محلاً.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/5a0c1aa8",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2003–2017)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/5a0c1aa8",
+      "answerSource": "https://wahid.ai/q/arabic/5a0c1aa8",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/5a0c1aa8",
+          "answerSource": "https://wahid.ai/q/arabic/5a0c1aa8",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2017 الدور الأول)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-7c2ce17d",
+      "subject": "arabic",
+      "concept": "القواعد — التمني / لو",
+      "question": "قال تعالى: ﴿فَلَوْ أَنَّ لَنَا كَرَّةً فَنَكُونَ مِنَ الْمُؤْمِنِينَ﴾. ما الأسلوب الذي أفادته «لو»؟",
+      "answer": "أفادت «لو» التمني؛ لأن المتكلم يتمنى أمراً مستحيل الحدوث.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/7c2ce17d",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2012–2021)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/7c2ce17d",
+      "answerSource": "https://wahid.ai/q/arabic/7c2ce17d",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/7c2ce17d",
+          "answerSource": "https://wahid.ai/q/arabic/7c2ce17d",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2021 الدور الأول)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-763fb21e",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب علام",
+      "question": "قال الشاعر: «قُلْ للشهيدِ علامَ تنظرُ للسما ... هلا قنعتَ بما فُديتَ به الحمى؟». ما اسم الاستفهام في «علام»؟ وما إعرابه؟",
+      "answer": "«علام»: أصلها «على ما»؛ «ما» اسم استفهام مبني على السكون في محل جر بحرف الجر «على»، وحُذفت ألفها للتخفيف.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014–2014",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/763fb21e",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2013–2014)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/763fb21e",
+      "answerSource": "https://wahid.ai/q/arabic/763fb21e",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/763fb21e",
+          "answerSource": "https://wahid.ai/q/arabic/763fb21e",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2014 الدور الثاني)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-979951d2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب علام",
+      "question": "قال الشاعر: «علامَ حرمتني إنشادَ شعري لديكَ وقد تناشده الأنامُ؟». أعرب اسم الاستفهام «ما» في «علام».",
+      "answer": "«علام»: أصلها «على ما»؛ «ما» اسم استفهام مبني على السكون في محل جر بحرف الجر، وحُذفت ألفها للتخفيف.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/979951d2",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (1988–2016)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/979951d2",
+      "answerSource": "https://wahid.ai/q/arabic/979951d2",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/979951d2",
+          "answerSource": "https://wahid.ai/q/arabic/979951d2",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2016 الدور الثالث)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
+    },
+    {
+      "id": "wahid-arabic-f937b619",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "قال الشاعر: «ويا صاحبي وللفصحى حلاوتها لا تنكروا ناقلاً تمراً إلى هجر». دلّ على المتقدم، وبيّن نوعه وحكم تقديمه وسببه.",
+      "answer": "المقدّم: «للفصحى». نوعه: خبر مقدم. حكم تقديمه: واجب؛ لأن المبتدأ «حلاوتها» اشتمل على ضمير يعود على جزء من الخبر.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/f937b619",
+        "basis": "تكرر 2 مرات في الأرشيف التاريخي (2011–2017)، لكن ظهوراً واحداً فقط داخل نطاق التطبيق 2014–2026؛ لا تُحتسب الظهورات الأقدم."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/f937b619",
+      "answerSource": "https://wahid.ai/q/arabic/f937b619",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/f937b619",
+          "answerSource": "https://wahid.ai/q/arabic/f937b619",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنوات الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2017 الدور الثاني)؛ تكراراته الأخرى خارج نطاق التطبيق.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال والجواب وتاريخ الظهور من صفحة Wahid.AI. لا تُحتسب السنوات السابقة لعام 2014 في عداد التكرار."
     }
   ],
   "syllabusUpdate": {
