@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 4,
+          "questionCount": 7,
           "diagramCount": 0
         }
       ]
@@ -1237,6 +1237,9 @@
     "arabic-shortstory-why-shorter-than-novel-2023": "ch7",
     "arabic-shortstory-artistic-prose-2021": "ch7",
     "arabic-shortstory-takarly-characters-2025": "ch7",
-    "arabic-shortstory-orators-2025": "ch7"
+    "arabic-shortstory-orators-2025": "ch7",
+    "arabic-writing-dignity-2025-r1": "writing",
+    "arabic-writing-work-perseverance-2025-r2": "writing",
+    "arabic-writing-humility-knowledge-2025-r3": "writing"
   }
 }
