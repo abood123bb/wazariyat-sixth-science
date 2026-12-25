@@ -9925,14 +9925,14 @@
       "id": "arabic-writing-parents-2023",
       "subject": "arabic",
       "concept": "الإنشاء — مكانة الوالدين وحدود طاعتهما",
-      "question": "اكتب في أحد الموضوعين الآتيين: قال تعالى: «وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حُسْنًا وَإِن جَاهَدَاكَ لِتُشْرِكَ بِي مَا لَيْسَ لَكَ بِهِ عِلْمٌ فَلَا تُطِعْهُمَا». اكتب في مكانة الوالدين ووجوب طاعتهما إلا فيما حرّم الله تعالى.",
+      "question": "اكتب في موضوع برّ الوالدين ومكانتهما، مستعيناً بقول الله تعالى: «ووصّينا الإنسان بوالديه حسناً...» (2023 الدور الأول التطبيقي)، أو بقول الرسول ﷺ: «من أرضى والديه فقد أرضى الله...» (2025 الدور الأول).",
       "answer": "للوالدين مكانة عظيمة؛ فقد أوصى الله تعالى بالإحسان إليهما، وقرن برّهما بعبادته. وقد حملا أبناءهما صغيرين، فالأم عانت مشقة الحمل والولادة والرضاع، والأب بذل جهده في الرعاية والإنفاق؛ لذلك يجب على الأبناء شكرهما والإحسان إليهما.\n\nأمرنا الله تعالى ببرّ الوالدين وصحبتهما بالمعروف، ومن حقهما علينا طاعتهما في المعروف، ومخاطبتهما بلطف، ورعايتهما عند الكبر. وقد بيّن النبي ﷺ حق الأم العظيم، فقال حين سُئل عن أحق الناس بحسن الصحبة: «أمك»، ثم «أمك»، ثم «أمك»، ثم «أبوك».\n\nلكن طاعة الوالدين لا تكون في معصية الله؛ فإذا أمرا بما حرّم الله فلا طاعة لهما في ذلك، مع بقاء البر والإحسان. قال تعالى: «فَلَا تُطِعْهُمَا» ثم أمر بمصاحبتهما في الدنيا معروفاً. فالابن لا يطيع في المعصية، لكنه لا يقابل والديه بالجفاء أو العقوق.\n\nوبرّ الوالدين يحفظ تماسك الأسرة وينشر المحبة والوفاء في المجتمع. لذلك نحفظ لهما حقهما، ونطيعهما في المعروف، ونبرّهما في حياتهما وبعد وفاتهما، إلا فيما حرّم الله تعالى.",
       "answerType": "نموذج إنشاء تعليمي مراجع من مدرّسي — ليس جواباً رسمياً من الوزارة",
-      "matchType": "single-appearance",
+      "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2025",
         "sourceName": "مدرّسي",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
         "basis": "ظهور واحد موثق في 2023 الدور الأول — التطبيقي، س7/1؛ حل تعليمي ثانوي مراجع وليس جواباً رسمياً من الوزارة."
@@ -9949,9 +9949,17 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2023",
           "sourceType": "نص السؤال من الأرشيف الوزاري؛ حل مدرسي مراجع من مدرّسي"
+        },
+        {
+          "year": 2025,
+          "round": "الدور الأول — س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/1-3",
+          "sourceType": "مدرّسي — أرشيف وزاري؛ نموذج إنشاء تعليمي"
         }
       ],
-      "frequencyNote": "ظهور موثق: نسخة واحدة في 2023 الدور الأول — التطبيقي، س7/1. لا يُعد السؤال متكرراً؛ أُضيف لإكمال تغطية السنة مع توضيح مصدر الحل.",
+      "frequencyNote": "موضوع متكرر بصيغتين وزاريتين: 2023 الدور الأول التطبيقي و2025 الدور الأول.",
       "questionType": "writing"
     },
     {
@@ -36760,6 +36768,210 @@
       "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي، س5/ب/أولاً.",
       "questionType": "literature",
       "verificationNote": "الإجابة محلولة خطوة بخطوة في أرشيف الفصل، مع التنبيه إلى أن التهكم والفكاهة في بعض قصصه لا جميعها."
+    },
+    {
+      "id": "arabic-taha-childhood-phase-2025-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فن السيرة / طور الطفولة",
+      "question": "ما الطور المفضّل لدى طه حسين في تكوين سيرته؟ ولماذا؟",
+      "answer": "الطور المفضّل لدى طه حسين في تكوين سيرته هو طور الطفولة (الصبا المبكر)، وقد عرضه في كتابه «الأيام». والسبب أن الطفولة مرحلة تتكوّن فيها شخصية الإنسان، وقد عاش فيها أحداثاً مؤثرة تركت أثراً عميقاً في نفسه، مثل فقدان البصر والبيئة الريفية والتعلّم في الكتّاب، كما استطاع تصويرها بصدق وعفوية.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+        "basis": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — الأدب والنصوص/س5/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/3.",
+      "questionType": "literature",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل؛ هذا السؤال يختلف عن سؤال الطور المفضل في تدوين السيرة."
+    },
+    {
+      "id": "arabic-taha-third-phase-2025-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فن السيرة / الطور الثالث",
+      "question": "ما الطور المفضّل لدى طه حسين في تدوين سيرته؟ ولماذا؟",
+      "answer": "الطور المفضّل لدى طه حسين في تدوين سيرته هو الطور الثالث؛ لأنه وجد فيه الطمأنينة والأمان والاستقرار، وشبّه أحاسيسه فيه بعطف أمه وحنانها، كما صاحب ذلك تشوّقه إلى تلقي العلم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+        "basis": "ظهور موثق واحد: 2025 الدور الأول — س5/ب/3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+      "answerSource": "https://www.albyatii.com/2025/06/%20%20%20.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س5/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
+          "answerSource": "https://www.albyatii.com/2025/06/%20%20%20.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س5/ب/3.",
+      "questionType": "literature",
+      "verificationNote": "الحل من الأجوبة النموذجية المنشورة للدور الأول 2025؛ لا يُخلط بين هذا السؤال وسؤال طور الطفولة."
+    },
+    {
+      "id": "arabic-shortstory-why-shorter-than-novel-2023",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — القصة القصيرة / الفرق عن الرواية",
+      "question": "علّل: القصة القصيرة أقصر من الرواية.",
+      "answer": "لأن القصة القصيرة تركز غالباً على حدث واحد محدد، وعدد محدود من الشخصيات، وزمن قصير، وتوجّه اهتمامها إلى جانب واحد من الحياة لتترك أثراً أو انطباعاً محدداً. أما الرواية فتتسع لأحداث وشخصيات وأزمنة متعددة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "ظهور موثق واحد: 2023 الدور الأول — الإحيائي، س6/ب/3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي، س6/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الإحيائي، س6/ب/3.",
+      "questionType": "literature",
+      "verificationNote": "السؤال وارد في أرشيف 2023؛ الجواب يوضح الفرق البنائي بين القصة القصيرة والرواية."
+    },
+    {
+      "id": "arabic-shortstory-artistic-prose-2021",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — النثر الفني / تعريفه وخصائصه",
+      "question": "ما النثر الفني؟ وما الذي يميّزه؟",
+      "answer": "النثر الفني هو الكلام الجميل المصوغ بأسلوب أدبي مؤثر، لا يلتزم الوزن والقافية كما في الشعر. ويتميّز بجمال اللفظ والفكرة والصورة، وبالقدرة على التعبير عن العاطفة والخيال والتأثير في المتلقي بأسلوب فني.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي، س5/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://qa3at.online/learn/eg/12/azhar-arabic-t2/an-nathr-wa-fununuh",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — التطبيقي، س5/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://qa3at.online/learn/eg/12/azhar-arabic-t2/an-nathr-wa-fununuh",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — التطبيقي، س5/ج/2.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة تميّز النثر الفني عن النثر الاعتيادي، وتذكر خلوّه من الوزن والقافية مع بقاء الجمال الفني."
+    },
+    {
+      "id": "arabic-shortstory-takarly-characters-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فؤاد التكرلي / تقديم الشخصيات",
+      "question": "كيف قدّم التكرلي شخصياته إلى المتلقي؟",
+      "answer": "قدّم التكرلي شخصياته إلى المتلقي بطريقة ذكية غير مباشرة عبر الراوي (الأب) وسرده الأحداث، وهو راوٍ من داخل القصة، وبالحوار بين توجه الأم والابن من جهة، والأب والابن من جهة أخرى.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "ظهور موثق واحد: 2025 الدور الثاني — الأدب والنصوص/س5/ب/3."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://www.albyatii.com/2023/07/%20%20%20_02075164046.html",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — الأدب والنصوص/س5/ب/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://www.albyatii.com/2023/07/%20%20%20_02075164046.html",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — الأدب والنصوص/س5/ب/3.",
+      "questionType": "literature",
+      "verificationNote": "الجواب مطابق لشرح قصة «الباب الآخر» المنشور في مصادر الأدب."
+    },
+    {
+      "id": "arabic-shortstory-orators-2025",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الخطابة / أبرز الخطباء في العصر الحديث",
+      "question": "عدّد ثلاثة من أبرز الخطباء الذين كان لهم تأثير في الساحة العربية.",
+      "answer": "من أبرز الخطباء: أحمد عرابي وسعد زغلول في مصر، وفهمي المدرّس والشيخ محمد الحسين كاشف الغطاء في العراق. ويكفي ذكر ثلاثة منهم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "ظهور موثق واحد: 2025 الدور الثاني — الأدب والنصوص/س5/ب/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://www.fliphtml5.com/yhnub/yezj/",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — الأدب والنصوص/س5/ب/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://www.fliphtml5.com/yhnub/yezj/",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — الأدب والنصوص/س5/ب/1.",
+      "questionType": "literature",
+      "verificationNote": "المصدر يذكر أربعة أسماء موزعة بين مصر والعراق؛ أُدرجت كلها ليختار الطالب ثلاثة."
     }
   ],
   "syllabusUpdate": {
