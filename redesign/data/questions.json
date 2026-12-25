@@ -26648,9 +26648,9 @@
       "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2016–2019",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2016–الدور الثالث — س4/ج",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/69ae43eb",
         "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
@@ -26675,9 +26675,16 @@
           "source": "https://wahid.ai/q/arabic/69ae43eb",
           "answerSource": "https://wahid.ai/q/arabic/69ae43eb",
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": "الدور الثالث — س4/ج",
+          "round": "https://mlazemna.com/s243ara/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s243arag/",
+          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "frequencyNote": "3 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
       "questionType": "literature",
       "verificationNote": "موضوع مدرسة الشعر الحر وارد في منهج العربي الحالي 2026–2027؛ راجع فهرس المنهج الحالي. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
@@ -26690,9 +26697,9 @@
       "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2017–2022",
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2017–الدور التمهيدي — س4/أ",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/7a402eb7",
         "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
@@ -26717,9 +26724,16 @@
           "source": "https://wahid.ai/q/arabic/7a402eb7",
           "answerSource": "https://wahid.ai/q/arabic/7a402eb7",
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": "الدور التمهيدي — س4/أ",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "frequencyNote": "3 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
       "questionType": "literature",
       "verificationNote": "تم تصحيح وصفها من «قطعة قصيرة» إلى «قطعة إنشائية طويلة» وفق نص درس المقالة في كتاب السادس العلمي الحالي."
     },
@@ -26732,9 +26746,9 @@
       "answerType": "إجابة تعليمية من Wahid.AI مرتبطة بالمنهج — ليست جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2016–2025",
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2016–الدور التمهيدي — س5/ب",
         "sourceName": "Wahid.AI + مدرّسي",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
         "basis": "ثلاثة ظهورات بصيغتين متقاربتين: 2016 التمهيدي، 2018 الدور الأول، و2025 الدور الثاني س5/ب/2."
@@ -26767,9 +26781,16 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": "الدور التمهيدي — س5/ب",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "تكرر سؤال بداية الأدب العربي الحديث بعام 1798 في 2016 و2018 و2025. السبب: الحملة الفرنسية على مصر وما أحدثته من احتكاك بالغرب وبداية النهضة.",
+      "frequencyNote": "4 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
       "questionType": "literature",
       "verificationNote": "صفحة المصدر تربط الجواب بكتاب اللغة العربية، صفحة 33. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
@@ -37193,9 +37214,9 @@
       "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 2,
-        "yearRange": "2021–2021",
+        "yearRange": "2021–الدور الثالث — س5/ب",
         "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
         "basis": "2 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
@@ -37212,9 +37233,16 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
           "answerSource": "https://www.scribd.com/document/1052265743/الاسئلة-الوزاريه-للادب",
           "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
+        },
+        {
+          "year": "الدور الثالث — س5/ب",
+          "round": "https://mlazemna.com/s243ara/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s243arag/",
+          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور موثق: 2021 الدور الثالث؛ بطاقة منفصلة لسؤال محمود تيمور في 2024 الدور الثاني لأن المطلوب والجواب مختلفان.",
+      "frequencyNote": "2 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
       "questionType": "literature",
       "verificationNote": "الصيغتان متقاربتان في محور محمود تيمور؛ الإجابة من ملزمة أدبية ثانوية تشرح نص المنهج."
     },
@@ -46156,9 +46184,9 @@
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2017–2017",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–الدور التمهيدي — س1/أ",
         "sourceName": "تميزك / داروين — أرشيف وزاري",
         "sourceUrl": "https://tamyazak.site/ministerial-questions",
         "basis": "ظهور واحد موثق: الدور الأول، س1/أ."
@@ -46175,9 +46203,16 @@
           "source": "https://tamyazak.site/ministerial-questions",
           "answerSource": "https://tamyazak.site/ministerial-questions",
           "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        },
+        {
+          "year": "الدور التمهيدي — س1/أ",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: الدور الأول، س1/أ.",
+      "frequencyNote": "2 ظهورات مسجلة؛ راجع سجل السنة والدور لكل ظهور.",
       "questionType": "grammar"
     },
     {
@@ -47103,6 +47138,605 @@
       "frequencyNote": "موضوع واحد موثق: 2025 الدور التمهيدي.",
       "questionType": "writing",
       "verificationNote": "الموضوع من ورقة الامتحان؛ نموذج الإجابة صياغة تدريبية أصلية قابلة للتطوير، وليس جواباً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-600585c4",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / إعراب غير",
+      "question": "قال تعالى: ﴿فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ﴾. أعرب «غير»، واذكر المنفي.",
+      "answer": "«غيرَ»: صفة منصوبة وعلامة نصبها الفتحة الظاهرة، وهي مضافة. والمنفي هو «الذي قيل لهم».",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2019–2020",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/600585c4",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/600585c4",
+      "answerSource": "https://wahid.ai/q/arabic/600585c4",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/600585c4",
+          "answerSource": "https://wahid.ai/q/arabic/600585c4",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/600585c4",
+          "answerSource": "https://wahid.ai/q/arabic/600585c4",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-a775688b",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محمد سعيد الحبوبي / الموشحة",
+      "question": "من شاعر عراقي كان مجدداً في الشعر وبعث فيه روح الإبداع والتجديد واشتهر بفن الموشحات؟ اذكر عنوان قصيدته واكتب ثلاثة أبيات منها مضبوطة بالشكل.",
+      "answer": "الشاعر: محمد سعيد الحبوبي. عنوان الموشحة: «يا غزال الكرخ».\n\nهَزَّتِ الزَّوراءُ أَعطافَ الصَّفا ... فَصَفَتْ لي رَغْدَةُ العَيشِ الهَني\nفَاِرْعَ مِنْ عَهْدِكَ ما قَدْ سَلَفا ... وَأَعِدْ يا فِتْنَةَ المُفْتَتَنِ\nعارِضِ الشَّمسَ جَبيناً بِجَبينٍ ... لِنَرى أَيُّكُما أَسنى سَنا",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "NaN–NaN",
+        "sourceName": "Wahid.AI + ورقة/مفتاح إجابة منشور",
+        "sourceUrl": "https://wahid.ai/q/arabic/a775688b",
+        "basis": "3 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/a775688b",
+      "answerSource": "https://wahid.ai/q/arabic/a775688b",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/a775688b",
+          "answerSource": "https://wahid.ai/q/arabic/a775688b",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/a775688b",
+          "answerSource": "https://wahid.ai/q/arabic/a775688b",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": "الدور التمهيدي — س4/أ",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "تكرر 3 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "literature",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-c54ac598",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / محمد علي الخفاجي",
+      "question": "من الكاتب محمد علي الخفاجي؟ وما عنوان مسرحيته؟ اكتب مشهداً منها.",
+      "answer": "الكاتب: محمد علي الخفاجي. عنوان المسرحية: «ثانية يجيء الحسين».\n\nمشهد الحوار بين الحسين ومحمد بن الحنفية:\nمحمد: يا بن أبي.. يا مولاي\nيا ركن البيت الدافئ\nحين يخضّ الأيتام البرد\nيا فرح المحزون ويا زاد الوحشة",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/c54ac598",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/c54ac598",
+      "answerSource": "https://wahid.ai/q/arabic/c54ac598",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/c54ac598",
+          "answerSource": "https://wahid.ai/q/arabic/c54ac598",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/c54ac598",
+          "answerSource": "https://wahid.ai/q/arabic/c54ac598",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "literature",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-3546e735",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / معاني أنّى",
+      "question": "هات جملتين تكون أداة الاستفهام في كل منهما «أنّى»، واستوفِ المعاني التي عُرفت لهذه الأداة.",
+      "answer": "1) أنَّى ينجح المهمل؟ أي: كيف ينجح؟\n2) أنَّى لك هذا المال؟ أي: من أين لك هذا المال؟\nوتأتي «أنّى» بحسب السياق بمعنى: كيف، أو من أين، أو أين.",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2017–2017",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/3546e735",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/3546e735",
+      "answerSource": "https://wahid.ai/q/arabic/3546e735",
+      "appearances": [
+        {
+          "year": 2017,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/3546e735",
+          "answerSource": "https://wahid.ai/q/arabic/3546e735",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/3546e735",
+          "answerSource": "https://wahid.ai/q/arabic/3546e735",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-4be3271c",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محمد مهدي الجواهري / آمنت بالحسين",
+      "question": "من الشاعر العراقي الملقب بشاعر العرب الأكبر؟ وما عنوان قصيدته؟ اكتب ثلاثة أبيات منها.",
+      "answer": "الشاعر: محمد مهدي الجواهري. عنوان القصيدة: «آمنت بالحسين».\n\nفِداءٌ لِمَثواكَ مِنْ مَضْجَعِ ... تَنَوَّرَ بِالأَبْلَجِ الأَرْوَعِ\nبِأَعْبَقَ مِنْ نَفَحاتِ الجِنانِ ... رَوْحاً وَمِنْ مِسْكِها أَضْوَعِ\nوَرَعْياً لِيَومِكَ يَومَ الطُّفوفِ ... وَسَقْياً لِأَرْضِكَ مِنْ مَصْرَعِ",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/4be3271c",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/4be3271c",
+      "answerSource": "https://wahid.ai/q/arabic/4be3271c",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/4be3271c",
+          "answerSource": "https://wahid.ai/q/arabic/4be3271c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2018,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/4be3271c",
+          "answerSource": "https://wahid.ai/q/arabic/4be3271c",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "literature",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-84d7ed68",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / حذف الهمزة",
+      "question": "في قول الشاعر: «طربتُ وما شوقاً إلى البيض أطربُ ولا لعباً مني وذو الشيب يلعبُ»، لماذا حُذفت همزة الاستفهام؟ وما تقدير الكلام؟",
+      "answer": "حُذفت همزة الاستفهام للتخفيف، والتقدير: «أوذو الشيب يلعب؟»؛ والاستفهام للتصوّر.",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2014",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/84d7ed68",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/84d7ed68",
+      "answerSource": "https://wahid.ai/q/arabic/84d7ed68",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/84d7ed68",
+          "answerSource": "https://wahid.ai/q/arabic/84d7ed68",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2014,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/84d7ed68",
+          "answerSource": "https://wahid.ai/q/arabic/84d7ed68",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-fc4b3e70",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — بدر شاكر السياب / أنشودة المطر",
+      "question": "من الشاعر بدر شاكر السياب؟ وما عنوان قصيدته؟ اكتب مقطعاً منها.",
+      "answer": "الشاعر: بدر شاكر السياب. عنوان القصيدة: «أنشودة المطر».\n\nعَيْناكِ غابَتا نَخيلٍ ساعةَ السَّحَرْ\nأَوْ شُرْفَتانِ راحَ يَنْأى عَنْهُما القَمَرْ\nعَيْناكِ حينَ تَبْسِمانِ تُورِقُ الكُرومْ\nوَتَرْقُصُ الأَضواءُ كالأَقمارِ في نَهَرْ",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2018",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/fc4b3e70",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/fc4b3e70",
+      "answerSource": "https://wahid.ai/q/arabic/fc4b3e70",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/fc4b3e70",
+          "answerSource": "https://wahid.ai/q/arabic/fc4b3e70",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/fc4b3e70",
+          "answerSource": "https://wahid.ai/q/arabic/fc4b3e70",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "literature",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-6f800eeb",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب من",
+      "question": "قال تعالى: ﴿مَن ذا الَّذي يَشفَعُ عندَهُ إلّا بإذنِه﴾. أعرب اسم الاستفهام «من ذا».",
+      "answer": "«مَن»: اسم استفهام مبني على السكون في محل رفع مبتدأ، و«ذا» اسم إشارة مبني في محل رفع خبر، ويجوز في بعض أوجه الإعراب جعل «ذا» موصولاً بحسب التركيب. السؤال في الفهرس الوزاري يركّز على إعراب اسم الاستفهام «من».",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2015–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/6f800eeb",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/6f800eeb",
+      "answerSource": "https://wahid.ai/q/arabic/6f800eeb",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6f800eeb",
+          "answerSource": "https://wahid.ai/q/arabic/6f800eeb",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2016,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/6f800eeb",
+          "answerSource": "https://wahid.ai/q/arabic/6f800eeb",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "grammar",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-37600a88",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — علي الشرقي / السيف والقلم",
+      "question": "من الشاعر علي الشرقي؟ وما عنوان قصيدته؟ اكتب ثلاثة أبيات منها مضبوطة بالشكل.",
+      "answer": "الشاعر: علي الشرقي. عنوان القصيدة: «السيف والقلم».\n\nهَذِّبْ يَراعَكَ وَانْصُرْ دَوْلَةَ القَلَمِ ... وَاحْمِلْ عَلَى الدَّهْرِ في جُنْدٍ مِنَ الكَلِمِ\nالسَّيْفُ يَثْلِمُ إِنْ طالَ القِراعُ بِهِ ... وَفي اليَراعَةِ سَيْفٌ غَيْرُ مُنْثَلِمِ\nلَمْ يُقْسِمِ اللهُ في الذِّكْرِ المُبينِ بِهِ ... وَإِنَّما شَرَّفَ الأَقْلامَ بِالقَسَمِ",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2018–2023",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/37600a88",
+        "basis": "2 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/37600a88",
+      "answerSource": "https://wahid.ai/q/arabic/37600a88",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/37600a88",
+          "answerSource": "https://wahid.ai/q/arabic/37600a88",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/37600a88",
+          "answerSource": "https://wahid.ai/q/arabic/37600a88",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        }
+      ],
+      "frequencyNote": "تكرر 2 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "literature",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "wahid-arabic-f14a3f13",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — ميخائيل نعيمة / أغمض جفونك تبصر",
+      "question": "من الشاعر ميخائيل نعيمة؟ وما عنوان قصيدته؟ اكتب ثلاثة أبيات منها.",
+      "answer": "الشاعر: ميخائيل نعيمة. عنوان القصيدة: «أغمض جفونك تبصر».\n\nإِذا سَماؤُكَ يَوماً ... تَحَجَّبَتْ بِالغُيومِ\nأَغْمِضْ جُفونَكَ تُبْصِرْ ... خَلْفَ الغُيومِ نُجومِ\nوَالأَرْضُ حَوْلَكَ إِمّا ... تَوَشَّحَتْ بِالثُّلوجِ",
+      "answerType": "حل تعليمي من Wahid.AI؛ لا يُنسب إلى وزارة التربية أو مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "NaN–NaN",
+        "sourceName": "Wahid.AI + ورقة/مفتاح إجابة منشور",
+        "sourceUrl": "https://wahid.ai/q/arabic/f14a3f13",
+        "basis": "3 ظهورات مسجلة في السنوات والأدوار المبينة أدناه."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/f14a3f13",
+      "answerSource": "https://wahid.ai/q/arabic/f14a3f13",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/f14a3f13",
+          "answerSource": "https://wahid.ai/q/arabic/f14a3f13",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/f14a3f13",
+          "answerSource": "https://wahid.ai/q/arabic/f14a3f13",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي؛ ليست جواباً رسمياً من الوزارة"
+        },
+        {
+          "year": "الدور الثالث — س4/أ",
+          "round": "https://mlazemna.com/s243ara/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s243arag/",
+          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "تكرر 3 مرات وفق فهرس Wahid.AI؛ السنوات والأدوار موضحة في سجل الظهور.",
+      "questionType": "literature",
+      "verificationNote": "تمت مطابقة نص السؤال والحل وسنوات الظهور مع صفحة السؤال في Wahid.AI. المصدر ثانوي وليس جواباً وزارياً رسمياً."
+    },
+    {
+      "id": "arabic-2024-r3-darwish-poem",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — محمود درويش / يوميات جرح فلسطيني",
+      "question": "ما عنوان قصيدة محمود درويش؟ وعلى أي فن كتبها؟ ولماذا؟",
+      "answer": "عنوان القصيدة: «يوميات جرح فلسطيني». كتبها على فن الرباعيات، وجعلها رداً على قصيدة «لن أبكي» لفدوى طوقان التي كُتبت عام 1971؛ وتتناول المقاومة الفلسطينية ومعاناة الشعب الفلسطيني.",
+      "answerType": "مفتاح إجابة مركز الفحص المنشور على ملازمنا؛ نص الصورة قُرئ وراجعته، وليس رابطاً مباشراً من موقع الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "ورقة العربي 2024 الدور الثالث + مفتاح الإجابة المنشور",
+        "sourceUrl": "https://mlazemna.com/s243ara/",
+        "basis": "ظهور واحد موثق: 2024 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/s243ara/",
+      "answerSource": "https://mlazemna.com/s243arag/",
+      "appearances": [
+        {
+          "year": "الدور الثالث — س5/أ",
+          "round": "https://mlazemna.com/s243ara/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s243arag/",
+          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "questionType": "literature",
+      "verificationNote": "مطابق لورقة الدور الثالث 2024 ومفتاح إجابة مركز الفحص المنشور؛ الحل من صورة الإجابة."
+    },
+    {
+      "id": "arabic-2024-r3-theater-structure",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / البناء الفني",
+      "question": "علام يعتمد البناء الفني للمسرحية الشعرية؟",
+      "answer": "يعتمد البناء الفني على المقدمة التي تعرض الشخصيات وموضوع المسرحية ومكان الأحداث من خلال الحوار، ثم العقدة التي تتشابك فيها الأحداث وتتعارض المواقف، ثم الذروة حيث يبلغ الصراع أقصاه، ثم الحل والخاتمة التي تكشف نتيجة الأحداث.",
+      "answerType": "مفتاح إجابة مركز الفحص المنشور على ملازمنا؛ قراءة من صورة الإجابة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "ورقة العربي 2024 الدور الثالث + مفتاح الإجابة المنشور",
+        "sourceUrl": "https://mlazemna.com/s243ara/",
+        "basis": "ظهور واحد موثق: 2024 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/s243ara/",
+      "answerSource": "https://mlazemna.com/s243arag/",
+      "appearances": [
+        {
+          "year": "الدور الثالث — س5/ج",
+          "round": "https://mlazemna.com/s243ara/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/s243arag/",
+          "answerSource": "ورقة الدور الثالث 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثالث.",
+      "questionType": "literature",
+      "verificationNote": "نص السؤال والجواب مأخوذان من ورقة الدور الثالث 2024 ومفتاح الإجابة المنشور."
+    },
+    {
+      "id": "arabic-2024-prelim-adonis-poem",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — أدونيس / مذهب الفن للفن",
+      "question": "إلى أي مذهب أدبي تميل قصيدة أدونيس؟ وضّح ذلك.",
+      "answer": "تميل قصيدة أدونيس إلى مذهب الفن للفن؛ إذ تتجه إلى التجريب والصورة واللغة، ولا تجعل معالجة القضايا الاجتماعية المباشرة غايتها الأولى.",
+      "answerType": "مفتاح إجابة مركز الفحص المنشور على ملازمنا؛ قراءة من صورة الإجابة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "ورقة العربي 2024 التمهيدي + مفتاح الإجابة المنشور",
+        "sourceUrl": "https://mlazemna.com/tm24ara6/",
+        "basis": "ظهور واحد موثق: 2024 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm24ara6/",
+      "answerSource": "https://mlazemna.com/tm24ara6g/",
+      "appearances": [
+        {
+          "year": "الدور التمهيدي — س4/ب",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور التمهيدي.",
+      "questionType": "literature",
+      "verificationNote": "مطابق لمفتاح إجابة التمهيدي 2024 المنشور؛ جواب مركز الفحص كما ورد في الصورة."
+    },
+    {
+      "id": "arabic-2024-prelim-hafiz-topics",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — حافظ إبراهيم / موضوعات شعره",
+      "question": "بم ترتبط أغلب موضوعات شعر حافظ إبراهيم؟ وعمَّ تكشف؟",
+      "answer": "ارتبطت أغلب موضوعات شعر حافظ إبراهيم بالأحداث والمناسبات العامة، وكشفت عن حسّه الوطني المتقدّ واهتمامه بقضايا الأمة ومصيرها.",
+      "answerType": "مفتاح إجابة مركز الفحص المنشور على ملازمنا؛ قراءة من صورة الإجابة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "ورقة العربي 2024 التمهيدي + مفتاح الإجابة المنشور",
+        "sourceUrl": "https://mlazemna.com/tm24ara6/",
+        "basis": "ظهور واحد موثق: 2024 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm24ara6/",
+      "answerSource": "https://mlazemna.com/tm24ara6g/",
+      "appearances": [
+        {
+          "year": "الدور التمهيدي — س5/أ",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور التمهيدي.",
+      "questionType": "literature",
+      "verificationNote": "مطابق لنص مفتاح إجابة التمهيدي 2024 المنشور؛ تم الحفاظ على معنى الجواب المقروء من الصورة."
+    },
+    {
+      "id": "arabic-2024-prelim-oratory-conditions",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الخطابة / شروط الخطيب",
+      "question": "ما الشروط التي ينبغي توافرها في الخطيب؟",
+      "answer": "من شروط الخطيب: سلامة مخارج الألفاظ ووضوحها وحسن الصوت، وفصاحة العبارة، والثقافة العامة، والإلمام بالموضوع الذي يتحدث عنه.",
+      "answerType": "مفتاح إجابة مركز الفحص المنشور على ملازمنا؛ قراءة من صورة الإجابة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "ورقة العربي 2024 التمهيدي + مفتاح الإجابة المنشور",
+        "sourceUrl": "https://mlazemna.com/tm24ara6/",
+        "basis": "ظهور واحد موثق: 2024 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm24ara6/",
+      "answerSource": "https://mlazemna.com/tm24ara6g/",
+      "appearances": [
+        {
+          "year": "الدور التمهيدي — س5/ج",
+          "round": "https://mlazemna.com/tm24ara6/",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24ara6g/",
+          "answerSource": "ورقة التمهيدي 2024؛ مفتاح إجابة مركز الفحص منشور على ملازمنا"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور التمهيدي.",
+      "questionType": "literature",
+      "verificationNote": "مطابق لمفتاح إجابة التمهيدي 2024 المنشور؛ الجواب مأخوذ من نص الصورة."
     }
   ],
   "syllabusUpdate": {
