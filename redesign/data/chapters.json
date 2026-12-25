@@ -247,7 +247,7 @@
           "id": "ch3",
           "label": "الفصل الثالث · التيار المتناوب",
           "kind": "chapter",
-          "questionCount": 14,
+          "questionCount": 15,
           "diagramCount": 0
         },
         {
@@ -261,7 +261,7 @@
           "id": "ch5",
           "label": "الفصل الخامس · البصريات الفيزيائية",
           "kind": "chapter",
-          "questionCount": 10,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
@@ -289,7 +289,7 @@
           "id": "ch9",
           "label": "الفصل التاسع · الفيزياء النووية",
           "kind": "chapter",
-          "questionCount": 15,
+          "questionCount": 16,
           "diagramCount": 0
         }
       ]
@@ -1058,6 +1058,9 @@
     "physics-nuclear-carbon-binding-average": "ch9",
     "physics-nuclear-he3-h3-binding": "ch9",
     "physics-nuclear-unknown-mass-number": "ch9",
-    "physics-nuclear-binding-curve": "ch9"
+    "physics-nuclear-binding-curve": "ch9",
+    "physics-nuclear-half-life": "ch9",
+    "physics-ac-power-factor-resistor": "ch3",
+    "physics-optics-coherent-waves": "ch5"
   }
 }
