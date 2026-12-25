@@ -106,7 +106,7 @@
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 21,
+          "questionCount": 22,
           "diagramCount": 0
         },
         {
@@ -1325,6 +1325,7 @@
     "arabic-dhamm-bila-dameer-2024-r2": "ch7",
     "arabic-freeverse-features-2024-r2": "ch4",
     "arabic-modern-poetry-map-2024-r2": "ch9",
-    "arabic-writing-cooperation-2024-r2": "writing"
+    "arabic-writing-cooperation-2024-r2": "writing",
+    "arabic-shortstory-mahmoud-timour-2024-r2": "ch7"
   }
 }
