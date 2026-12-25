@@ -44599,7 +44599,7 @@
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
         "yearRange": "2019–2019",
         "sourceName": "العراق إديو — نسخة وزارية 2019",
@@ -44618,9 +44618,17 @@
           "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
           "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
           "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س6/ب",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ سؤال مكرر"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س6/ب.",
+      "frequencyNote": "تكرر السؤال في 2019 الدور الأول والدور الثاني.",
       "questionType": "literature"
     },
     {
@@ -44688,6 +44696,468 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2019 الدور الأول، س7/2.",
       "questionType": "writing"
+    },
+    {
+      "id": "arabic-tawkeed-abrar-2019-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد",
+      "question": "قال تعالى: «إنّ الأبرار لفي نعيم على الأرائك ينظرون تعرف في وجوههم نضرة النعيم». دلّ على التوكيد في النص الكريم، وبيّن طريقته.",
+      "answer": "التوكيد بـ«إنّ» في «إن الأبرار»، وباللام المزحلقة في «لفي نعيم». اجتمع حرفا التوكيد لتقوية الخبر وتقريره.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س1/أ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س1/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-qasr-shawq-2019-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد بالقصر",
+      "question": "قال الشاعر: «لا يعرف الشوق إلا من يكابده ولا الصبابة إلا من يقاسيها». استخرج التوكيد بالقصر، وبيّن نوعه وطريقته.",
+      "answer": "التوكيد بالقصر في «لا يعرف الشوق إلا من يكابده» و«لا الصبابة إلا من يقاسيها». طريقته النفي والاستثناء، ونوعه قصر الصفة على الموصوف؛ إذ قُصر إدراك الشوق والصبابة على من يعانيهما.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س2/ب/أولاً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-kam-tasadakht-2019-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / كم",
+      "question": "قال الشاعر: «كم تصادقتُ عندما كنت أبكي». ما نوع «كم»؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«كم» استفهامية؛ لأنها تسأل عن عدد مرات التصادق. وهي اسم استفهام مبني على السكون في محل نصب مفعول مطلق نائب عن المصدر، وتمييزها محذوف تقديره «مرة».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س2/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س2/ج/2",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س2/ج/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-laysa-baghdad-2019-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس وما",
+      "question": "قال الشاعر: «سلامٌ على بغدادَ لستُ بعاقبٍ عليها، وأنت لي وروحي خلاها». استبدل «ليس» بأداة عاملة عملها مجرداً النفي من التوكيد، مع الضبط.",
+      "answer": "«ما أنا عاقباً عليها». «ما» حجازية تعمل عمل «ليس»، و«أنا» اسمها، و«عاقباً» خبرها منصوب؛ وحُذفت الباء الزائدة لتجريد النفي من التوكيد.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س3/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س3/ج/1",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س3/ج/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-nun-taid-2019-r2",
+      "subject": "arabic",
+      "concept": "القواعد — نون التوكيد",
+      "question": "اجعل الفعل «تساعد» مؤكداً بالنون وجوباً مرة، وجوازاً مرة، ثم اجعله ممتنعاً من التوكيد في جمل مفيدة.",
+      "answer": "وجوباً: «واللهِ لَتُساعِدَنَّ المحتاجَ»؛ لأنه جواب قسم مثبت مقترن باللام. جوازاً: «هل تُساعِدَنَّ المحتاجَ؟»؛ لوقوعه في سياق الطلب والاستفهام. ممتنعاً: «أنتَ تُساعِدُ المحتاجَ كلَّ يومٍ»؛ لأنه خبر مثبت غير واقع في موضع يجيز التوكيد بالنون.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س3/ب/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س3/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س3/ب/ثانياً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-sira-types-2019-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — فن السيرة",
+      "question": "ما نوع السيرة؟ وما أبرز سماتها وكتابها؟",
+      "answer": "من أنواعها السيرة الذاتية والسيرة الغيرية. السيرة الذاتية يروي فيها الكاتب حياته وتجربته بضمير المتكلم، ومن أبرز سماتها الصدق والاعتراف بالتجربة الشخصية وتسلسل الأحداث وربطها بالبيئة والعصر. ومن أشهر كتبها «الأيام» لطه حسين.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س5/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س5/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س5/ب/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-plot-drama-2019-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية والحبكة",
+      "question": "ما الذروة وما الصراع في المشهد المسرحي من مسرحية «ثانية يجيء الحسين» لمحمد علي الخفاجي؟ وعرّف الحبكة.",
+      "answer": "الذروة هي أعلى نقطة يبلغها الصراع الدرامي وتبلغ فيها الأحداث أقصى توترها. والصراع هو تصادم الإرادات أو القوى المتعارضة الذي يدفع الأحداث إلى الأمام. والحبكة هي تنظيم الأحداث وترابطها سببياً في تسلسل فني يقود إلى العقدة والذروة ثم الحل والخاتمة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س5/ج/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س5/ج/أولاً",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س5/ج/أولاً.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-tongue-2019-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — حفظ اللسان",
+      "question": "اكتب في أحد الموضوعين: «واحفظ لسانك واحترز من لفظه فالمرء يسلم باللسان ويعطب».",
+      "answer": "اللسان نعمة عظيمة، لكنه قد يكون سبباً في الخير أو الشر؛ فالكلمة الطيبة تصلح القلوب وتقرّب الناس، والكلمة الجارحة قد تهدم علاقة وتزرع العداوة. لذلك دعا الإسلام إلى حفظ اللسان، والابتعاد عن الغيبة والكذب والسخرية والقول بغير علم.\n\nوالإنسان العاقل يفكر قبل أن يتكلم، ويختار ألفاظه بعناية، فلا يقول إلا خيراً، ولا يجعل لسانه أداة لإيذاء الآخرين. وقد قال رسول الله ﷺ: «من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت».\n\nفلنحفظ ألسنتنا من الزلل، ولنجعل كلامنا صادقاً نافعاً، فكم من كلمة رفعت صاحبها، وكم من كلمة أوقعته في الندم. فالمرء يسلم بلسانه ويعطب به.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور الثاني، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الثاني، س7/1",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور الثاني، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-lam-tarkab-2019-pre",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد / نون التوكيد",
+      "question": "قال تعالى: «لَتَرْكَبُنَّ طَبَقاً عَنْ طَبَقٍ». دلّ على التوكيد، وبيّن نوعه وطريقته.",
+      "answer": "التوكيد باللام في أول الفعل «لَـ» وهي لام جواب القسم، وبنون التوكيد الثقيلة في آخر الفعل «تركبنّ». الفعل مضارع مبني على الفتح لاتصاله بنون التوكيد الثقيلة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي، س1/أ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-anna-laka-2019-pre",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / أنّى",
+      "question": "قال رسول الله ﷺ: «إن الرجل ليرفع درجته في الجنة فيقول: أنّى لي هذا؟». ما دلالة «أنّى»؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«أنّى» بمعنى «من أين». وهي اسم استفهام مبني على السكون في محل نصب ظرف مكان؛ لأنها تسأل عن مصدر حصول هذه الدرجة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي، س1/ب",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-ahlam-2019-pre",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب",
+      "question": "قال الشاعر: «ما أحلمَ اللهَ عني حيث أمهلني وقد تماديتُ في ذنبي ويسترني». دلّ على التعجب، وبيّن نوعه وصيغته.",
+      "answer": "التعجب في «ما أحلم الله عني». نوعه قياسي، وصيغته «ما أفعل». «ما» تعجبية مبتدأ، و«أحلم» فعل ماضٍ جامد لإنشاء التعجب، ولفظ الجلالة مفعول به منصوب.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي، س1/ج",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/ج.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-madh-ma-tuf3al-2019-pre",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم",
+      "question": "«نِعْمَ ما تفعله مساعدةُ الآخرين». ما نوع فاعل فعل المدح؟ وما إعراب المخصوص بالمدح؟",
+      "answer": "فاعل «نعم» هو «ما» الموصولة، مبنية في محل رفع فاعل، وصلتها «تفعله». والمخصوص بالمدح «مساعدةُ الآخرين» مبتدأ مؤخر مرفوع، وجملة «نعم ما تفعله» في محل رفع خبر مقدم.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/د."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي، س1/د",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/د.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-istithna-zor-2019-pre",
+      "subject": "arabic",
+      "concept": "القواعد — الاستثناء",
+      "question": "قال الشاعر: «لم يبقَ في الأرض إلا الزورُ والملقُ». ما نوع الاستثناء؟ وما إعراب المستثنى؟",
+      "answer": "الاستثناء ناقص منفي (مفرّغ)؛ لأن المستثنى منه غير مذكور وسبقه النفي. «الزورُ» فاعل مرفوع للفعل «يبقَ»، و«الملقُ» معطوف عليه مرفوع.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/هـ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي، س1/هـ",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/هـ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-negation-lam-tarkab-2019-pre",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا",
+      "question": "في قول الشاعر: «لم تترك لي في الأرض باقياً»، دلّ على أداة النفي وبيّن أثرها.",
+      "answer": "أداة النفي «لم»، وهي حرف نفي وجزم وقلب؛ تجزم الفعل المضارع «تترك» بالسكون، وتقلب زمنه إلى الماضي، فتنفي وقوع الفعل في الزمن الماضي.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "العراق إديو — نسخة وزارية 2019",
+        "sourceUrl": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+        "basis": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/و."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور التمهيدي، س1/و",
+          "track": "العلمي",
+          "source": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "answerSource": "https://iraqedu.net/%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2019-%D8%A7-%D8%AA/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/و.",
+      "questionType": "grammar"
     }
   ],
   "syllabusUpdate": {
