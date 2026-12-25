@@ -12430,7 +12430,7 @@
       "subject": "arabic",
       "concept": "الأدب والنصوص — الموشحة",
       "question": "ممّ تتألف الموشحة؟",
-      "answer": "تتألف الموشحة من مطلع وأدوار وأقفال؛ ويتكوّن كل دور من أغصان، وتُختتم الموشحة بالخرجة.",
+      "answer": "تتألف الموشحة من مطلع وأدوار؛ ويتكوّن كل دور من أغصان، وتُختتم الأدوار بأقفال، ثم تأتي الخرجة في نهاية الموشحة.",
       "answerType": "حل تعليمي مراجع وفق درس الموشحة؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -12444,7 +12444,7 @@
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://www.scribd.com/document/1077194723/الادب-والنصوص-سادس-اعدادي-1",
+      "answerSource": "https://ntallem.com/حل-اسئلة-اللغة-العربيةالعربي-الدور-ال/",
       "appearances": [
         {
           "year": 2025,
@@ -12456,7 +12456,8 @@
         }
       ],
       "frequencyNote": "ظهور موثق: نسخة واحدة ضمن نطاق التطبيق؛ لا يُعرض على أنه سؤال متكرر.",
-      "questionType": "literature"
+      "questionType": "literature",
+      "verificationNote": "الجواب راجعته بمقابلته مع شرح الموشحة وحل سؤال الدور الأول 2025."
     },
     {
       "id": "arabic-literature-hafiz-fame-2025",
@@ -37395,7 +37396,7 @@
       "subject": "arabic",
       "concept": "الأدب والنصوص — الجواهري / خصائص شعره ولغته",
       "question": "ما أهم ما يميّز شعر الجواهري؟ وكيف كانت لغته الشعرية؟",
-      "answer": "تميّز شعر الجواهري بعمق المعاني وجزالة الألفاظ ومتانة السبك، وبقوة التعبير عن قضايا الوطن والإنسان. لغته الشعرية فصيحة رصينة قوية، تجمع بين ثراء المفردات والعفوية من غير تكلّف.",
+      "answer": "تميّز شعر الجواهري بالجدّ في الموقف والانسياب العاطفي القوي. أما لغته الشعرية فغنية؛ يختار مفرداتها بعناية، ويمتلك ثراءً لغوياً يتيح له توظيف المفردة بعفوية من غير تكلّف.",
       "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -37409,7 +37410,7 @@
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-5",
+      "answerSource": "https://ntallem.com/حل-اسئلة-اللغة-العربيةالعربي-الدور-ال/",
       "appearances": [
         {
           "year": 2025,
@@ -37641,7 +37642,7 @@
       "subject": "arabic",
       "concept": "القواعد — التعجب / التعجب من كان",
       "question": "قيل: «كان الجو رائعاً». تعجّب قياسياً بصيغة الجملة الاسمية، ذاكراً طريقة التعجب.",
-      "answer": "«ما أروعَ الجوَّ!» الطريقة: صيغة «ما أفعَلَه». «ما» تعجبية، و«أروع» فعل ماض جامد لإنشاء التعجب، والفاعل ضمير مستتر، و«الجو» مفعول به منصوب. استُعمل «أروع» لأن «كان» فعل ناقص لا يُتعجب منه مباشرة بهذه الصيغة.",
+      "answer": "«ما أروعَ ما كان الجوُّ رائعاً!» أو «ما أروعَ كونَ الجوِّ رائعاً!». هذا تعجب قياسي غير مباشر؛ لأن «كان» فعل ناقص لا يُتعجّب منه مباشرة، فنأتي بفعل مساعد مستوفٍ للشروط مثل «أروع»، ونأتي بعده بالمصدر المؤول أو المصدر الصريح.",
       "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -37655,7 +37656,7 @@
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://ntallem.com/حل-اسئلة-اللغة-العربيةالعربي-الدور-ال/",
       "appearances": [
         {
           "year": 2025,
@@ -37668,7 +37669,7 @@
       ],
       "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س1/ز.",
       "questionType": "grammar",
-      "verificationNote": "السؤال من أرشيف 2025؛ الجواب بصيغة التعجب القياسية الاسمية."
+      "verificationNote": "صُحّح الجواب بالرجوع إلى حل الدور الأول 2025 المنشور: «ما أروع ما كان الجو رائعاً» أو «ما أروع كون الجو رائعاً». لا تعتمد صيغة «ما أروع الجو» وحدها لهذا السؤال."
     },
     {
       "id": "arabic-taajjub-abad-alghayat-2025-r2",
@@ -38387,7 +38388,7 @@
       "concept": "القواعد — النفي / ما النافية",
       "question": "في قوله تعالى: «ما اتخذ صاحبةً ولا ولداً»، ما نوع «ما»؟ علّل.",
       "answer": "«ما» نافية غير عاملة؛ لأنها دخلت على الفعل الماضي «اتخذ»، فلم تعمل عمل «ليس»، والفعل بعدها باقٍ على بنائه.",
-      "answerType": "حل تعليمي مراجع وفق القاعدة والكتاب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "answerType": "حل تعليمي مع تعارض في بعض المصادر الثانوية؛ ليس جواباً رسمياً متاحاً للتحقق.",
       "matchType": "near-verbatim",
       "reportedStats": {
         "questionCount": 1,
@@ -38398,9 +38399,9 @@
         "basis": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/2."
       },
       "frequencyEligible": true,
-      "verified": true,
+      "verified": false,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
+      "answerSource": "https://ntallem.com/حل-اسئلة-اللغة-العربيةالعربي-الدور-ال/",
       "appearances": [
         {
           "year": 2025,
@@ -38411,8 +38412,9 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س2/أ/2.",
-      "questionType": "grammar"
+      "frequencyNote": "ظهور وزاري واحد موثق: 2025 الدور الأول — س2/أ/2؛ صحة الإجابة النهائية معلّقة بسبب تعارض الحلول المنشورة.",
+      "questionType": "grammar",
+      "verificationNote": "توجد إجابتان متعارضتان في مصادر المدرسين: مصدر يذكر أن «ما» نافية غير عاملة لدخولها على الماضي، ومصدر آخر يذكر أنها موصولة بمعنى «الذي». لم أجد في هذه المراجعة نسخة مفتوحة قابلة للفحص من مفتاح مركز الفحص تحسم الخلاف؛ لذلك لا أعتبر الجواب نهائياً حتى تُراجع صورة الإجابة الرسمية."
     },
     {
       "id": "arabic-lola-uqul-2025-r1",
