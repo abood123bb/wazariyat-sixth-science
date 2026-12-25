@@ -170,8 +170,8 @@
       "id": "arabic-lam-juhud",
       "subject": "arabic",
       "concept": "القواعد — لام الجحود وتوكيد النفي",
-      "question": "قال تعالى: ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾. ما نوع اللام؟ وما شروطها وفائدتها؟ وأعرب الفعل المضارع بعدها.",
-      "answer": "اللام في «لِيُهْلِكَ» و«لِيَنفِرُوا» و«لِيَغْفِرَ» و«لَأَرْجُو» هي لام الجحود؛ لأنها تأتي بعد كون منفي مثل «ما كان» و«لم يكن». فائدتها توكيد النفي، ومن شروطها أن تُسبق بكون منفي وأن تدخل على الفعل المضارع.\nإعراب الفعل بعدها: فعل مضارع منصوب بأن مضمرة وجوباً بعد لام الجحود؛ وعلامة نصبه الفتحة الظاهرة، أو المقدرة على الواو في «أرجو». والمصدر المؤول من «أن» والفعل في محل جر باللام، والجار والمجرور متعلقان بخبر «كان» المحذوف.",
+      "question": "قال تعالى: ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾، و﴿وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَا أَنْ هَدَانَا اللَّهُ﴾، و﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنفِرُوا كَافَّةً﴾. ما نوع اللام؟ وما شروطها وفائدتها؟",
+      "answer": "اللام في «لِيُهْلِكَ» و«لِنَهْتَدِيَ» و«لِيَنفِرُوا» هي لام الجحود. شروطها: أن تسبق بكون منفي، وأن يكون خبر «كان» محذوفاً وجوباً، وأن تدخل على الفعل المضارع. فائدتها توكيد النفي، وينصب المضارع بعدها بأن مضمرة وجوباً.",
       "answerType": "جواب منقول من بنك Wahid.AI المرتبط بالكتاب المنهجي — ليس جواباً وزارياً رسمياً",
       "matchType": "concept",
       "reportedStats": {
@@ -38915,17 +38915,17 @@
       "id": "arabic-min-zayida-ma-kana-2025-r3",
       "subject": "arabic",
       "concept": "القواعد — النفي / حرف الجر الزائد (من)",
-      "question": "قال تعالى: ﴿وَمَا كَانَ لَنَا عَلَيْكُم مِّن سُلْطَانٍ﴾. استخرج الحرف الزائد في النص الكريم، وبيّن شروط زيادته.",
-      "answer": "الحرف الزائد: «مِنْ» في قوله «مِنْ سلطان». زائدة لتوكيد النفي، و«سلطانٍ» مجرور لفظاً بـ«من» الزائدة، مرفوع محلاً على أنه اسم «كان» مؤخّر. ومن شروط زيادتها هنا: أن تسبق بنفي، وأن تدخل على نكرة.",
+      "question": "في الشاهدين: ﴿وَمَا كَانَ اللَّهُ لِيُعْجِزَهُ مِن شَيْءٍ﴾، و﴿فَهَلْ لَنَا مِن شُفَعَاءَ﴾، عيّن نوع «من» واذكر شروط زيادتها.",
+      "answer": "«من» حرف جر زائد للتوكيد. شروط زيادتها هنا: أن تسبق بنفي أو استفهام، وأن يكون مجرورها نكرة. في «فهل لنا من شفعاء» سبقها الاستفهام بـ«هل» ومجرورها «شفعاء» نكرة.",
       "answerType": "حل تعليمي مراجع وفق قاعدة حروف الجر الزائدة؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025–2025",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2025",
         "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
-        "basis": "ظهور واحد موثق: 2025 الدور الثالث — س1/أ."
+        "basis": "ظهوران موثقان: 2023 الدور الثالث و2025 الدور الثالث."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -38938,9 +38938,17 @@
           "track": "العلمي",
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2025",
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/62035b8a",
+          "answerSource": "https://wahid.ai/q/arabic/62035b8a",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي"
         }
       ],
-      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/أ.",
+      "frequencyNote": "ظهوران موثقان داخل نطاق 2014–2026: 2023 و2025.",
       "questionType": "grammar",
       "verificationNote": "الحرف الزائد «من» يجر الاسم لفظاً، ويكون الاسم في محل رفع اسم كان المؤخر؛ الزيادة للتوكيد لا تعني إلغاء الإعراب اللفظي."
     },
@@ -46262,12 +46270,12 @@
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2017–2017",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2016–2017",
         "sourceName": "تميزك / داروين — أرشيف وزاري",
         "sourceUrl": "https://tamyazak.site/ministerial-questions",
-        "basis": "ظهور واحد موثق: الدور الثاني، س1/ج."
+        "basis": "ظهوران موثقان: 2016 الدور الثاني و2017 الدور الثاني."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -46281,9 +46289,17 @@
           "source": "https://tamyazak.site/ministerial-questions",
           "answerSource": "https://tamyazak.site/ministerial-questions",
           "sourceType": "سؤال وزاري موثق؛ حل تعليمي مراجع"
+        },
+        {
+          "year": 2016,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/62584aa9",
+          "answerSource": "https://wahid.ai/q/arabic/62584aa9",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق: الدور الثاني، س1/ج.",
+      "frequencyNote": "ظهوران موثقان داخل نطاق 2014–2026: 2016 و2017.",
       "questionType": "grammar"
     },
     {
@@ -48275,6 +48291,210 @@
       "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2017 الدور الثاني)؛ ظهور 2012 خارج نطاق التطبيق.",
       "questionType": "grammar",
       "verificationNote": "تمت مطابقة ظهور 2017 الدور الثاني مع صفحة السؤال في Wahid.AI، والتحقق من الحل التعليمي المنشور في دراستي."
+    },
+    {
+      "id": "wahid-arabic-df3908de",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / غير",
+      "question": "قال الشاعر: «لك عندي وإن تناسيت عهدٌ من صميم الفؤاد غير نكيث». ما دلالة «غير»؟ وأعرب «غير نكيث».",
+      "answer": "أفادت «غير» النفي. و«غير نكيث»: نعت مرفوع وعلامة رفعه الضمة الظاهرة، وهو مضاف.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2019–2019",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/df3908de",
+        "basis": "ظهوران تاريخياً: 2019 الدور الأول و2020 الدور الثالث؛ كلاهما داخل نطاق التطبيق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/df3908de",
+      "answerSource": "https://wahid.ai/q/arabic/df3908de",
+      "appearances": [
+        {
+          "year": 2019,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/df3908de",
+          "answerSource": "https://wahid.ai/q/arabic/df3908de",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2019 الدور الأول).",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
+    },
+    {
+      "id": "wahid-arabic-fb64f197",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب ما",
+      "question": "قال تعالى: ﴿وَلَئِنْ أَخَّرْنَا عَنْهُمُ الْعَذَابَ إِلَى أُمَّةٍ مَعْدُودَةٍ لَيَقُولُنَّ مَا يَحْبِسُهُ﴾. ما نوع «ما»؟ وأعربها.",
+      "answer": "«ما»: اسم استفهام مبني على السكون في محل رفع مبتدأ؛ لأنه تلاه فعل متعدٍّ استوفى مفعوله بالضمير «الهاء» في «يحبسه».",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/fb64f197",
+        "basis": "ظهور واحد داخل النطاق: 2015 الدور الثاني."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/fb64f197",
+      "answerSource": "https://wahid.ai/q/arabic/fb64f197",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الثاني",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/fb64f197",
+          "answerSource": "https://wahid.ai/q/arabic/fb64f197",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2015 الدور الثاني).",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
+    },
+    {
+      "id": "wahid-arabic-9affb147",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب بم",
+      "question": "قال الشاعر: «بِمَ التعلّلُ لا أهلٌ ولا وطنٌ ولا نديمٌ ولا كأسٌ ولا سكنُ». أعرب اسم الاستفهام في «بم».",
+      "answer": "«بم»: أصلها «بما»؛ «ما» اسم استفهام مبني على السكون في محل جر بحرف الجر الباء، وحُذفت ألفها للتخفيف.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/9affb147",
+        "basis": "ظهور واحد داخل النطاق: 2022 الدور التمهيدي؛ الظهور الآخر تاريخي وخارج النطاق."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/9affb147",
+      "answerSource": "https://wahid.ai/q/arabic/9affb147",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/9affb147",
+          "answerSource": "https://wahid.ai/q/arabic/9affb147",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2022 الدور التمهيدي).",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
+    },
+    {
+      "id": "wahid-arabic-2cca12bf",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لات",
+      "question": "الجملة: «الوقتُ وقتُ مراجعةِ الخطأ». انفِ الجملة بأداة نفي مناسبة، واختر الوجه الأغلب، ثم وضّح ما يحدث من تغيير معللاً.",
+      "answer": "«لاتَ وقتَ مراجعةِ الخطأ». في الوجه الأغلب يُحذف اسم «لات» ويُذكر بعدها أحد معموليها، والغالب أن يكون المذكور خبرها؛ لأن «لات» تعمل عمل «ليس» في ألفاظ الزمان.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2015–2015",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/2cca12bf",
+        "basis": "ظهور واحد داخل النطاق: 2015 الدور الأول."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/2cca12bf",
+      "answerSource": "https://wahid.ai/q/arabic/2cca12bf",
+      "appearances": [
+        {
+          "year": 2015,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/2cca12bf",
+          "answerSource": "https://wahid.ai/q/arabic/2cca12bf",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2015 الدور الأول).",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
+    },
+    {
+      "id": "wahid-arabic-f6b16984",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب من",
+      "question": "قال الشاعر: «مَنْ مُنْكِرٌ ليلى إذا هي أدلجت ليلاً فصيّرت المساء صاحباً؟». أعرب اسم الاستفهام «من».",
+      "answer": "«من»: اسم استفهام مبني على السكون في محل رفع مبتدأ أو خبر، وقد تلاه اسم معرفة «منكر» المعرّف بالإضافة.",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/f6b16984",
+        "basis": "ظهور واحد داخل النطاق: 2016 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/f6b16984",
+      "answerSource": "https://wahid.ai/q/arabic/f6b16984",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/f6b16984",
+          "answerSource": "https://wahid.ai/q/arabic/f6b16984",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2016 الدور الثالث).",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
+    },
+    {
+      "id": "wahid-arabic-22ac1162",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب كيف",
+      "question": "قال الشاعر: «فكيف علينا — ليت شعري — ثناؤها فهذا ثنائي إن نأت وإذا دنت». أعرب اسم الاستفهام «كيف».",
+      "answer": "«كيف»: اسم استفهام مبني على الفتح في محل رفع خبر مقدم وجوباً؛ لأنه تلاه اسم معرفة «ثناؤها».",
+      "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2016–2016",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/arabic/22ac1162",
+        "basis": "ظهور واحد داخل النطاق: 2016 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://wahid.ai/q/arabic/22ac1162",
+      "answerSource": "https://wahid.ai/q/arabic/22ac1162",
+      "appearances": [
+        {
+          "year": 2016,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/22ac1162",
+          "answerSource": "https://wahid.ai/q/arabic/22ac1162",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2016 الدور الثالث).",
+      "questionType": "grammar",
+      "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
     }
   ],
   "syllabusUpdate": {
