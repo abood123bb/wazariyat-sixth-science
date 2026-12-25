@@ -64,49 +64,49 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 25,
+          "questionCount": 26,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 31,
+          "questionCount": 33,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 21,
+          "questionCount": 22,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 16,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس: فلسطين",
           "kind": "chapter",
-          "questionCount": 15,
+          "questionCount": 16,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس: بالإصلاح تنهض الأمة",
           "kind": "chapter",
-          "questionCount": 14,
+          "questionCount": 15,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 17,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
@@ -1296,6 +1296,17 @@
     "arabic-adonis-name-2025-r2": "ch4",
     "arabic-warning-isaaa-2025-r3": "ch7",
     "arabic-tawkeed-ajmaoon-2025-r3": "ch4",
-    "arabic-hamza-2025-r3": "ch1"
+    "arabic-hamza-2025-r3": "ch1",
+    "arabic-nida-umm-2025-r1": "ch5",
+    "arabic-taajjub-shughul-2025-r1": "ch6",
+    "arabic-ighraa-najah-2025-r1": "ch7",
+    "arabic-nafy-ma-kuntu-2025-r1": "ch2",
+    "arabic-fronting-mafools-2025-r1": "ch3",
+    "arabic-halla-ardh-2025-r2": "ch1",
+    "arabic-sayyab-social-2025-r2": "ch4",
+    "arabic-diwan-attribution-2025-r2": "ch4",
+    "arabic-la-dhaym-2025-r3": "ch2",
+    "arabic-literary-terms-2025-r3": "ch7",
+    "arabic-sayyab-merits-2025-r3": "ch4"
   }
 }
