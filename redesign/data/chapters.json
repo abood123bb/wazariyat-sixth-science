@@ -64,28 +64,28 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 29,
+          "questionCount": 21,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 37,
+          "questionCount": 32,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 24,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 20,
+          "questionCount": 18,
           "diagramCount": 0
         },
         {
@@ -99,14 +99,14 @@
           "id": "ch6",
           "label": "الفصل السادس: بالإصلاح تنهض الأمة",
           "kind": "chapter",
-          "questionCount": 18,
+          "questionCount": 17,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 22,
+          "questionCount": 21,
           "diagramCount": 0
         },
         {
@@ -120,7 +120,7 @@
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 7,
+          "questionCount": 6,
           "diagramCount": 0
         },
         {
