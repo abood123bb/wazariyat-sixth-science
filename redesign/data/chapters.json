@@ -64,35 +64,35 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 31,
+          "questionCount": 38,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 45,
+          "questionCount": 52,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 28,
+          "questionCount": 33,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 30,
+          "questionCount": 32,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس: فلسطين",
           "kind": "chapter",
-          "questionCount": 17,
+          "questionCount": 18,
           "diagramCount": 0
         },
         {
@@ -120,7 +120,7 @@
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 9,
+          "questionCount": 10,
           "diagramCount": 0
         },
         {
@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 9,
+          "questionCount": 13,
           "diagramCount": 0
         }
       ]
@@ -1360,6 +1360,33 @@
     "arabic-fouad-bab-alakhar-2025-r1": "ch7",
     "arabic-khafaji-second-comes-2025-r1": "ch6",
     "arabic-ali-sharqi-sayf-qalam-2025-r1": "ch9",
-    "arabic-adonis-ruya-2025-r1": "ch4"
+    "arabic-adonis-ruya-2025-r1": "ch4",
+    "arabic-interrogative-ghiba-2022-r1": "ch1",
+    "arabic-laysa-mu3tab-2022-r1": "ch2",
+    "arabic-ayyu-qulub-2022-r1": "ch1",
+    "arabic-hamza-izha-2022-r1": "ch1",
+    "arabic-ma-bal-ayni-2022-r1": "ch1",
+    "arabic-nafy-hala-li-2022-r1": "ch2",
+    "arabic-mahjar-story-conservatives-2022-r1": "ch3",
+    "arabic-writing-cooperation-2022-r1": "writing",
+    "arabic-fronting-maqla-2022-applied": "ch3",
+    "arabic-lam-juhud-2022-applied": "ch2",
+    "arabic-la-karihan-2022-applied": "ch2",
+    "arabic-interrogative-fim-2022-applied": "ch1",
+    "arabic-ayyu-munqalab-2022-applied": "ch1",
+    "arabic-literature-pre-renaissance-2022-applied": "ch9",
+    "arabic-shukri-mentor-2022-applied": "ch4",
+    "arabic-freeverse-early-poems-2022-applied": "ch4",
+    "arabic-writing-work-2022-applied": "writing",
+    "arabic-laysa-raees-2022-r2": "ch2",
+    "arabic-mataa-multaqa-2022-r2": "ch1",
+    "arabic-lilhaqq-fronting-2022-r2": "ch3",
+    "arabic-nafy-ma-massani-2022-r2": "ch2",
+    "arabic-mahjar-split-2022-r2": "ch3",
+    "arabic-palestinian-grief-2022-r2": "ch5",
+    "arabic-jawahiri-renewal-2022-r2": "ch2",
+    "arabic-mikhail-school-addressee-2022-r2": "ch3",
+    "arabic-writing-patriotism-2022-r2": "writing",
+    "arabic-writing-ambition-2022-r2": "writing"
   }
 }
