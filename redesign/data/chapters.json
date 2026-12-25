@@ -343,7 +343,7 @@
           "id": "ch7",
           "label": "الفصل السابع · الكيمياء العضوية",
           "kind": "chapter",
-          "questionCount": 21,
+          "questionCount": 25,
           "diagramCount": 0
         },
         {
@@ -1110,6 +1110,10 @@
     "chem-bio-enzyme-types": "ch8",
     "chem-bio-soap-action": "ch8",
     "chem-bio-proteins-amphoteric": "ch8",
-    "chem-bio-iodine-saponification-numbers": "ch8"
+    "chem-bio-iodine-saponification-numbers": "ch8",
+    "chem-organic-propanal-butanoic-acid": "ch7",
+    "chem-organic-ethyl-methanoate-hydrolysis": "ch7",
+    "chem-organic-propanone-reduction": "ch7",
+    "chem-organic-carbon-halogen-polarity": "ch7"
   }
 }
