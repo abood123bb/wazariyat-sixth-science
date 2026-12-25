@@ -9817,14 +9817,14 @@
       "question": "أجب عن أولاً أو ثانياً: قال الشاعر: «ما للعيون تحدّرت عبراتها / وعلامَ هذا الحزن يا ذات البها». ورد اسما استفهام، أعربهما موضحاً السبب.",
       "answer": "ورد اسما الاستفهام «ما» و«ما» في «علامَ».\n1. «ما» في «ما للعيون تحدّرت عبراتها»: اسم استفهام مبني على السكون في محل رفع مبتدأ؛ لأن بعده شبه جملة جار ومجرور «للعيون» يقع خبراً له.\n2. «ما» في «علامَ»: اسم استفهام مبني على السكون في محل جر بحرف الجر «على». أصل «علامَ» هو «على ما»، وحُذفت ألف «ما» لدخول حرف الجر عليها، وبقيت الفتحة دالة على الألف المحذوفة.",
       "answerType": "حل مدرسي مراجع من مدرّسي — ليس جواباً رسمياً من الوزارة",
-      "matchType": "single-appearance",
+      "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2021",
-        "sourceName": "مدرّسي",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
-        "basis": "ظهور واحد موثق في 2021 الدور الثالث — س3/ب/ثانياً؛ حل تعليمي ثانوي مراجع وليس جواباً رسمياً من الوزارة."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+        "basis": "السؤال نفسه ورد في 2021 الدور الثالث س3/ب/ثانياً، ثم 2022 الدور الثالث بالموضع نفسه."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -9838,9 +9838,16 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
           "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
           "sourceType": "نص السؤال من الأرشيف الوزاري؛ حل مدرسي مراجع من مدرّسي"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الثالث — س3/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2022",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
         }
       ],
-      "frequencyNote": "ظهور موثق: نسخة واحدة في 2021 الدور الثالث — س3/ب/ثانياً. لا يُعد السؤال متكرراً؛ أُضيف لإكمال تغطية السنة مع توضيح مصدر الحل.",
+      "frequencyNote": "تكرر نص السؤال نفسه في 2021 و2022، الدور الثالث، عن إعراب اسمي الاستفهام «ما» و«ما» في «علامَ».",
       "questionType": "grammar"
     },
     {
@@ -37424,20 +37431,27 @@
       "question": "علّل: سُمّيت مدرسة الشعر الحر بالمدرسة الواعية المجددة.",
       "answer": "لأن روادها أدركوا حاجة الشعر إلى التجديد ومواكبة تطور الحياة والثقافة، فانتقلوا من نظام البيت ذي الشطرين إلى السطر الشعري ذي التفعيلات المتفاوتة عدداً بحسب المعنى والإيقاع. وكان التجديد عن وعي وإدراك، لا عن عجز عن نظم الشعر العمودي.",
       "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "single-appearance",
+      "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2022–2022",
-        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
-        "basis": "1 ظهور موثق ضمن 2014–2026."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2021–2022",
+        "sourceName": "مدرّسي — أرشيف وزاري",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+        "basis": "ظهوران بصيغتين متقاربتين: 2021 الدور الثاني التطبيقي «مدرسة شعر التفعيلة»، و2022 الدور الثاني «مدرسة الشعر الحر»؛ المقصود مدرسة الشعر الحر."
       },
       "frequencyEligible": true,
       "verified": true,
       "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
       "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
       "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — التطبيقي، س6/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2021",
+          "sourceType": "أرشيف وزاري؛ نص السؤال"
+        },
         {
           "year": 2022,
           "round": "الدور الثاني — س4/ج/1",
@@ -37447,7 +37461,7 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
         }
       ],
-      "frequencyNote": "ظهور موثق واحد: 2022 الدور الثاني — س4/ج/1.",
+      "frequencyNote": "ورد التعليل بصيغتين متقاربتين في 2021 و2022: تسمية مدرسة الشعر الحر/شعر التفعيلة بالمدرسة الواعية المجددة.",
       "questionType": "literature",
       "verificationNote": "الحل مراجع منشور في أرشيف الفصل الرابع، ويشرح سبب وصف المدرسة بالواعية والمجددة."
     },
