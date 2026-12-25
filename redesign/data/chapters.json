@@ -10,35 +10,35 @@
           "id": "unit1",
           "label": "الوحدة الأولى",
           "kind": "unit",
-          "questionCount": 11,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit2",
           "label": "الوحدة الثانية",
           "kind": "unit",
-          "questionCount": 12,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit3",
           "label": "الوحدة الثالثة",
           "kind": "unit",
-          "questionCount": 8,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit4",
           "label": "الوحدة الرابعة",
           "kind": "unit",
-          "questionCount": 12,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit5",
           "label": "الوحدة الخامسة",
           "kind": "unit",
-          "questionCount": 4,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
@@ -52,7 +52,7 @@
           "id": "tajweed",
           "label": "أحكام التلاوة",
           "kind": "section",
-          "questionCount": 2,
+          "questionCount": 0,
           "diagramCount": 0
         }
       ]
@@ -64,63 +64,63 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 71,
+          "questionCount": 205,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 93,
+          "questionCount": 188,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 47,
+          "questionCount": 151,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 41,
+          "questionCount": 92,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس: فلسطين",
           "kind": "chapter",
-          "questionCount": 19,
+          "questionCount": 55,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس: بالإصلاح تنهض الأمة",
           "kind": "chapter",
-          "questionCount": 22,
+          "questionCount": 54,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 30,
+          "questionCount": 60,
           "diagramCount": 0
         },
         {
           "id": "ch8",
           "label": "الفصل الثامن: جائزة نوبل",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 16,
           "diagramCount": 0
         },
         {
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 19,
+          "questionCount": 37,
           "diagramCount": 0
         },
         {
@@ -134,14 +134,14 @@
           "id": "grammar",
           "label": "القواعد — الأسئلة الوزارية",
           "kind": "section",
-          "questionCount": 19,
+          "questionCount": 29,
           "diagramCount": 0
         },
         {
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 34,
+          "questionCount": 35,
           "diagramCount": 0
         }
       ]
@@ -153,91 +153,91 @@
           "id": "unit1",
           "label": "Unit 1 · The Health Service",
           "kind": "unit",
-          "questionCount": 19,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit2",
           "label": "Unit 2 · The Police and Armed Forces",
           "kind": "unit",
-          "questionCount": 21,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit3",
           "label": "Unit 3 · Vocational Training",
           "kind": "unit",
-          "questionCount": 5,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit4",
           "label": "Unit 4 · The World of Business",
           "kind": "unit",
-          "questionCount": 15,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit5",
           "label": "Unit 5 · Holidays",
           "kind": "unit",
-          "questionCount": 11,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit6",
           "label": "Unit 6 · Banking and Finance",
           "kind": "unit",
-          "questionCount": 16,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit7",
           "label": "Unit 7 · Further Education",
           "kind": "unit",
-          "questionCount": 11,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "unit8",
           "label": "Unit 8 · The Environment",
           "kind": "unit",
-          "questionCount": 9,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "literature",
           "label": "الأدب",
           "kind": "section",
-          "questionCount": 12,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "grammar",
           "label": "القواعد",
           "kind": "section",
-          "questionCount": 10,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "reading",
           "label": "القطع",
           "kind": "section",
-          "questionCount": 1,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "writing",
           "label": "الإنشاء",
           "kind": "section",
-          "questionCount": 1,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "vocabulary",
           "label": "المفردات",
           "kind": "section",
-          "questionCount": 1,
+          "questionCount": 0,
           "diagramCount": 0
         }
       ]
@@ -249,42 +249,42 @@
           "id": "ch1",
           "label": "الفصل الأول · الأعداد المركبة",
           "kind": "chapter",
-          "questionCount": 3,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني · القطوع المخروطية",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث · تطبيقات التفاضل",
           "kind": "chapter",
-          "questionCount": 12,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع · التكامل",
           "kind": "chapter",
-          "questionCount": 12,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس · المعادلات التفاضلية",
           "kind": "chapter",
-          "questionCount": 4,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس · الهندسة الفضائية",
           "kind": "chapter",
-          "questionCount": 6,
+          "questionCount": 0,
           "diagramCount": 0
         }
       ]
@@ -296,63 +296,63 @@
           "id": "ch1",
           "label": "الفصل الأول · المتسعات",
           "kind": "chapter",
-          "questionCount": 10,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني · الحث الكهرومغناطيسي",
           "kind": "chapter",
-          "questionCount": 8,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث · التيار المتناوب",
           "kind": "chapter",
-          "questionCount": 15,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع · الموجات الكهرومغناطيسية",
           "kind": "chapter",
-          "questionCount": 4,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس · البصريات الفيزيائية",
           "kind": "chapter",
-          "questionCount": 11,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس · الفيزياء الحديثة",
           "kind": "chapter",
-          "questionCount": 8,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع · إلكترونيات الحالة الصلبة",
           "kind": "chapter",
-          "questionCount": 4,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch8",
           "label": "الفصل الثامن · الأطياف الذرية والليزر",
           "kind": "chapter",
-          "questionCount": 2,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch9",
           "label": "الفصل التاسع · الفيزياء النووية",
           "kind": "chapter",
-          "questionCount": 16,
+          "questionCount": 0,
           "diagramCount": 0
         }
       ]
@@ -364,56 +364,56 @@
           "id": "ch1",
           "label": "الفصل الأول · الثرموداينمك",
           "kind": "chapter",
-          "questionCount": 19,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني · الاتزان الكيميائي",
           "kind": "chapter",
-          "questionCount": 11,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث · الاتزان الأيوني",
           "kind": "chapter",
-          "questionCount": 10,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع · الكيمياء الكهربائية",
           "kind": "chapter",
-          "questionCount": 10,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس · الكيمياء التناسقية",
           "kind": "chapter",
-          "questionCount": 11,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس · طرائق التحليل الكيميائي",
           "kind": "chapter",
-          "questionCount": 16,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع · الكيمياء العضوية",
           "kind": "chapter",
-          "questionCount": 25,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch8",
           "label": "الفصل الثامن · الكيمياء الحياتية",
           "kind": "chapter",
-          "questionCount": 8,
+          "questionCount": 0,
           "diagramCount": 0
         }
       ]
@@ -425,42 +425,42 @@
           "id": "ch1",
           "label": "الفصل الأول · الخلية",
           "kind": "chapter",
-          "questionCount": 100,
+          "questionCount": 0,
           "diagramCount": 5
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني · الأنسجة",
           "kind": "chapter",
-          "questionCount": 66,
+          "questionCount": 0,
           "diagramCount": 3
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث · التكاثر",
           "kind": "chapter",
-          "questionCount": 66,
+          "questionCount": 0,
           "diagramCount": 1
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع · التكوين الجنيني",
           "kind": "chapter",
-          "questionCount": 22,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس · الوراثة",
           "kind": "chapter",
-          "questionCount": 8,
+          "questionCount": 0,
           "diagramCount": 0
         },
         {
           "id": "general",
           "label": "أسئلة شاملة",
           "kind": "section",
-          "questionCount": 1,
+          "questionCount": 0,
           "diagramCount": 0
         }
       ]
@@ -1548,6 +1548,21 @@
     "arabic-2024-r3-writing-sabr": "writing",
     "arabic-2024-r3-writing-science": "writing",
     "arabic-2025-prelim-writing-truth": "writing",
-    "arabic-2025-prelim-writing-knowledge": "writing"
+    "arabic-2025-prelim-writing-knowledge": "writing",
+    "wahid-arabic-600585c4": "ch2",
+    "wahid-arabic-a775688b": "ch9",
+    "wahid-arabic-c54ac598": "ch6",
+    "wahid-arabic-3546e735": "ch1",
+    "wahid-arabic-4be3271c": "ch2",
+    "wahid-arabic-84d7ed68": "ch1",
+    "wahid-arabic-fc4b3e70": "ch4",
+    "wahid-arabic-6f800eeb": "ch1",
+    "wahid-arabic-37600a88": "ch9",
+    "wahid-arabic-f14a3f13": "ch3",
+    "arabic-2024-r3-darwish-poem": "ch5",
+    "arabic-2024-r3-theater-structure": "ch6",
+    "arabic-2024-prelim-adonis-poem": "ch4",
+    "arabic-2024-prelim-hafiz-topics": "ch2",
+    "arabic-2024-prelim-oratory-conditions": "ch7"
   }
 }
