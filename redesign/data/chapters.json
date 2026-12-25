@@ -1597,6 +1597,7 @@
     "math-2024-r1-q6a1-definite-integral-polynomial": "ch4",
     "math-2024-r1-q6a2-definite-exponential-integral": "ch4",
     "math-2024-r1-q6a3-indefinite-trig-integral": "ch4",
-    "math-2024-r1-q6c-verify-differential-equation": "ch5"
+    "math-2024-r1-q6c-verify-differential-equation": "ch5",
+    "math-2024-r1-q2b-definite-integral-additivity": "ch4"
   }
 }
