@@ -1519,6 +1519,13 @@
     "arabic-ma-lilsani3a-2015-r2": "ch2",
     "arabic-hamza-ain-ta3jab-2015-r2": "ch1",
     "arabic-anna-ghulam-2014-r2": "ch1",
-    "arabic-bala-mishtaq-2014": "ch1"
+    "arabic-bala-mishtaq-2014": "ch1",
+    "arabic-2026-prelim-tawkeed-nida-taajjub": "ch2",
+    "arabic-2026-prelim-interrogatives": "ch1",
+    "arabic-2026-prelim-negation": "ch2",
+    "arabic-2026-prelim-fronting": "ch3",
+    "arabic-2026-prelim-raja-madh-arad": "ch2",
+    "arabic-2026-r3-interrogative-ma-khatb": "ch1",
+    "arabic-2026-r3-object-iyyaka": "ch3"
   }
 }
