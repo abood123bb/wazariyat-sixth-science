@@ -48301,12 +48301,12 @@
       "answerType": "حل تعليمي من Wahid.AI؛ مصدر ثانوي وليس جواباً رسمياً من الوزارة.",
       "matchType": "exact",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2019–2019",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2019–2020",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/arabic/df3908de",
-        "basis": "ظهوران تاريخياً: 2019 الدور الأول و2020 الدور الثالث؛ كلاهما داخل نطاق التطبيق."
+        "basis": "ظهوران موثقان: 2019 الدور الأول و2020 الدور الثالث."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -48320,9 +48320,17 @@
           "source": "https://wahid.ai/q/arabic/df3908de",
           "answerSource": "https://wahid.ai/q/arabic/df3908de",
           "sourceType": "Wahid.AI — صفحة السؤال تعرض الحل وسنة/دور الظهور؛ مصدر تعليمي ثانوي"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/arabic/df3908de",
+          "answerSource": "https://wahid.ai/q/arabic/df3908de",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض الظهور والحل التعليمي"
         }
       ],
-      "frequencyNote": "ظهور واحد موثق داخل 2014–2026 (2019 الدور الأول).",
+      "frequencyNote": "ظهوران موثقان داخل نطاق 2014–2026: 2019 و2020.",
       "questionType": "grammar",
       "verificationNote": "تمت مراجعة صيغة السؤال والحل وسنة الظهور من صفحة Wahid.AI؛ الظهورات السابقة لعام 2014 لا تدخل في العداد."
     },
