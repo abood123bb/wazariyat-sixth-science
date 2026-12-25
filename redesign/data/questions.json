@@ -39340,6 +39340,633 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2025 الدور الثالث — س6/ب/3.",
       "questionType": "literature"
+    },
+    {
+      "id": "arabic-laysa-kathab-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس",
+      "question": "قال رسول الله ﷺ: «ليس الكذّابُ الذي يصلح بين الناس، فيقول خيراً أو ينمي خيراً». استخرج الفعل الذي أفاد النفي، واذكر معموليْه.",
+      "answer": "الفعل الذي أفاد النفي: «ليس»، وهو فعل ماضٍ ناقص. اسمه «الكذّابُ» مرفوع، وخبره «الذي يصلح بين الناس» في محل نصب، وهو اسم موصول وصلته جملة «يصلح بين الناس».",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — س1/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — س1/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-tawkeed-akhtal-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد / أدوات التوكيد",
+      "question": "قال الأخطل: «إنّ الكلامَ لفي الفؤادِ وإنّما جُعل اللسانُ على الفؤاد دليلاً». استخرج التوكيدات وبيّن نوعها.",
+      "answer": "التوكيدات ثلاثة: «إنّ» في «إنّ الكلام» حرف توكيد ونصب؛ واللام في «لفي» لام الابتداء المزحلقة، وهي للتوكيد؛ و«إنّما» أداة توكيد وحصر، كُفّت «إنّ» عن العمل بـ«ما» الكافة.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — س1/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — س1/ج.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-ayyi-udhr-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / دلالة أيّ وإعرابها",
+      "question": "قال أبو فراس الحمداني: «فعن أيِّ عذرٍ إن دُعوا ودُعيتمُ / أبيتم بني أعمامنا وأجابوا». ما دلالة «أيّ»؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«أيّ»: اسم استفهام يدل على غير العاقل هنا؛ لأنه أضيف إلى «عذر». إعرابه: اسم استفهام مجرور بحرف الجر «عن»، وعلامة جره الكسرة الظاهرة، وهو مضاف، و«عذر» مضاف إليه مجرور.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — س2/ب/ثانياً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س2/ب/ثانياً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — س2/ب/ثانياً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-fronting-eyes-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / حكم تقديم الخبر",
+      "question": "قال بهاء الدين زهير: «وللعيون رسالاتٌ مرددةٌ تدري القلوب معانيها ونخفيها». اجعل حكم تقديم الخبر مغايراً لما في البيت بطريقتين.",
+      "answer": "لجعل تقديم الخبر جائزاً بدلاً من واجب، نجعل المبتدأ معرفة أو نكرة مخصّصة، مثل: 1) «رسالاتُ العيونِ مرددةٌ» (مبتدأ معرفة بالإضافة). 2) «رسالاتٌ صادقةٌ للعيون» (مبتدأ نكرة مخصّصة بالصفة).",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — س2/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س2/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — س2/ج/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-la-atifah-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا العاطفة",
+      "question": "قال ابن الرومي: «وإذا بغى باغٍ عليك بجهله / فاقتله بالمعروف لا بالمنكر». ما نوع «لا»؟ علّل.",
+      "answer": "«لا» عاطفة؛ لأنها سبقت بإثبات، وجاءت بين اسمين، فأثبتت الحكم لما قبلها «المعروف» ونفته عمّا بعدها «المنكر».",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — س2/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س2/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — س2/ج/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-akram-face-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / صيغة أفعل به",
+      "question": "أعرب صيغة التعجب في «أكرمْ بوجهك».",
+      "answer": "«أكرمْ»: فعل ماضٍ جامد جاء على صورة الأمر لإنشاء التعجب، مبني على السكون. الباء: حرف جر زائد. «وجهِ»: فاعل مرفوع محلاً مجرور لفظاً بالباء، وهو مضاف، والكاف ضمير في محل جر بالإضافة.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — التعجب / سؤال بديل في نسخة ورقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — التعجب / سؤال بديل في نسخة ورقة",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — التعجب / سؤال بديل في نسخة ورقة.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-ya-laka-night-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / تحويل السماعي إلى قياسي",
+      "question": "حوّل التعجب السماعي «يا لك من ليل!» إلى تعجب قياسي بصيغة الجملة الاسمية.",
+      "answer": "«ما أطولَ الليلَ!»؛ وهي صيغة التعجب القياسي «ما أفعل»، وجملتها اسمية: «ما» التعجبية مبتدأ، وجملة «أطول الليل» خبره.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الأول — التعجب / سؤال بديل في نسخة ورقة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — التعجب / سؤال بديل في نسخة ورقة",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الأول — التعجب / سؤال بديل في نسخة ورقة.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-interrogative-kaifa-tasabi-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب كيف",
+      "question": "قال النابغة الذبياني: «دعاكَ الهوى واستجهلتكَ المنازلُ / وكيفَ تصابي المرءَ والشيبُ شاملُ». حدّد اسم الاستفهام وأعربه موضحاً السبب.",
+      "answer": "اسم الاستفهام: «كيف». إعرابه: اسم استفهام مبني على الفتح في محل نصب حال؛ لأنه يسأل عن هيئة التصابي، وتلاه فعل تام لازم.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س1/د."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س1/د.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-asbaha-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / التعجب من الفعل الناقص",
+      "question": "قال عمر أبو ريشة: «أصبح السفح ملعباً للنسور فاغضبي يا ذرا الجبال وثوري». تعجّب قياسياً من الفعل الناقص بصيغة الجملة الفعلية موضحاً طريقة التعجب.",
+      "answer": "«أجمِلْ بأن يصبحَ السفحُ ملعباً للنسور!»؛ تعجب قياسي غير مباشر بصيغة «أفعلْ به»، لأن «أصبح» فعل ناقص لا يصاغ منه التعجب مباشرة، فنأتي بفعل مساعد مستوفٍ للشروط ثم نأتي بالمصدر المؤول.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س1/ز."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س1/ز",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س1/ز.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-fronting-hadith-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / حكم تقديم الخبر",
+      "question": "قال جميل بثينة: «لكلِّ حديثٍ بينهن بشاشةٌ / وكلُّ قتيلٍ عندهن شهيدٌ». ما نوع المتقدم؟ وما حكم تقدمه والسبب؟",
+      "answer": "المتقدم في الشطر الأول «لكل حديث بينهن»: شبه جملة خبر مقدم، و«بشاشة» مبتدأ مؤخر. تقديم الخبر واجب؛ لأن المبتدأ نكرة غير مخصصة. وفي الشطر الثاني «عندهن» خبر مقدم، و«شهيد» مبتدأ مؤخر، وتقديم الخبر واجب للسبب نفسه.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س1/هـ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س1/هـ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س1/هـ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-laysa-amalan-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس وإعراب معمولات اسم الفاعل",
+      "question": "قال أبو تمام: «ليس الحجابُ بمقصٍّ عنك لي أملاً / إن السماء تُرجى حين تحتجب». دلّ على معمولي «ليس»، وأعرب «أملاً».",
+      "answer": "اسم «ليس»: «الحجابُ» مرفوع. خبرها: «بمقصٍّ»، والباء زائدة، و«مقصّ» مجرور لفظاً منصوب محلاً خبر «ليس». «أملاً»: مفعول به منصوب لاسم الفاعل «مقصّ»؛ لأنه يعمل عمل فعله.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س1/و."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س1/و",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س1/و.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-lan-ukallim-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لن",
+      "question": "قال تعالى: «فإمّا ترينّ من البشر أحداً فقولي إني نذرت للرحمن صوماً فلن أكلّم اليوم إنسياً». دلّ على أداة النفي، وبيّن عملها وزمنها المنفي.",
+      "answer": "أداة النفي: «لن»، حرف نفي ونصب واستقبال؛ تنصب الفعل المضارع «أكلّم» بالفتحة الظاهرة، وتنفي وقوعه في المستقبل.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س2/أ/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س2/أ/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س2/أ/2.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-hamza-alam-tar-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / همزة الاستفهام",
+      "question": "قال الطغرائي: «ألم ترَ أن طول الليل لما تناهى حان للصبح انبلاج». اذكر سمة الهمزة، ثم أجب عن الاستفهام بالإثبات مرة وبالنفي مرة.",
+      "answer": "الهمزة للاستفهام التقريري؛ لأنها تحمل المخاطب على الإقرار بما بعدها. بالإثبات: «بلى، رأيتُ أن طول الليل لما تناهى حان للصبح انبلاج». وبالنفي: «نعم، لم أرَ ذلك».",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س2/ب/أولاً."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س2/ب/أولاً.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-madh-hub-watan-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم / نعم",
+      "question": "أثنِ على «حب الوطن» بأسلوب المدح بالفعل «نعم»، بحيث يُعرب المخصوص بالمدح مبتدأ.",
+      "answer": "«حبُّ الوطنِ نعمَ الخُلُقُ». «حبُّ الوطن» مبتدأ مرفوع، والجملة الفعلية «نعم الخلق» في محل رفع خبره؛ و«نعم» فعل مدح، و«الخلق» فاعلها.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س2/ج/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س2/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س2/ج/1.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-taajjub-asmi-bihim-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / أفعل به",
+      "question": "قال تعالى: «أسمِعْ بهم وأبصرْ يوم يأتوننا». استخرج التعجب مبيّناً نوعه وصيغته.",
+      "answer": "موضع التعجب: «أسمِعْ بهم» و«أبصرْ». نوعه تعجب قياسي، وصيغته «أفعلْ به»؛ والفعلان جامدان لإنشاء التعجب، والباء زائدة، والضمير بعدهما فاعل مرفوع محلاً مجرور لفظاً.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س3/أ.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-dhamm-bila-dameer-2024-r2",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم / فعل الذم",
+      "question": "كوّن جملة فيها فعل ذم لا يتصل به ضمير.",
+      "answer": "«بئسَ الخُلُقُ الكذبُ». «بئس» فعل ماضٍ جامد لإنشاء الذم، و«الخلق» فاعل، و«الكذب» مخصوص بالذم.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س3/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س3/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س3/ب.",
+      "questionType": "grammar"
+    },
+    {
+      "id": "arabic-freeverse-features-2024-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة الشعر الحر / السمات",
+      "question": "ما سمات قصيدة الشعر الحر؟",
+      "answer": "من سماتها: التحرر من وحدة البيت العمودي، واعتماد التفعيلة مع عدم الالتزام بعدد ثابت من التفعيلات في كل سطر، وتنوع القوافي وعدم الالتزام بقافية واحدة، وتحقيق الوحدة الموضوعية للقصيدة.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س4/ج/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س4/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س4/ج/2.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-modern-poetry-map-2024-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الأدب الحديث / خريطة الشعر",
+      "question": "ناقش العبارة: «خريطة الشعر الحديث واسعة الحدود، ومتداخلة مع ما يقع في العالم من حركات ومذاهب أدبية متنوعة».",
+      "answer": "تتسع خريطة الشعر الحديث لتعدد المدارس والاتجاهات، مثل الإحياء والرومانسية والواقعية والرمزية والشعر الحر، وتتداخل مع الحركات الأدبية العالمية؛ إذ يتأثر الشعراء بالتحولات الفكرية والثقافية والفنية في العالم، ويأخذون منها ما يلائم بيئاتهم وتجاربهم.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س5/ج."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س5/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س5/ج.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-cooperation-2024-r2",
+      "subject": "arabic",
+      "concept": "الإنشاء — التعاون",
+      "question": "اكتب موضوعاً عن التعاون بين الناس وأثره في بناء المجتمع.",
+      "answer": "التعاون قيمة إنسانية عظيمة، تقوم على مساعدة الناس بعضهم لبعض، وتبادل الجهد والخبرة من أجل تحقيق الخير المشترك. فالفرد مهما امتلك من قدرات لا يستطيع أن ينجز كل شيء وحده، أما حين تتكاتف الأيدي تتيسر الأعمال وتتحقق الأهداف.\n\nوقد حثّ ديننا الحنيف على التعاون، قال تعالى: «وتعاونوا على البر والتقوى ولا تعاونوا على الإثم والعدوان». فالتعاون ينشر المحبة والثقة، ويقوي الروابط بين أفراد المجتمع، ويساعد على مواجهة الصعوبات وبناء الوطن.\n\nلذلك ينبغي أن نبتعد عن الأنانية والتفرقة، وأن نمد يد العون لكل محتاج، وأن نشارك في الأعمال النافعة. فبالتعاون ترتقي الأمم، وتزدهر الحياة، ويصبح المجتمع قوياً متماسكاً.",
+      "answerType": "حل تعليمي مراجع وفق الكتاب والقواعد؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف وزاري 2024",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+        "basis": "ظهور واحد موثق: 2024 الدور الثاني — س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني — س7/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/year/2024",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2024 الدور الثاني — س7/1.",
+      "questionType": "writing"
     }
   ],
   "syllabusUpdate": {
