@@ -78,7 +78,7 @@
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 25,
+          "questionCount": 26,
           "diagramCount": 0
         },
         {
@@ -1326,6 +1326,7 @@
     "arabic-modern-poetry-map-2024-r2": "ch9",
     "arabic-writing-cooperation-2024-r2": "writing",
     "arabic-shortstory-mahmoud-timour-2024-r2": "ch7",
-    "arabic-fronting-zakat-2023-r1-bio": "ch3"
+    "arabic-fronting-zakat-2023-r1-bio": "ch3",
+    "arabic-fay-ayaat-fronting-2018-2022": "ch3"
   }
 }
