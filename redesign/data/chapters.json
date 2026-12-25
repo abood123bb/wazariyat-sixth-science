@@ -64,14 +64,14 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 63,
+          "questionCount": 71,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 84,
+          "questionCount": 93,
           "diagramCount": 0
         },
         {
@@ -1500,6 +1500,23 @@
     "arabic-writing-glory-2017-r1": "writing",
     "arabic-writing-teacher-2017-r1": "writing",
     "arabic-writing-friend-2017-r2": "writing",
-    "arabic-writing-ethics-2017-r2": "writing"
+    "arabic-writing-ethics-2017-r2": "writing",
+    "arabic-min-ayn-2014-r1": "ch1",
+    "arabic-ayyu-qasida-2014-r3": "ch1",
+    "arabic-ayina-2014-r1": "ch1",
+    "arabic-ayyu-waqt-2014-r1": "ch1",
+    "arabic-kam-faris-2014-r1": "ch1",
+    "arabic-hamza-aftal-2014-r1": "ch1",
+    "arabic-hamza-kayfa-asghi-2014-r3": "ch1",
+    "arabic-lat-saa3at-sabr-2014-r1": "ch2",
+    "arabic-la-darra-2014-r1": "ch2",
+    "arabic-la-mawji3at-2014-r1": "ch2",
+    "arabic-laysa-hayrat-2014-r1": "ch2",
+    "arabic-ma-nafy-emphasis-2015-r1": "ch2",
+    "arabic-lam-juhud-asjad-2015-r2": "ch2",
+    "arabic-ma-ahad-hay-2015-r2": "ch2",
+    "arabic-ma-hum-minkum-2015-r2": "ch2",
+    "arabic-ma-lilsani3a-2015-r2": "ch2",
+    "arabic-hamza-ain-ta3jab-2015-r2": "ch1"
   }
 }
