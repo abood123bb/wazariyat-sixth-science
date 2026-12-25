@@ -315,21 +315,21 @@
           "id": "ch3",
           "label": "الفصل الثالث · الاتزان الأيوني",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 10,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع · الكيمياء الكهربائية",
           "kind": "chapter",
-          "questionCount": 5,
+          "questionCount": 10,
           "diagramCount": 0
         },
         {
           "id": "ch5",
           "label": "الفصل الخامس · الكيمياء التناسقية",
           "kind": "chapter",
-          "questionCount": 6,
+          "questionCount": 11,
           "diagramCount": 0
         },
         {
@@ -1119,6 +1119,21 @@
     "chem-thermo-acetylene-formation": "ch1",
     "chem-thermo-acetic-combustion": "ch1",
     "chem-thermo-nh4cl-spontaneous": "ch1",
-    "chem-thermo-vaporization-entropy": "ch1"
+    "chem-thermo-vaporization-entropy": "ch1",
+    "chem-ionic-ag2cro4-precipitation": "ch3",
+    "chem-ionic-ammonia-buffer-ph": "ch3",
+    "chem-ionic-acetate-common-ion": "ch3",
+    "chem-ionic-ammonium-nitrate-ph": "ch3",
+    "chem-ionic-selective-precipitation": "ch3",
+    "chem-electrochem-standard-hydrogen-electrode": "ch4",
+    "chem-electrochem-pb-hydrogen-cell": "ch4",
+    "chem-electrochem-gold-faraday": "ch4",
+    "chem-electrochem-cd-cu-cell-dg": "ch4",
+    "chem-electrochem-water-electrolysis": "ch4",
+    "chem-coordination-pd-ean": "ch5",
+    "chem-coordination-ptcl4-vbt": "ch5",
+    "chem-coordination-zncn4-vbt": "ch5",
+    "chem-coordination-fe-cn6-ean": "ch5",
+    "chem-coordination-ni-h2o4-vbt": "ch5"
   }
 }
