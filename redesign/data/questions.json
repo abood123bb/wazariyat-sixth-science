@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastAudited": "2026-12-24",
+  "lastAudited": "2026-12-25",
   "frequencyMethod": "verified-source-appearance-list",
   "frequencyDisclaimer": "تُعرض الأسئلة التي لها إجابة منشورة وقائمة ظهورات مفصلة فقط. حلول Wahid.AI ومدرّسي مصادر تعليمية ثانوية وليست أجوبة رسمية من وزارة التربية. تُستبعد الظهورات قبل 2014 والمتميزين والتركماني والمهني/الصناعي/الأدبي. الأحيائي والتطبيقي ضمن العلمي.",
   "questions": [
@@ -36770,45 +36770,11 @@
       "verificationNote": "الإجابة محلولة خطوة بخطوة في أرشيف الفصل، مع التنبيه إلى أن التهكم والفكاهة في بعض قصصه لا جميعها."
     },
     {
-      "id": "arabic-taha-childhood-phase-2025-r1",
-      "subject": "arabic",
-      "concept": "الأدب والنصوص — فن السيرة / طور الطفولة",
-      "question": "ما الطور المفضّل لدى طه حسين في تكوين سيرته؟ ولماذا؟",
-      "answer": "الطور المفضّل لدى طه حسين في تكوين سيرته هو طور الطفولة (الصبا المبكر)، وقد عرضه في كتابه «الأيام». والسبب أن الطفولة مرحلة تتكوّن فيها شخصية الإنسان، وقد عاش فيها أحداثاً مؤثرة تركت أثراً عميقاً في نفسه، مثل فقدان البصر والبيئة الريفية والتعلّم في الكتّاب، كما استطاع تصويرها بصدق وعفوية.",
-      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "single-appearance",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025",
-        "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
-        "basis": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/3."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
-      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
-      "appearances": [
-        {
-          "year": 2025,
-          "round": "الدور الأول — الأدب والنصوص/س5/ب/3",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
-          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
-          "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
-        }
-      ],
-      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/3.",
-      "questionType": "literature",
-      "verificationNote": "الحل مراجع منشور في أرشيف الفصل؛ هذا السؤال يختلف عن سؤال الطور المفضل في تدوين السيرة."
-    },
-    {
       "id": "arabic-taha-third-phase-2025-r1",
       "subject": "arabic",
-      "concept": "الأدب والنصوص — فن السيرة / الطور الثالث",
-      "question": "ما الطور المفضّل لدى طه حسين في تدوين سيرته؟ ولماذا؟",
-      "answer": "الطور المفضّل لدى طه حسين في تدوين سيرته هو الطور الثالث؛ لأنه وجد فيه الطمأنينة والأمان والاستقرار، وشبّه أحاسيسه فيه بعطف أمه وحنانها، كما صاحب ذلك تشوّقه إلى تلقي العلم.",
+      "concept": "الأدب والنصوص — فن السيرة / الطور الثالث المفضّل",
+      "question": "ما الطور المفضّل لدى طه حسين في تكوين سيرته؟ ولماذا؟",
+      "answer": "الطور المفضّل لدى طه حسين هو الطور الثالث؛ ففيه وجد الطمأنينة والأمان والاستقرار، وشبّه الأحاسيس التي راودته فيه بعطف أمه وحنانها، كما راوده التشوّق إلى تلقي العلم.",
       "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -36817,7 +36783,7 @@
         "yearRange": "2025",
         "sourceName": "مدرّسي — أرشيف وزاري وشرح المنهج",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-5",
-        "basis": "ظهور موثق واحد: 2025 الدور الأول — س5/ب/3."
+        "basis": "ظهور وزاري واحد في 2025 الدور الأول؛ جرى دمج الصيغتين المفهرستين لنفس سؤال س5/ب/3 لتجنب التكرار."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -36833,9 +36799,9 @@
           "sourceType": "أرشيف وزاري؛ حل تعليمي ثانوي"
         }
       ],
-      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س5/ب/3.",
+      "frequencyNote": "ظهور واحد موثق: 2025 الدور الأول — س5/ب/3؛ ورد السؤال بصيغتين متقاربتين في فهرسة مدرّسي، ولا تُحتسبان كتكرارين مستقلين.",
       "questionType": "literature",
-      "verificationNote": "الحل من الأجوبة النموذجية المنشورة للدور الأول 2025؛ لا يُخلط بين هذا السؤال وسؤال طور الطفولة."
+      "verificationNote": "دُمجت هنا صيغتا السؤال المتطابقتان المفهرستان في أرشيف 2025 للدور الأول («في تكوين سيرته» و«في تدوين سيرته»)؛ الجواب المعتمد هو الطور الثالث وفق الحل المنشور للأجوبة النموذجية للدور الأول 2025 ومادة درس فن السيرة. لا يُعتمد جواب «طور الطفولة» لهذا السؤال."
     },
     {
       "id": "arabic-shortstory-why-shorter-than-novel-2023",
