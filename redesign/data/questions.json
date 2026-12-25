@@ -33755,7 +33755,7 @@
       "chapter": "ch7",
       "concept": "هاليدات الألكيل — تأثير KOH الكحولي والمائي",
       "question": "ما ناتج تفاعل بروموبروبان مرة مع محلول KOH الكحولي ومرة مع محلوله المائي؟",
-      "answer": "مع KOH الكحولي يحدث حذف HBr ويتكون البروبين CH₃CH=CH₂. أما مع KOH المائي فيحدث إحلال وتستبدل ذرة البروم بمجموعة OH فيتكون 1-بروبانول CH₃CH₂CH₂OH.",
+      "answer": "مع KOH الكحولي يحدث حذف HBr ويتكون البروبين CH₃CH=CH₂. أما مع KOH المائي فيحدث إحلال وتستبدل ذرة البروم بمجموعة OH فيتكون البروبانول الموافق لموضع البروم؛ فإذا كان المتفاعل 1-بروموبروبان يكون الناتج 1-بروبانول.",
       "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -34175,7 +34175,7 @@
       "chapter": "ch7",
       "concept": "الإيثرات — تحضير إيثوكسي بروبان",
       "question": "حضّر إيثوكسي بروبان من الإيثانول.",
-      "answer": "نحوّل الإيثانول إلى إيثوكسيد الصوديوم بتفاعله مع الصوديوم، ثم نجري تفاعل وليامسون مع 1-بروموبروبان: C₂H₅ONa+CH₃CH₂CH₂Br→C₂H₅OCH₂CH₂CH₃+NaBr. الناتج إيثوكسي بروبان.",
+      "answer": "أولاً نحضّر إيثوكسيد الصوديوم من الإيثانول: 2C₂H₅OH+2Na→2C₂H₅ONa+H₂. ثم نفاعله مع 1-بروموبروبان بطريقة وليامسون: C₂H₅ONa+CH₃CH₂CH₂Br→C₂H₅OCH₂CH₂CH₃+NaBr. الناتج إيثوكسي بروبان.",
       "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -34211,7 +34211,7 @@
       "chapter": "ch7",
       "concept": "الإيثرات — تفاعلات إيثوكسي إيثان",
       "question": "اكتب تفاعلي إيثوكسي إيثان مع حامض الكبريتيك المخفف الساخن ومع حامض الكبريتيك المركز البارد.",
-      "answer": "مع H₂SO₄ المخفف الساخن يتحلل الإيثر إلى إيثانول: C₂H₅OC₂H₅+H₂O→2C₂H₅OH. ومع H₂SO₄ المركز البارد يتكون إيثيل هيدروجين سلفات: C₂H₅OC₂H₅+H₂SO₄→C₂H₅OSO₃H+C₂H₅OH.",
+      "answer": "مع حامض الكبريتيك المخفف الساخن يتحلل الإيثر إلى كحول: C₂H₅OC₂H₅+H₂O→2C₂H₅OH. أما مع حامض الكبريتيك المركز البارد فيتكون ملح أوكسونيوم إيثوكسي إيثان: (C₂H₅)₂O+H₂SO₄→[(C₂H₅)₂OH]⁺HSO₄⁻.",
       "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -34283,7 +34283,7 @@
       "chapter": "ch8",
       "concept": "الكيمياء الحياتية — الإنزيمات",
       "question": "ما الإنزيمات؟ وما خواصها؟",
-      "answer": "الإنزيمات مواد غالباً بروتينية تنتجها الخلايا الحية وتعمل عوامل حفازة حياتية؛ تزيد سرعة التفاعلات داخل الكائن الحي من خلال خفض طاقة التنشيط، ولا تُستهلك أثناء التفاعل. تمتاز بالتخصص تجاه تفاعل أو مادة معينة، ويتأثر نشاطها بدرجة الحرارة ودرجة الحموضة.",
+      "answer": "الإنزيمات صنف من البروتينات موجود في خلايا الكائن الحي، وتعمل عوامل مساعدة عضوية في العمليات الحيوية كالهضم والتمثيل الغذائي والتنفس. تتكون داخل جسم الكائن الحي وتتجدد باستمرار لأنها تفقد فاعليتها بمرور الزمن، وتعمل ضمن مدى معين من pH، وتتلف بالحرارة، ولها مضادات توقف عملها. وتقلل طاقة التنشيط اللازمة لحدوث التفاعل.",
       "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -34334,8 +34334,8 @@
       "subject": "chemistry",
       "chapter": "ch8",
       "concept": "الكيمياء الحياتية — أنواع الإنزيمات",
-      "question": "ما الإنزيمات؟ وما أنواعها الرئيسية؟",
-      "answer": "الإنزيمات عوامل حفازة حياتية، ومعظمها بروتينات. تُصنّف بحسب نوع التفاعل الذي تحفزه إلى ست فئات رئيسية: إنزيمات الأكسدة والاختزال، والناقلة، والمحللة مائياً، واللياز، والمتماكبة، والليغاز.",
+      "question": "ما الإنزيمات؟ وما أنواعها؟",
+      "answer": "الإنزيمات صنف من البروتينات تعمل عوامل مساعدة عضوية. نوعاها: 1) الإنزيمات الداخلية: تعمل داخل الخلية نفسها ولا تنفذ خلال غشاء معين، مثل الإنزيمات التأكسدية. 2) الإنزيمات الخارجية: تعمل خارج الخلية بعد إفرازها من الأنسجة، مثل الإنزيمات الهاضمة.",
       "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
       "matchType": "single-appearance",
       "reportedStats": {
@@ -34370,8 +34370,8 @@
       "subject": "chemistry",
       "chapter": "ch8",
       "concept": "الكيمياء الحياتية — آلية عمل الصابون",
-      "question": "علامَ يتوقف عمل الصابون؟",
-      "answer": "يعتمد عمل الصابون على تركيب جزيئه ذي الطرفين: ذيل هيدروكاربوني غير قطبي ينجذب إلى الدهون والأوساخ، ورأس أيوني قطبي ينجذب إلى الماء. تتجمع الجزيئات حول قطيرات الدهن مكوّنة مذيلات، فتُبعثر الدهون في الماء ويمكن غسلها.",
+      "question": "على ماذا يتوقف عمل الصابون الناتج من عملية التصبن؟ وعلى ماذا تتوقف جودة الصابون؟",
+      "answer": "يتوقف نوع الصابون على نوع القاعدة المستخدمة: هيدروكسيد الصوديوم يعطي صابوناً صلباً، وهيدروكسيد البوتاسيوم يعطي صابوناً ليناً أو سائلاً. أما جودة الصابون فتتوقف على نوع الزيوت أو الدهون المستخدمة في تصنيعه.",
       "answerType": "حل تعليمي مراجع من كتاب الكيمياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
@@ -34480,6 +34480,150 @@
       "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي · س3/B/1.",
       "questionType": "definition",
       "verificationNote": "تمت مراجعة الإجابة مع القاعدة/المعادلة الكيميائية؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "chem-organic-propanal-butanoic-acid",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الكحولات والحوامض الكاربوكسيلية — تحضير حامض البيوتانويك",
+      "question": "مبتدئاً بالبروبانال، حضّر حامض البيوتانويك.",
+      "answer": "نختزل البروبانال إلى 1-بروبانول: CH₃CH₂CHO+H₂→CH₃CH₂CH₂OH. نحوّل الكحول إلى 1-بروموبروبان باستعمال HBr: CH₃CH₂CH₂OH+HBr→CH₃CH₂CH₂Br+H₂O. نكوّن كاشف غرينيارد: CH₃CH₂CH₂Br+Mg→CH₃CH₂CH₂MgBr بوجود إيثر جاف. نضيف CO₂ ثم التحلل الحامضي: CH₃CH₂CH₂MgBr+CO₂→CH₃CH₂CH₂COOMgBr، ثم H₃O⁺ يعطي CH₃CH₂CH₂COOH، وهو حامض البيوتانويك.",
+      "answerType": "حل تعليمي مراجع مع كتاب الكيمياء — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل السابع، مع استبعاد نسخ المتميزين."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س3/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري الفصل السابع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س3/B/3.",
+      "questionType": "problem",
+      "verificationNote": "الإجابة التعليمية مشتقة من تفاعلات المنهج ومصدر الأسئلة؛ ليست مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-organic-ethyl-methanoate-hydrolysis",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الاسترات — التحلل المائي لإيثيل ميثانوات",
+      "question": "اكتب تفاعلات التحلل المائي لإيثيل ميثانوات مرة في وسط حامضي وأخرى في وسط قاعدي.",
+      "answer": "في الوسط الحامضي: HCOOC₂H₅+H₂O ⇌ HCOOH+C₂H₅OH. في الوسط القاعدي: HCOOC₂H₅+NaOH→HCOONa+C₂H₅OH. ينتج حامض الميثانويك في الوسط الحامضي وميثانوات الصوديوم في الوسط القاعدي، مع الإيثانول في الحالتين.",
+      "answerType": "حل تعليمي مراجع مع كتاب الكيمياء — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل السابع، مع استبعاد نسخ المتميزين."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س4/C/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري الفصل السابع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س4/C/2.",
+      "questionType": "problem",
+      "verificationNote": "الإجابة التعليمية مشتقة من تفاعلات المنهج ومصدر الأسئلة؛ ليست مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-organic-propanone-reduction",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "الألديهايدات والكيتونات — اختزال البروبانون",
+      "question": "اكتب تفاعل اختزال البروبانون بالهيدروجين وبوجود النيكل عاملاً مساعداً.",
+      "answer": "يُختزل البروبانون بالهيدروجين بوجود النيكل إلى 2-بروبانول: CH₃COCH₃+H₂ \u001b[0m→(Ni) CH₃CHOHCH₃.",
+      "answerType": "حل تعليمي مراجع مع كتاب الكيمياء — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل السابع، مع استبعاد نسخ المتميزين."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س5/C/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري الفصل السابع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س5/C/3.",
+      "questionType": "problem",
+      "verificationNote": "المعادلة تمثل اختزال مجموعة الكاربونيل في الكيتون إلى كحول ثانوي."
+    },
+    {
+      "id": "chem-organic-carbon-halogen-polarity",
+      "subject": "chemistry",
+      "chapter": "ch7",
+      "concept": "هاليدات الألكيل — قطبية أواصر C–X",
+      "question": "تكون الأصرة بين ذرتي الكاربون والهالوجين في هاليدات الألكيل ذات صفة قطبية. وضّح ذلك.",
+      "answer": "لأن الهالوجين أعلى سالبية كهربائية من الكاربون، فيجذب زوج إلكترونات الأصرة نحوه؛ فتكتسب ذرة الهالوجين شحنة جزئية سالبة δ− وذرة الكاربون شحنة جزئية موجبة δ+، لذلك تكون أصرة C–X قطبية.",
+      "answerType": "حل تعليمي مراجع مع كتاب الكيمياء — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل السابع، مع استبعاد نسخ المتميزين."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-7",
+          "sourceType": "مدرّسي — فهرس وزاري الفصل السابع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س3/B/2.",
+      "questionType": "problem",
+      "verificationNote": "الجواب مستند إلى فرق السالبية الكهربائية بين الكاربون والهالوجين."
     }
   ],
   "syllabusUpdate": {
