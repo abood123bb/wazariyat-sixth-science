@@ -36395,40 +36395,6 @@
       "verificationNote": "الإجابة مبنية على درس المسرحية وسيرة أحمد شوقي في المصادر التعليمية."
     },
     {
-      "id": "arabic-theater-author-disappears-2020-applied",
-      "subject": "arabic",
-      "concept": "الأدب والنصوص — المسرحية / اختفاء المؤلف",
-      "question": "لماذا يختفي الشاعر في الشعر المسرحي تماماً؟",
-      "answer": "لأن الأحداث تُعرض من خلال حوار الشخصيات وأفعالها على المسرح؛ فلا يظهر المؤلف راوياً أو متحدثاً نيابة عنها، بل يترك للشخصيات أن تكشف الأحداث والأفكار بصوتها وحركتها.",
-      "answerType": "حل تعليمي مراجع من الكتاب ومصادر الشرح؛ ليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "single-appearance",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2020–2020",
-        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
-        "basis": "1 ظهور موثق ضمن 2014–2026، بعد استبعاد النسخ خارج النطاق."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
-      "answerSource": "https://data2.derasaty.net/lesson/7218/الدرس_الرابع_الأدب_المسرحية",
-      "appearances": [
-        {
-          "year": 2020,
-          "round": "الدور الثاني — التطبيقي، س4/ب/ثانياً",
-          "track": "العلمي",
-          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
-          "answerSource": "https://data2.derasaty.net/lesson/7218/الدرس_الرابع_الأدب_المسرحية",
-          "sourceType": "أرشيف وزاري/شرح منهجي؛ حل تعليمي ثانوي"
-        }
-      ],
-      "frequencyNote": "ظهور موثق واحد: 2020 الدور الثاني — التطبيقي، س4/ب/ثانياً.",
-      "questionType": "literature",
-      "verificationNote": "الجواب وفق الصفة الأساسية للمسرحية: قدرة المؤلف على الاختفاء."
-    },
-    {
       "id": "arabic-novel-dialogue-language-2026-r2",
       "subject": "arabic",
       "concept": "الأدب والنصوص — الرواية / الحوار واللغة",
