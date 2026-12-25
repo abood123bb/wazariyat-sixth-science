@@ -1598,6 +1598,15 @@
     "math-2024-r1-q6a2-definite-exponential-integral": "ch4",
     "math-2024-r1-q6a3-indefinite-trig-integral": "ch4",
     "math-2024-r1-q6c-verify-differential-equation": "ch5",
-    "math-2024-r1-q2b-definite-integral-additivity": "ch4"
+    "math-2024-r1-q2b-definite-integral-additivity": "ch4",
+    "math-2024-r2-q1a-cube-roots-minus-one": "ch1",
+    "math-2024-r2-q1b-approx-sqrt-half": "ch3",
+    "math-2024-r2-q2b-integral-upper-lower-sums": "ch4",
+    "math-2024-r2-q3a-related-rate-constant-volume-box": "ch3",
+    "math-2024-r2-q3b-verify-sine-ode": "ch5",
+    "math-2024-r2-q4b1-integral-power-root": "ch4",
+    "math-2024-r2-q4b3-integral-tan-sec2": "ch4",
+    "math-2024-r2-q6a-parabola-parameter-focus": "ch2",
+    "math-2024-r2-q6c-differential-equation-initial-condition": "ch5"
   }
 }
