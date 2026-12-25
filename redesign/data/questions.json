@@ -26267,9 +26267,9 @@
         "questionCount": 2,
         "yearsPresent": 2,
         "yearRange": "2014–2020",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/arabic/d5fa481e",
-        "basis": "صفحة السؤال تعرض سنتي الظهور والدور لكل نسخة ضمن نطاق 2014–2026."
+        "sourceName": "Wahid.AI + Sotor",
+        "sourceUrl": "https://www.sotor.app/index.php/mqq/383",
+        "basis": "ظهوران موثقان: 2014 الدور الأول، و2020 الدور الأول؛ صياغة المطلوب متقاربة في إعراب «ماذا» موحدة غير مجزأة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -26293,7 +26293,7 @@
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق: ظهوران ضمن 2014–2026.",
+      "frequencyNote": "تكرر سؤال إعراب «ماذا» في 2014 الدور الأول و2020 الدور الأول، مع اختلاف طفيف في صياغة المطلوب.",
       "questionType": "grammar",
       "verificationNote": "صفحة المصدر تربط الإعراب بكتاب اللغة العربية، صفحة 15، وتعرض الظهورين: 2014 الدور الأول و2020 الدور الأول. الإجابة تعليمية ثانوية وليست جواباً رسمياً من الوزارة."
     },
