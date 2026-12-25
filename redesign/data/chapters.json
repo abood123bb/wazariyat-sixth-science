@@ -134,7 +134,7 @@
           "id": "grammar",
           "label": "القواعد — الأسئلة الوزارية",
           "kind": "section",
-          "questionCount": 15,
+          "questionCount": 19,
           "diagramCount": 0
         },
         {
@@ -1540,6 +1540,10 @@
     "arabic-2025-prelim-ala-taajjub": "grammar",
     "arabic-2025-prelim-fronting-nida": "grammar",
     "arabic-2025-prelim-rain": "ch4",
-    "arabic-2025-prelim-haziran": "ch5"
+    "arabic-2025-prelim-haziran": "ch5",
+    "arabic-2024-r3-limen-interrogative": "grammar",
+    "arabic-2024-r3-ma-hawadith-nafy": "grammar",
+    "arabic-2024-r3-harith-vocative": "grammar",
+    "arabic-2024-r3-taajjub-hadid": "grammar"
   }
 }
