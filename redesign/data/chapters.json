@@ -131,6 +131,13 @@
           "diagramCount": 0
         },
         {
+          "id": "grammar",
+          "label": "القواعد — الأسئلة الوزارية",
+          "kind": "section",
+          "questionCount": 15,
+          "diagramCount": 0
+        },
+        {
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
@@ -1367,7 +1374,7 @@
     "arabic-fronting-maqla-2022-applied": "ch3",
     "arabic-la-karihan-2022-applied": "ch2",
     "arabic-interrogative-fim-2022-applied": "ch1",
-    "arabic-ayyu-munqalab-2022-applied": "ch1",
+    "arabic-ayyu-munqalab-2022-applied": "grammar",
     "arabic-literature-pre-renaissance-2022-applied": "ch9",
     "arabic-shukri-mentor-2022-applied": "ch4",
     "arabic-freeverse-early-poems-2022-applied": "ch4",
@@ -1518,14 +1525,21 @@
     "arabic-ma-hum-minkum-2015-r2": "ch2",
     "arabic-ma-lilsani3a-2015-r2": "ch2",
     "arabic-hamza-ain-ta3jab-2015-r2": "ch1",
-    "arabic-anna-ghulam-2014-r2": "ch1",
-    "arabic-bala-mishtaq-2014": "ch1",
-    "arabic-2026-prelim-tawkeed-nida-taajjub": "ch2",
-    "arabic-2026-prelim-interrogatives": "ch1",
-    "arabic-2026-prelim-negation": "ch2",
-    "arabic-2026-prelim-fronting": "ch3",
-    "arabic-2026-prelim-raja-madh-arad": "ch2",
-    "arabic-2026-r3-interrogative-ma-khatb": "ch1",
-    "arabic-2026-r3-object-iyyaka": "ch3"
+    "arabic-anna-ghulam-2014-r2": "grammar",
+    "arabic-bala-mishtaq-2014": "grammar",
+    "arabic-2026-prelim-tawkeed-nida-taajjub": "grammar",
+    "arabic-2026-prelim-interrogatives": "grammar",
+    "arabic-2026-prelim-negation": "grammar",
+    "arabic-2026-prelim-fronting": "grammar",
+    "arabic-2026-prelim-raja-madh-arad": "grammar",
+    "arabic-2026-r3-interrogative-ma-khatb": "grammar",
+    "arabic-2026-r3-object-iyyaka": "grammar",
+    "arabic-2025-prelim-emphasis-warning": "grammar",
+    "arabic-2025-prelim-negation": "grammar",
+    "arabic-2025-prelim-interrogative": "grammar",
+    "arabic-2025-prelim-ala-taajjub": "grammar",
+    "arabic-2025-prelim-fronting-nida": "grammar",
+    "arabic-2025-prelim-rain": "ch4",
+    "arabic-2025-prelim-haziran": "ch5"
   }
 }
