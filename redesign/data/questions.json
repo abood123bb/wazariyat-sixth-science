@@ -48949,6 +48949,42 @@
       "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص. أُعيد التحقق من النتيجة حسابياً قبل إدخاله."
+    },
+    {
+      "id": "math-2024-r1-q2b-definite-integral-additivity",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تجزئة التكامل على فترات متجاورة",
+      "question": "إذا كانت \\(f\\) دالة مستمرة على الفترة \\([-3,5]\\)، وكان \\(\\displaystyle\\int_{-3}^{5}[f(x)+2x]dx=54\\) و\\(\\displaystyle\\int_{-1}^{5}f(x)dx=12\\)، فجد \\(\\displaystyle\\int_{-3}^{-1}f(x)dx\\).",
+      "answer": "من خاصية خطية التكامل: \\(\\int_{-3}^{5}f(x)dx+\\int_{-3}^{5}2x\\,dx=54\\).\\n\\(\\int_{-3}^{5}2x\\,dx=[x^2]_{-3}^{5}=25-9=16\\)، لذلك \\(\\int_{-3}^{5}f(x)dx=54-16=38\\).\\nوبتجزئة الفترة عند \\(-1\\): \\(\\int_{-3}^{5}f(x)dx=\\int_{-3}^{-1}f(x)dx+\\int_{-1}^{5}f(x)dx\\).\\nإذن \\(38=\\int_{-3}^{-1}f(x)dx+12\\)، ومنه \\(\\boxed{\\int_{-3}^{-1}f(x)dx=26}\\).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة 2024 الدور الأول + نموذج إجابة مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t24mt/",
+        "basis": "ظهور واحد موثق في نسخة الدور الأول 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t24mt/",
+      "questionSource": "https://mlazemna.com/t24mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-5-scaled.jpg",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t24mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2024/07/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-5-scaled.jpg",
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت قراءة حدود التكامل من ورقة السؤال ومطابقتها مع تفكيك التكامل في صورة نموذج الإجابة؛ أُعيد التحقق من قيمة التكامل ومن النتيجة 26 حسابياً."
     }
   ],
   "syllabusUpdate": {
