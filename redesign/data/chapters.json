@@ -1607,6 +1607,16 @@
     "math-2024-r2-q4b1-integral-power-root": "ch4",
     "math-2024-r2-q4b3-integral-tan-sec2": "ch4",
     "math-2024-r2-q6a-parabola-parameter-focus": "ch2",
-    "math-2024-r2-q6c-differential-equation-initial-condition": "ch5"
+    "math-2024-r2-q6c-differential-equation-initial-condition": "ch5",
+    "math-2024-r3-q1a-fourth-roots-minus-16": "ch1",
+    "math-2024-r3-q1b-mean-value-theorem": "ch3",
+    "math-2024-r3-q2a-ellipse-from-parabola-foci": "ch2",
+    "math-2024-r3-q3a-circle-related-rates": "ch3",
+    "math-2024-r3-q4b-piecewise-definite-integral": "ch4",
+    "math-2024-r3-q4c-max-volume-open-box": "ch3",
+    "math-2024-r3-q5a-hyperbola-complete-square": "ch2",
+    "math-2024-r3-q5b-area-x4-minus-x2": "ch4",
+    "math-2024-r3-q6a-quadratic-local-minimum-sign": "ch3",
+    "math-2024-r3-q6b-separable-trig-ode": "ch5"
   }
 }
