@@ -92,28 +92,28 @@
           "id": "ch5",
           "label": "الفصل الخامس: فلسطين",
           "kind": "chapter",
-          "questionCount": 1,
+          "questionCount": 12,
           "diagramCount": 0
         },
         {
           "id": "ch6",
           "label": "الفصل السادس: بالإصلاح تنهض الأمة",
           "kind": "chapter",
-          "questionCount": 3,
+          "questionCount": 8,
           "diagramCount": 0
         },
         {
           "id": "ch7",
           "label": "الفصل السابع: حقوق الطفل",
           "kind": "chapter",
-          "questionCount": 4,
+          "questionCount": 7,
           "diagramCount": 0
         },
         {
           "id": "ch8",
           "label": "الفصل الثامن: جائزة نوبل",
           "kind": "chapter",
-          "questionCount": 2,
+          "questionCount": 5,
           "diagramCount": 0
         },
         {
@@ -1209,6 +1209,28 @@
     "arabic-article-personal-style-2021-r3": "ch9",
     "arabic-writing-cooperation-kindword-2026-r1": "writing",
     "arabic-writing-work-patience-2026-r2": "writing",
-    "arabic-writing-mercy-prophet-2024-r1": "writing"
+    "arabic-writing-mercy-prophet-2024-r1": "writing",
+    "arabic-nida-bayian-2026-r1": "ch5",
+    "arabic-nida-maryam-2026-r1": "ch5",
+    "arabic-nida-ghulam-2026-special": "ch5",
+    "arabic-nida-aya-atiba-2026-special": "ch5",
+    "arabic-nida-al-definite-2025-r3": "ch5",
+    "arabic-nida-zakariya-2023-applied": "ch5",
+    "arabic-nida-ya-layl-2023-r3": "ch5",
+    "arabic-fadwa-qurban-2025-r3": "ch5",
+    "arabic-fadwa-poetry-2024-r2": "ch5",
+    "arabic-palestinian-poetry-2021-2022": "ch5",
+    "arabic-darwish-distinction-2023-r1": "ch5",
+    "arabic-theater-history-2023-applied": "ch6",
+    "arabic-theater-dialogue-language-2021-applied": "ch6",
+    "arabic-theater-varying-meter-2020-r3": "ch6",
+    "arabic-theater-ahmed-shawqi-pioneer-2022-applied": "ch6",
+    "arabic-theater-author-disappears-2020-applied": "ch6",
+    "arabic-novel-dialogue-language-2026-r2": "ch8",
+    "arabic-novel-idea-2025-r2": "ch8",
+    "arabic-novel-author-attribution-2025-r3": "ch8",
+    "arabic-shortstory-mahmoud-taimour-2021-2024": "ch7",
+    "arabic-shortstory-journalism-2022-r2": "ch7",
+    "arabic-shortstory-dhunnoon-2021-applied": "ch7"
   }
 }
