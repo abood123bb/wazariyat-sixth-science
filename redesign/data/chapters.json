@@ -71,14 +71,14 @@
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 29,
+          "questionCount": 30,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 19,
+          "questionCount": 20,
           "diagramCount": 0
         },
         {
@@ -1278,6 +1278,8 @@
     "arabic-complaint-romanticism-2026-r2": "ch4",
     "arabic-madh-love-homeland-2026-r2": "ch7",
     "arabic-predicate-li-bilmallah-2025-r2": "ch3",
-    "arabic-predicate-dam-muqla-2025-r3": "ch3"
+    "arabic-predicate-dam-muqla-2025-r3": "ch3",
+    "arabic-fronting-kulli-shayin-2025-r1": "ch3",
+    "arabic-min-zayida-ma-kana-2025-r3": "ch2"
   }
 }
