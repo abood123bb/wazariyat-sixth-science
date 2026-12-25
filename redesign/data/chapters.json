@@ -78,7 +78,7 @@
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 49,
+          "questionCount": 53,
           "diagramCount": 0
         },
         {
@@ -1573,6 +1573,10 @@
     "wahid-arabic-7c2ce17d": "ch1",
     "wahid-arabic-763fb21e": "ch1",
     "wahid-arabic-979951d2": "ch1",
-    "wahid-arabic-f937b619": "ch3"
+    "wahid-arabic-f937b619": "ch3",
+    "wahid-arabic-c671a258": "ch3",
+    "wahid-arabic-a4caea0b": "ch3",
+    "wahid-arabic-b66f73b1": "ch3",
+    "wahid-arabic-b3e08c2b": "ch3"
   }
 }
