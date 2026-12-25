@@ -50040,10 +50040,10 @@
       ]
     },
     {
-      "id": "math-2025-r1-q5c1-integral-radical",
+      "id": "math-2025-r1-q5b1-integral-radical",
       "subject": "math",
       "chapter": "ch4",
-      "concept": "التكامل — تعويض في تكامل جذري",
+      "concept": "س5/ب — التكامل — تعويض في تكامل جذري",
       "question": "جد التكامل \\(\\displaystyle\\int\\frac{\\sqrt{\\sqrt{x}-x}}{\\sqrt[4]{x^3}}\\,dx\\).",
       "answer": "نكتب \\(\\sqrt{\\sqrt{x}-x}=x^{1/4}\\sqrt{1-\\sqrt{x}}\\)، و\\(\\sqrt[4]{x^3}=x^{3/4}\\)، فيصبح التكامل \\(\\int x^{-1/2}(1-\\sqrt{x})^{1/2}dx\\).\\nنضع \\(u=1-\\sqrt{x}\\)، فيكون \\(du=-\\frac{1}{2\\sqrt{x}}dx\\). إذن الناتج \\(-2\\int u^{1/2}du=-\\frac43u^{3/2}+C\\).\\n\\(\\boxed{-\\frac43(1-\\sqrt{x})^{3/2}+C}\\).",
       "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
@@ -50076,10 +50076,10 @@
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
     },
     {
-      "id": "math-2025-r1-q5c2-integral-trig-definite",
+      "id": "math-2025-r1-q5b2-integral-trig-definite",
       "subject": "math",
       "chapter": "ch4",
-      "concept": "التكامل المحدد — تكامل مثلثي بالتعويض",
+      "concept": "س5/ب — التكامل المحدد — تكامل مثلثي بالتعويض",
       "question": "احسب \\(\\displaystyle\\int_{\\pi/6}^{\\pi/2}\\frac{\\cos x}{\\sqrt{\\sin x}}\\,dx\\).",
       "answer": "نضع \\(u=\\sin x\\)، فيكون \\(du=\\cos x\\,dx\\).\\nالناتج \\(\\int u^{-1/2}du=2\\sqrt{u}\\)، ومنه \\(2[\\sqrt{\\sin x}]_{\\pi/6}^{\\pi/2}=2(1-\\sqrt{1/2})\\).\\nإذن \\(\\boxed{2-\\sqrt2}\\).",
       "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
@@ -50112,10 +50112,10 @@
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الأول 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
     },
     {
-      "id": "math-2025-r1-q5c3-integral-sec-exponential",
+      "id": "math-2025-r1-q5b3-integral-sec-exponential",
       "subject": "math",
       "chapter": "ch4",
-      "concept": "التكامل — تكامل مجموع دالة مثلثية وأسية",
+      "concept": "س5/ب — التكامل — تكامل مجموع دالة مثلثية وأسية",
       "question": "جد التكامل \\(\\displaystyle\\int\\frac{\\sec^3x+e^{\\sin x}}{\\sec x}\\,dx\\).",
       "answer": "نقسم الحدود: \\(\\frac{\\sec^3x}{\\sec x}+\\frac{e^{\\sin x}}{\\sec x}=\\sec^2x+e^{\\sin x}\\cos x\\).\\nإذن التكامل \\(\\int\\sec^2x\\,dx+\\int e^{\\sin x}\\cos x\\,dx=\\boxed{\\tan x+e^{\\sin x}+C}\\).",
       "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
@@ -50705,6 +50705,48 @@
       "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
+    },
+    {
+      "id": "math-2025-r1-q5c-verify-implicit-differential-equation",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "س5/ج — المعادلات التفاضلية — التحقق من حل معادلة تفاضلية من الرتبة الثانية",
+      "question": "تحقق مما إذا كانت العلاقة \\(2x^2+y^2=1\\) تحقق المعادلة التفاضلية \\(y^3\\frac{d^2y}{dx^2}=-2\\).",
+      "answer": "نشتق العلاقة ضمنياً بالنسبة إلى \\(x\\): \\(4x+2y\\frac{dy}{dx}=0\\)، ومنه \\(y'=-\\frac{2x}{y}\\) عندما \\(y\\ne0\\).\\nنشتق مرة ثانية: \\(4+2(y')^2+2yy''=0\\)، أي \\(2+(y')^2+yy''=0\\).\\nنضرب في \\(y^2\\): \\(2y^2+y^2(y')^2+y^3y''=0\\). وبما أن \\(y'=-\\frac{2x}{y}\\)، فإن \\(y^2(y')^2=4x^2\\).\\nإذن \\(y^3y''=-2y^2-4x^2=-2(2x^2+y^2)=-2\\).\\nوعليه تتحقق المعادلة المطلوبة حيث تكون المشتقات معرفة (\\(y\\ne0\\)).",
+      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الأول).",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة 2025 الدور الأول + نموذج الإجابة المنشور على أنه صادر عن مركز الفحص",
+        "sourceUrl": "https://mlazemna.com/t25mt/",
+        "basis": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t25mt/",
+      "questionSource": "https://mlazemna.com/t25mt/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-18-scaled.jpg",
+      "additionalAnswerSources": [
+        "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-19-scaled.jpg"
+      ],
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س5/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t25mt/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-18-scaled.jpg",
+          "additionalAnswerSources": [
+            "https://mlazemna.com/wp-content/uploads/2025/08/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%88%D9%84-19-scaled.jpg"
+          ],
+          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق نص السؤال من فهرس الأسئلة المنشور مع العلاقة الظاهرة في صورة ورقة الامتحان، وراجعت خطوات الاشتقاق الضمني مع صفحتي 18 و19 من نموذج الإجابة. الحل يتحقق جبرياً عند y≠0 حيث تكون المشتقات معرفة."
     }
   ],
   "syllabusUpdate": {
