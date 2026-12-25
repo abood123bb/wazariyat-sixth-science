@@ -34624,6 +34624,186 @@
       "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س3/B/2.",
       "questionType": "problem",
       "verificationNote": "الجواب مستند إلى فرق السالبية الكهربائية بين الكاربون والهالوجين."
+    },
+    {
+      "id": "chem-thermo-co-combustion-dh",
+      "subject": "chemistry",
+      "chapter": "ch1",
+      "concept": "الثرموداينمك — حساب إنثالبي التفاعل من طاقة كبس والانتروبي",
+      "question": "جد قيمة ΔH°r للتفاعل 2CO(g)+O₂(g)→2CO₂(g) بالظروف القياسية، إذا كانت ΔG°f: CO=−137 kJ/mol وCO₂=−394 kJ/mol، وكانت S°: O₂=205 وCO=198 وCO₂=214 J/K·mol.",
+      "answer": "ΔG°r=2(−394)−2(−137)=−514 kJ. ΔS°r=2(214)−[2(198)+205]=−173 J/K=−0.173 kJ/K. عند T=298 K: ΔH°r=ΔG°r+TΔS°r=−514+(298×−0.173)=−565.55 kJ تقريباً.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س1/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س1/A.",
+      "questionType": "problem",
+      "verificationNote": "تم تحويل ΔS من J/K إلى kJ/K قبل التعويض، واستعمال ΔG=ΔH−TΔS."
+    },
+    {
+      "id": "chem-thermo-acetylene-formation",
+      "subject": "chemistry",
+      "chapter": "ch1",
+      "concept": "الثرموداينمك — حرارة التكوين القياسية للأسيتيلين",
+      "question": "في مسعر حراري وُضع 3.9 g من الأسيتيلين C₂H₂ (M=26 g/mol)، وكانت الحرارة المنبعثة من احتراقه 195 kJ. احسب إنثالبي التكوين القياسية للأسيتيلين، إذا كانت ΔH°f: CO₂=−393.5 وH₂O(l)=−286 kJ/mol.",
+      "answer": "عدد مولات C₂H₂=3.9/26=0.15 mol، لذا ΔH°comb=−195/0.15=−1300 kJ/mol. معادلة الاحتراق: C₂H₂+(5/2)O₂→2CO₂+H₂O(l). من قانون هس: −1300=[2(−393.5)+(−286)]−ΔH°f(C₂H₂)=−1073−ΔH°f. إذن ΔH°f(C₂H₂)=+227 kJ/mol.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س1/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س1/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-thermo-acetic-combustion",
+      "subject": "chemistry",
+      "chapter": "ch1",
+      "concept": "الثرموداينمك — قياس إنثالبي الاحتراق بالمسعر",
+      "question": "حُرقت عينة كتلتها 3 g من حامض الخليك CH₃COOH (M=60 g/mol) بوجود الأوكسجين. يحتوي المسعر على 1200 g ماء، وحرارته النوعية 4.2 J/g·°C، وارتفعت حرارته من 25 إلى 30°C. احسب الحرارة المنبعثة من احتراق مول واحد من الحامض، مع إهمال سعة المسعر.",
+      "answer": "الحرارة المكتسبة للماء q=mcΔT=1200×4.2×5=25200 J=25.2 kJ. عدد مولات الحامض=3/60=0.05 mol. الحرارة المنبعثة لكل مول=−25.2/0.05=−504 kJ/mol.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س1/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س1/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-thermo-nh4cl-spontaneous",
+      "subject": "chemistry",
+      "chapter": "ch1",
+      "concept": "الثرموداينمك — تلقائية تفكك كلوريد الأمونيوم",
+      "question": "يكون التفاعل NH₄Cl(s)→NH₃(g)+HCl(g) تلقائياً عند درجات الحرارة العالية. وضح ذلك وفق علاقة كبس.",
+      "answer": "التفكك ماص للحرارة، لذا ΔH>0، ويؤدي إلى تكوين مولين من الغاز من مادة صلبة، فتزداد الإنتروبي ΔS>0. حسب ΔG=ΔH−TΔS، عند ارتفاع T يصبح الحد TΔS كبيراً وقد يتجاوز ΔH، فتكون ΔG<0 ويصبح التفاعل تلقائياً.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س2/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س2/B.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-thermo-vaporization-entropy",
+      "subject": "chemistry",
+      "chapter": "ch1",
+      "concept": "الثرموداينمك — مقارنة تغير الإنتروبي في التبخر والانصهار",
+      "question": "أكمل: تحدث الزيادة في إنتروبي النظام نتيجة ..........، لذلك تكون ΔS لعملية التبخر .......... من ΔS لعملية الانصهار، وذلك بسبب .......... .",
+      "answer": "تحدث الزيادة في الإنتروبي نتيجة زيادة العشوائية أو التشتت. وتكون ΔS للتبخر أكبر من ΔS للانصهار؛ لأن الانتقال من السائل إلى الغاز يزيد حرية حركة الجزيئات والمسافات بينها بدرجة أكبر من انتقال الصلب إلى السائل.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+        "basis": "الظهورات مسجلة حسب السنة والدور من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س4/C/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-1",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س4/C/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
     }
   ],
   "syllabusUpdate": {
