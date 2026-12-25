@@ -45158,6 +45158,266 @@
       ],
       "frequencyNote": "ظهور واحد موثق: 2019 الدور التمهيدي، س1/و.",
       "questionType": "grammar"
+    },
+    {
+      "id": "arabic-qasr-inn-kull-2018-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد بالقصر",
+      "question": "قال تعالى: «إنْ كلُّ من في السماوات والأرض إلا آتي الرحمن عبداً». استخرج التوكيد في النص الكريم، وبيّن طريقته.",
+      "answer": "التوكيد بالقصر في «إنْ كل من في السماوات والأرض إلا آتي الرحمن عبداً». طريقته النفي والاستثناء؛ فـ«إنْ» نافية بمعنى «ما»، و«إلا» أداة استثناء، والمعنى: ما كل من في السماوات والأرض إلا آتي الرحمن عبداً.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الأول، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول، س1/أ",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الأول، س1/أ."
+    },
+    {
+      "id": "arabic-ma-baaudah-2018-r1",
+      "subject": "arabic",
+      "concept": "القواعد — ما الزائدة",
+      "question": "قال تعالى: «إن الله لا يستحيي أن يضرب مثلاً ما بعوضةً فما فوقها». ما نوع «ما» في «مثلاً ما بعوضة»؟",
+      "answer": "«ما» زائدة لتوكيد الإبهام بعد كلمة «مثلاً»، ولا محل لها من الإعراب؛ و«بعوضة» بيان للمثل.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الأول، س3/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول، س3/أ",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الأول، س3/أ."
+    },
+    {
+      "id": "arabic-istithna-fariqan-2018-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستثناء",
+      "question": "قال تعالى: «ولقد صدق عليهم إبليس ظنَّه فاتبعوه إلا فريقاً من المؤمنين». ما حكم الاستثناء وما نوعه؟ ولماذا؟",
+      "answer": "الاستثناء تام مثبت متصل؛ لأن المستثنى منه «واو الجماعة» في «اتبعوه» مذكور، والكلام مثبت، والمستثنى «فريقاً» منصوب وجوباً على الاستثناء.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الثاني، س1/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني، س1/أ",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الثاني، س1/أ."
+    },
+    {
+      "id": "arabic-la-yahillu-2018-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا",
+      "question": "قال رسول الله ﷺ: «لا يحل مال امرئ مسلم إلا بطيب نفس منه». ما نوع «لا»؟ ولماذا؟",
+      "answer": "«لا» نافية غير عاملة؛ لأنها دخلت على الفعل المضارع «يحل» ولم تجزمه. والأسلوب بعد ذلك قصر بالنفي والاستثناء.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الثاني، س2/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني، س2/ب",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الثاني، س2/ب."
+    },
+    {
+      "id": "arabic-jawahiri-ya-dijla-2018-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الجواهري",
+      "question": "شاعر عراقي أكثر من استعمال أسلوب النداء في قصيدته، فما عنوان القصيدة؟ وما أبرز ما تعبّر عنه؟",
+      "answer": "الشاعر محمد مهدي الجواهري، وعنوان القصيدة «يا دجلة الخير». يوجّه فيها نداءه إلى نهر دجلة، ويعبّر عن حنينه إلى الوطن واعتزازه بالعراق وألمه للغربة والابتعاد عنه.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الأول، س4/أ."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://derasaty.net/lesson/1628/الدرس_السادس_الجواهري",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الأول، س4/أ",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://derasaty.net/lesson/1628/الدرس_السادس_الجواهري",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الأول، س4/أ.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-freeverse-meter-2018-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الشعر الحر والعمودي",
+      "question": "وازن بين الشعر الحر والشعر العمودي من حيث الوزن والشكل.",
+      "answer": "الشعر العمودي يتكون من أبيات ذات شطرين، ويلتزم غالباً بحراً واحداً وقافية موحدة. أما الشعر الحر فيعتمد التفعيلة، ويتفاوت عدد التفعيلات في السطر الواحد، ولا يلتزم قافية واحدة، ويقوم على وحدة التجربة والصورة والإيقاع الداخلي.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الثاني، س4/ب."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني، س4/ب",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الثاني، س4/ب.",
+      "questionType": "literature"
+    },
+    {
+      "id": "arabic-writing-science-religion-2018",
+      "subject": "arabic",
+      "concept": "الإنشاء — الدين والعلم",
+      "question": "اكتب في أحد الموضوعين عن الدين والعلم ودورهما في بناء الإنسان والمجتمع.",
+      "answer": "الدين والعلم جناحان ينهض بهما الإنسان وتستقيم بهما الحياة؛ فالدين يهذب النفس ويغرس القيم والأخلاق، والعلم ينير العقل ويفتح أبواب المعرفة والتقدم. وإذا اجتمعا في شخصية الإنسان صار قادراً على العمل النافع وخدمة المجتمع.\n\nفالدين يدعو إلى الصدق والأمانة والعدل والتعاون، ويمنح الإنسان ضميراً يرشده إلى الخير. أما العلم فيساعده على فهم الكون وتسخير موارده، ويطور الطب والصناعة والزراعة وسائر مجالات الحياة. ولا تعارض بين العلم والدين الصحيح؛ فكلاهما يدعو إلى التفكر والعمل والإصلاح.\n\nلذلك ينبغي أن نطلب العلم النافع، وأن نلتزم بالقيم الدينية والأخلاقية، حتى نبني مجتمعاً متقدماً يجمع بين المعرفة والرحمة والعدل. فبالعلم تتقدم الأمم، وبالدين تسمو الأخلاق، وبهما تتحقق الحياة الكريمة.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الثاني، س7/1."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني، س7/1",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الثاني، س7/1.",
+      "questionType": "writing"
+    },
+    {
+      "id": "arabic-writing-youth-2018",
+      "subject": "arabic",
+      "concept": "الإنشاء — الشباب",
+      "question": "اكتب في أحد الموضوعين عن الشباب بوصفهم عماد الوطن وأمل المستقبل.",
+      "answer": "الشباب عماد الوطن وأمل المستقبل، فهم القوة التي تتجدد بها الأمم، والطاقة التي تدفعها إلى البناء والتقدم. يمتلك الشباب الحماسة والقدرة على التعلم والعمل، وإذا أحسنوا استثمار وقتهم ومواهبهم أصبحوا أساس النهضة.\n\nولا يتحقق دور الشباب بالأماني، بل بالعلم والأخلاق والانضباط وتحمل المسؤولية. فعلى الشاب أن يجتهد في دراسته، ويحترم قوانين مجتمعه، ويبتعد عن الكسل والتعصب، وأن يشارك في خدمة وطنه بما يملك من معرفة وقدرة.\n\nكما يقع على الأسرة والمدرسة والمجتمع أن يرعوا الشباب ويوفروا لهم فرص التعليم والإبداع والعمل. فالشباب إذا تسلحوا بالعلم والإرادة استطاعوا مواجهة التحديات وصناعة مستقبل أفضل. لذلك فهم أمل الحاضر وصنّاع الغد.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2018–2018",
+        "sourceName": "داروين — نسخة وزارية 2018",
+        "sourceUrl": "https://darwinedu.net/exam/28/",
+        "basis": "ظهور واحد موثق: 2018 الدور الثاني، س7/2."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://darwinedu.net/exam/28/",
+      "answerSource": "https://darwinedu.net/exam/28/",
+      "appearances": [
+        {
+          "year": 2018,
+          "round": "الدور الثاني، س7/2",
+          "track": "العلمي",
+          "source": "https://darwinedu.net/exam/28/",
+          "answerSource": "https://darwinedu.net/exam/28/",
+          "sourceType": "نسخة وزارية مصورة؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2018 الدور الثاني، س7/2.",
+      "questionType": "writing"
     }
   ],
   "syllabusUpdate": {
