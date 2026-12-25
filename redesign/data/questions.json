@@ -50747,6 +50747,146 @@
       "frequencyNote": "ظهور واحد موثق في 2025 الدور الأول؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "طوبق نص السؤال من فهرس الأسئلة المنشور مع العلاقة الظاهرة في صورة ورقة الامتحان، وراجعت خطوات الاشتقاق الضمني مع صفحتي 18 و19 من نموذج الإجابة. الحل يتحقق جبرياً عند y≠0 حيث تكون المشتقات معرفة."
+    },
+    {
+      "subject": "math",
+      "chapter": "ch3",
+      "matchType": "verbatim",
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerType": "حل رياضي مستقل ومدقّق؛ ليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+        "basis": "ظهور واحد موثق في فهرس الأسئلة الوزارية لمادة تطبيقات التفاضل — 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "نص السؤال منشور ضمن فهرس مدرّسي لأسئلة 2025 الدور الثالث. أُعيد حل المسألة والتحقق من خطواتها جبرياً/تفاضلياً. الحل ليس من ملف مركز الفحص الرسمي؛ لذلك لا يُنسب إلى الوزارة.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q1b-rolle",
+      "concept": "مبرهنتا رول والقيمة المتوسطة — التحقق من مبرهنة رول",
+      "question": "بيّن هل تتحقق مبرهنة رول للدالة \\(f(x)=(x^2-3)^2\\) على الفترة \\([-1,1]\\)، وجد قيمة \\(c\\) الممكنة.",
+      "answer": "الدالة كثيرة حدود، لذا فهي متصلة على \\([-1,1]\\) وقابلة للاشتقاق على \\((-1,1)\\).\\nنحسب: \\(f(-1)=(1-3)^2=4\\)، و\\(f(1)=(1-3)^2=4\\)، إذن \\(f(-1)=f(1)\\). فتتحقق شروط مبرهنة رول.\\n\\(f'(x)=2(x^2-3)(2x)=4x(x^2-3)\\).\\nبجعل المشتقة صفراً: \\(x=0\\) أو \\(x=\\pm\\sqrt3\\). والقيمة الوحيدة الواقعة داخل \\((-1,1)\\) هي \\(\\boxed{c=0}\\)."
+    },
+    {
+      "subject": "math",
+      "chapter": "ch3",
+      "matchType": "verbatim",
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerType": "حل رياضي مستقل ومدقّق؛ ليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+        "basis": "ظهور واحد موثق في فهرس الأسئلة الوزارية لمادة تطبيقات التفاضل — 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "نص السؤال منشور ضمن فهرس مدرّسي لأسئلة 2025 الدور الثالث. أُعيد حل المسألة والتحقق من خطواتها جبرياً/تفاضلياً. الحل ليس من ملف مركز الفحص الرسمي؛ لذلك لا يُنسب إلى الوزارة.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q3b-quadratic-local-minimum",
+      "concept": "تطبيقات التفاضل — إيجاد ثوابت من نقطة نهاية صغرى محلية",
+      "question": "إذا كانت النقطة \\((1,6)\\) نقطة نهاية صغرى محلية لمنحنى الدالة \\(f(x)=ax^2+(x-b)^2\\)، جد \\(a,b\\in\\mathbb R\\).",
+      "answer": "بما أن \\((1,6)\\) نقطة نهاية محلية، فإن \\(f(1)=6\\) و\\(f'(1)=0\\)، مع تحقق شرط النهاية الصغرى.\\n\\(f'(x)=2ax+2(x-b)\\). ومن \\(f'(1)=0\\): \\(2a+2(1-b)=0\\Rightarrow b=a+1\\).\\nومن \\(f(1)=6\\): \\(a+(1-b)^2=6\\). بالتعويض عن \\(b=a+1\\): \\(a+a^2=6\\Rightarrow (a-2)(a+3)=0\\).\\nإذن \\(a=2\\) أو \\(a=-3\\). لكن \\(f''(x)=2(a+1)\\): إذا \\(a=2\\) فالمشتقة الثانية موجبة، وإذا \\(a=-3\\) فهي سالبة. لذلك شرط النهاية الصغرى يحقق فقط \\(\\boxed{a=2,\\ b=3}\\)."
+    },
+    {
+      "subject": "math",
+      "chapter": "ch3",
+      "matchType": "verbatim",
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerType": "حل رياضي مستقل ومدقّق؛ ليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+        "basis": "ظهور واحد موثق في فهرس الأسئلة الوزارية لمادة تطبيقات التفاضل — 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "نص السؤال منشور ضمن فهرس مدرّسي لأسئلة 2025 الدور الثالث. أُعيد حل المسألة والتحقق من خطواتها جبرياً/تفاضلياً. الحل ليس من ملف مركز الفحص الرسمي؛ لذلك لا يُنسب إلى الوزارة.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q4a-open-cylinder-min-area",
+      "concept": "تطبيقات التفاضل — أقل مساحة سطح لأسطوانة مفتوحة",
+      "question": "علبة أسطوانية الشكل مفتوحة من الأعلى سعتها \\(125\\pi\\,\\mathrm{cm^3}\\). جد أبعادها عندما تكون مساحة المعدن المستخدم في صنعها أقل ما يمكن.",
+      "answer": "لتكن \\(r\\) نصف قطر القاعدة و\\(h\\) الارتفاع. من شرط الحجم: \\(\\pi r^2h=125\\pi\\Rightarrow h=\\frac{125}{r^2}\\).\\nمساحة المعدن لأسطوانة مفتوحة من الأعلى: \\(S=\\pi r^2+2\\pi rh\\). بالتعويض: \\(S(r)=\\pi r^2+\\frac{250\\pi}{r}\\)، حيث \\(r>0\\).\\n\\(S'(r)=2\\pi r-\\frac{250\\pi}{r^2}=0\\Rightarrow 2r^3=250\\Rightarrow r^3=125\\Rightarrow r=5\\,\\mathrm{cm}\\).\\nومن ثم \\(h=125/25=5\\,\\mathrm{cm}\\). كما أن \\(S''(r)=2\\pi+500\\pi/r^3>0\\)، فتكون المساحة صغرى.\\nإذن الأبعاد: \\(\\boxed{r=5\\,\\mathrm{cm},\\ h=5\\,\\mathrm{cm}}\\)."
+    },
+    {
+      "subject": "math",
+      "chapter": "ch3",
+      "matchType": "verbatim",
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "answerType": "حل رياضي مستقل ومدقّق؛ ليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+        "basis": "ظهور واحد موثق في فهرس الأسئلة الوزارية لمادة تطبيقات التفاضل — 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "نص السؤال منشور ضمن فهرس مدرّسي لأسئلة 2025 الدور الثالث. أُعيد حل المسألة والتحقق من خطواتها جبرياً/تفاضلياً. الحل ليس من ملف مركز الفحص الرسمي؛ لذلك لا يُنسب إلى الوزارة.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q5a-sliding-ladder",
+      "concept": "تطبيقات التفاضل — معدل انزلاق سلم على حائط",
+      "question": "سلم يستند طرفه الأسفل على أرض أفقية وطرفه الأعلى على حائط رأسي. إذا انزلق الطرف الأسفل مبتعداً عن الحائط بمعدل \\(2\\,\\mathrm{m/s}\\)، جد معدل انزلاق الطرف العلوي عندما تكون الزاوية بين السلم والأرض \\(\\frac{\\pi}{4}\\).",
+      "answer": "لنفرض أن \\(x\\) بُعد أسفل السلم عن الحائط و\\(y\\) ارتفاع أعلاه، وطول السلم ثابت. إذن \\(x^2+y^2=L^2\\).\\nبالتفاضل بالنسبة إلى الزمن: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\)، ومنه \\(\\frac{dy}{dt}=-\\frac{x}{y}\\frac{dx}{dt}\\).\\nوبما أن \\(\\tan\\theta=x/y\\)، وعند \\(\\theta=\\pi/4\\) تكون \\(x/y=1\\). ومع \\(dx/dt=2\\): \\(\\frac{dy}{dt}=-1\\times2=-2\\,\\mathrm{m/s}\\).\\nإذن الطرف العلوي ينزلق إلى الأسفل بمعدل \\(\\boxed{2\\,\\mathrm{m/s}}\\)."
     }
   ],
   "syllabusUpdate": {
