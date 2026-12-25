@@ -247,7 +247,7 @@
           "id": "ch3",
           "label": "الفصل الثالث · التيار المتناوب",
           "kind": "chapter",
-          "questionCount": 1,
+          "questionCount": 14,
           "diagramCount": 0
         },
         {
@@ -261,7 +261,7 @@
           "id": "ch5",
           "label": "الفصل الخامس · البصريات الفيزيائية",
           "kind": "chapter",
-          "questionCount": 1,
+          "questionCount": 10,
           "diagramCount": 0
         },
         {
@@ -289,7 +289,7 @@
           "id": "ch9",
           "label": "الفصل التاسع · الفيزياء النووية",
           "kind": "chapter",
-          "questionCount": 0,
+          "questionCount": 15,
           "diagramCount": 0
         }
       ]
@@ -1021,6 +1021,43 @@
     "english-u2-broken-lights": "unit2",
     "english-u2-join-military": "unit2",
     "english-u2-seat-belt": "unit2",
-    "english-u2-radar-avoid-mistakes": "unit2"
+    "english-u2-radar-avoid-mistakes": "unit2",
+    "physics-ac-power-pure-capacitor": "ch3",
+    "physics-ac-dc-meter": "ch3",
+    "physics-ac-series-resonance-features": "ch3",
+    "physics-ac-capacitance-effect-xc": "ch3",
+    "physics-ac-parallel-rlc-xc": "ch3",
+    "physics-ac-series-rlc-2022": "ch3",
+    "physics-ac-parallel-rlc-2024": "ch3",
+    "physics-ac-coil-inductance-powerfactor": "ch3",
+    "physics-ac-parallel-current-phasor": "ch3",
+    "physics-ac-capacitive-reactance-proof": "ch3",
+    "physics-ac-frequency-capacitor-current": "ch3",
+    "physics-ac-average-power-peak-current": "ch3",
+    "physics-ac-inductive-reactance-frequency": "ch3",
+    "physics-young-wave-nature": "ch5",
+    "physics-young-incoherent-sources": "ch5",
+    "physics-thin-film-oil-colours": "ch5",
+    "physics-young-fringe-width-proof": "ch5",
+    "physics-young-fringe-numeric-2023": "ch5",
+    "physics-diffraction-grating-angle": "ch5",
+    "physics-polarization-activity": "ch5",
+    "physics-young-path-difference": "ch5",
+    "physics-young-green-fringe-spacing": "ch5",
+    "physics-nuclear-chain-uncontrolled": "ch9",
+    "physics-nuclear-fusion-definition": "ch9",
+    "physics-nuclear-gamma-emission": "ch9",
+    "physics-nuclear-neutron-projectiles": "ch9",
+    "physics-nuclear-sun-energy": "ch9",
+    "physics-nuclear-radiation-precaution": "ch9",
+    "physics-nuclear-beta-decay-types": "ch9",
+    "physics-nuclear-binding-energy-definition": "ch9",
+    "physics-nuclear-copper-radius-volume": "ch9",
+    "physics-nuclear-nitrogen-binding-energy": "ch9",
+    "physics-nuclear-copper-charge-radius": "ch9",
+    "physics-nuclear-carbon-binding-average": "ch9",
+    "physics-nuclear-he3-h3-binding": "ch9",
+    "physics-nuclear-unknown-mass-number": "ch9",
+    "physics-nuclear-binding-curve": "ch9"
   }
 }
