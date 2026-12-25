@@ -34804,6 +34804,546 @@
       "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س4/C/1.",
       "questionType": "short_answer",
       "verificationNote": "تمت مراجعة الإجابة بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-ionic-ag2cro4-precipitation",
+      "subject": "chemistry",
+      "chapter": "ch3",
+      "concept": "الاتزان الأيوني — حاصل الإذابة وترسيب كرومات الفضة",
+      "question": "محلول AgNO₃ تركيزه 0.02 M وحجمه 25 mL أضيف إلى 75 mL من K₂CrO₄ تركيزه 0.04 M. بيّن هل تترسب Ag₂CrO₄ إذا كان Ksp=1.1×10⁻¹².",
+      "answer": "مولات Ag⁺=0.02×0.025=0.0005 mol، وبعد الخلط في حجم 0.1 L يصبح [Ag⁺]=0.005 M. مولات CrO₄²⁻=0.04×0.075=0.003 mol، وبعد الخلط [CrO₄²⁻]=0.03 M. حاصل الأيونات Qsp=[Ag⁺]²[CrO₄²⁻]=(0.005)²×0.03=7.5×10⁻⁷. بما أن Qsp أكبر من Ksp=1.1×10⁻¹²، يحدث ترسيب لكرومات الفضة.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س3/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س3/A.",
+      "questionType": "problem",
+      "verificationNote": "تم حساب التراكيز بعد الخلط باستعمال الحجم الكلي 100 mL ثم مقارنة Qsp بـ Ksp."
+    },
+    {
+      "id": "chem-ionic-ammonia-buffer-ph",
+      "subject": "chemistry",
+      "chapter": "ch3",
+      "concept": "الاتزان الأيوني — حساب pH لمحلول منظم أمونيا/كلوريد الأمونيوم",
+      "question": "احسب pH لتر من محلول بفر يحتوي NH₃ وNH₄Cl بتركيز 0.2 M لكل منهما، إذا كان Kb(NH₃)=1.8×10⁻⁵ وlog 1.8=0.26 وlog 3=0.477.",
+      "answer": "نستعمل pOH=pKb+log([NH₄⁺]/[NH₃]). بما أن التركيزين متساويان، فإن النسبة=1 وlog 1=0. pKb=−log(1.8×10⁻⁵)=5−0.26=4.74. إذن pOH=4.74، وpH=14−4.74=9.26.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س6/A/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س6/A/1.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-ionic-acetate-common-ion",
+      "subject": "chemistry",
+      "chapter": "ch3",
+      "concept": "الاتزان الأيوني — تأثير الأيون المشترك",
+      "question": "ما التأثير الذي يحدثه إضافة كمية من خلات الصوديوم CH₃COONa إلى محلول حامض الخليك CH₃COOH؟ اكتب المعادلات.",
+      "answer": "يتأين حامض الخليك: CH₃COOH⇌H⁺+CH₃COO⁻. وتتأين خلات الصوديوم كلياً: CH₃COONa→Na⁺+CH₃COO⁻. زيادة أيون الخلات المشترك تُزيح اتزان تأين الحامض نحو اليسار، فتقل درجة تأينه وتركيز H⁺ ويرتفع pH المحلول.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س1/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س1/B/2.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-ionic-ammonium-nitrate-ph",
+      "subject": "chemistry",
+      "chapter": "ch3",
+      "concept": "الاتزان الأيوني — pH وpOH لملح نترات الأمونيوم",
+      "question": "احسب pH وpOH لمحلول NH₄NO₃ تركيزه 0.01 M، ثم بيّن هل المحلول حامضي أم قاعدي؟ علماً أن Kb(NH₃)=1.8×10⁻⁵ وlog 1.8=0.26.",
+      "answer": "أيون NH₄⁺ حامضي ضعيف، وKa=Kw/Kb=10⁻¹⁴/(1.8×10⁻⁵)=5.56×10⁻¹⁰. [H⁺]≈√(Ka×C)=√(5.56×10⁻¹²)=2.36×10⁻⁶ M. إذن pH≈5.63، وpOH=14−5.63=8.37. المحلول حامضي لأن pH أقل من 7.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س2/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س2/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-ionic-selective-precipitation",
+      "subject": "chemistry",
+      "chapter": "ch3",
+      "concept": "الاتزان الأيوني — الترسيب الانتقائي لهيدروكسيدات الفلزات",
+      "question": "محلول حجمه 1 L يحتوي 0.001 mol من كل من Mg²⁺ وZn²⁺. أضيف NaOH تدريجياً. بيّن أيهما يترسب أولاً: Mg(OH)₂ أم Zn(OH)₂؟ علماً أن Ksp(Zn(OH)₂)=1.2×10⁻¹⁷ وKsp(Mg(OH)₂)=1.8×10⁻¹¹.",
+      "answer": "لكل هيدروكسيد M(OH)₂: Ksp=[M²⁺][OH⁻]². عند بداية الترسيب [OH⁻]=√(Ksp/[M²⁺]). وبما أن تركيز كل أيون 0.001 M: للزنك [OH⁻]=√(1.2×10⁻¹⁴)=1.10×10⁻⁷ M، وللمغنيسيوم [OH⁻]=√(1.8×10⁻⁸)=1.34×10⁻⁴ M. يحتاج Zn²⁺ إلى تركيز OH⁻ أقل، لذلك يترسب Zn(OH)₂ أولاً.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س6/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-3",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س6/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-electrochem-standard-hydrogen-electrode",
+      "subject": "chemistry",
+      "chapter": "ch4",
+      "concept": "الكيمياء الكهربائية — قطب الهيدروجين القياسي",
+      "question": "لماذا يُستخدم البلاتين في صناعة قطب الهيدروجين القياسي؟",
+      "answer": "لأن البلاتين خامل كيميائياً فلا يتفاعل مع مكونات القطب، وموصل جيد للكهرباء، كما يمتز غاز الهيدروجين على سطحه. ويُغطى ببلاتين أسود مسامي لزيادة مساحة السطح والامتزاز وتسهيل الاتزان بين H₂ وH⁺.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س2/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س2/B/3.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-electrochem-pb-hydrogen-cell",
+      "subject": "chemistry",
+      "chapter": "ch4",
+      "concept": "الكيمياء الكهربائية — كتابة خلية كلفانية وتفاعلات الأقطاب",
+      "question": "للتفاعل 2H⁺(aq)+Pb(s)→H₂(g)+Pb²⁺(aq)، عبّر عن الخلية كتابة عند الظروف القياسية، ثم بيّن تفاعلي التأكسد والاختزال.",
+      "answer": "الأنود (التأكسد): Pb(s)→Pb²⁺(aq)+2e⁻. الكاثود (الاختزال): 2H⁺(aq)+2e⁻→H₂(g). تمثيل الخلية: Pb(s)|Pb²⁺(aq,1 M)||H⁺(aq,1 M)|H₂(g,1 atm)|Pt(s).",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س3/B/2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-electrochem-gold-faraday",
+      "subject": "chemistry",
+      "chapter": "ch4",
+      "concept": "الكيمياء الكهربائية — قوانين فاراداي وترسيب الذهب",
+      "question": "مُرّر تيار مقداره 24 A مدة 3 min و13 s في خلية تحتوي محلول AuCl₃. احسب كتلة الذهب المترسب وعدد ذراته، علماً أن M(Au)=197 g/mol.",
+      "answer": "الزمن=193 s، والشحنة Q=It=24×193=4632 C. التفاعل Au³⁺+3e⁻→Au، لذا m=Q×M/(3F)=4632×197/(3×96485)=3.15 g تقريباً. عدد المولات=3.15/197=0.01599 mol، وعدد الذرات=0.01599×6.022×10²³≈9.63×10²¹ ذرة.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س4/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س4/A.",
+      "questionType": "problem",
+      "verificationNote": "تم استعمال F=96485 C/mol e⁻، والتحقق من عدد الإلكترونات الثلاثة اللازمة لاختزال Au³⁺."
+    },
+    {
+      "id": "chem-electrochem-cd-cu-cell-dg",
+      "subject": "chemistry",
+      "chapter": "ch4",
+      "concept": "الكيمياء الكهربائية — جهد الخلية وطاقة كبس الحرة",
+      "question": "للخلية Cd|Cd²⁺||Cu²⁺|Cu عند 25°C، اكتب تفاعلي التأكسد والاختزال والتفاعل الكلي، ثم احسب E°cell وΔG° إذا كان E°(Cd²⁺/Cd)=−0.40 V وE°(Cu²⁺/Cu)=+0.34 V.",
+      "answer": "التأكسد: Cd→Cd²⁺+2e⁻. الاختزال: Cu²⁺+2e⁻→Cu. التفاعل الكلي: Cd+Cu²⁺→Cd²⁺+Cu. E°cell=E°cathode−E°anode=0.34−(−0.40)=0.74 V. ΔG°=−nFE°=−2×96485×0.74=−142.8 kJ/mol تقريباً.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-electrochem-water-electrolysis",
+      "subject": "chemistry",
+      "chapter": "ch4",
+      "concept": "الكيمياء الكهربائية — التحليل الكهربائي للماء وقوانين فاراداي",
+      "question": "في خلية تحليل الماء كهربائياً عند STP، مُرّر تيار مدة 6 min و26 s، وكان مجموع حجمي غازي الهيدروجين والأوكسجين المتحررين 0.0684 L. احسب حجم كل غاز وشدة التيار.",
+      "answer": "من المعادلة 2H₂O→2H₂+O₂ تكون نسبة الحجوم H₂:O₂=2:1. إذن VO₂=0.0684/3=0.0228 L، وVH₂=2×0.0684/3=0.0456 L. مولات O₂=0.0228/22.4=0.001018 mol. من نصف التفاعل 2H₂O→O₂+4H⁺+4e⁻، مولات الإلكترونات=4×0.001018=0.004071 mol. Q=nF=0.004071×96485≈392.8 C. الزمن=386 s، لذا I=Q/t≈1.02 A.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س4/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-4",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س4/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-coordination-pd-ean",
+      "subject": "chemistry",
+      "chapter": "ch5",
+      "concept": "الكيمياء التناسقية — حساب العدد الذري الفعال",
+      "question": "احسب العدد الذري الفعال للمعقد [Pd(NH₃)₆]⁴⁺، وهل تنطبق قاعدة EAN عليه؟ علماً أن العدد الذري للبلاديوم Pd=46.",
+      "answer": "NH₃ ليكند متعادل، وشحنة المعقد +4، لذلك حالة تأكسد Pd هي +4. عدد التناسق 6، وكل NH₃ يمنح زوجاً إلكترونياً (2e⁻). EAN=Z−حالة التأكسد+إلكترونات الليكندات=46−4+(6×2)=54، وهو العدد الذري للزينون Xe؛ لذلك تنطبق قاعدة EAN.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س1/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س1/B/2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-coordination-ptcl4-vbt",
+      "subject": "chemistry",
+      "chapter": "ch5",
+      "concept": "الكيمياء التناسقية — نظرية رابطة التكافؤ لمعقد PtCl₄²⁻",
+      "question": "اعتماداً على نظرية رابطة التكافؤ VBT، حدّد نوع التهجين والشكل الهندسي والصفة المغناطيسية للمعقد [PtCl₄]²⁻، إذا كان العدد الذري للبلاتين Pt=78.",
+      "answer": "شحنة المعقد −2 والكلوريد −1 لكل ليكند، لذا حالة تأكسد Pt=+2. أيون Pt²⁺ له ترتيب d⁸. في معقدات Pt(II) رباعية التناسق يتكون تهجين dsp² وشكل مربع مستوٍ، وتزدوج الإلكترونات في المدارات d المناسبة؛ لذلك يكون المعقد دايامغناطيسياً.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول · س4/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول · س4/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-coordination-zncn4-vbt",
+      "subject": "chemistry",
+      "chapter": "ch5",
+      "concept": "الكيمياء التناسقية — تهجين معقد [Zn(CN)₄]²⁻",
+      "question": "باستخدام نظرية رابطة التكافؤ، حدّد التهجين والشكل الهندسي والصفة المغناطيسية للأيون [Zn(CN)₄]²⁻، علماً أن العدد الذري للزنك Zn=30.",
+      "answer": "حالة تأكسد الزنك +2، لذا Zn²⁺ ترتيب d¹⁰ وجميع إلكترونات d مزدوجة. عدد التناسق 4، ويكون التهجين sp³ والشكل رباعي السطوح. لا توجد إلكترونات منفردة، لذلك المعقد دايامغناطيسي.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س4/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س4/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-coordination-fe-cn6-ean",
+      "subject": "chemistry",
+      "chapter": "ch5",
+      "concept": "الكيمياء التناسقية — التكافؤ الأولي والثانوي وقاعدة EAN",
+      "question": "للمعقد [Fe(CN)₆]⁴⁻، حدّد التكافؤ الأولي والثانوي للحديد، واحسب العدد الذري الفعال EAN، وبيّن هل تنطبق القاعدة إذا كان Z للحديد=26.",
+      "answer": "كل CN⁻ شحنته −1؛ من x−6=−4 تكون حالة تأكسد الحديد x=+2. التكافؤ الأولي=2، والتكافؤ الثانوي=عدد التناسق=6. EAN=26−2+(6×2)=36، وهو العدد الذري للغاز الخامل Kr؛ لذلك تنطبق قاعدة EAN.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q4/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q4/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "chem-coordination-ni-h2o4-vbt",
+      "subject": "chemistry",
+      "chapter": "ch5",
+      "concept": "الكيمياء التناسقية — تهجين معقد [Ni(H₂O)₄]²⁺",
+      "question": "باستخدام نظرية رابطة التكافؤ VBT، حدّد التهجين وعدد الإلكترونات المنفردة والشكل الهندسي والصفة المغناطيسية للمعقد [Ni(H₂O)₄]²⁺، إذا كان العدد الذري للنيكل Ni=28.",
+      "answer": "حالة تأكسد النيكل +2، لذا Ni²⁺ ترتيبه d⁸. الماء ليكند ضعيف، فيكون المعقد رباعي التناسق بتهجين sp³ وشكل رباعي السطوح. تبقى إلكترونان منفردان، لذلك يكون المعقد بارامغناطيسياً.",
+      "answerType": "حل تعليمي مراجع من القوانين والكتاب — ليس مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · Q6/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/chemistry/chapter/s6-chemistry-5",
+          "sourceType": "مدرّسي — فهرس وزاري"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · Q6/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة والحسابات بالقانون الكيميائي؛ المصدر تعليمي ثانوي وليس مفتاحاً رسمياً."
     }
   ],
   "syllabusUpdate": {
