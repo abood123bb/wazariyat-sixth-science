@@ -64,28 +64,28 @@
           "id": "ch1",
           "label": "الفصل الأول: بغداد حاضرة الدنيا",
           "kind": "chapter",
-          "questionCount": 53,
+          "questionCount": 56,
           "diagramCount": 0
         },
         {
           "id": "ch2",
           "label": "الفصل الثاني: التضحية طريق النصر",
           "kind": "chapter",
-          "questionCount": 67,
+          "questionCount": 72,
           "diagramCount": 0
         },
         {
           "id": "ch3",
           "label": "الفصل الثالث: الأمل مفتاح النجاح",
           "kind": "chapter",
-          "questionCount": 42,
+          "questionCount": 46,
           "diagramCount": 0
         },
         {
           "id": "ch4",
           "label": "الفصل الرابع: نعمة المطر",
           "kind": "chapter",
-          "questionCount": 34,
+          "questionCount": 35,
           "diagramCount": 0
         },
         {
@@ -120,7 +120,7 @@
           "id": "ch9",
           "label": "الفصل التاسع: بين الجديد والقديم",
           "kind": "chapter",
-          "questionCount": 12,
+          "questionCount": 13,
           "diagramCount": 0
         },
         {
@@ -134,7 +134,7 @@
           "id": "writing",
           "label": "الإنشاء — موضوعات متنوعة",
           "kind": "section",
-          "questionCount": 19,
+          "questionCount": 21,
           "diagramCount": 0
         }
       ]
@@ -1437,6 +1437,22 @@
     "arabic-anna-yakhib-2020-r2": "ch2",
     "arabic-theater-types-2020-r2": "ch7",
     "arabic-hafiz-woman-2020-r2": "ch2",
-    "arabic-writing-cooperation-2020-r2": "writing"
+    "arabic-writing-cooperation-2020-r2": "writing",
+    "arabic-fronting-ma-ala-rasul-2020-r3": "ch3",
+    "arabic-ayyu-nas-2020-r3": "ch1",
+    "arabic-ma-anta-2020-r3": "ch2",
+    "arabic-man-shartiya-object-2020-r3": "ch3",
+    "arabic-lam-lamma-2020-r3": "ch2",
+    "arabic-kayfa-aqiba-2020-r3": "ch1",
+    "arabic-ghayr-sahaaib-2020-r3": "ch2",
+    "arabic-fronting-rahel-2020-r3": "ch3",
+    "arabic-hamza-rahel-2020-r3": "ch1",
+    "arabic-anna-yubsiroon-2020-r3": "ch2",
+    "arabic-min-faris-fronting-2020-r3": "ch3",
+    "arabic-la-yaktum-2020-r3": "ch2",
+    "arabic-freeverse-features-2020-r3": "ch4",
+    "arabic-poets-schools-2020-r3": "ch9",
+    "arabic-writing-work-2020-r3": "writing",
+    "arabic-writing-concise-2020-r3": "writing"
   }
 }
