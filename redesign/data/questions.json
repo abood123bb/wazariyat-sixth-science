@@ -31100,6 +31100,1354 @@
       "questionType": "reading",
       "translationSource": "ترجمة تعليمية عربية مضافة للمساعدة على الفهم.",
       "verificationNote": "تمت مراجعة الإجابة مع قاعدة اللغة أو نص الوحدة الحالية؛ المصدر التعليمي ثانوي."
+    },
+    {
+      "id": "physics-ac-power-pure-capacitor",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — منحني القدرة في متسعة صرف",
+      "question": "ما مميزات منحني القدرة في دائرة تيار متناوب تحتوي على متسعة ذات سعة صرف؟",
+      "answer": "تكون القدرة الآنية جيبية بتردد يساوي ضعف تردد الفولتية، وتتراوح بين قيمة موجبة وأخرى سالبة متساويتين بالمقدار. يكون متوسط القدرة خلال دورة كاملة صفراً؛ لأن المتسعة تخزن الطاقة في نصف الدورة ثم تعيدها إلى المصدر في النصف الآخر.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي · س4/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثاني — التطبيقي · س4/B/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-dc-meter",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — أجهزة قياس التيار",
+      "question": "كيف تفسر عدم إمكانية استعمال أجهزة قياس التيار المستمر في دوائر التيار المتناوب؟",
+      "answer": "لأن اتجاه التيار المتناوب يتغير بصورة دورية، فينعكس عزم الدوران المؤثر في ملف جهاز القياس ذي الملف المتحرك، فيصبح متوسط العزم خلال دورة كاملة صفراً تقريباً؛ لذلك لا يعطي قراءة صحيحة.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي · س3/B/2.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-series-resonance-features",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — الرنين في دائرة التوالي",
+      "question": "ما مميزات دائرة رنين التوالي التي تحتوي مقاومة ومحثاً صرفاً ومتسعة ذات سعة صرفاً ومذبذباً كهربائياً؟",
+      "answer": "عند الرنين تتساوى رادة الحث مع رادة السعة (XL=XC)، وتصبح الممانعة الكلية أصغر ما يمكن وتساوي المقاومة R، ويبلغ التيار قيمته العظمى، ويكون التيار والفولتية متفقين بالطور، وعامل القدرة يساوي واحداً.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الأحيائي · س6/A/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الأحيائي · س6/A/3.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-capacitance-effect-xc",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — تأثير السعة في رادة السعة",
+      "question": "اشرح نشاطاً يوضح تأثير تغير سعة المتسعة في مقدار رادة السعة.",
+      "answer": "نربط متسعة بمصدر فولتية متناوبة ثابتة التردد والفولتية، مع أميتر لقياس التيار. نغيّر سعة المتسعة ونلاحظ أن التيار يزداد بزيادة السعة. نستنتج أن رادة السعة تقل بزيادة السعة وفق العلاقة XC=1/(2πfC)، أي إنها تتناسب عكسياً مع C.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — الإحيائي · س3/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثاني — الإحيائي · س3/A.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-parallel-rlc-xc",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — دائرة RLC متوازية",
+      "question": "دائرة تيار متناوب متوازية الربط تحتوي مقاومة ومحثاً ومتسعة صرفاً، فولتية المصدر 90 V وممانعة الدائرة 18 Ω ورادة الحث 10 Ω والتيار في المقاومة 4 A، والدائرة ذات خصائص حثية. احسب رادة السعة.",
+      "answer": "التيار الكلي I=V/Z=90/18=5 A. تيار المقاومة IR=4 A، ومحصلة التيار التفاعلي IL−IC=√(I²−IR²)=√(25−16)=3 A. تيار المحث IL=V/XL=90/10=9 A. إذن IC=IL−3=6 A، ومنه XC=V/IC=90/6=15 Ω.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — الأحيائي · س5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثاني — الأحيائي · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-series-rlc-2022",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — حسابات دائرة RLC متوالية",
+      "question": "دائرة تيار متناوب متوالية الربط فيها R=40 Ω وXL=120 Ω وXC=90 Ω، وربطت بمصدر فولتية 200 V. احسب الممانعة والتيار وزاوية فرق الطور.",
+      "answer": "المفاعلة المحصلة XL−XC=30 Ω، والدائرة حثية. الممانعة Z=√(R²+(XL−XC)²)=√(40²+30²)=50 Ω. التيار I=V/Z=200/50=4 A. زاوية فرق الطور φ=tan⁻¹(30/40)≈36.9°، والتيار متأخر عن الفولتية.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي · س3/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — التطبيقي · س3/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-parallel-rlc-2024",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — حسابات دائرة RLC متوازية",
+      "question": "دائرة RLC متوازية ربط فرق جهدها 480 V، ومقاومتها 160 Ω ورادة الحث 40 Ω ورادة السعة 60 Ω. احسب تيارات الفروع والتيار الكلي والممانعة وعامل القدرة والقدرتين الحقيقية والظاهرية.",
+      "answer": "تيار المقاومة IR=480/160=3 A. تيار المحث IL=480/40=12 A. تيار المتسعة IC=480/60=8 A. التيار التفاعلي المحصل حثي ويساوي IL−IC=4 A. التيار الكلي I=√(IR²+4²)=5 A. الممانعة Z=V/I=96 Ω. عامل القدرة cosφ=IR/I=0.6. القدرة الحقيقية P=VIcosφ=1440 W، والظاهرية S=VI=2400 VA.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س4/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · س4/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-coil-inductance-powerfactor",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — حساب معامل الحث وعامل القدرة",
+      "question": "ملف ربط ببطارية 120 V فكانت القدرة المستهلكة 960 W. ثم ربط بمصدر متناوب فولتية مؤثرة 125 V وتردد 200/π Hz، وكان التيار 5 A. جد معامل الحث الذاتي وعامل القدرة.",
+      "answer": "أولاً مقاومة الملف من تجربة التيار المستمر R=V²/P=120²/960=15 Ω. في التيار المتناوب Z=V/I=125/5=25 Ω. رادة الحث XL=√(Z²−R²)=√(625−225)=20 Ω. التردد الزاوي ω=2πf=400 rad/s، لذا L=XL/ω=20/400=0.05 H. عامل القدرة cosφ=R/Z=15/25=0.6.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-parallel-current-phasor",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — جمع التيارات في دائرة التوازي",
+      "question": "علّل: في دائرة تيار متناوب متوازية الربط تحتوي مقاومة ومحثاً ومتسعة صرفاً، لا يساوي التيار الرئيس المجموع الجبري للتيارات الفرعية.",
+      "answer": "لأن تيار فرع المقاومة يكون متفقاً بالطور مع الفولتية، وتيار المحث يتأخر عنها بزاوية 90°، وتيار المتسعة يتقدم عنها بزاوية 90°. لذلك تُجمع التيارات جمعاً متجهياً بحسب أطوارها، لا جمعاً جبرياً عادياً.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص · س1/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص · س1/B/3.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-capacitive-reactance-proof",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — إثبات وحدة رادة السعة",
+      "question": "أثبت أن رادة السعة XC تقاس بوحدة الأوم.",
+      "answer": "XC=1/(2πfC). وبما أن وحدة التردد s⁻¹ ووحدة السعة F=C/V، فإن وحدة XC هي 1/(s⁻¹·F)=V·s/C=V/A=Ω. إذن تقاس رادة السعة بالأوم.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص · س5/C",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص · س5/C.",
+      "questionType": "proof",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-frequency-capacitor-current",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — تأثير التردد في تيار متسعة صرف",
+      "question": "في دائرة تحتوي متسعة ذات سعة ثابتة ومصدر فولتية متناوبة ثابتة المقدار، ماذا يحصل للتيار عند زيادة تردد الفولتية؟",
+      "answer": "يزداد التيار؛ لأن رادة السعة XC=1/(2πfC) تتناسب عكسياً مع التردد، فبزيادة f تقل XC، وبما أن I=V/XC مع ثبات V يزداد التيار.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص · س6/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص · س6/B/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-average-power-peak-current",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — القدرة المتبددة والتيار الأعظم",
+      "question": "علّل: القدرة المتبددة بواسطة تيار متناوب له مقدار أعظم Im لا تساوي القدرة التي ينتجها تيار مستمر له المقدار نفسه.",
+      "answer": "لأن التيار المتناوب الجيبي تكون قيمته المؤثرة Irms=Im/√2. لذلك القدرة المتوسطة في مقاومة P=Irms²R=Im²R/2، بينما قدرة التيار المستمر الذي يساوي مقداره Im هي Pdc=Im²R؛ أي إن قدرة المتناوب المتوسطة تساوي نصف قدرة المستمر ذي المقدار نفسه.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س4/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س4/B/3.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-ac-inductive-reactance-frequency",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — رادة الحث والتردد",
+      "question": "كيف تفسر ازدياد مقدار رادة الحث بازدياد تردد التيار على وفق قانون لنز؟",
+      "answer": "بزيادة التردد يزداد معدل تغير التيار، فتزداد القوة الدافعة الكهربائية المحتثة التي تعارض سبب تولدها وفق قانون لنز. لذلك تزداد رادة الحث حسب العلاقة XL=2πfL.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — التطبيقي · س2/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-3",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثالث — التطبيقي · س2/B/1.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-young-wave-nature",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — تجربة شقي يونك",
+      "question": "ماذا أثبت العالم يونك من خلال تجربته؟",
+      "answer": "أثبت الطبيعة الموجية للضوء؛ إذ تظهر أهداب مضيئة ومعتمة على الشاشة نتيجة تداخل موجتي الضوء الصادرتين من الشقين.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي · س2/A/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الثاني — التطبيقي · س2/A/2.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-young-incoherent-sources",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — المصادر غير المتشاكهة",
+      "question": "ماذا يحصل إذا كان المصدران الضوئيان المستعملان في تجربة يونك غير متشاكهين؟ وهل يحصل التداخل البناء والإتلافي؟ وضح ذلك.",
+      "answer": "لا يتكون نمط تداخل مستديم؛ لأن فرق الطور بين الموجتين يتغير بصورة عشوائية مع الزمن، فتتغير مواقع الأهداب بسرعة ولا تظهر أهداب مضيئة ومعتمة ثابتة يمكن تمييزها.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س2/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س2/B/2.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-thin-film-oil-colours",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — التداخل في الأغشية الرقيقة",
+      "question": "علّل: نشاهد أحياناً تلون بقع الزيت الطافية على سطح الماء بألوان زاهية.",
+      "answer": "بسبب تداخل الضوء المنعكس من السطحين العلوي والسفلي لغشاء الزيت الرقيق. يختلف المسار البصري والطور بين الشعاعين المنعكسين، فتُعزَّز بعض الأطوال الموجية وتُضعف أخرى، فتظهر ألوان مختلفة.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س5/B/3.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-young-fringe-width-proof",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — تجربة شقي يونك",
+      "question": "أثبت أن فاصلة الهدب في تجربة شقي يونك تعطى بالعلاقة ΔY=λL/d.",
+      "answer": "للهدب المضيء من المرتبة m يكون فرق المسار mλ، ومن هندسة التجربة وعند الزوايا الصغيرة: d sinθ≈d tanθ=d·y/L=mλ. إذن موضع الهدب y=mλL/d. الفاصلة بين هدبين متتاليين ΔY=y(m+1)−ym=λL/d.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س6/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س6/B/1.",
+      "questionType": "proof",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-young-fringe-numeric-2023",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — حساب موضع الهدب وفاصلته",
+      "question": "استُعمل ضوء أحمر طوله الموجي 500 nm في تجربة يونك، وكان البعد بين الشقين 1.5 mm وبعد الشاشة 2 m. جد بعد الهدب المضيء ذي المرتبة الثالثة عن المركزي، ثم احسب فاصلة الأهداب عند استعمال ضوء طوله الموجي 600 nm.",
+      "answer": "موضع الهدب الثالث y₃=mλL/d=3×500×10⁻⁹×2/(1.5×10⁻³)=2×10⁻³ m=2 mm. وعند λ=600 nm تكون الفاصلة ΔY=λL/d=600×10⁻⁹×2/(1.5×10⁻³)=0.8 mm.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — الإحيائي · س5/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — الإحيائي · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-diffraction-grating-angle",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — محزز الحيود",
+      "question": "يسقط ضوء ليزر تردده 6×10¹³ Hz عمودياً على محزز حيود يحتوي السنتيمتر الواحد منه على 1000 خط. جد زاوية الحيود للمرتبة الأولى، علماً أن سرعة الضوء 3×10⁸ m/s.",
+      "answer": "الطول الموجي λ=c/f=(3×10⁸)/(6×10¹³)=5×10⁻⁶ m. عدد الخطوط في المتر N=1000×100=10⁵، لذا ثابت المحزز d=1/N=10⁻⁵ m. للمرتبة الأولى d sinθ=λ، إذن sinθ=0.5 ومنها θ=30°.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول · س2/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول · س2/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-polarization-activity",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — استقطاب الضوء",
+      "question": "اشرح نشاطاً يوضح المادة المستقطبة وشدة الضوء المستقطب النافذ من خلالها.",
+      "answer": "نمرر ضوءاً غير مستقطب خلال مستقطِب أول، ثم خلال محلل ثانٍ يمكن تدويره. عند جعل محوري النفاذ متوازيين تكون الشدة أكبر ما يمكن، ومع تدوير المحلل تقل الشدة تدريجياً حتى تنعدم عند تعامد المحورين. تتبع الشدة قانون مالوس I=I₀cos²θ.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س6/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · س6/A.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-young-path-difference",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — التداخل البناء والإتلافي",
+      "question": "في تجربة التداخل، مصدران متشاكهان يصدران ضوءاً طوله الموجي 0.1 m. إذا كان المساران البصريان إلى نقطة ما 3.2 m و2.5 m، فما نوع التداخل؟",
+      "answer": "فرق المسار Δ=3.2−2.5=0.7 m=7λ. وبما أن فرق المسار يساوي عدداً صحيحاً من الأطوال الموجية، يحدث تداخل بناء وتكون النقطة مضيئة.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س6/A",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الإحيائي · س6/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-young-green-fringe-spacing",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — فاصلة أهداب يونك",
+      "question": "أضيء شقا يونك بضوء أخضر تردده 0.75×10¹⁵ Hz، وكان البعد بين الشقين 1.5 mm وبعد الشاشة 3 m. احسب البعد بين مركزي هدبين مضيئين متتاليين.",
+      "answer": "الطول الموجي λ=c/f=3×10⁸/(0.75×10¹⁵)=4×10⁻⁷ m. فاصلة الأهداب ΔY=λL/d=(4×10⁻⁷×3)/(1.5×10⁻³)=8×10⁻⁴ m=0.8 mm.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الأول — التطبيقي · س3/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-5",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2023 الدور الأول — التطبيقي · س3/B/3.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-chain-uncontrolled",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — التفاعل المتسلسل",
+      "question": "ماذا يحصل إذا لم يُسيطر على التفاعل النووي المتسلسل؟",
+      "answer": "تزداد الانشطارات المتتابعة بسرعة؛ لأن النيوترونات الناتجة من كل انشطار قد تسبب انشطارات أخرى. لذلك تتحرر طاقة كبيرة خلال زمن قصير، وقد تنتج حرارة وإشعاعات شديدة بحسب ظروف التفاعل.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س3/B/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · س3/B/2.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-fusion-definition",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — الاندماج النووي",
+      "question": "في الفيزياء النووية، ماذا تسمى عملية اندماج نواتين صغيرتين خفيفتين لتكوين نواة أثقل؟",
+      "answer": "تسمى الاندماج النووي.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س3/B/أولاً/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س3/B/أولاً/3.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-gamma-emission",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — الانحلال الإشعاعي",
+      "question": "علّل: تنبعث أشعة كاما تلقائياً من نوى بعض العناصر المشعة.",
+      "answer": "لأن النواة الناتجة من انحلال إشعاعي قد تكون في حالة مثارة، فتتخلص من فائض طاقتها بإصدار فوتون أو أكثر من أشعة كاما. لا يغيّر انبعاث كاما العدد الذري أو العدد الكتلي للنواة.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول · س5/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول · س5/B/3.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-neutron-projectiles",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — التفاعلات النووية",
+      "question": "علّل: تعد النيوترونات قذائف مهمة في التفاعلات النووية.",
+      "answer": "لأن النيوترون متعادل كهربائياً، فلا يتعرض لتنافر كولومي من النواة الموجبة، فيستطيع الاقتراب منها والدخول إليها بطاقة أقل مما تحتاجه القذائف المشحونة لمجاوزة حاجز التنافر.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س4/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س4/B/1.",
+      "questionType": "reasoning",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-sun-energy",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — الاندماج النووي في الشمس",
+      "question": "ما العمليات والتفاعلات النووية الرئيسية المسؤولة عن إنتاج الطاقة الهائلة في الشمس؟",
+      "answer": "تحدث تفاعلات اندماج نووي تتحد فيها نوى الهيدروجين عبر سلسلة البروتون–بروتون لتكوين نواة الهيليوم. يتحول جزء من الكتلة إلى طاقة وفق العلاقة E=mc²، فتتحرر الطاقة التي تشعها الشمس.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س5/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني · س5/B/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-radiation-precaution",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — الوقاية من الإشعاع",
+      "question": "ما الإجراء الاحترازي اللازم اتخاذه للوقاية من مخاطر الإشعاع النووي الخارجي عند التعرض له اضطرارياً؟ وضح ذلك.",
+      "answer": "تقليل زمن التعرض إلى أدنى حد، والابتعاد عن مصدر الإشعاع قدر الإمكان، واستخدام حاجز تدريع مناسب لنوع الإشعاع، مع اتباع تعليمات الجهات المختصة.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س2/B/3",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث · س2/B/3.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-beta-decay-types",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — انحلال بيتا",
+      "question": "ما الطرائق التي تنحل بها بعض النوى تلقائياً بانحلال بيتا؟",
+      "answer": "من طرائقه: انبعاث بيتا السالب، حيث يتحول نيوترون إلى بروتون وينبعث إلكترون وضديد نيوترينو؛ وانبعاث بيتا الموجب، حيث يتحول بروتون إلى نيوترون وينبعث بوزيترون ونيوترينو؛ وكذلك الأسر الإلكتروني، حيث تلتقط النواة إلكتروناً من المدارات الداخلية فيتحول بروتون إلى نيوترون.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س4/B/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · س4/B/1.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-binding-energy-definition",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — طاقة الربط النووية",
+      "question": "ما المقصود بطاقة الربط النووية؟",
+      "answer": "هي الطاقة اللازمة لتفكيك النواة إلى مكوناتها من البروتونات والنيوترونات وهي منفصلة وساكنة؛ وتساوي الطاقة المنطلقة عند اتحاد هذه النيوكليونات لتكوين النواة.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س5/C",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الثاني · س5/C.",
+      "questionType": "definition",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-copper-radius-volume",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — نصف قطر النواة وحجمها",
+      "question": "جد نصف قطر نواة النحاس-64 بوحدة المتر ثم بوحدة الفيرمي، وبعد ذلك جد حجم النواة. استعمل R=R₀A^(1/3)، حيث R₀=1.2×10⁻¹⁵ m.",
+      "answer": "للنحاس-64 العدد الكتلي A=64، والجذر التكعيبي له 4. إذن R=1.2×10⁻¹⁵×4=4.8×10⁻¹⁵ m=4.8 fm. حجم النواة V=(4/3)πR³≈4.63×10⁻⁴³ m³.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — الإحيائي · س2/A",
+          "track": "الأحيائي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي · س6/A",
+          "track": "التطبيقي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-nitrogen-binding-energy",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — طاقة ربط نواة النتروجين",
+      "question": "جد طاقة الربط النووية لنواة النتروجين-14، إذا كانت كتلة ذرة النتروجين 14.003074 u، وكتلة ذرة الهيدروجين 1.007825 u، وكتلة النيوترون 1.008665 u. ثم جد معدل طاقة الربط لكل نيوكليون.",
+      "answer": "لأن Z=7 وN=7، فإن نقص الكتلة Δm=7(1.007825)+7(1.008665)−14.003074=0.112356 u. طاقة الربط E=Δm×931.5≈104.66 MeV. ومعدل طاقة الربط لكل نيوكليون=104.66/14≈7.48 MeV.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الإحيائي · س5/A",
+          "track": "الأحيائي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — الإحيائي · س5/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-copper-charge-radius",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — شحنة النواة ونصف قطرها",
+      "question": "لنواة النحاس-64، جد مقدار شحنة النواة ونصف قطرها بوحدة المتر، علماً أن العدد الذري للنحاس 29 واستعمل R=1.2×10⁻¹⁵A^(1/3) m.",
+      "answer": "شحنة النواة q=Ze=29×1.6×10⁻¹⁹=4.64×10⁻¹⁸ C. نصف القطر R=1.2×10⁻¹⁵×∛64=4.8×10⁻¹⁵ m.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي · س5/B/1–2",
+          "track": "التطبيقي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — التطبيقي · س5/B/1–2.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-carbon-binding-average",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — معدل طاقة الربط لكل نيوكليون",
+      "question": "إذا كانت طاقة الربط النووية لنواة الكاربون-12 تساوي 102 MeV، فما معدل طاقة الربط النووية لكل نيوكليون؟",
+      "answer": "عدد النيوكليونات A=12، لذا معدل طاقة الربط=102/12=8.5 MeV لكل نيوكليون.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي · س5/B/3",
+          "track": "التطبيقي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الثاني — التطبيقي · س5/B/3.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-he3-h3-binding",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — مقارنة طاقة الربط",
+      "question": "أي النواتين تمتلك طاقة ربط نووية أكبر: الهيليوم-3 أم التريتيوم (الهيدروجين-3)؟ احسب طاقة الربط لكل منهما باستعمال الكتل الذرية المعطاة.",
+      "answer": "طاقة ربط التريتيوم: Δm=1.007825+2(1.008665)−3.016050=0.009105 u، ومنها E≈8.48 MeV. طاقة ربط الهيليوم-3: Δm=2(1.007825)+1.008665−3.016030=0.008285 u، ومنها E≈7.72 MeV. إذن طاقة ربط نواة التريتيوم أكبر.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي · س6/B",
+          "track": "التطبيقي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الثاني — التطبيقي · س6/B.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-unknown-mass-number",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — علاقة نصف القطر بالعدد الكتلي",
+      "question": "إذا كان نصف قطر نواة البلوتونيوم-240 يساوي ضعف نصف قطر نواة مجهولة X، جد العدد الكتلي للنواة المجهولة.",
+      "answer": "نصف قطر النواة يتناسب مع الجذر التكعيبي للعدد الكتلي: R∝A^(1/3). وبما أن R(Pu)=2R(X)، فإن 240^(1/3)=2Aₓ^(1/3). بالتكعيب: 240=8Aₓ، ومنه Aₓ=30.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الأول — الإحيائي · س4/A",
+          "track": "الأحيائي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الأول — الإحيائي · س4/A.",
+      "questionType": "problem",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-binding-curve",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — معدل طاقة الربط",
+      "question": "تكون قيم معدل طاقة الربط النووية لكل نيوكليون أكبر لأي نوع من النوى: الخفيفة أم الثقيلة أم المتوسطة؟",
+      "answer": "تكون أكبر للنوى متوسطة الكتلة؛ إذ تبلغ قمة منحني معدل طاقة الربط قرب نوى الحديد والنيكل، وتكون أقل للنوى الخفيفة جداً والثقيلة جداً.",
+      "answerType": "حل تعليمي مراجع من كتاب الفيزياء ومصدر الأسئلة — ليس جواباً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 2,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+        "basis": "الظهورات مسجلة حسب السنة والدور والفرع من فهرس الفصل؛ نسخ المتميزين مستبعدة."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثالث — الإحيائي · س5/A/1",
+          "track": "الأحيائي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        },
+        {
+          "year": 2021,
+          "round": "الدور الثالث — التطبيقي · س4/B/أولاً/2",
+          "track": "التطبيقي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/physics/chapter/s6-physics-9",
+          "sourceType": "مدرّسي — فهرس وزاري حسب الفصل"
+        }
+      ],
+      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
     }
   ],
   "syllabusUpdate": {
