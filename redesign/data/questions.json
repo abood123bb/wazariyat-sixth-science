@@ -32448,6 +32448,186 @@
       "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
       "questionType": "short_answer",
       "verificationNote": "تمت مراجعة الإجابة مع القاعدة/القانون الفيزيائي؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً من مركز الفحص."
+    },
+    {
+      "id": "physics-nuclear-half-life",
+      "subject": "physics",
+      "chapter": "ch9",
+      "concept": "الفيزياء النووية — عمر النصف",
+      "question": "عرّف عمر النصف (T₁/₂)، وعلام يعتمد؟",
+      "answer": "عمر النصف: هو الزمن اللازم لانحلال نصف كمية المادة المشعة (أي نصف عدد الأنوية المشعة) من قيمتها الابتدائية. يعتمد على نوع النواة وثابت الانحلال الخاص بها، ولا يعتمد على الظروف الخارجية.",
+      "answerType": "إجابة تعليمية موثقة من صفحة السؤال ومطابقة للكتاب، وليست مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2014–2020",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/abe69c83",
+        "basis": "الظهورات المحددة ضمن 2014–2026: 2014 الدور الثالث، 2017 الدور الأول للنازحين، 2020 الدور الثاني الأحيائي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://wahid.ai/q/physics/abe69c83",
+      "questionSource": "https://wahid.ai/q/physics/abe69c83",
+      "answerSource": "https://wahid.ai/q/physics/abe69c83",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/abe69c83",
+          "answerSource": "https://wahid.ai/q/physics/abe69c83",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2017,
+          "round": "الدور الأول — النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/abe69c83",
+          "answerSource": "https://wahid.ai/q/physics/abe69c83",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثاني — الأحيائي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/abe69c83",
+          "answerSource": "https://wahid.ai/q/physics/abe69c83",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرر 3 مرات ضمن 2014–2026.",
+      "questionType": "definition",
+      "verificationNote": "الإجابة مطابقة لتعريف عمر النصف في كتاب الفيزياء؛ المصدر التعليمي ثانوي وليس مفتاحاً رسمياً."
+    },
+    {
+      "id": "physics-ac-power-factor-resistor",
+      "subject": "physics",
+      "chapter": "ch3",
+      "concept": "التيار المتناوب — عامل القدرة في مقاومة صرف",
+      "question": "علّل: عامل القدرة في دائرة تيار متناوب حملها مقاومة صرف يساوي الواحد الصحيح.",
+      "answer": "لأن زاوية فرق الطور بين متجه الفولطية ومتجه التيار تساوي صفراً؛ لذلك عامل القدرة cos φ = cos 0 = 1.",
+      "answerType": "إجابة تعليمية موثقة ومطابقة للكتاب، وليست مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2022",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/64179462",
+        "basis": "الظهورات: 2014 الدور الثاني للنازحين، 2015 الدور الأول خارج القطر، 2018 الدور الثاني خارج القطر، 2022 الدور الأول التطبيقي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://wahid.ai/q/physics/64179462",
+      "questionSource": "https://wahid.ai/q/physics/64179462",
+      "answerSource": "https://wahid.ai/q/physics/64179462",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64179462",
+          "answerSource": "https://wahid.ai/q/physics/64179462",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64179462",
+          "answerSource": "https://wahid.ai/q/physics/64179462",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2018,
+          "round": "الدور الثاني — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64179462",
+          "answerSource": "https://wahid.ai/q/physics/64179462",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/64179462",
+          "answerSource": "https://wahid.ai/q/physics/64179462",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرر 4 مرات ضمن 2014–2026.",
+      "questionType": "reasoning",
+      "verificationNote": "الإجابة مرتبطة بزاوية فرق الطور في دائرة المقاومة الصرفة كما في كتاب الفيزياء؛ المصدر تعليمي ثانوي."
+    },
+    {
+      "id": "physics-optics-coherent-waves",
+      "subject": "physics",
+      "chapter": "ch5",
+      "concept": "البصريات الفيزيائية — الموجات المتشاكهة",
+      "question": "ما المقصود بالموجات المتشاكهة في الضوء؟",
+      "answer": "هي الموجات المتساوية في التردد، والمتساوية أو المتقاربة في السعة، ويكون فرق الطور بينها ثابتاً.",
+      "answerType": "إجابة تعليمية موثقة ومطابقة لتعريف الكتاب، وليست مفتاحاً رسمياً من مركز الفحص",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2025",
+        "sourceName": "Wahid.AI",
+        "sourceUrl": "https://wahid.ai/q/physics/1d14d385",
+        "basis": "الظهورات ضمن 2014–2026: 2014 الدور الثاني للنازحين، 2015 الدور الأول خارج القطر، 2019 الدور الأول خارج القطر، 2020 الدور الثالث، 2025 الدور التمهيدي. استُبعد 2013."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://wahid.ai/q/physics/1d14d385",
+      "questionSource": "https://wahid.ai/q/physics/1d14d385",
+      "answerSource": "https://wahid.ai/q/physics/1d14d385",
+      "appearances": [
+        {
+          "year": 2014,
+          "round": "الدور الثاني — أسئلة النازحين",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/1d14d385",
+          "answerSource": "https://wahid.ai/q/physics/1d14d385",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2015,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/1d14d385",
+          "answerSource": "https://wahid.ai/q/physics/1d14d385",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2019,
+          "round": "الدور الأول — خارج القطر",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/1d14d385",
+          "answerSource": "https://wahid.ai/q/physics/1d14d385",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2020,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/1d14d385",
+          "answerSource": "https://wahid.ai/q/physics/1d14d385",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://wahid.ai/q/physics/1d14d385",
+          "answerSource": "https://wahid.ai/q/physics/1d14d385",
+          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        }
+      ],
+      "frequencyNote": "تكرر 5 مرات ضمن 2014–2026؛ استُبعد ظهور 2013 من العد.",
+      "questionType": "definition",
+      "verificationNote": "الإجابة مطابقة لشروط الموجات المتشاكهة في كتاب الفيزياء؛ المصدر تعليمي ثانوي."
     }
   ],
   "syllabusUpdate": {
