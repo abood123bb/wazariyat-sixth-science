@@ -312,6 +312,244 @@
       "verificationNote": "مصدر ثانوي يذكر الظهورين؛ لم تُطابق صورة الورقة الأصلية بعد."
     },
     {
+      "id": "arabic-2026-prelim-tawkeed-nida-taajjub",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد والنداء والتعجب ولولا",
+      "question": "في أسئلة التمهيدي 2026 أجب عن الآتي: 1) في ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ استخرج التوكيد وبيّن طريقته. 2) في «أحبابنا» عيّن المنادى ونوعه وإعرابه. 3) تعجّب من «تُكرَم المرأة» بصيغة الجملة الاسمية. 4) ما معنى «لولا» في «ولولا الشعر بالعلماء يُزري»، وما إعراب الاسم بعدها؟",
+      "answer": "1) توكيد لفظي بتكرار الجملة الاسمية. 2) «أحبابنا» منادى مضاف منصوب بالفتحة، و«نا» ضمير متصل في محل جر بالإضافة. 3) «ما أجملَ أن تُكرَمَ المرأة!» أو «أجملْ بأن تُكرَمَ المرأة!». 4) «لولا» حرف امتناع لوجود، و«الشعرُ» مبتدأ مرفوع وخبره محذوف وجوباً تقديره «موجود».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://mlazemna.com/tm260ar/",
+        "basis": "ظهور واحد موثق: 2026 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm260ar/",
+      "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm260ar/",
+          "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
+      "id": "arabic-2026-prelim-interrogatives",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / كم وماذا وما",
+      "question": "من أسئلة التمهيدي 2026: 1) «كم صديقٍ عرفتَهُ»: ما نوع «كم»؟ وما إعرابها؟ 2) «يا دارُ ما فعلتْ بكِ الأيامُ»: عيّن المتقدّم وبيّن حكم التقديم. 3) «ماذا ينفق المؤمن في سبيل الله؟»: أعرب «ماذا».",
+      "answer": "1) «كم» خبرية؛ لأن تمييزها مجرور، وهي اسم مبني على السكون في محل رفع مبتدأ؛ لأن الفعل بعدها متعدٍ وقد استوفى مفعوله بالهاء. 2) «ما» اسم استفهام في محل نصب مفعول به مقدّم وجوباً؛ لأن أسماء الاستفهام لها الصدارة. 3) «ماذا» اسم استفهام في محل نصب مفعول به مقدّم وجوباً؛ لأن الفعل «ينفق» متعدٍ ولم يستوف مفعوله.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://mlazemna.com/tm260ar/",
+        "basis": "ظهور واحد موثق: 2026 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm260ar/",
+      "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm260ar/",
+          "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
+      "id": "arabic-2026-prelim-negation",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ليس وغير ولم ولات",
+      "question": "من أسئلة التمهيدي 2026: 1) أعرب «ليس الزمانُ بمعتبٍ» وبيّن أثر الباء. 2) في «بغيرِ سلاحٍ» عيّن اسم النفي ومنفيّه وأعربهما. 3) لماذا لا يصح استبدال «هل» بالهمزة في «ألستَ وعدتني»؟ 4) عيّن أداة النفي في «لم أهجركِ» وبيّن أثرها. 5) في «لاتَ حينَ مشيبٍ» قدّر المحذوف.",
+      "answer": "1) «ليس» فعل ماضٍ ناقص، «الزمان» اسمها مرفوع، و«بمعتب» خبرها مجرور لفظاً منصوب محلاً، والباء زائدة للتوكيد. 2) «غير» اسم نفي مجرور بالباء وهو مضاف، و«سلاح» مضاف إليه مجرور وهو المنفي. 3) لأن «هل» لا تدخل على الجملة المنفية. 4) «لم» حرف نفي وجزم وقلب؛ تجزم المضارع وتقلب زمنه إلى الماضي. 5) اسم «لات» محذوف تقديره «الحين»، وحذفه واجب في هذا التركيب.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://mlazemna.com/tm260ar/",
+        "basis": "ظهور واحد موثق: 2026 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm260ar/",
+      "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm260ar/",
+          "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
+      "id": "arabic-2026-prelim-fronting",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر",
+      "question": "في «في المزرعةِ فلاحوها»: ما حكم تقديم الخبر؟ ولماذا؟",
+      "answer": "تقديم الخبر «في المزرعة» واجب؛ لأن المبتدأ «فلاحوها» اشتمل على ضمير يعود على جزء من الخبر، فيلزم تقديم الخبر ليتضح مرجع الضمير.",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://mlazemna.com/tm260ar/",
+        "basis": "ظهور واحد موثق: 2026 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm260ar/",
+      "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm260ar/",
+          "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
+      "id": "arabic-2026-prelim-raja-madh-arad",
+      "subject": "arabic",
+      "concept": "القواعد — الرجاء والمدح والعرض والاستفتاح",
+      "question": "من أسئلة التمهيدي 2026: 1) في ﴿عَسَىٰ رَبِّي أَن يَهْدِيَنِي﴾ عيّن فعل الرجاء واسمه وخبره. 2) أعرب المخصوص بالمدح في «حبّذا صلةُ الرحم». 3) أنشئ مثالاً للعرض وآخر للاستفتاح والتنبيه.",
+      "answer": "1) «عسى» فعل ماضٍ جامد يفيد الرجاء، «ربي» اسمها، والمصدر المؤول «أن يهديني» في محل نصب خبرها. 2) «صلةُ» مخصوص بالمدح ومبتدأ مؤخر مرفوع بالضمة. 3) العرض: «أما تزورنا فتفرح؟»؛ الاستفتاح والتنبيه: «أما والله إن الحق لمنصور».",
+      "answerType": "حل تعليمي مراجع؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://mlazemna.com/tm260ar/",
+        "basis": "ظهور واحد موثق: 2026 الدور التمهيدي."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mlazemna.com/tm260ar/",
+      "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm260ar/",
+          "answerSource": "https://today-event.net/2026/12/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A-2026-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A.html",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور التمهيدي.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
+      "id": "arabic-2026-r3-interrogative-ma-khatb",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب ما",
+      "question": "قال تعالى: ﴿قَالَ مَا خَطْبُكُمَا قَالَتَا لَا نَسْقِي حَتَّىٰ يُصْدِرَ الرِّعَاءُ وَأَبُونَا شَيْخٌ كَبِيرٌ﴾. حدّد اسم الاستفهام وأعربه مع ذكر السبب.",
+      "answer": "اسم الاستفهام «ما»، وهي مبنية على السكون في محل رفع مبتدأ، و«خطبكما» خبرها مرفوع؛ لأن الاستفهام واقع عن حقيقة الأمر أو الشأن.",
+      "answerType": "حل نحوي مراجع؛ لم يُطابق بعد مع ملف الأجوبة الرسمية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+        "basis": "ظهور واحد موثق: 2026 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+      "answerSource": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+          "answerSource": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور الثالث.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
+      "id": "arabic-2026-r3-object-iyyaka",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم المفعول به",
+      "question": "قال تعالى: ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾. ما حكم تقديم المفعول به على فعله؟ ولماذا؟ وما الغرض من التقديم؟",
+      "answer": "تقديم «إياك» واجب؛ لأنه ضمير نصب منفصل، والغرض إفادة الاختصاص والحصر: نخصّ الله وحده بالعبادة والاستعانة.",
+      "answerType": "حل نحوي مراجع؛ لم يُطابق بعد مع ملف الأجوبة الرسمية.",
+      "matchType": "exact",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "أرشيف وزاري + حل تعليمي ثانوي",
+        "sourceUrl": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+        "basis": "ظهور واحد موثق: 2026 الدور الثالث."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+      "answerSource": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+          "answerSource": "https://yallandrs.net/%D8%A7%D8%B3%D8%A6%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B9%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84/",
+          "sourceType": "نص ورقة مؤرشف؛ الحل تعليمي وليس جواباً رسمياً مثبتاً"
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق: 2026 الدور الثالث.",
+      "questionType": "grammar",
+      "verificationNote": "أضيفت هذه البطاقة من نسخة 2026؛ يلزم مطابقة الجواب مع ملف مركز الفحص عند توفره."
+    },
+    {
       "id": "english-vocational-reported-speech",
       "subject": "english",
       "concept": "Unit 3 — If you could choose any job… (reported questions)",
