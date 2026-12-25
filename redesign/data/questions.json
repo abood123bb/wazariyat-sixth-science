@@ -37074,6 +37074,924 @@
       "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س7.",
       "questionType": "writing",
       "verificationNote": "نص الموضوعين من ورقة 2025؛ الإجابتان نموذجان تدريبيان."
+    },
+    {
+      "id": "arabic-ein-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب أين",
+      "question": "قال إبراهيم ناجي: «ليت شعري أين منه مهربي / أين يمضي هارب من دمه». ما إعراب «أين» الواردة مرتين مع ذكر السبب؟",
+      "answer": "«أين» الأولى في «أين منه مهربي»: اسم استفهام مبني على الفتح في محل نصب على الظرفية المكانية، متعلق بخبر محذوف مقدّم، و«مهربي» مبتدأ مؤخر. «أين» الثانية في «أين يمضي»: اسم استفهام مبني على الفتح في محل نصب ظرف مكان متعلق بالفعل «يمضي». والسبب أن «أين» تسأل عن المكان، لكن متعلقها يختلف بحسب التركيب.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — س3/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — س3/ج/2.",
+      "questionType": "grammar",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الأول، مع بيان اختلاف متعلق «أين» في الموضعين."
+    },
+    {
+      "id": "arabic-man-adall-2022-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب مَنْ",
+      "question": "قال تعالى: ﴿وَمَنْ أَضَلُّ مِمَّن يَدْعُوا مِن دُونِ اللَّهِ مَن لَّا يَسْتَجِيبُ لَهُ﴾. حدّد اسم الاستفهام وأعربه مع ذكر السبب.",
+      "answer": "اسم الاستفهام هو «مَنْ» الأولى في «ومن أضلّ». إعرابها: اسم استفهام مبني على السكون في محل رفع مبتدأ، و«أضلّ» خبرها مرفوع. والاستفهام إنكاري يفيد نفي وجود من هو أشد ضلالاً. أما «مِمَّن» و«مَن لا يستجيب» فموصولتان وليستا استفهاميتين.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — س1/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الثاني — س1/أ.",
+      "questionType": "grammar",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الأول، ويميّز بين «من» الاستفهامية والموصولتين في الآية."
+    },
+    {
+      "id": "arabic-mata-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / إعراب متى",
+      "question": "قال الشاعر معروف عبد الغني الرصافي: «متى نرجو لغمّتنا انكشافاً وقد أمسى الشقاق لنا مطافاً». استخرج اسم الاستفهام وأعربه ذاكراً السبب.",
+      "answer": "اسم الاستفهام: «متى». إعرابه: اسم استفهام مبني على السكون في محل نصب ظرف زمان، متعلق بالفعل «نرجو»؛ لأنه يسأل عن زمن حصول الرجاء والانكشاف.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/ب.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025 الدور الثالث؛ الإعراب وفق دلالة «متى» على الزمان."
+    },
+    {
+      "id": "arabic-anna-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — الاستفهام / دلالة وإعراب أنى",
+      "question": "قال العباس بن الأحنف: «أنّى أصيدُ وما لمثلي قوّةٌ / ظبياً يموت إذا رآه الصائدُ». ما دلالة «أنّى»؟ وما إعرابها؟ ولماذا؟",
+      "answer": "«أنّى» هنا بمعنى «كيف». إعرابها: اسم استفهام مبني على السكون في محل نصب حال؛ لأنها تسأل عن هيئة الصيد وكيفيته.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/1-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س1/و",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-1",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/1-2",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س1/و.",
+      "questionType": "grammar",
+      "verificationNote": "الدلالة والإعراب وفق معنى «أنّى» في السياق؛ موضع السؤال مثبت في أرشيف الدور الثاني 2025."
+    },
+    {
+      "id": "arabic-lan-numin-2021-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لن وعملها وزمنها",
+      "question": "قال تعالى: ﴿يَعْتَذِرُونَ إِلَيْكُمْ إِذَا رَجَعْتُمْ إِلَيْهِمْ قُل لَّا تَعْتَذِرُوا لَن نُّؤْمِنَ لَكُمْ﴾. عيّن أداة النفي واذكر عملها وزمنها المنفي.",
+      "answer": "أداة النفي المطلوبة هي «لن» في «لن نؤمن لكم». وهي حرف نفي ونصب واستقبال، تنصب الفعل المضارع «نؤمن» وعلامة نصبه الفتحة الظاهرة، وتنفي وقوعه في المستقبل. أما «لا» في «لا تعتذروا» فهي ناهية جازمة وليست أداة النفي المطلوبة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2021–2021",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "appearances": [
+        {
+          "year": 2021,
+          "round": "الدور الثاني — التطبيقي، س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2021 الدور الثاني — التطبيقي، س3/أ.",
+      "questionType": "grammar",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الثاني، ويميّز بين «لن» النافية و«لا» الناهية."
+    },
+    {
+      "id": "arabic-ghayr-nafy-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / اسم النفي غير",
+      "question": "قال العباس بن الأحنف: «فإن يكُ حال الناس بيني وبينكم فإنّ الهوى والودّ غيرُ مشوبِ». عيّن اسم النفي وأعربه، ثم اذكر منفيّه.",
+      "answer": "اسم النفي: «غيرُ»، وهي اسم نفي بمعنى «ليس». إعرابها: خبر «إنّ» مرفوع بالضمة الظاهرة، وهو مضاف. منفيّها: «مشوبِ»، وهو مضاف إليه مجرور؛ والمعنى أن الهوى والود غير مشوبين بما يعكّرهما.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س3/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س3/ج/1.",
+      "questionType": "grammar",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الثاني، ويحدد إعراب «غير» ومنفيّها."
+    },
+    {
+      "id": "arabic-la-yaldagh-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / لا النافية وزمنها",
+      "question": "قال رسول الله ﷺ: «لا يلدغ المؤمن من جحر واحد مرتين». ما الزمن الذي تنفيه «لا»؟ ثم اجعل النفي للمستقبل بقرينة مرة، وبلا قرينة مرة أخرى.",
+      "answer": "«لا» هنا نافية، وتنفي الفعل في الزمن الحاضر على جهة العادة والاستمرار. للمستقبل بقرينة: «لا يلدغ المؤمن غداً من جحر واحد». وللمستقبل من غير قرينة زمنية: «لن يلدغ المؤمن من جحر واحد».",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س1/ب.",
+      "questionType": "grammar",
+      "verificationNote": "نص السؤال من ورقة 2025؛ التحويل يوضح الفرق بين قرينة الزمن وأداة الاستقبال «لن»."
+    },
+    {
+      "id": "arabic-ma-hadha-bashar-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — النفي / ما الحجازية وما المهملة",
+      "question": "قال تعالى: ﴿مَا هَٰذَا بَشَرًا﴾، وقال تعالى: ﴿مَا هَٰذَا إِلَّا بَشَرٌ﴾. وردت «ما» في الآيتين؛ فرّق بينهما من حيث العمل ذاكراً السبب.",
+      "answer": "في «ما هذا بشراً»: «ما» حجازية عاملة عمل «ليس»؛ «هذا» اسمها في محل رفع، و«بشراً» خبرها منصوب بالفتحة. وفي «ما هذا إلا بشرٌ»: «ما» مهملة غير عاملة؛ لأن النفي انتقض بـ«إلا»، فـ«هذا» مبتدأ و«بشرٌ» خبر مرفوع.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س3/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س3/ب.",
+      "questionType": "grammar",
+      "verificationNote": "التمييز مبني على عمل «ما» الحجازية وإهمالها عند انتقاض النفي بـ«إلا»."
+    },
+    {
+      "id": "arabic-lay-fi-algharam-2026-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / حكم تقديم الخبر",
+      "question": "قال بهاء الدين زهير: «لي في الغرام سريرةٌ والله أعلم بالسرائر». ما حكم تقديم الخبر؟ ولماذا؟ وكيف تجعل الحكم مغايراً؟",
+      "answer": "«لي» شبه جملة في محل رفع خبر مقدم، و«سريرةٌ» مبتدأ مؤخر. حكم تقديم الخبر جائز؛ لأن المبتدأ نكرة مختصة بعبارة «في الغرام». ولجعل التقديم واجباً نحذف الوصف ونقول: «لي سريرةٌ»؛ لأن المبتدأ يصبح نكرة غير مختصة ويجب تقديم الخبر شبه الجملة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س2/ب/أولاً.",
+      "questionType": "grammar",
+      "verificationNote": "الحكم مبني على قاعدة تقديم الخبر إذا كان المبتدأ نكرة مختصة أو غير مختصة؛ أُدرجت صيغة تحويل توضح اختلاف الحكم."
+    },
+    {
+      "id": "arabic-lahum-zulal-2022-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التقديم والتأخير / تقديم الخبر جوازاً ووجوباً",
+      "question": "قال تعالى: ﴿لَهُم مِّن فَوْقِهِمْ ظُلَلٌ مِّنَ النَّارِ وَمِن تَحْتِهِمْ ظُلَلٌ﴾. في النص تقديمان للخبر؛ اذكر حكم التقديم معللاً.",
+      "answer": "1) «لهم ... ظُلَلٌ من النار»: «لهم» شبه جملة خبر مقدم، و«ظللٌ» مبتدأ مؤخر. تقديم الخبر جائز؛ لأن المبتدأ نكرة موصوفة بـ«من النار» فاختصت. 2) «ومن تحتهم ظُلَلٌ»: «من تحتهم» شبه جملة خبر مقدم، و«ظللٌ» مبتدأ مؤخر. تقديم الخبر واجب؛ لأن المبتدأ نكرة غير مختصة والخبر شبه جملة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — التطبيقي، س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الأول — التطبيقي، س3/أ.",
+      "questionType": "grammar",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الثالث، ويقارن بين موضع جائز وآخر واجب."
+    },
+    {
+      "id": "arabic-mikhail-status-2025-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر / ميخائيل نعيمة",
+      "question": "ما المكانة الأدبية لميخائيل نعيمة؟ وأين قضى حياته؟",
+      "answer": "ميخائيل نعيمة أديب وشاعر وناقد لبناني من أدباء المهجر الشمالي، ومن أعضاء الرابطة القلمية. قضى جانباً كبيراً من حياته في الولايات المتحدة الأمريكية، ثم عاد إلى لبنان واستقر في بلده.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/3-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — الأدب والنصوص/س6/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/3-4",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — الأدب والنصوص/س6/ج/2.",
+      "questionType": "literature",
+      "verificationNote": "السؤال من أرشيف 2025؛ التعريف يطابق مكانته ضمن أدباء المهجر الشمالي والرابطة القلمية."
+    },
+    {
+      "id": "arabic-diaspora-features-2026-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — مدرسة المهجر / الخصائص الفنية",
+      "question": "اذكر ثلاثاً من الخصائص الفنية لمدرسة المهجر.",
+      "answer": "من خصائص مدرسة المهجر: 1) النزعة الإنسانية والتأمل في النفس والحياة. 2) الحنين إلى الوطن والطبيعة. 3) التجديد في الموضوعات والصور الشعرية والتحرر من التقليد. ويُقبل أيضاً ذكر الوحدة العضوية والصدق العاطفي والنزعة الروحية.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/3-4",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س4/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-3",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/3-4",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الثاني — س4/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "السؤال من أرشيف 2026؛ أُدرجت ثلاث خصائص أساسية مع بدائل صحيحة من الدرس."
+    },
+    {
+      "id": "arabic-jawahiri-language-2025-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الجواهري / خصائص شعره ولغته",
+      "question": "ما أهم ما يميّز شعر الجواهري؟ وكيف كانت لغته الشعرية؟",
+      "answer": "يمتاز شعر الجواهري بقوة المعاني وعمقها، وجزالة الألفاظ ومتانة السبك، والقدرة على التعبير عن قضايا الوطن والإنسان. وكانت لغته الشعرية فصيحة رصينة قوية، ذات موسيقى مؤثرة وصور واضحة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-5",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — الأدب والنصوص/س5/ب/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-5",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/1.",
+      "questionType": "literature",
+      "verificationNote": "السؤال من أرشيف 2025؛ الجواب يلخص خصائص شعر الجواهري ولغته كما في الدرس."
+    },
+    {
+      "id": "arabic-muwashshah-muqla-2025-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الموشحة / أجزاؤها ومفرداتها",
+      "question": "ممّ تتألف الموشحة؟ وفي قول الشاعر: «إن في خدك روضاً شغفاً / مقلة الرائي وكف المجتني»، ما معنى «مقلة»؟",
+      "answer": "تتألف الموشحة من: المطلع، والأدوار، والأقفال، والخرجة. و«مُقلة» تعني العين، وتطلق على شحمتها التي تجمع السواد والبياض.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-4",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — الأدب والنصوص/س5/ب/2 و س6/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-4",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — الأدب والنصوص/س5/ب/2 و س6/ج/2.",
+      "questionType": "literature",
+      "verificationNote": "السؤالان وردا في الدور الأول 2025؛ جُمِعا في بطاقة واحدة لأنهما من الموشحة نفسها."
+    },
+    {
+      "id": "arabic-hafiz-nile-title-2025-r3",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — حافظ إبراهيم / لقبه وخصائص شعره",
+      "question": "ما لقب حافظ إبراهيم؟ ولماذا كان شعره يستهوي القارئ والسامع مباشرة؟",
+      "answer": "لقبه «شاعر النيل». وكان شعره يستهوي القارئ والسامع لوضوح لغته وسهولة ألفاظه وقرب معانيه من الناس، وصدق عاطفته وتناوله قضايا المجتمع والوطن بأسلوب مؤثر.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-6",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س4/ج/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/2-6",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س4/ج/2.",
+      "questionType": "literature",
+      "verificationNote": "اللقب وسبب تأثير شعره من شرح درس حافظ إبراهيم."
+    },
+    {
+      "id": "arabic-freeverse-aware-school-2022-r2",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — الشعر الحر / المدرسة الواعية المجددة",
+      "question": "علّل: سُمّيت مدرسة الشعر الحر بالمدرسة الواعية المجددة.",
+      "answer": "لأن روادها أدركوا حاجة الشعر إلى التجديد ومواكبة تطور الحياة والثقافة، فانتقلوا من نظام البيت ذي الشطرين إلى السطر الشعري ذي التفعيلات المتفاوتة عدداً بحسب المعنى والإيقاع. وكان التجديد عن وعي وإدراك، لا عن عجز عن نظم الشعر العمودي.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022–2022",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — س4/ج/1",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2022 الدور الثاني — س4/ج/1.",
+      "questionType": "literature",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الرابع، ويشرح سبب وصف المدرسة بالواعية والمجددة."
+    },
+    {
+      "id": "arabic-la-yasuddannaka-2024-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التوكيد / توكيد المضارع بالنون بعد النهي",
+      "question": "قال تعالى: ﴿فَلَا يَصُدَّنَّكَ عَنْهَا مَن لَّا يُؤْمِنُ بِهَا وَاتَّبَعَ هَوَاهُ فَتَرْدَىٰ﴾. ما حكم توكيد الفعل بالنون؟ ولماذا؟ وكيف توجه إعرابه؟",
+      "answer": "يجوز توكيد الفعل المضارع بالنون بعد النهي؛ لأن النهي من أساليب الطلب، والفعل «يصدّنّك» مسبوق بـ«لا» الناهية. «لا»: حرف نهي وجزم. «يصدّنّك»: فعل مضارع مبني على الفتح لاتصاله مباشرة بنون التوكيد الثقيلة، في محل جزم بـ«لا» الناهية، والكاف مفعول به.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024–2024",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الأول — س3/أ",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-4",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2024 الدور الأول — س3/أ.",
+      "questionType": "grammar",
+      "verificationNote": "الحل مراجع منشور في أرشيف الفصل الرابع، مع إعراب الفعل المبني على الفتح في محل جزم."
+    },
+    {
+      "id": "arabic-nida-ya-qalb-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — النداء / المنادى النكرة المقصودة",
+      "question": "قال علي بن الجهم: «يا قلبُ لِمَ عرّضتَ نفسَكَ للهوى أو ما رأيتَ مصارعَ العشّاقِ؟». استخرج المنادى وبيّن نوعه وإعرابه.",
+      "answer": "المنادى: «قلبُ». نوعه نكرة مقصودة؛ لأن الشاعر يخاطب قلبه خطاباً مباشراً. إعرابه: منادى مبني على الضم في محل نصب.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س2/ب/أولاً",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-1-5",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-1/5-2",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س2/ب/أولاً.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025؛ الإعراب وفق قاعدة النكرة المقصودة."
+    },
+    {
+      "id": "arabic-empty-chair-2026-r1",
+      "subject": "arabic",
+      "concept": "الأدب والنصوص — المسرحية / دلالة الكرسي الفارغ",
+      "question": "ما دلالة الكرسي الفارغ طوال مدة عرض مسرحية «ثانية يجيء الحسين» لمحمد علي الخفاجي؟",
+      "answer": "يبقى الكرسي فارغاً طوال العرض في انتظار الآتي، وهو الإمام الحسين (عليه السلام). وتدل هذه الصورة على أهمية التفاعل بين القاعة التي تمثل الواقع والمسرح؛ إذ ينتقل الجمهور من مجرد الانتظار إلى الإسهام المعنوي في ملء الكرسي بالشخص المنشود.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://derasaty.net/lesson/7219/محمد_علي_الخفاجي",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الأول — س6/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://derasaty.net/lesson/7219/محمد_علي_الخفاجي",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الأول — س6/ب.",
+      "questionType": "literature",
+      "verificationNote": "الإجابة من شرح دراستي لدرس محمد علي الخفاجي، وتتضمن دلالة الكرسي والتفاعل بين القاعة والمسرح."
+    },
+    {
+      "id": "arabic-taajjub-kana-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / التعجب من كان",
+      "question": "قيل: «كان الجو رائعاً». تعجّب قياسياً بصيغة الجملة الاسمية، ذاكراً طريقة التعجب.",
+      "answer": "«ما أروعَ الجوَّ!» الطريقة: صيغة «ما أفعَلَه». «ما» تعجبية، و«أروع» فعل ماض جامد لإنشاء التعجب، والفاعل ضمير مستتر، و«الجو» مفعول به منصوب. استُعمل «أروع» لأن «كان» فعل ناقص لا يُتعجب منه مباشرة بهذه الصيغة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س1/ز",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س1/ز.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025؛ الجواب بصيغة التعجب القياسية الاسمية."
+    },
+    {
+      "id": "arabic-taajjub-abad-alghayat-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / إعراب ما والغايات",
+      "question": "قال أحمد شوقي: «ما أبعدَ الغاياتِ إلا أنّني / أجد الثبات لكم بهن كفيلاً». ما نوع «ما»؟ وما إعراب «الغايات»؟",
+      "answer": "«ما» تعجبية، اسم مبني على السكون في محل رفع مبتدأ. «أبعدَ» فعل ماض جامد لإنشاء التعجب، وفاعله ضمير مستتر وجوباً تقديره هو. «الغاياتِ» مفعول به منصوب بالكسرة نيابة عن الفتحة لأنه جمع مؤنث سالم.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س3/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س3/ب/2.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025؛ الإعراب وفق صيغة «ما أفعل»."
+    },
+    {
+      "id": "arabic-taajjub-faya-laha-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / التعجب السماعي",
+      "question": "قال ابن نباتة المصري: «حتى إذا سحبت مثنى ذوائبها / فيا لها من غزال في حبائله». دلّ على التعجب الوارد في البيت، وبيّن نوعه وطريقته.",
+      "answer": "أسلوب التعجب هو «فيا لها من غزال». نوعه تعجب سماعي، وطريقته استعمال «يا» مع الضمير «لها» ثم «من» والاسم المتعجب منه.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س1/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/ج.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025؛ الصيغة «يا لها من» من أساليب التعجب السماعي."
+    },
+    {
+      "id": "arabic-taajjub-tahammalt-2026-r2",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / التعجب من الفعل غير الثلاثي",
+      "question": "قال عروة بن حزام: «تحمّلتُ زفرات الضحى فأطلقتها / وما لي بزفرات العشيّ يدان». تعجّب قياسياً من الفعل الأول بصيغة الجملة الاسمية، واذكر الطريقة والسبب.",
+      "answer": "«ما أشدَّ تحمُّلَ زفراتِ الضحى!» استُعملت صيغة «ما أفعل» مع فعل مساعد «أشدّ» ومصدر الفعل «تحمّل»؛ لأن «تحمّل» فعل غير ثلاثي، فلا يُصاغ منه التعجب مباشرة على «ما أفعله».",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الثاني — س1/و",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الثاني — س1/و.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2026؛ صيغ التعجب من الفعل غير الثلاثي تكون بفعل مساعد ومصدره."
+    },
+    {
+      "id": "arabic-taajjub-ma-aqbah-2026-special",
+      "subject": "arabic",
+      "concept": "القواعد — التعجب / إعراب ما التعجبية",
+      "question": "قال إيليا أبو ماضي: «ما أقبحَ الإنسانَ يقتل جارَه ويقول هذي سنّة العمران». ما نوع «ما»؟ وكيف توجه إعرابها؟",
+      "answer": "«ما» تعجبية. إعرابها: اسم مبني على السكون في محل رفع مبتدأ. «أقبحَ» فعل ماض جامد لإنشاء التعجب، والفاعل ضمير مستتر وجوباً تقديره هو. «الإنسانَ» مفعول به منصوب بالفتحة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2026–2026",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+      "appearances": [
+        {
+          "year": 2026,
+          "round": "الدور الخاص — س2/ب/2",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "answerSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2026 الدور الخاص — س2/ب/2.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف الدور الخاص 2026؛ الإعراب وفق صيغة التعجب القياسية."
+    },
+    {
+      "id": "arabic-madh-habdha-2025-r1",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم / أركان حبذا",
+      "question": "قال ابن القيم: «يا حبّذا ذاك الخلافُ / فإنّه عينُ الوفاقِ لطاعة الرحمن». دلّ على أركان المدح.",
+      "answer": "فعل المدح: «حبَّ». الفاعل: «ذا» اسم إشارة مبني في محل رفع فاعل. المخصوص بالمدح: «ذاك الخلافُ».",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الأول — س1/و",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الأول — س1/و.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025؛ أركان أسلوب «حبذا» هي الفعل والفاعل والمخصوص بالمدح."
+    },
+    {
+      "id": "arabic-madh-habdha-qawm-2025-r3",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم / أركان حبذا",
+      "question": "قال المتنبي: «ألا حبّذا قومٌ نداماهم القنا / يُسقونها رِيّاً وساقيهم العزمُ». عيّن فعل المدح وفاعله، ثم أعرب المخصوص بالمدح.",
+      "answer": "فعل المدح: «حبَّ». الفاعل: «ذا» اسم إشارة مبني في محل رفع فاعل. المخصوص بالمدح: «قومٌ»، ويعرب مبتدأ مؤخراً مرفوعاً بالضمة.",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث — س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثالث — س1/د.",
+      "questionType": "grammar",
+      "verificationNote": "السؤال من أرشيف 2025؛ أُعرب المخصوص مبتدأ مؤخراً بعد أسلوب حبذا."
+    },
+    {
+      "id": "arabic-madh-salam-2025-r2",
+      "subject": "arabic",
+      "concept": "القواعد — المدح والذم / تخصيص السلام بالمدح",
+      "question": "خصّ «السلام» بالمدح بجملة اسمية، ثم أعرب المخصوص بالمدح.",
+      "answer": "مثال: «السلامُ نِعْمَ الخُلُقُ». «السلامُ» مخصوص بالمدح، ويعرب مبتدأ مرفوعاً بالضمة، وجملة «نعم الخلق» في محل رفع خبر. ويمكن التعبير أيضاً: «السلامُ محبوبٌ».",
+      "answerType": "حل تعليمي مراجع وفق قواعد الكتاب أو درس الأدب؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "single-appearance",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025–2025",
+        "sourceName": "مدرّسي — أرشيف الوزاريات وشرح المنهج",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+        "basis": "1 ظهور موثق ضمن 2014–2026."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+      "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-1",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني — س1/د",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/arabic/chapter/s6-arabic-2-2",
+          "answerSource": "https://mudarsi.com/lessons/s6-arabic-2/2-1",
+          "sourceType": "أرشيف وزاري؛ حل تعليمي مراجع"
+        }
+      ],
+      "frequencyNote": "ظهور موثق واحد: 2025 الدور الثاني — س1/د.",
+      "questionType": "grammar",
+      "verificationNote": "صياغة مثال اسمي يحقق طلب تخصيص السلام بالمدح، مع إعراب المخصوص."
     }
   ],
   "syllabusUpdate": {
