@@ -51152,6 +51152,39 @@
       "concept": "الأعداد المركبة — التحليل إلى عاملين",
       "question": "حلل العدد \\(85\\) إلى حاصل ضرب عاملين من الصورة \\(a+bi\\)، حيث \\(a,b\\in\\mathbb R\\).",
       "answer": "نختار العاملين المترافقين \\(9+2i\\) و\\(9-2i\\).\\nحاصل الضرب: \\((9+2i)(9-2i)=9^2-(2i)^2=81-4(-1)=81+4=\\boxed{85}\\).\\nإذن أحد التحليلات الصحيحة هو \\(\\boxed{85=(9+2i)(9-2i)}\\). ملاحظة: بما أن السؤال يذكر أن \\(a,b\\) عددان حقيقيان فقط ولا يفرض أعداداً صحيحة، فالحل ليس وحيداً؛ هذا تحليل صحيح بأعداد صحيحة."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس مدرّسي لنسخة 2025 الدور الثالث. الحل مبني على تبسيط قوى i والضرب بالمرافق.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث · س6/5",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q6-5-complex-product",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — تبسيط مقدار بالصورة العادية",
+      "question": "اكتب المقدار الآتي بالصيغة العادية: \\((1-i)(1-i^2)(1-i^3)\\).",
+      "answer": "نعلم أن \\(i^2=-1\\) و\\(i^3=-i\\).\\nإذن \\((1-i)(1-i^2)(1-i^3)=(1-i)(1+1)(1+i)\\).\\n\\(=2(1-i)(1+i)=2(1-i^2)=2(1+1)=\\boxed{4}\\)."
     }
   ],
   "syllabusUpdate": {
