@@ -27571,12 +27571,12 @@
       "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
+        "questionCount": 2,
         "yearsPresent": 2,
         "yearRange": "2024–2025",
-        "sourceName": "مصادر ورقة السؤال ونموذج الإجابة",
-        "sourceUrl": "https://mlazemna.com/t252mt/",
-        "basis": "3 ظهور/ظهورات موثقة حسب قائمة الظهورات."
+        "sourceName": "فهرس مدرّسي لنسخ 2024 و2025",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
+        "basis": "ظهوران موثقان: 2024 الدور الثالث و2025 الدور الأول."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27599,19 +27599,11 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
           "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
           "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
-        },
-        {
-          "year": 2025,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://mlazemna.com/t252mt/",
-          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/11/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-25-scaled.jpg",
-          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
         }
       ],
-      "frequencyNote": "3 ظهور/ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
+      "frequencyNote": "ظهوران موثقان؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
-      "verificationNote": "البرهان مشتق من تعريف الزاوية المستوية العائدة في كتاب الوزارة (ص226) وقاعدة تعامد المستقيم على مستوى. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة. أضيف ظهور 2025 الدور الثاني بعد مطابقته مع ورقة السؤال ونموذج الإجابة المنشور."
+      "verificationNote": "البرهان مشتق من تعريف الزاوية المستوية العائدة في كتاب الوزارة (ص226) وقاعدة تعامد المستقيم على مستوى. الظهورات المعتمدة هنا: 2024 الدور الثالث و2025 الدور الأول."
     },
     {
       "id": "math-spatial-projection-example",
