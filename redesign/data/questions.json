@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastAudited": "2026-12-25",
+  "lastAudited": "2026-12-26",
   "frequencyMethod": "verified-source-appearance-list",
   "frequencyDisclaimer": "تُعرض الأسئلة التي لها إجابة منشورة وقائمة ظهورات مفصلة فقط. حلول Wahid.AI ومدرّسي مصادر تعليمية ثانوية وليست أجوبة رسمية من وزارة التربية. تُستبعد الظهورات قبل 2014 والمتميزين والتركماني والمهني/الصناعي/الأدبي. الأحيائي والتطبيقي ضمن العلمي.",
   "questions": [
@@ -51019,6 +51019,138 @@
       "concept": "القطوع المخروطية — معادلة القطع المكافئ من الدليل",
       "question": "جد معادلة القطع المكافئ الذي رأسه نقطة الأصل، ودليله يمر بالنقطة \\((-1,2)\\) ويوازي محور السينات.",
       "answer": "بما أن الدليل يوازي محور السينات ويمر بالنقطة \\((-1,2)\\)، فمعادلته \\(y=2\\). ورأس القطع عند الأصل؛ لذا يكون محوره محور الصادات وبؤرته على المحور نفسه.\\nالصيغة القياسية \\(x^2=4py\\)، ودليلها \\(y=-p\\). من \\(-p=2\\) نحصل على \\(p=-2\\).\\nإذن المعادلة \\(\\boxed{x^2=-8y}\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس الفصل الخامس لنسخة 2025 الدور الثالث؛ الحل مشتق بفصل المتغيرات والتحقق بالتعويض.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q4b-separable-ode",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — فصل المتغيرات",
+      "question": "حل المعادلة التفاضلية: \\(\\frac{dy}{dx}=(x+1)(y-1)\\).",
+      "answer": "نفصل المتغيرات: \\(\\frac{dy}{y-1}=(x+1)\\,dx\\).\\nبالتكامل: \\(\\ln|y-1|=\\frac{x^2}{2}+x+C\\).\\nنرفع الطرفين للأساس \\(e\\)، ونضم إشارة الثابت إلى ثابت جديد: \\(y-1=Ce^{\\frac{x^2}{2}+x}\\).\\nإذن الحل العام: \\(\\boxed{y=1+Ce^{\\frac{x^2}{2}+x}}\\). كما أن الحل الثابت \\(y=1\\) مشمول عندما \\(C=0\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس الفصل الخامس لنسخة 2025 الدور الثالث؛ جرى التحقق باشتقاق العلاقة المعطاة مع التنبيه إلى شرط y غير الصفر.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q5c-log-ode-check",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — التحقق من حل",
+      "question": "بيّن أن \\(\\ln y^2=x+a\\)، حيث \\(a\\in\\mathbb R\\)، هي حل للمعادلة التفاضلية \\(2y'-y=0\\).",
+      "answer": "نشتق طرفي العلاقة \\(\\ln(y^2)=x+a\\) بالنسبة إلى \\(x\\): \\(\\frac{2y'}{y}=1\\)، بشرط \\(y\\ne0\\) لأن اللوغارتم يتطلب ذلك.\\nنضرب في \\(y\\): \\(2y'=y\\).\\nوبنقل الطرفين: \\(\\boxed{2y'-y=0}\\). إذن العلاقة المعطاة تحقق المعادلة التفاضلية لكل مجال تكون فيه \\(y\\ne0\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس فصل التكامل لنسخة 2025 الدور الثالث؛ الحل مبني على خاصية e^(ln x)=x عندما x موجب.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q6-1-exponential-log-integral",
+      "chapter": "ch4",
+      "concept": "التكامل — خواص اللوغارتم الطبيعي",
+      "question": "جد \\(\\int_1^2 xe^{-\\ln x}\\,dx\\).",
+      "answer": "لأن \\(x>0\\) على الفترة \\([1,2]\\)، فإن \\(e^{-\\ln x}=e^{\\ln(x^{-1})}=\\frac1x\\).\\nإذن \\(xe^{-\\ln x}=1\\)، وبالتالي \\(\\int_1^2 xe^{-\\ln x}\\,dx=\\int_1^2 1\\,dx=[x]_1^2=\\boxed{1}\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس فصل الأعداد المركبة لنسخة 2025 الدور الثالث. أضيف تحليل صحيح محدد، مع توضيح أن الصياغة كما نُقلت لا تفرض حلاً وحيداً لأن a وb حقيقيان.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q6-2-factor-85-complex",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — التحليل إلى عاملين",
+      "question": "حلل العدد \\(85\\) إلى حاصل ضرب عاملين من الصورة \\(a+bi\\)، حيث \\(a,b\\in\\mathbb R\\).",
+      "answer": "نختار العاملين المترافقين \\(9+2i\\) و\\(9-2i\\).\\nحاصل الضرب: \\((9+2i)(9-2i)=9^2-(2i)^2=81-4(-1)=81+4=\\boxed{85}\\).\\nإذن أحد التحليلات الصحيحة هو \\(\\boxed{85=(9+2i)(9-2i)}\\). ملاحظة: بما أن السؤال يذكر أن \\(a,b\\) عددان حقيقيان فقط ولا يفرض أعداداً صحيحة، فالحل ليس وحيداً؛ هذا تحليل صحيح بأعداد صحيحة."
     }
   ],
   "syllabusUpdate": {
