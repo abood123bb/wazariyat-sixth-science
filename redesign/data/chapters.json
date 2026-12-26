@@ -1704,6 +1704,12 @@
     "math-2023-r3-bio-q6b3-integral-exp-ln": "ch4",
     "math-2023-r3-applied-q1a-complex-reciprocal-difference": "ch1",
     "math-2023-r3-applied-q2b-complex-quadratic": "ch1",
-    "math-2023-r3-applied-q3c-cubic-area": "ch4"
+    "math-2023-r3-applied-q3c-cubic-area": "ch4",
+    "math-2022-r2-bio-q1a-complex-conjugate-difference": "ch1",
+    "math-2022-r2-bio-q4b1-demoivre-product": "ch1",
+    "math-2022-r2-bio-q4b2-demoivre-negative-power": "ch1",
+    "math-2022-r2-bio-q5b-biquadratic-complex-roots": "ch1",
+    "math-2022-r2-applied-q1b-hyperbola-focus-distances": "ch2",
+    "math-2022-r2-applied-q4a-ellipse-parameters": "ch2"
   }
 }
