@@ -51030,14 +51030,14 @@
       "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
       "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
       "reportedStats": {
-        "questionCount": 2,
+        "questionCount": 3,
         "yearsPresent": 2,
         "yearRange": "2023–2025",
-        "sourceName": "مدرّسي / لغتي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
-        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+        "sourceName": "مدرّسي + ورقة ملازمنا",
+        "sourceUrl": "https://mlazemna.com/t23mta3/",
+        "basis": "3 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثالث."
       },
-      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
+      "frequencyNote": "3 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "verificationNote": "نص السؤال مثبت في فهرس الفصل الخامس لنسخة 2025 الدور الثالث؛ جرى التحقق باشتقاق العلاقة المعطاة مع التنبيه إلى شرط y غير الصفر.",
       "appearances": [
         {
@@ -51053,6 +51053,14 @@
           "track": "العلمي",
           "source": "https://mlazemna.com/t23mta3/",
           "sourceType": "ورقة الدور الثالث الأحيائي 2023؛ الحل مطابق للتحقق التفاضلي."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الأحيائي (نسخة ملازمنا) · س5/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mta3/",
+          "answerSource": "https://mlazemna.com/t23mta3g/",
+          "sourceType": "صورة ورقة ملازمنا 2023 الدور الثالث الأحيائي؛ الحل مستقل ومراجع."
         }
       ],
       "id": "math-2025-r3-q5c-log-ode-check",
@@ -54389,12 +54397,12 @@
       "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + ورقة ملازمنا",
+        "sourceUrl": "https://mlazemna.com/t23mta3/",
+        "basis": "2 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثالث."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -54407,9 +54415,17 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الأحيائي (نسخة ملازمنا) · س6/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mta3/",
+          "answerSource": "https://mlazemna.com/t23mta3g/",
+          "sourceType": "صورة ورقة ملازمنا 2023 الدور الثالث الأحيائي؛ الحل مستقل ومراجع."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "حُسب نصف القطر بدقة أولاً ثم قُرّب √26 حول 25 باستخدام مشتقة الجذر."
     },
@@ -54423,12 +54439,12 @@
       "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + ورقة ملازمنا",
+        "sourceUrl": "https://mlazemna.com/t23mta3/",
+        "basis": "2 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثالث."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -54441,9 +54457,17 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الأحيائي (نسخة ملازمنا) · س2/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mta3/",
+          "answerSource": "https://mlazemna.com/t23mta3g/",
+          "sourceType": "صورة ورقة ملازمنا 2023 الدور الثالث الأحيائي؛ الحل مستقل ومراجع."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "قُسمت الفترة عند نقطة تقاطع المنحنى مع المحور، ثم جُمعت المساحتان الموجبة والمطلقة."
     },
