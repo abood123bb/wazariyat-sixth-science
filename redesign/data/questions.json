@@ -27440,12 +27440,12 @@
       "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
+        "questionCount": 6,
         "yearsPresent": 4,
         "yearRange": "2021–2025",
         "sourceName": "مدرّسي + كتاب الوزارة",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
-        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+        "basis": "6 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثاني."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27492,9 +27492,17 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
           "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=228",
           "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س6/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ البرهان مشتق من كتاب الوزارة."
         }
       ],
-      "frequencyNote": "تكرار بصيغ متقاربة: 5 ظهورات موثقة ضمن 2014–2026.",
+      "frequencyNote": "6 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "البرهان إعادة صياغة مبرهنة 7 في كتاب الوزارة (ص228) مع مطابقة الأدوار من فهرس مدرّسي. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
     },
@@ -27508,12 +27516,12 @@
       "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 2,
-        "yearRange": "2024–2025",
+        "questionCount": 4,
+        "yearsPresent": 3,
+        "yearRange": "2023–2025",
         "sourceName": "مدرّسي + كتاب الوزارة",
         "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
-        "basis": "الظهورات مسجلة حسب السنة والدور ورقم السؤال من فهرس الهندسة الفضائية؛ نسخ المتميزين مستبعدة."
+        "basis": "4 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثاني."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27544,9 +27552,17 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
           "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=229",
           "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س5/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ البرهان مشتق من كتاب الوزارة."
         }
       ],
-      "frequencyNote": "تكرار بصيغ متقاربة: 3 ظهورات موثقة ضمن 2014–2026.",
+      "frequencyNote": "4 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "البرهان مشتق من مبرهنة 8 في كتاب الوزارة (ص229)؛ تم استبعاد نسخ المتميزين من قائمة الظهورات. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
     },
@@ -53766,6 +53782,474 @@
       "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q1a-trig-de-moivre-identity",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — إثبات هوية باستعمال ديموافر",
+      "question": "أثبت أن \\(\\displaystyle\\frac{(\\cos30^\\circ+i\\sin30^\\circ)^4}{(\\cos50^\\circ+i\\sin50^\\circ)^2}(\\cos10^\\circ+i\\sin10^\\circ)^{-2}=1\\).",
+      "answer": "نستخدم \\(\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta\\). يصبح المقدار \\(\\frac{\\operatorname{cis}^4 30^\\circ}{\\operatorname{cis}^2 50^\\circ}\\operatorname{cis}^{-2}10^\\circ=\\operatorname{cis}(120^\\circ-100^\\circ-20^\\circ)=\\operatorname{cis}0^\\circ=\\boxed1\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س1/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q1b-ellipse-parabola-area",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع الناقص — معادلة من بؤرة قطع مكافئ ومساحة",
+      "question": "جد معادلة القطع الناقص الذي مركزه نقطة الأصل ومحوراه على المحورين الإحداثيين، ويمر ببؤرة القطع المكافئ \\(y^2=16x\\)، ومساحة منطقته \\(20\\pi\\) وحدة مربعة.",
+      "answer": "بؤرة القطع المكافئ \\(y^2=16x\\) هي \\((4,0)\\)، لذا يمر القطع الناقص بالنقطة \\((4,0)\\)، ومن ثم نصف محوره الأفقي \\(a=4\\). مساحة القطع الناقص \\(\\pi ab=20\\pi\\)، فينتج \\(4b=20\\Rightarrow b=5\\). إذن \\(\\boxed{\\frac{x^2}{16}+\\frac{y^2}{25}=1}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س1/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q2a-complex-square-roots",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — إيجاد الجذرين التربيعيين",
+      "question": "جد الجذرين التربيعيين للعدد المركب \\(\\displaystyle\\frac4{1-\\sqrt{-3}}\\).",
+      "answer": "بما أن \\(\\sqrt{-3}=i\\sqrt3\\)، فإن \\(\\frac4{1-i\\sqrt3}=\\frac{4(1+i\\sqrt3)}{1+3}=1+i\\sqrt3\\). نكتب \\(1+i\\sqrt3=2\\operatorname{cis}60^\\circ\\). جذراه التربيعيان هما \\(\\sqrt2\\operatorname{cis}30^\\circ\\) و\\(-\\sqrt2\\operatorname{cis}30^\\circ\\). إذن \\(\\boxed{\\pm(\\frac{\\sqrt6}{2}+i\\frac{\\sqrt2}{2})}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س2/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q2b-cubic-coefficients",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التفاضل — إيجاد ثوابت دالة تكعيبية من شرط المشتقة وقيمة الدالة",
+      "question": "إذا كانت \\(f(x)=ax^3+bx^2-9x\\)، وكان \\(f'(3)=0\\) و\\(f(-1)=5\\)، جد \\(a,b\\in\\mathbb R\\).",
+      "answer": "\\(f'(x)=3ax^2+2bx-9\\). من \\(f'(3)=0\\): \\(27a+6b-9=0\\Rightarrow9a+2b=3\\). ومن \\(f(-1)=5\\): \\(-a+b+9=5\\Rightarrow b-a=-4\\). بحل المعادلتين نحصل على \\(\\boxed{a=1,\\ b=-3}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س2/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q3a-conical-tank-leak",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدل انخفاض عمق الماء في مخروط",
+      "question": "مرشح مخروطي قائم ارتفاعه \\(24\\text{ cm}\\) وقطر قاعدته \\(16\\text{ cm}\\)، يتسرب منه الماء بمعدل \\(5\\text{ cm}^3/\\text{s}\\). جد معدل تغير عمق الماء عندما يكون العمق \\(12\\text{ cm}\\).",
+      "answer": "من تشابه المثلثات \\(r/h=8/24=1/3\\)، أي \\(r=h/3\\). حجم الماء \\(V=\\frac13\\pi r^2h=\\frac{\\pi h^3}{27}\\). بالتفاضل زمنياً: \\(\\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\frac{dh}{dt}\\). وبما أن الماء يتسرب \\(dV/dt=-5\\). عند \\(h=12\\): \\(-5=16\\pi\\frac{dh}{dt}\\)، إذن \\(\\boxed{\\frac{dh}{dt}=-\\frac5{16\\pi}\\text{ cm/s}}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س3/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q3b-exponential-separable-ode",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — فصل المتغيرات الأسية",
+      "question": "حل المعادلة التفاضلية \\(e^x\\,dx-y^3\\,dy=0\\).",
+      "answer": "نعيد الترتيب: \\(e^x\\,dx=y^3\\,dy\\). بالتكامل للطرفين: \\(e^x=\\frac{y^4}{4}+C\\). إذن الحل العام \\(\\boxed{y^4=4e^x+C_1}\\)، حيث \\(C_1\\) ثابت اختياري.",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س3/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q3c-hyperbola-eccentricity",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع الزائد — معادلة من المحور الحقيقي والاختلاف المركزي",
+      "question": "جد معادلة القطع الزائد الذي مركزه نقطة الأصل ومحوره الحقيقي على محور الصادات، وطول محوره المرافق \\(2\\sqrt2\\)، واختلافه المركزي \\(e=3\\).",
+      "answer": "لدينا \\(b=\\sqrt2\\)، و\\(e=c/a=3\\)، أي \\(c=3a\\). وبما أن \\(c^2=a^2+b^2\\): \\(9a^2=a^2+2\\Rightarrow a^2=\\frac14\\). إذن معادلة القطع الزائد ذي المحور الحقيقي الرأسي هي \\(\\boxed{\\frac{y^2}{1/4}-\\frac{x^2}{2}=1}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س3/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q4a-velocity-distance-displacement",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التكامل وتطبيقاته — المسافة والإزاحة من دالة السرعة",
+      "question": "جسم يتحرك على خط مستقيم بحيث سرعته \\(V(t)=3t^2-6t\\text{ m/s}\\). جد (1) المسافة المقطوعة، و(2) الإزاحة المقطوعة في الفترة \\([1,3]\\).",
+      "answer": "الإزاحة \\(=\\int_1^3(3t^2-6t)dt=[t^3-3t^2]_1^3=\\boxed{2\\text{ m}}\\).\\nالسرعة سالبة على \\([1,2]\\) وموجبة على \\([2,3]\\). لذلك المسافة \\(=-\\int_1^2V(t)dt+\\int_2^3V(t)dt=2+4=\\boxed{6\\text{ m}}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س4/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q4b-cone-volume-mvt",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة القيمة المتوسطة — تقريب حجم مخروط",
+      "question": "مخروط دائري قائم ارتفاعه يساوي قطر قاعدته، وكان ارتفاعه \\(2.98\\text{ cm}\\). جد حجمه بصورة تقريبية باستخدام نتيجة مبرهنة القيمة المتوسطة.",
+      "answer": "إذا كان الارتفاع \\(h\\)، فإن نصف القطر \\(r=h/2\\)، والحجم \\(V(h)=\\frac13\\pi(h/2)^2h=\\frac{\\pi h^3}{12}\\). نقرّب حول \\(h=3\\) مع \\(\\Delta h=-0.02\\).\\n\\(V(3)=\\frac{9\\pi}{4}\\)، و\\(V'(h)=\\frac{\\pi h^2}{4}\\)، لذا \\(V'(3)=\\frac{9\\pi}{4}\\).\\nإذن \\(V(2.98)\\approx V(3)+V'(3)(-0.02)=\\boxed{2.205\\pi\\approx6.927\\text{ cm}^3}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س4/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q4c1-radical-trig-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تكامل جذر تعبير مثلثي",
+      "question": "احسب: \\(\\displaystyle\\int_{\\pi/6}^{\\pi/2}\\sqrt{1-\\sin2x}\\,dx\\).",
+      "answer": "نلاحظ \\(1-\\sin2x=(\\sin x-\\cos x)^2\\)، لذلك الجذر \\(|\\sin x-\\cos x|\\). نجزئ عند \\(x=\\pi/4\\):\\n\\(I=\\int_{\\pi/6}^{\\pi/4}(\\cos x-\\sin x)dx+\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)dx\\).\\nوبالتكامل والتعويض نحصل على \\(\\boxed{I=\\frac{4\\sqrt2-3-\\sqrt3}{2}}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س4/ج/1",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q4c2-radical-sine-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تعويض الجذر التربيعي للجيب",
+      "question": "احسب: \\(\\displaystyle\\int_{\\pi/6}^{\\pi/2}\\frac{\\cos x}{\\sqrt{\\sin x}}\\,dx\\).",
+      "answer": "نضع \\(u=\\sin x\\)، فيكون \\(du=\\cos x\\,dx\\). تتغير الحدود من \\(u=\\frac12\\) إلى \\(u=1\\).\\nإذن \\(I=\\int_{1/2}^{1}u^{-1/2}du=2[\\sqrt u]_{1/2}^{1}=\\boxed{2-\\sqrt2}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س4/ج/2",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q5b-complex-linear-system",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — حل معادلة لإيجاد عددين حقيقيين",
+      "question": "جد \\(x,y\\in\\mathbb R\\) إذا كانت \\(\\displaystyle\\frac{2-i}{1+i}x+\\frac{3-i}{2+i}y=\\frac1i\\).",
+      "answer": "نبسّط: \\(\\frac{2-i}{1+i}=\\frac{1-3i}{2}\\)، و\\(\\frac{3-i}{2+i}=1-i\\)، و\\(1/i=-i\\). بمساواة الحقيقي والتخيلي: \\(x/2+y=0\\)، و\\(-3x/2-y=-1\\). من الأولى \\(x=-2y\\)، وبالتعويض \\(2y=-1\\Rightarrow y=-\\frac12\\)، و\\(x=1\\). إذن \\(\\boxed{x=1,\\ y=-\\frac12}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س5/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r2-applied-mlazemna-q6b-minimum-circle-square-area",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — أقل مجموع مساحتي دائرة ومربع",
+      "question": "مجموع محيطي دائرة ومربع يساوي \\(60\\text{ cm}\\). أثبت أن مجموع مساحتيهما يكون أصغر ما يمكن عندما يساوي طول قطر الدائرة طول ضلع المربع.",
+      "answer": "لنفرض قطر الدائرة \\(d\\) وضلع المربع \\(s\\). من شرط المحيط: \\(\\pi d+4s=60\\Rightarrow s=(60-\\pi d)/4\\). مجموع المساحتين \\(A(d)=\\frac{\\pi d^2}{4}+\\left(\\frac{60-\\pi d}{4}\\right)^2\\).\\nبالتفاضل: \\(A'(d)=\\frac{\\pi d}{2}-\\frac{\\pi(60-\\pi d)}8\\). عند القيمة الحرجة \\(A'(d)=0\\) فنحصل على \\((4+\\pi)d=60\\)، أي \\(d=\\frac{60}{4+\\pi}\\). ومن شرط المحيط ينتج \\(s=\\frac{60}{4+\\pi}=d\\). كما أن \\(A''(d)=\\frac{\\pi}{2}+\\frac{\\pi^2}{8}>0\\)، فهي قيمة صغرى. إذن يتحقق الحد الأدنى عندما \\(\\boxed{d=s}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
+        "sourceUrl": "https://mlazemna.com/t23mtt2/",
+        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t23mtt2/",
+      "questionSource": "https://mlazemna.com/wp-content/uploads/2023/09/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-2023-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-1-724x1024.jpg",
+      "answerSource": "https://mlazemna.com/t23mtt2g/",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثاني — التطبيقي (نسخة ملازمنا) · س6/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t23mtt2/",
+          "answerSource": "https://mlazemna.com/t23mtt2g/",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
     }
   ],
   "syllabusUpdate": {
