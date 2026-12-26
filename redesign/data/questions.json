@@ -14297,12 +14297,12 @@
       "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
+        "questionCount": 6,
+        "yearsPresent": 6,
         "yearRange": "2014–2024",
-        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
-        "sourceUrl": "https://mlazemna.com/tm24mta6/",
-        "basis": "5 ظهور موثق حسب قائمة الظهورات."
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "6 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -14348,9 +14348,16 @@
           "source": "https://mlazemna.com/tm24mta6/",
           "answerSource": "https://mlazemna.com/tm24mta6g/",
           "sourceType": "صورة ورقة التمهيدي 2024؛ الحل تمت مراجعته مستقلاً."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س5/ب",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "5 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
+      "frequencyNote": "6 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مراجعة خواص القطوع المخروطية وحساب a وb وc؛ الحل مستقل التحقق وليس جواباً رسمياً."
     },
@@ -27269,12 +27276,12 @@
       "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 2,
+        "questionCount": 3,
         "yearsPresent": 2,
         "yearRange": "2020–2023",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/8ee2eada",
-        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "3 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27296,9 +27303,16 @@
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
           "answerSource": "https://wahid.ai/q/math/8ee2eada",
           "sourceType": "مدرّسي — نص السؤال مطابق؛ البطاقة الأصلية محفوظة مع ظهور 2020 التمهيدي."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س3/ب",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "3 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة.",
       "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1"
@@ -27425,12 +27439,12 @@
       "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 6,
+        "questionCount": 7,
         "yearsPresent": 4,
         "yearRange": "2021–2025",
-        "sourceName": "مدرّسي + كتاب الوزارة",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
-        "basis": "6 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثاني."
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "7 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27485,9 +27499,16 @@
           "source": "https://mlazemna.com/t23mtt2/",
           "answerSource": "https://mlazemna.com/t23mtt2g/",
           "sourceType": "صورة ورقة الامتحان؛ البرهان مشتق من كتاب الوزارة."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س4/ب",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "6 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
+      "frequencyNote": "7 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "البرهان إعادة صياغة مبرهنة 7 في كتاب الوزارة (ص228) مع مطابقة الأدوار من فهرس مدرّسي. الفصل السادس موجود في كتاب الوزارة (الطبعة 2024، ص224–240)، لكنه لم يأخذ درجات في امتحان 2026 للدور الأول؛ أُبقيت هذه الأسئلة كأرشيف تاريخي من النسخ السابقة."
     },
@@ -27561,12 +27582,12 @@
       "answerType": "حل تعليمي مشتق من كتاب الوزارة (طبعة 2024)، وليس جواباً رسمياً من مركز الفحص",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2024–2025",
-        "sourceName": "فهرس مدرّسي لنسخ 2024 و2025",
-        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
-        "basis": "ظهوران موثقان: 2024 الدور الثالث و2025 الدور الأول."
+        "questionCount": 3,
+        "yearsPresent": 3,
+        "yearRange": "2023–2025",
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "3 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27589,9 +27610,16 @@
           "source": "https://mudarsi.com/ministerial/s6-scientific/math/chapter/s6-math-sci-6",
           "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=235",
           "sourceType": "مدرّسي — فهرس الأسئلة الوزارية، والبرهان من كتاب الوزارة"
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س6/ب",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهوران موثقان؛ راجع قائمة السنوات والأدوار.",
+      "frequencyNote": "3 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "البرهان مشتق من تعريف الزاوية المستوية العائدة في كتاب الوزارة (ص226) وقاعدة تعامد المستقيم على مستوى. الظهورات المعتمدة هنا: 2024 الدور الثالث و2025 الدور الأول."
     },
@@ -51030,14 +51058,14 @@
       "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
       "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
       "reportedStats": {
-        "questionCount": 3,
+        "questionCount": 4,
         "yearsPresent": 2,
         "yearRange": "2023–2025",
-        "sourceName": "مدرّسي + ورقة ملازمنا",
-        "sourceUrl": "https://mlazemna.com/t23mta3/",
-        "basis": "3 ظهور موثق بعد إضافة نسخة ملازمنا 2023 الدور الثالث."
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "4 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
-      "frequencyNote": "3 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
+      "frequencyNote": "4 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "verificationNote": "نص السؤال مثبت في فهرس الفصل الخامس لنسخة 2025 الدور الثالث؛ جرى التحقق باشتقاق العلاقة المعطاة مع التنبيه إلى شرط y غير الصفر.",
       "appearances": [
         {
@@ -51061,6 +51089,13 @@
           "source": "https://mlazemna.com/t23mta3/",
           "answerSource": "https://mlazemna.com/t23mta3g/",
           "sourceType": "صورة ورقة ملازمنا 2023 الدور الثالث الأحيائي؛ الحل مستقل ومراجع."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س6/ج/2",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
       "id": "math-2025-r3-q5c-log-ode-check",
@@ -51702,12 +51737,12 @@
       "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025",
-        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
-        "sourceUrl": "https://mlazemna.com/tm25mta6/",
-        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2023–2025",
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "2 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -51722,9 +51757,16 @@
           "source": "https://mlazemna.com/tm25mta6/",
           "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
           "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س6/ج/1",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
     },
@@ -53716,12 +53758,12 @@
       "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 2,
+        "questionCount": 3,
         "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهوران موثقان في 2023: الدور الثاني الأحيائي والدور الثالث التطبيقي."
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "3 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -53742,9 +53784,16 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
           "sourceType": "مدرّسي — نص السؤال مطابق؛ نفس المعادلة ظهرت في 2023 الدور الثاني الأحيائي والدور الثالث التطبيقي."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س5/أ",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهوران موثقان في 2023: الدور الثاني الأحيائي، والدور الثالث التطبيقي.",
+      "frequencyNote": "3 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
     },
@@ -54583,12 +54632,12 @@
       "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "2 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -54601,9 +54650,16 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س1/أ",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "حُسب مقلوب كل مربع بضرب البسط والمقام بالمرافق، ثم طُرح الناتجان."
     },
@@ -54617,12 +54673,12 @@
       "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "2 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -54635,9 +54691,16 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س2/ب",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "أُكمل المربع ثم استُخرج الجذر التربيعي للعدد -2i."
     },
@@ -54651,12 +54714,12 @@
       "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+        "yearRange": "2023–2023",
+        "sourceName": "مدرّسي + ورقة الأستاذ أحمد مهدي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "2 ظهور موثق بعد إضافة نسخة الأستاذ أحمد مهدي 2023."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -54669,9 +54732,16 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        },
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س3/ج",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "حُددت الجذور الثلاثة وإشارة المنحنى على كل فترة، ثم جُمعت المساحتان."
     },
@@ -55178,6 +55248,150 @@
       "frequencyNote": "ظهور واحد موثق في الدور الثالث الأحيائي 2023؛ لا يُسمّى متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة الفرع مع صورة ورقة 2023 الدور الثالث الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r3-applied-paper-q1b-ellipse-parabola-foci",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع الناقص — إيجاد h وk من بؤرة ومجموع مربعي المحورين",
+      "question": "قطع ناقص معادلته \\(h^2x^2+k^2y^2=36\\) مركزه نقطة الأصل، وإحدى بؤرتيه هي بؤرة القطع المكافئ \\(y^2=4\\sqrt3x\\)، ومجموع مربعي طولي محوريه يساوي \\(60\\). جد قيمة \\(h,k\\).",
+      "answer": "بؤرة القطع المكافئ هي \\((\\sqrt3,0)\\)، لذا للقطع الناقص \\(c^2=3\\) ومحوره الأكبر أفقي. إذا كان نصفا المحورين \\(a,b\\)، فإن \\(a^2-b^2=3\\)، ومن مجموع مربعي طولي المحورين \\(4a^2+4b^2=60\\Rightarrow a^2+b^2=15\\). إذن \\(a^2=9\\)، \\(b^2=6\\).\\nومن \\(h^2x^2+k^2y^2=36\\) نحصل على \\(a^2=36/h^2\\)، و\\(b^2=36/k^2\\). لذلك \\(h^2=4\\)، \\(k^2=6\\)، أي \\(\\boxed{h=\\pm2,\\ k=\\pm\\sqrt6}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ورقة 2023 الدور الثالث التطبيقي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "ظهور واحد موثق في ورقة الدور الثالث التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvQCoJJSy7Cg50vr9WjhG9ZC4hxeHIn3jA9qVhb0AB5o07BCBHc_UdH5YPl1ZzsoSN6wZ50LnCtU5M2AphdOLZf4tR9sg-9yOwkUecud4fHsBChB7tipJRvJcyUFmowSz3SLZW4yjm8rMBnVHDRQ76lBo8pzb9leU5WmooyTDa1hK8ukUWdGaxg_gr_WU/s16000-rw/IMG_20231118_144435_536.jpg",
+      "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س1/ب",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة الأستاذ أحمد مهدي للدور الثالث التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة الفرع مع صورة ورقة الدور الثالث التطبيقي 2023، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r3-applied-paper-q2a-circle-related-rates",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدلا تغير إحداثيي نقطة على دائرة",
+      "question": "إذا كانت النقطة \\((x,y)\\) تتحرك على الدائرة \\(x^2+y^2+4x-8y=108\\)، جد النقاط التي عندها يكون المعدل الزمني لتغير \\(x\\) مساوياً للمعدل الزمني لتغير \\(y\\).",
+      "answer": "بالتفاضل بالنسبة للزمن: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}+4\\frac{dx}{dt}-8\\frac{dy}{dt}=0\\). وبحسب الشرط \\(\\frac{dx}{dt}=\\frac{dy}{dt}\\ne0\\)، ينتج \\(2x+2y+4-8=0\\)، أي \\(x+y=2\\).\\nنعوض \\(y=2-x\\) في معادلة الدائرة: \\(2x^2+8x-120=0\\Rightarrow x^2+4x-60=0\\). إذن \\(x=6\\) أو \\(-10\\)، ومنه النقطتان \\(\\boxed{(6,-4),\\ (-10,12)}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ورقة 2023 الدور الثالث التطبيقي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "ظهور واحد موثق في ورقة الدور الثالث التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvQCoJJSy7Cg50vr9WjhG9ZC4hxeHIn3jA9qVhb0AB5o07BCBHc_UdH5YPl1ZzsoSN6wZ50LnCtU5M2AphdOLZf4tR9sg-9yOwkUecud4fHsBChB7tipJRvJcyUFmowSz3SLZW4yjm8rMBnVHDRQ76lBo8pzb9leU5WmooyTDa1hK8ukUWdGaxg_gr_WU/s16000-rw/IMG_20231118_144435_536.jpg",
+      "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س2/أ",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة الأستاذ أحمد مهدي للدور الثالث التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة الفرع مع صورة ورقة الدور الثالث التطبيقي 2023، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r3-applied-paper-q3a-mvt-cube-root",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة القيمة المتوسطة — تقريب الجذر التكعيبي لـ 0.12",
+      "question": "باستخدام نتيجة مبرهنة القيمة المتوسطة، جد القيمة التقريبية للعدد \\(\\sqrt[3]{0.12}\\).",
+      "answer": "نأخذ \\(f(x)=\\sqrt[3]{x}\\)، ونقرب حول \\(a=0.125=\\frac18\\)، حيث \\(f(a)=0.5\\). ومشتقة الدالة \\(f'(x)=\\frac1{3x^{2/3}}\\)، لذا \\(f'(0.125)=\\frac43\\).\\nالتغير \\(h=0.12-0.125=-0.005\\). بالتقريب: \\(f(0.12)\\approx0.5+\\frac43(-0.005)=\\boxed{0.49333}\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ورقة 2023 الدور الثالث التطبيقي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "ظهور واحد موثق في ورقة الدور الثالث التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvQCoJJSy7Cg50vr9WjhG9ZC4hxeHIn3jA9qVhb0AB5o07BCBHc_UdH5YPl1ZzsoSN6wZ50LnCtU5M2AphdOLZf4tR9sg-9yOwkUecud4fHsBChB7tipJRvJcyUFmowSz3SLZW4yjm8rMBnVHDRQ76lBo8pzb9leU5WmooyTDa1hK8ukUWdGaxg_gr_WU/s16000-rw/IMG_20231118_144435_536.jpg",
+      "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س3/أ",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة الأستاذ أحمد مهدي للدور الثالث التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة الفرع مع صورة ورقة الدور الثالث التطبيقي 2023، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r3-applied-paper-q4a-rational-graph",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التفاضل — رسم منحنى دالة كسرية باستعمال المشتقات",
+      "question": "ارسم منحنى الدالة \\(\\displaystyle f(x)=\\frac{x^2}{x^2+1}\\) باستعمال معلومات التفاضل.",
+      "answer": "الدالة زوجية ومجالها جميع الأعداد الحقيقية. مشتقتها \\(f'(x)=\\frac{2x}{(x^2+1)^2}\\)، فتتناقص عندما \\(x<0\\)، وتتزايد عندما \\(x>0\\)، ولها قيمة صغرى مطلقة عند \\((0,0)\\).\\nالمشتقة الثانية \\(f''(x)=\\frac{2(1-3x^2)}{(x^2+1)^3}\\)، ونقطتا الانقلاب عند \\(x=\\pm\\frac1{\\sqrt3}\\)، وقيمتهما \\(f=\\frac14\\). كما أن \\(\\lim_{x\\to\\pm\\infty}f(x)=1\\)، فيكون المقارب الأفقي \\(y=1\\)، والمنحنى يقع في \\(0\\le f(x)<1\\).",
+      "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "ورقة 2023 الدور الثالث التطبيقي",
+        "sourceUrl": "https://amsebehm2017.com/2023/11/2023_89.html",
+        "basis": "ظهور واحد موثق في ورقة الدور الثالث التطبيقي 2023."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvQCoJJSy7Cg50vr9WjhG9ZC4hxeHIn3jA9qVhb0AB5o07BCBHc_UdH5YPl1ZzsoSN6wZ50LnCtU5M2AphdOLZf4tR9sg-9yOwkUecud4fHsBChB7tipJRvJcyUFmowSz3SLZW4yjm8rMBnVHDRQ76lBo8pzb9leU5WmooyTDa1hK8ukUWdGaxg_gr_WU/s16000-rw/IMG_20231118_144435_536.jpg",
+      "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي (نسخة الأستاذ أحمد مهدي) · س4/أ",
+          "track": "العلمي",
+          "source": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "answerSource": "https://amsebehm2017.com/2023/11/2023_89.html",
+          "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في نسخة الأستاذ أحمد مهدي للدور الثالث التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة الفرع مع صورة ورقة الدور الثالث التطبيقي 2023، واشتقاق الحل والتحقق منه رياضياً."
     }
   ],
   "syllabusUpdate": {
