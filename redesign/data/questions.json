@@ -26977,12 +26977,12 @@
       "answerType": "حل تعليمي مراجع حسابياً/رياضياً — ليس جواب PDF رسمي من مركز الفحص",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 3,
+        "questionCount": 4,
         "yearsPresent": 3,
         "yearRange": "2017–2022",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/9bbe2659",
-        "basis": "قائمة الظهورات المفصلة في صفحة السؤال، بعد استبعاد السنوات قبل 2014."
+        "basis": "4 ظهور موثق بعد إضافة 2022 الدور الأول الأحيائي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27012,9 +27012,16 @@
           "source": "https://wahid.ai/q/math/9bbe2659",
           "answerSource": "https://wahid.ai/q/math/9bbe2659",
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س4/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "sourceType": "ورقة الدور الأول الأحيائي 2022؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "تكرار موثق: 3 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "4 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
@@ -53021,12 +53028,12 @@
       "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 1,
-        "yearRange": "2023",
+        "questionCount": 3,
+        "yearsPresent": 2,
+        "yearRange": "2022–2023",
         "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
         "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهوران موثقان في فهرس 2023 للدورين الأول والثاني — التطبيقي."
+        "basis": "3 ظهور موثق بعد إضافة 2022 الدور الأول الأحيائي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -53046,9 +53053,16 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س2/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "sourceType": "ورقة الدور الأول الأحيائي 2022؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "تكرار موثق: ظهوران في 2023 الدور الأول والثاني — التطبيقي.",
+      "frequencyNote": "3 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "استُخرجت البؤرتان من تقاطع المنحنى مع محور الصادات، ثم استُخدم دليل القطع المكافئ لتحديد نصف المحور الأصغر؛ ظهوران."
     },
@@ -54130,12 +54144,12 @@
       "answerType": "حل مستقل مدقق من صورة ورقة الامتحان؛ ليس من نموذج الإجابة الرسمي.",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2022–2023",
         "sourceName": "ملازمنا — ورقة 2023 الدور الثاني التطبيقي",
         "sourceUrl": "https://mlazemna.com/t23mtt2/",
-        "basis": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023."
+        "basis": "2 ظهور موثق بعد إضافة 2022 الدور الأول الأحيائي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -54150,9 +54164,16 @@
           "source": "https://mlazemna.com/t23mtt2/",
           "answerSource": "https://mlazemna.com/t23mtt2g/",
           "sourceType": "صورة ورقة الامتحان؛ الحل مستقل ومراجع، ورابط نموذج الإجابة مقفل."
+        },
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س5/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "sourceType": "ورقة الدور الأول الأحيائي 2022؛ الفرع مطابق للبطاقة الموجودة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
+      "frequencyNote": "2 ظهورات موثقة؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
     },
@@ -55392,6 +55413,438 @@
       "frequencyNote": "ظهور واحد موثق في نسخة الأستاذ أحمد مهدي للدور الثالث التطبيقي 2023؛ لا يُسمّى متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة الفرع مع صورة ورقة الدور الثالث التطبيقي 2023، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q1b-rolle-reciprocal",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة رول — تحقق وإيجاد c لدالة كسرية",
+      "question": "بيّن أن \\(f(x)=2x+\\frac2x\\)، حيث \\(x\\in[\\frac12,2]\\)، تحقق مبرهنة رول على الفترة المعطاة، ثم جد قيمة \\(c\\) الممكنة.",
+      "answer": "الدالة متصلة على \\([\\frac12,2]\\) وقابلة للاشتقاق داخلها، كما أن \\(f(\\frac12)=5=f(2)\\)، فتتحقق شروط رول. مشتقتها \\(f'(x)=2-\\frac2{x^2}\\). نحل \\(f'(c)=0\\): \\(c^2=1\\)، وبما أن \\(c\\in(\\frac12,2)\\)، فإن \\(\\boxed{c=1}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س1/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q2a-area-sin2x-sinx",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — المساحة بين sin 2x وsin x",
+      "question": "جد المساحة المحددة بمنحنيي \\(f(x)=\\sin2x\\) و\\(g(x)=\\sin x\\) على الفترة \\([0,\\frac\\pi2]\\).",
+      "answer": "نجد نقاط التقاطع من \\(\\sin2x=\\sin x\\)، فتكون \\(x=0,\\frac\\pi3\\) داخل الفترة مع الطرف \\(\\frac\\pi2\\) غير نقطة تقاطع. يتغير ترتيب المنحنيين عند \\(\\pi/3\\).\\nالمساحة \\(=\\int_0^{\\pi/3}(\\sin2x-\\sin x)dx+\\int_{\\pi/3}^{\\pi/2}(\\sin x-\\sin2x)dx=\\boxed{\\frac12}\\) وحدة مربعة.",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س2/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q3a-square-prism-constant-volume",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدل تغير ارتفاع متوازي سطوح ثابت الحجم",
+      "question": "متوازي سطوح مستطيلة قاعدته مربعة، يزداد طول ضلع القاعدة بمعدل \\(0.5\\text{ cm/s}\\)، ويبقى حجمه ثابتاً ويساوي \\(48\\text{ cm}^3\\). جد معدل تغير الارتفاع عندما يكون الارتفاع \\(3\\text{ cm}\\).",
+      "answer": "ليكن طول ضلع القاعدة \\(x\\) والارتفاع \\(h\\). الحجم \\(x^2h=48\\). عند \\(h=3\\) يكون \\(x^2=16\\Rightarrow x=4\\). بالتفاضل زمنياً: \\(2xh\\frac{dx}{dt}+x^2\\frac{dh}{dt}=0\\).\\nبالتعويض \\(2(4)(3)(0.5)+16\\frac{dh}{dt}=0\\)، ومنه \\(\\boxed{\\frac{dh}{dt}=-\\frac34\\text{ cm/s}}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س3/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q3b-double-complex-root",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — إيجاد ثابت إذا كان أحد الجذرين ضعف الآخر",
+      "question": "إذا كان أحد جذري المعادلة \\(x^2-3ix-6x+c=0\\) ضعف الجذر الآخر، فجد \\(c\\).",
+      "answer": "من مجموع الجذرين: \\(r+2r=3i+6\\)، فيكون \\(r=2+i\\). حاصل ضرب الجذرين \\(c=r(2r)=2(2+i)^2=2(3+4i)\\). إذن \\(\\boxed{c=6+8i}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س3/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q4b-hyperbola-two-points",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع الزائد — إيجاد المعادلة من نقطتين وبؤرتين على محور الصادات",
+      "question": "جد معادلة القطع الزائد الذي مركزه نقطة الأصل وبؤرتاه تنتميان إلى محور الصادات ويمر بالنقطتين \\((-3,6)\\) و\\((1,\\sqrt{20})\\).",
+      "answer": "نفرض معادلته \\(\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1\\). بالتعويض بالنقطتين: \\(\\frac{36}{a^2}-\\frac9{b^2}=1\\)، و\\(\\frac{20}{a^2}-\\frac1{b^2}=1\\). بحل المعادلتين نجد \\(a^2=18\\)، \\(b^2=9\\). إذن \\(\\boxed{\\frac{y^2}{18}-\\frac{x^2}{9}=1}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س4/ب",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q4c-exponential-ode-initial",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — حل معادلة أسية بشرط ابتدائي",
+      "question": "حل المعادلة التفاضلية \\(\\frac{dy}{dx}=e^{2x+y}\\)، إذا كان \\(x=0\\) عندما \\(y=0\\).",
+      "answer": "نفصل المتغيرات: \\(e^{-y}dy=e^{2x}dx\\). بالتكامل: \\(-e^{-y}=\\frac12e^{2x}+C\\). من الشرط \\((0,0)\\): \\(-1=\\frac12+C\\)، إذن \\(C=-\\frac32\\).\\nوبالتالي \\(e^{-y}=\\frac{3-e^{2x}}2\\)، والحل \\(\\boxed{y=-\\ln\\left(\\frac{3-e^{2x}}2\\right)}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س4/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q5a-definite-integral-quadratic-min",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — إيجاد ثابت من النهاية الصغرى",
+      "question": "لتكن \\(f(x)=x^2-4x+k\\)، حيث \\(k\\in\\mathbb R\\)، ونهايتها الصغرى تساوي \\(-1\\). جد \\(\\displaystyle\\int_{-1}^{2}f(x)dx\\).",
+      "answer": "رأس القطع عند \\(x=2\\)، وقيمة النهاية الصغرى \\(k-4=-1\\)، لذا \\(k=3\\). إذن \\(f(x)=x^2-4x+3\\).\\nالتكامل \\(=[\\frac{x^3}{3}-2x^2+3x]_{-1}^{2}=\\boxed6\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س5/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q5c-hyperbola-ellipse-parabola",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع الزائد — إيجاد المعادلة من بؤرتي قطع ناقص ودليل قطع مكافئ",
+      "question": "جد معادلة القطع الزائد الذي مركزه نقطة الأصل وبؤرتاه تنطبقان على بؤرتي القطع الناقص \\(\\frac{y^2}{52}+\\frac{x^2}{16}=1\\)، ويمس دليل القطع المكافئ \\(x^2-16y=0\\).",
+      "answer": "بؤرتا القطع الناقص على محور الصادات، حيث \\(c^2=52-16=36\\)، إذن \\(c=6\\). والقطع المكافئ \\(x^2=16y\\) له \\(p=4\\) ودليله \\(y=-4\\). بما أن القطع الزائد يمس هذا الدليل، فإن نصف محوره الحقيقي \\(a=4\\). ومن \\(c^2=a^2+b^2\\): \\(b^2=36-16=20\\).\\nالمعادلة \\(\\boxed{\\frac{y^2}{16}-\\frac{x^2}{20}=1}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س5/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q6a-verify-second-order-ode",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — التحقق من حل معادلة من الرتبة الثانية",
+      "question": "تحقق هل أن \\(2x^2+y^2=1\\) حل للمعادلة التفاضلية \\(y^3y''=-2\\).",
+      "answer": "بالتفاضل: \\(4x+2yy'=0\\Rightarrow yy'=-2x\\). وبالتفاضل ثانية: \\((y')^2+yy''=-2\\). نضرب في \\(y^2\\): \\((yy')^2+y^3y''=-2y^2\\). وبما أن \\((yy')^2=4x^2\\)، ينتج \\(y^3y''=-2y^2-4x^2=-2(y^2+2x^2)\\). ومن المعطى \\(2x^2+y^2=1\\)، إذن \\(\\boxed{y^3y''=-2}\\)، فهي حل للمعادلة.",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س6/أ",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q6b1-cuberoot-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — تكامل جذور تكعيبية",
+      "question": "احسب: \\(\\displaystyle\\int_1^8\\frac{\\sqrt[3]{x}-1}{\\sqrt[3]{x^2}}\\,dx\\).",
+      "answer": "نبسّط إلى \\(x^{-1/3}-x^{-2/3}\\). الدالة الأصلية \\(\\frac32x^{2/3}-3x^{1/3}\\).\\nبالتعويض من 1 إلى 8: القيمة عند 8 تساوي صفر، وعند 1 تساوي \\(-\\frac32\\). إذن الناتج \\(\\boxed{\\frac32}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س6/ب/1",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q6b2-cos-cube-rational-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — تبسيط تكامل cos تكعيب",
+      "question": "جد التكامل: \\(\\displaystyle\\int\\frac{\\cos^3x}{1-\\sin x}\\,dx\\).",
+      "answer": "نكتب \\(\\cos^3x=\\cos x(1-\\sin^2x)\\)، فيتبسط الكسر إلى \\(\\cos x(1+\\sin x)\\).\\nإذن التكامل \\(=\\int\\cos x\\,dx+\\int\\sin x\\cos x\\,dx=\\boxed{\\sin x+\\frac12\\sin^2x+C}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س6/ب/2",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r1-bio-q6c-cubic-tangent-inflection",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — تماس دالة تكعيبية مع مستقيم عند نقطة انقلاب",
+      "question": "إذا كانت \\(f(x)=ax^2-bx^3+cx\\) و\\(g(x)=3x+5\\)، وكان المنحنيان متماسين عند نقطة الانقلاب للدالة \\(f\\) وهي \\((1,8)\\)، جد \\(a,b,c\\in\\mathbb R\\).",
+      "answer": "من نقطة الانقلاب: \\(f(1)=8\\) و\\(f''(1)=0\\). ومن التماس: \\(f'(1)=g'(1)=3\\).\\n\\(f''(x)=2a-6bx\\Rightarrow 2a-6b=0\\Rightarrow a=3b\\). ومن \\(f(1)=a-b+c=8\\): \\(2b+c=8\\). ومن \\(f'(1)=2a-3b+c=3\\): \\(3b+c=3\\). بطرح المعادلتين \\(b=-5\\)، ثم \\(a=-15\\)، \\(c=18\\). إذن \\(\\boxed{a=-15,\\ b=-5,\\ c=18}\\).",
+      "answerType": "حل مستقل مدقق من فهرس الأسئلة؛ ليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "ورقة 2022 الدور الأول الأحيائي",
+        "sourceUrl": "https://mlazemna.com/t22mta/",
+        "basis": "ظهور واحد موثق في الدور الأول الأحيائي 2022."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/t22mta/",
+      "questionSource": "https://mlazemna.com/t22mta/",
+      "answerSource": "https://mlazemna.com/t22mta/",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الأول — الأحيائي · س6/ج",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/t22mta/",
+          "answerSource": "https://mlazemna.com/t22mta/",
+          "sourceType": "نص السؤال من فهرس مدرّسي ومطابقة صفحة ملازمنا؛ الحل مستقل ومراجع."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
     }
   ],
   "syllabusUpdate": {
