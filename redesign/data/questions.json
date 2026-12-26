@@ -51253,6 +51253,76 @@
       "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع فهرس مدرّسي، ثم اشتقاق الحل من معادلة القطع الزائد وشرط طول الجزء المقطوع من محور السينات. الحل ليس من نموذج إجابة رسمي."
+    },
+    {
+      "id": "math-2025-r2-q1b-sphere-coating-mvt",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة القيمة المتوسطة — الحجم التقريبي لطلاء كرة",
+      "question": "كرة نصف قطرها \\(4\\text{ cm}\\) طُليت بطبقة سمكها \\(0.02\\text{ cm}\\). جد حجم الطلاء بصورة تقريبية، مستخدماً نتيجة مبرهنة القيمة المتوسطة.",
+      "answer": "حجم الكرة بدلالة نصف القطر هو \\(V(r)=\\frac43\\pi r^3\\)، ومشتقته \\(V'(r)=4\\pi r^2\\).\\nبتطبيق مبرهنة القيمة المتوسطة على الزيادة الصغيرة \\(\\Delta r=0.02\\)، يكون التغير بالحجم تقريباً \\(\\Delta V\\approx V'(4)\\Delta r=4\\pi(4)^2(0.02)\\).\\nإذن \\(\\boxed{\\Delta V\\approx1.28\\pi\\approx4.02\\text{ cm}^3}\\).",
+      "answerType": "حل مستقل بالتقريب باستخدام مبرهنة القيمة المتوسطة؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "فهرس أسئلة مدرّسي 2025 الدور الثاني",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "answerSource": "",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س1/ب",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع فهرس مدرّسي. الحل مشتق من مشتقة حجم الكرة، والتقريب باستخدام نصف القطر الأصلي 4 cm؛ ليس من نموذج إجابة رسمي."
+    },
+    {
+      "id": "math-2025-r2-q4c-complex-cube-roots",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — الصيغة القطبية والجذور التكعيبية",
+      "question": "جد الصيغة القطبية للمقدار \\((1+i)^2\\)، ثم جد جذوره التكعيبية.",
+      "answer": "أولاً: \\((1+i)^2=1+2i+i^2=2i\\). إذن المقدار بالصورة القطبية هو \\(2(\\cos\\frac\\pi2+i\\sin\\frac\\pi2)\\).\\nالجذور التكعيبية مقدار كل منها \\(\\sqrt[3]{2}\\)، وزواياها \\(\\frac{\\frac\\pi2+2k\\pi}{3}=\\frac\\pi6+\\frac{2k\\pi}{3}\\)، حيث \\(k=0,1,2\\).\\nإذن الجذور هي \\(\\boxed{\\sqrt[3]{2}\\,\\mathrm{cis}\\frac\\pi6,\\quad \\sqrt[3]{2}\\,\\mathrm{cis}\\frac{5\\pi}6,\\quad \\sqrt[3]{2}\\,\\mathrm{cis}\\frac{3\\pi}2}\\).",
+      "answerType": "حل مستقل مشتق من قواعد الصيغة القطبية والجذور التكعيبية؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "فهرس أسئلة مدرّسي 2025 الدور الثاني",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "answerSource": "",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · س4/ج",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع فهرس مدرّسي، ثم اشتقاق الصيغة القطبية والجذور التكعيبية مباشرة. الحل ليس من نموذج إجابة رسمي."
     }
   ],
   "syllabusUpdate": {
