@@ -14,9 +14,9 @@
 
 ## حالة البيانات — 2026-12-25
 
-- إجمالي السجلات: 1204
-- المؤهل للعرض بعد التحقق من السؤال والجواب والظهورات: 1184
-- التوزيع المؤهل: الإسلامية 49، العربية 442، الإنكليزية 132، الرياضيات 110، الفيزياء 78، الكيمياء 110، الأحياء 263.
+- إجمالي السجلات: 1208
+- المؤهل للعرض بعد التحقق من السؤال والجواب والظهورات: 1188
+- التوزيع المؤهل: الإسلامية 49، العربية 442، الإنكليزية 132، الرياضيات 114، الفيزياء 78، الكيمياء 110، الأحياء 263.
 - جميع البطاقات المؤهلة مرتبطة بفصل/وحدة في ملف `redesign/data/chapters.json`.
 - توجد 9 رسومات أحياء مرتبطة بأسئلة وزارية؛ لا توجد حالياً بطاقات رسومات وزارية في بقية المواد.
 - السجل ذو ظهور واحد يظهر بوضوح على أنه «ظهور موثق: نسخة واحدة»، ولا يُحسب كتكرار.
@@ -118,3 +118,11 @@
 ### Biology textbook figure extraction — 2026-12-23
 
 The Pages build now extracts individual illustration crops from the 2025 biology textbook scan (OpenCV segmentation), stores them under `images/biology/figures/`, and attaches crop paths to the 140 indexed textbook figure entries. The biology booklet displays a visible chapter-grouped gallery before the question cards. Build validation checks that at least 100 crop files and 100 figure references exist. The crops are machine-segmented from scanned pages and should be visually spot-checked; entries without a confidently detected crop remain marked as pending rather than being represented by a full-page scan.
+
+
+### استكمال رياضيات 2025 الدور الثالث — 2026-12-26
+
+- أضيفت أربع بطاقات بعد مطابقة فهارس الفصول: س4/ب (معادلة تفاضلية قابلة لفصل المتغيرات)، س5/ج (التحقق من حل لوغارتمي للمعادلة التفاضلية)، س6/1 (تكامل (xe^{-\ln x}))، وس6/2 (تحليل 85 إلى عاملين مركبين).
+- الحلول أُعيد اشتقاقها مستقلاً. في سؤال 6/2، الصياغة المنشورة لا تفرض حلاً وحيداً لأن (a,b\in\mathbb R)؛ أُدرج مثال صحيح واحد مع توضيح عدم الوحدانية.
+- الرياضيات أصبحت 114 بطاقة مؤهلة (115 سجلاً)، والتطبيق 1188 مؤهلاً من 1208 سجلات. هذا لا يعني اكتمال أرشيف الرياضيات 2014–2026؛ نواصل مطابقة بقية الأدوار والسنوات.
+- المصادر: [مدرّسي — رياضيات 2025](https://lughati.space/ministerial/s6-scientific/math/year/2025)، [فصل الأعداد المركبة](https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1)، [فصل التكامل](https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4)، [فصل المعادلات التفاضلية](https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5).
