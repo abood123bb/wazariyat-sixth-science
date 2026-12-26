@@ -1048,12 +1048,12 @@
       "answerType": "حل رياضي مستقل، ويمكن التحقق منه بالاشتقاق — ليس جواباً رسمياً من الوزارة",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 5,
+        "questionCount": 3,
         "yearsPresent": 3,
         "yearRange": "2016–2024",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/d51f68c1",
-        "basis": "صفحة السؤال تعرض خمس ظهورات مفصلة ضمن 2016–2024؛ تم دمجها مع البطاقة الموجودة مسبقاً وعدم إنشاء نسخة ثانية."
+        "basis": "ثلاثة ظهورات ضمن 2016–2024 بعد استبعاد نسبة 2024 الدور الثاني التي لا تطابق ورقة ذلك الدور المنشورة."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -1083,28 +1083,12 @@
           "source": "https://wahid.ai/q/math/d51f68c1",
           "answerSource": "https://wahid.ai/q/math/d51f68c1",
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/d51f68c1",
-          "answerSource": "https://wahid.ai/q/math/d51f68c1",
-          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني — المحاولات",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/d51f68c1",
-          "answerSource": "https://wahid.ai/q/math/d51f68c1",
-          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق: خمسة ظهورات ضمن 2014–2026 (2016، 2021، وثلاث نسخ في 2024).",
+      "frequencyNote": "ثلاثة ظهورات مدرجة: 2016 الدور الثاني، 2021 الدور الثاني، و2024 التمهيدي. لا يُنسب إلى 2024 الدور الثاني لعدم مطابقته الورقة المنشورة.",
       "frequencyReviewNote": "تم استكمال قائمة الظهورات التفصيلية من صفحة السؤال، وأصبحت البطاقة مؤهلة للعرض دون إنشاء بطاقة مكررة.",
       "questionType": "short_answer",
-      "verificationNote": "تمت مراجعة تحليل مجموع المكعبين والاشتقاق العكسي؛ صفحة Wahid.AI توفر قائمة الظهورات التفصيلية. المصدر تعليمي ثانوي وليس جواباً رسمياً."
+      "verificationNote": "تمت مراجعة التحليل والتكامل بالاشتقاق العكسي. نسبة 2024 الدور الثاني في صفحة التجميع لا تطابق أسئلة الورقة المنشورة لذلك الدور؛ أُبقي ظهور التمهيدي بانتظار تدقيق ورقته."
     },
     {
       "id": "physics-photoelectric-quartz",
@@ -2069,11 +2053,11 @@
       "answerType": "حل منشور في Wahid.AI، ويمكن التحقق منه بالتكامل؛ ليس جواب PDF رسمي من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
+        "questionCount": 3,
         "yearRange": "2014–2024",
         "sourceName": "واحد Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/22f7a652",
-        "basis": "خمسة ظهورات مفصلة في صفحة السؤال."
+        "basis": "ثلاثة ظهورات مفصلة يمكن تثبيتها بعد استبعاد نسبتي 2024 الدور الأول والثاني اللتين لا تطابقان ورقتي هذين الدورين المنشورتين."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -2094,25 +2078,14 @@
         },
         {
           "year": 2024,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/22f7a652"
-        },
-        {
-          "year": 2024,
           "round": "الدور التمهيدي",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/22f7a652"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/math/22f7a652"
         }
       ],
-      "frequencyNote": "خمسة ظهورات محددة بالسنوات والأدوار في صفحة المصدر.",
-      "questionType": "short_answer"
+      "frequencyNote": "ثلاثة ظهورات مدرجة بعد مطابقة 2024: 2014 الدور الثالث، 2015 الدور الثاني، و2024 التمهيدي. لا تُنسب إلى 2024 الدور الأول أو الثاني.",
+      "questionType": "short_answer",
+      "verificationNote": "تمت مراجعة الحل بالتكامل. نسبتا 2024 الدور الأول والثاني في صفحة التجميع لا تطابقان محتوى الورقتين المنشورتين؛ أُبقي ظهور التمهيدي فقط بانتظار فحص ورقته منفردة."
     },
     {
       "id": "math-trig-integral-cos4x",
@@ -12186,12 +12159,12 @@
       "questionType": "problem",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 3,
-        "yearRange": "2014–2024",
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2014–2023",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/9f13c078",
-        "basis": "عدد الظهورات الموثقة ضمن 2014–2026 بعد استبعاد الظهورات قبل 2014 والنسخ الملغاة والأدبي/التجاري/المهني الواضح. المصدر الأصلي قد يعرض أعداداً تاريخية أكبر خارج هذا النطاق."
+        "basis": "ظهوران موثقان يمكن مطابقتهما؛ أزيلت ظهورات 2024 من هذه البطاقة لأنها لا تطابق أسئلة التكامل المنشورة في ورقتي 2024 الدور الأول والثاني."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -12213,33 +12186,11 @@
           "source": "https://wahid.ai/q/math/9f13c078",
           "answerSource": "https://wahid.ai/q/math/9f13c078",
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الأول",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/9f13c078",
-          "answerSource": "https://wahid.ai/q/math/9f13c078",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/9f13c078",
-          "answerSource": "https://wahid.ai/q/math/9f13c078",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2024,
-          "round": "الدور الثاني — المحاولات",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/9f13c078",
-          "answerSource": "https://wahid.ai/q/math/9f13c078",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026."
+      "frequencyNote": "ظهوران موثقان: 2014 الدور الأول للنازحين و2023 الدور الثالث. استُبعدت نسب 2024 غير المطابقة للورقتين المنشورتين.",
+      "frequencyReviewNote": "تمت مطابقة نصوص 2024 المنشورة؛ لا يظهر هذا التكامل في ورقة الدور الأول أو الثاني، لذلك لا تُحسب ظهورات 2024 المنقولة من صفحة التجميع.",
+      "verificationNote": "تم التحقق من الحل بالتعويض والتكامل. ظهورات 2024 في صفحة التجميع لا تطابق ورقتي 2024 المنشورتين لدى ملازمنا؛ أُبقيت الظهورات الأخرى فقط."
     },
     {
       "id": "wahid-physics-0288f6cb",
