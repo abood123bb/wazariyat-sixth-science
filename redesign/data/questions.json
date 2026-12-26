@@ -50586,45 +50586,6 @@
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
     },
     {
-      "id": "math-2025-r2-q6a-max-product-sum-75",
-      "subject": "math",
-      "chapter": "ch3",
-      "concept": "تطبيقات التفاضل — تعظيم حاصل ضرب عدد ومربع الآخر",
-      "question": "جد عددين موجبين مجموعهما \\(75\\)، بحيث يكون حاصل ضرب أحدهما في مربع الآخر أكبر ما يمكن.",
-      "answer": "لنفرض أن \\(x\\) العدد الذي لا نربّعه و\\(y\\) العدد الذي نربّعه. لدينا \\(x+y=75\\Rightarrow x=75-y\\).\\nنريد تعظيم \\(L=xy^2=(75-y)y^2=75y^2-y^3\\).\\n\\(L'=150y-3y^2=3y(50-y)\\)، فتكون النقطة الحرجة الداخلية \\(y=50\\)، ومنه \\(x=25\\).\\nإذن العددان \\(\\boxed{25\\text{ و }50}\\)، وأكبر حاصل ضرب \\(\\boxed{62500}\\).",
-      "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2025، الدور الثاني).",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2025",
-        "sourceName": "ورقة 2025 الدور الثاني + نموذج إجابة مركز الفحص",
-        "sourceUrl": "https://mlazemna.com/t252mt/",
-        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2025؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://mlazemna.com/t252mt/",
-      "questionSource": "https://mlazemna.com/t252mt/",
-      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/11/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-20-scaled.jpg",
-      "appearances": [
-        {
-          "year": 2025,
-          "round": "الدور الثاني",
-          "track": "العلمي",
-          "source": "https://mlazemna.com/t252mt/",
-          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/11/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-20-scaled.jpg",
-          "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2025، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً.",
-      "additionalAnswerSources": [
-        "https://mlazemna.com/wp-content/uploads/2025/11/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-21-scaled.jpg"
-      ]
-    },
-    {
       "id": "math-2025-r2-q6b-complex-quadratic-roots",
       "subject": "math",
       "chapter": "ch1",
