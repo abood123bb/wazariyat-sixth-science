@@ -1649,6 +1649,10 @@
     "math-2025-r3-q1b-rolle": "ch3",
     "math-2025-r3-q3b-quadratic-local-minimum": "ch3",
     "math-2025-r3-q4a-open-cylinder-min-area": "ch3",
-    "math-2025-r3-q5a-sliding-ladder": "ch3"
+    "math-2025-r3-q5a-sliding-ladder": "ch3",
+    "math-2025-r3-q1a-complex-quadratic": "ch1",
+    "math-2025-r3-q4c-upper-lower-sums": "ch4",
+    "math-2025-r3-q5b-demoivre-expression": "ch1",
+    "math-2025-r3-q6-6-parabola-directrix": "ch2"
   }
 }
