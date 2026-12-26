@@ -8510,12 +8510,12 @@
       "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
-        "yearRange": "2015–2022",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/3f2c1979",
-        "basis": "عدد الظهورات المفصلة داخل 2014–2026 بعد استبعاد السنوات الأقدم"
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2024",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "6 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -8551,9 +8551,17 @@
           "round": "الدور التمهيدي",
           "track": "العلمي",
           "source": "https://wahid.ai/q/math/3f2c1979"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة التمهيدي 2024؛ الحل تمت مراجعته مستقلاً."
         }
       ],
-      "frequencyNote": "استُبعدت الظهورات في 2011 و2012 و2013 لأنها خارج الفترة المطلوبة.",
+      "frequencyNote": "6 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem"
     },
     {
@@ -14309,12 +14317,12 @@
       "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 4,
-        "yearsPresent": 4,
-        "yearRange": "2014–2019",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/1672de67",
-        "basis": "احتُسبت الظهورات التفصيلية ضمن 2014–2026 فقط، واستُبعدت النسخ الأدبية/المتميّزين/التركماني والمسارات غير الداخلة في العلمي، وأزيل التكرار الحرفي للظهور."
+        "questionCount": 5,
+        "yearsPresent": 5,
+        "yearRange": "2014–2024",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "5 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -14352,9 +14360,17 @@
           "source": "https://wahid.ai/q/math/1672de67",
           "answerSource": "https://wahid.ai/q/math/1672de67",
           "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة التمهيدي 2024؛ الحل تمت مراجعته مستقلاً."
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 4 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "5 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مراجعة خواص القطوع المخروطية وحساب a وb وc؛ الحل مستقل التحقق وليس جواباً رسمياً."
     },
@@ -14367,12 +14383,12 @@
       "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
-        "yearRange": "2014–2023",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/b95771f3",
-        "basis": "احتُسبت الظهورات التفصيلية ضمن 2014–2026 فقط، واستُبعدت النسخ الأدبية/المتميّزين/التركماني والمسارات غير الداخلة في العلمي، وأزيل التكرار الحرفي للظهور."
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2014–2024",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "6 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -14418,9 +14434,17 @@
           "source": "https://wahid.ai/q/math/b95771f3",
           "answerSource": "https://wahid.ai/q/math/b95771f3",
           "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة التمهيدي 2024؛ الحل تمت مراجعته مستقلاً."
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "6 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مراجعة فصل المتغيرات والتكامل بالتعويض المباشر؛ الحل مستقل التحقق وليس جواباً رسمياً."
     },
@@ -14433,12 +14457,12 @@
       "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 5,
-        "yearsPresent": 5,
-        "yearRange": "2015–2023",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/5487c777",
-        "basis": "احتُسبت الظهورات التفصيلية ضمن 2014–2026 فقط، واستُبعدت النسخ الأدبية/المتميّزين/التركماني والمسارات غير الداخلة في العلمي، وأزيل التكرار الحرفي للظهور."
+        "questionCount": 6,
+        "yearsPresent": 6,
+        "yearRange": "2015–2024",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "6 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -14484,9 +14508,17 @@
           "source": "https://wahid.ai/q/math/5487c777",
           "answerSource": "https://wahid.ai/q/math/5487c777",
           "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة التمهيدي 2024؛ الحل تمت مراجعته مستقلاً."
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 5 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "6 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "proof",
       "verificationNote": "تمت مراجعة الاشتقاق والتعويض؛ الحل مستقل التحقق وليس جواباً رسمياً."
     },
@@ -49579,12 +49611,12 @@
       "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثالث).",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
         "yearRange": "2024",
-        "sourceName": "ورقة 2024 الدور الثالث + نموذج إجابة مركز الفحص",
-        "sourceUrl": "https://mlazemna.com/s243amt/",
-        "basis": "ظهور واحد موثق في نسخة الدور الثالث 2024؛ لا يُعرض كتكرار."
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "2 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -49599,9 +49631,17 @@
           "source": "https://mlazemna.com/s243amt/",
           "answerSource": "https://mlazemna.com/wp-content/uploads/2026/04/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%84%D8%AB-14-1-scaled.jpg",
           "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        },
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة التمهيدي 2024؛ الحل تمت مراجعته مستقلاً."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثالث 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
     },
@@ -52069,6 +52109,402 @@
       "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2024-prelim-q1a-complex-linear-system",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — حل معادلتين لإيجاد x وy الحقيقيين",
+      "question": "جد \\(x,y\\in\\mathbb R\\) إذا علمت أن \\(\\frac{1-i}{1+i}x+(1+3i)^2y=(1-i)(1+3i)\\).",
+      "answer": "نبسّط: \\(\\frac{1-i}{1+i}=-i\\)، و\\((1+3i)^2=-8+6i\\)، و\\((1-i)(1+3i)=4+2i\\). إذن \\(-ix+(-8+6i)y=4+2i\\). بمساواة الجزأين: \\(-8y=4\\Rightarrow y=-\\frac12\\)، و\\(-x+6y=2\\Rightarrow x=-5\\). الجواب \\(\\boxed{x=-5,\\ y=-\\frac12}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q1b-cube-volume-mvt",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة القيمة المتوسطة — تقريب حجم مكعب",
+      "question": "مكعب طول حرفه \\(9.95\\text{ cm}\\). جد حجمه بصورة تقريبية باستخدام نتيجة مبرهنة القيمة المتوسطة.",
+      "answer": "نأخذ \\(f(x)=x^3\\)، و\\(a=10\\)، و\\(h=-0.05\\). لدينا \\(f(10)=1000\\) و\\(f'(10)=300\\). بالتقريب الخطي: \\(f(9.95)\\approx1000+300(-0.05)=\\boxed{985\\text{ cm}^3}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q2b-perpendicular-line-plane-theorem",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — المستقيم العمودي على مستوى ضمن مستويين متعامدين",
+      "question": "إذا تعامد مستويان، فإن المستقيم المرسوم من نقطة في أحدهما عمودياً على المستوى الآخر يكون محتوى فيه. برهن ذلك.",
+      "answer": "ليكن المستويان \\((x)\\) و\\((y)\\) متعامدين، و\\(P\\) نقطة في \\((x)\\). ليكن \\(m\\) مستقيم تقاطعهما. نرسم من \\(P\\) في \\((x)\\) مستقيماً عمودياً على \\(m\\). وبما أن المستويين متعامدان، فإن هذا المستقيم عمودي على \\((y)\\). والعمود من نقطة معلومة على مستوى معلوم وحيد؛ لذا فهو المستقيم المرسوم من \\(P\\) عمودياً على \\((y)\\)، ومن ثم يقع في \\((x)\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q4a-de-moivre-cube-roots",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — الجذور التكعيبية باستعمال ديموافر",
+      "question": "إذا كان \\(\\omega\\) جذراً تكعيبياً غير حقيقي للوحدة، وكان \\(Z=\\frac{1+i\\omega+i\\omega^2}{1-i\\omega-i\\omega^2}\\)، فجد الجذور التكعيبية للعدد المركب \\(Z\\) باستخدام مبرهنة ديموافر.",
+      "answer": "من \\(1+\\omega+\\omega^2=0\\) نحصل على \\(\\omega+\\omega^2=-1\\)، ومنه \\(Z=\\frac{1-i}{1+i}=-i=\\operatorname{cis}(-\\frac\\pi2)\\). جذوره التكعيبية هي \\(\\operatorname{cis}(\\frac{-\\pi/2+2k\\pi}{3})\\)، حيث \\(k=0,1,2\\). إذن \\(\\boxed{\\frac{\\sqrt3}{2}-\\frac i2,\\ i,\\ -\\frac{\\sqrt3}{2}-\\frac i2}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q4b-rectangle-related-rates",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — معدلات تغير أبعاد مستطيل ثابت المساحة",
+      "question": "صفيحة مستطيلة من المعدن مساحتها \\(96\\text{ cm}^2\\)، يتمدد عرضها بمعدل \\(2\\text{ cm/s}\\) بحيث تبقى مساحتها ثابتة. جد معدل التغير في الطول عندما يكون طولها \\(12\\text{ cm}\\).",
+      "answer": "لتكن المساحة \\(lw=96\\). عند \\(l=12\\) يكون \\(w=8\\). بالتفاضل: \\(w\\frac{dl}{dt}+l\\frac{dw}{dt}=0\\). إذن \\(8\\frac{dl}{dt}+12(2)=0\\)، وبالتالي \\(\\boxed{\\frac{dl}{dt}=-3\\text{ cm/s}}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q4c-integral-parameter",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — إيجاد ثابت من مساواة تكاملين",
+      "question": "جد قيمة \\(a\\in\\mathbb R\\) إذا علمت أن \\(\\displaystyle\\int_0^a(x+\\frac12)\\,dx=2\\int_0^{\\pi/4}\\sec^2x\\,dx\\).",
+      "answer": "الطرف الأيمن \\(=2[\\tan x]_0^{\\pi/4}=2\\). والأيسر \\(=\\frac{a^2+a}{2}\\). إذن \\(a^2+a-4=0\\)، ومنه \\(\\boxed{a=\\frac{-1\\pm\\sqrt{17}}2}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q5a1-rational-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — تكامل دالة كسرية",
+      "question": "جد التكامل: \\(\\displaystyle\\int_1^3\\frac{2x^3-4x^2+9}{x^2}\\,dx\\).",
+      "answer": "نبسّط إلى \\(2x-4+9x^{-2}\\). إذن \\([x^2-4x-9/x]_1^3=(-6)-(-12)=\\boxed6\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q5a2-csc-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — تكامل cosecant تربيع",
+      "question": "جد التكامل: \\(\\displaystyle\\int\\csc^2x\\cos x\\,dx\\).",
+      "answer": "نضع \\(u=\\sin x\\)، فيكون \\(du=\\cos x\\,dx\\). إذن \\(\\int u^{-2}du=-u^{-1}+C=\\boxed{-\\csc x+C}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q5c-spatial-intersection-perp",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — تقاطع مستويين عموديين على مستوى ثالث",
+      "question": "المستويان \\((x)\\) و\\((y)\\) متعامدان، و\\(AB\\subset(x)\\)، والمستوى \\((z)\\) يحتوي المستقيمين المتقاطعين \\(BC\\) و\\(BD\\) العموديين على \\(AB\\)، ويقطع المستوى \\((y)\\) في المستقيم \\(CD\\). برهن أن \\(CD\\perp(x)\\).",
+      "answer": "بما أن المستقيمين المتقاطعين \\(BC\\) و\\(BD\\) في المستوى \\((z)\\) كلاهما عمودي على \\(AB\\)، إذن \\(AB\\perp(z)\\). ولأن \\(AB\\subset(x)\\)، ينتج \\((z)\\perp(x)\\). ومعطى أيضاً أن \\((y)\\perp(x)\\). إذن خط تقاطع المستويين \\((z)\\) و\\((y)\\)، وهو \\(CD\\)، عمودي على المستوى الثالث \\((x)\\). وبالتالي \\(\\boxed{CD\\perp(x)}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q6b-parabola-elements",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع المكافئ — إيجاد الرأس والبؤرة والمحور والدليل",
+      "question": "جد البؤرة والرأس ومعادلتي المحور والدليل للقطع المكافئ \\(y^2+4y+2x=0\\).",
+      "answer": "نكمل المربع: \\((y+2)^2=-2(x-2)\\). بالمقارنة مع \\((y-k)^2=4p(x-h)\\): الرأس \\((2,-2)\\)، و\\(p=-\\frac12\\). البؤرة \\((\\frac32,-2)\\)، والمحور \\(y=-2\\)، والدليل \\(x=\\frac52\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2024-prelim-q6c-cubic-max-inflection",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — إيجاد ثوابت من نهاية عظمى ونقطة انقلاب",
+      "question": "إذا كانت الدالة \\(f(x)=ax^3+3x^2+c\\) لها نهاية عظمى محلية تساوي \\(8\\)، ونقطة انقلاب عند \\(x=1\\)، فجد قيمتي \\(a,c\\).",
+      "answer": "\\(f''(x)=6ax+6\\)، ومن نقطة الانقلاب \\(x=1\\): \\(6a+6=0\\Rightarrow a=-1\\). إذن \\(f'(x)=-3x^2+6x\\)، والنهاية العظمى عند \\(x=2\\) لأن \\(f''(2)<0\\). ومن \\(f(2)=8\\): \\(-8+12+c=8\\Rightarrow c=4\\). الجواب \\(\\boxed{a=-1,\\ c=4}\\).",
+      "answerType": "حل مستقل مدقق من نص ورقة الوزارة؛ ليس من نموذج الإجابة الرسمي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "ورقة التمهيدي 2024 وحلولها",
+        "sourceUrl": "https://mlazemna.com/tm24mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2024؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm24mta6/",
+      "questionSource": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFXI14H95Nm6QLNvCzzSTJZmf_rZGHK821fM7OvRZfC49dNXZ2zEQ6p6A8qxOzsemx0hhdj3nj1W7vghlYiW_75AVNc2GY6rolD0KgbjMHdCSAFBCMZjI6E0kndRUvEdPjUOomFksQnNZwYRJTPubLKkLWFZGlMRBmLKqS3ktNTqna_5csusN-nq-xWv8/s16000-rw/IMG_20240213_125324_912.jpg",
+      "answerSource": "https://mlazemna.com/tm24mta6g/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm24mta6/",
+          "answerSource": "https://mlazemna.com/tm24mta6g/",
+          "sourceType": "صورة ورقة الامتحان + مراجعة الحل؛ لا يُنسب الحل إلى الوزارة دون تحقق مباشر."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2024؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة التمهيدي 2024، واشتقاق الحل والتحقق منه رياضياً."
     }
   ],
   "syllabusUpdate": {
