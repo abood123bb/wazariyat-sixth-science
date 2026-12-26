@@ -51218,6 +51218,41 @@
       "concept": "المعادلات التفاضلية — فصل المتغيرات",
       "question": "جد الحل العام للمعادلة التفاضلية: \\(x\\cos^2 y\\,dx+\\tan y\\,dy=0\\).",
       "answer": "نقسم المعادلة على \\(\\cos^2 y\\) (حيث تكون معرفة): \\(x\\,dx+\\tan y\\sec^2 y\\,dy=0\\).\\nنكامل الطرفين: \\(\\int x\\,dx+\\int\\tan y\\sec^2 y\\,dy= C\\).\\nفنحصل على \\(\\frac{x^2}{2}+\\frac{\\tan^2 y}{2}=C\\)، لأن مشتقة \\(\\tan y\\) هي \\(\\sec^2 y\\).\\nإذن الحل العام: \\(\\boxed{x^2+\\tan^2 y=C_1}\\)، حيث \\(C_1\\) ثابت حقيقي."
+    },
+    {
+      "id": "math-2025-r2-q5b-ellipse-through-hyperbola-foci",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — معادلة قطع ناقص يمر ببؤرتي قطع زائد",
+      "question": "جد معادلة القطع الناقص الذي مركزه نقطة الأصل، ويمر ببؤرتي القطع الزائد \\(9y^2-16x^2=144\\)، ويقطع من محور السينات جزءاً طوله \\(12\\) وحدة.",
+      "answer": "نحوّل معادلة القطع الزائد إلى الصورة القياسية: \\(\\frac{y^2}{16}-\\frac{x^2}{9}=1\\)، ومنه \\(c^2=16+9=25\\)، فتكون بؤرتاه \\((0,5)\\) و\\((0,-5)\\).\\nالقطع الناقص مركزه الأصل ويقطع من محور السينات قطعة طولها \\(12\\)، إذن نصف المحور على محور السينات \\(a=6\\). وبما أنه يمر ببؤرتي القطع الزائد، فإن النقطتين \\((0,\\pm5)\\) تنتميان إليه، فيكون نصف المحور الآخر \\(b=5\\).\\nإذن معادلة القطع الناقص: \\(\\boxed{\\frac{x^2}{36}+\\frac{y^2}{25}=1}\\).",
+      "answerType": "حل مستقل مُشتق ومراجع رياضياً؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "فهرس أسئلة مدرّسي 2025 الدور الثاني",
+        "sourceUrl": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "questionSource": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+      "answerSource": "",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثاني · Q5/B",
+          "track": "العلمي",
+          "source": "https://mudarsi.com/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص السؤال مع فهرس مدرّسي، ثم اشتقاق الحل من معادلة القطع الزائد وشرط طول الجزء المقطوع من محور السينات. الحل ليس من نموذج إجابة رسمي."
     }
   ],
   "syllabusUpdate": {
