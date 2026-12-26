@@ -9675,12 +9675,12 @@
       "answerType": "حل نموذجي من Wahid.AI؛ مصدر تعليمي ثانوي وليس جواب مركز الفحص الرسمي",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 3,
-        "yearsPresent": 3,
-        "yearRange": "2014–2021",
-        "sourceName": "واحد Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/296b7756",
-        "basis": "الظهورات الوزارية المفصلة داخل 2014–2026 فقط"
+        "questionCount": 4,
+        "yearsPresent": 4,
+        "yearRange": "2014–2025",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "4 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -9704,9 +9704,17 @@
           "round": "الدور الثاني",
           "track": "العلمي",
           "source": "https://wahid.ai/q/math/296b7756"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-3.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
         }
       ],
-      "frequencyNote": "استُبعدت الظهورات في 2000 و2007 و2008 و2013 لأنها خارج الفترة المطلوبة.",
+      "frequencyNote": "4 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem"
     },
     {
@@ -27342,9 +27350,9 @@
         "questionCount": 4,
         "yearsPresent": 4,
         "yearRange": "2016–2025",
-        "sourceName": "Wahid.AI",
-        "sourceUrl": "https://wahid.ai/q/math/a89d0923",
-        "basis": "الظهورات التفصيلية: 2016 الدور الأول، 2017 الدور الأول التطبيقي، 2022 التمهيدي الأحيائي، 2025 التمهيدي."
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "4 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -27385,7 +27393,7 @@
           "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق: 4 ظهورات بين 2016 و2025.",
+      "frequencyNote": "4 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "الحل راجعته بالتكامل والتعويض بالشرط الابتدائي. المصدر التعليمي ثانوي وليس جواباً رسمياً من الوزارة."
     },
@@ -49006,12 +49014,12 @@
       "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثاني).",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2024",
-        "sourceName": "ورقة 2024 الدور الثاني + نموذج إجابة مركز الفحص",
-        "sourceUrl": "https://mlazemna.com/s24mt/",
-        "basis": "ظهور واحد موثق في نسخة الدور الثاني 2024؛ لا يُعرض كتكرار."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "2 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -49026,9 +49034,17 @@
           "source": "https://mlazemna.com/s24mt/",
           "answerSource": "https://mlazemna.com/wp-content/uploads/2024/09/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%86%D9%8A-3-scaled.jpg",
           "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-10.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثاني 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من الخطوات حسابياً."
     },
@@ -49568,12 +49584,12 @@
       "answerType": "نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص (2024، الدور الثالث).",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2024",
-        "sourceName": "ورقة 2024 الدور الثالث + نموذج إجابة مركز الفحص",
-        "sourceUrl": "https://mlazemna.com/s243amt/",
-        "basis": "ظهور واحد موثق في نسخة الدور الثالث 2024؛ لا يُعرض كتكرار."
+        "questionCount": 2,
+        "yearsPresent": 2,
+        "yearRange": "2024–2025",
+        "sourceName": "مصادر فهارس وورقة الامتحان الوزاري",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "2 ظهور موثق حسب قائمة الظهورات."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -49588,9 +49604,17 @@
           "source": "https://mlazemna.com/s243amt/",
           "answerSource": "https://mlazemna.com/wp-content/uploads/2026/04/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1-%D8%AB%D8%A7%D9%84%D8%AB-15-1-scaled.jpg",
           "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
+        },
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-14.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "frequencyNote": "2 ظهور موثق؛ راجع قائمة السنوات والأدوار.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع صورة ورقة الرياضيات للدور الثالث 2024، ومراجعة الحل مع صورة الصفحة المقابلة من نموذج الإجابة المنشور على أنه صادر عن مركز الفحص، ثم التحقق من النتيجة حسابياً."
     },
@@ -51482,6 +51506,618 @@
       "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "طوبق نص الهوية مع فهرس 2024 الدور الثاني. بُسّط العامل الأول إلى i، والثاني إلى (√3∓i)/2، وهو cis(∓π/6)، فتكون قوته 12 مساوية للواحد."
+    },
+    {
+      "id": "math-2025-prelim-q1a-complex-identities",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — إثبات هويتين باستعمال i والجذر التكعيبي للوحدة",
+      "question": "أثبت كلاً مما يأتي: (1) \\((1-i)(1-i^2)(1-i^3)=4\\). (2) \\((3+4\\omega+3\\omega^2)^3=1\\)، حيث \\(\\omega\\) جذر تكعيبي غير حقيقي للوحدة.",
+      "answer": "1) بما أن \\(i^2=-1\\) و\\(i^3=-i\\)، فإن \\((1-i)(1-i^2)(1-i^3)=(1-i)(2)(1+i)=2(1-i^2)=4\\).\\n2) من خواص الجذور التكعيبية للوحدة: \\(1+\\omega+\\omega^2=0\\)، لذا \\(1+\\omega^2=-\\omega\\). ومنه \\(3+4\\omega+3\\omega^2=3(1+\\omega^2)+4\\omega=-3\\omega+4\\omega=\\omega\\). إذن \\((3+4\\omega+3\\omega^2)^3=\\omega^3=1\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-1.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-1.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q1b-mvt-radicals",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة القيمة المتوسطة — تقريب مجموع جذري 17",
+      "question": "جد بصورة تقريبية وباستخدام نتيجة مبرهنة القيمة المتوسطة: \\(\\sqrt{17}+\\sqrt[4]{17}\\).",
+      "answer": "نأخذ \\(f(x)=\\sqrt{x}+\\sqrt[4]{x}\\)، ونختار \\(a=16\\) و\\(h=1\\). عندئذٍ \\(f(16)=4+2=6\\).\\nومشتقة الدالة \\(f'(x)=\\frac1{2\\sqrt{x}}+\\frac1{4\\sqrt[4]{x^3}}\\)، لذلك \\(f'(16)=\\frac18+\\frac1{32}=\\frac5{32}\\).\\nبالتقريب الخطي الناتج من مبرهنة القيمة المتوسطة: \\(f(17)\\approx f(16)+f'(16)(1)=6+\\frac5{32}=\\boxed{6.15625}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-2.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-2.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q3a-intersecting-planes-perp-third",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — تقاطع مستويين عموديين على مستوى ثالث",
+      "question": "إذا كان كلٌّ من مستويين متقاطعين عمودياً على مستوى ثالث، فإن مستقيم تقاطعهما يكون عمودياً على المستوى الثالث. برهن ذلك.",
+      "answer": "ليكن المستويان \\((x)\\) و\\((y)\\) متقاطعين في المستقيم \\(AB\\)، وكل منهما عمودي على المستوى \\((z)\\). نأخذ نقطة \\(P\\) على \\(AB\\). بما أن \\((x)\\perp(z)\\)، فإن المستوى \\((x)\\) يحتوي من \\(P\\) مستقيماً عمودياً على \\((z)\\). وبما أن \\((y)\\perp(z)\\)، فإن \\((y)\\) يحتوي أيضاً من النقطة نفسها \\(P\\) المستقيم العمودي نفسه؛ لأن العمود المرسوم من نقطة معلومة على مستوى معلوم وحيد. إذن هذا المستقيم مشترك بين المستويين، فيكون هو مستقيم تقاطعهما \\(AB\\). لذلك \\(\\boxed{AB\\perp(z)}\\).",
+      "answerType": "برهان مستقل من قواعد تعامد المستقيم والمستوى؛ نص السؤال مطابق لورقة التمهيدي.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-5.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-5.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q3b1-sin-square-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — تكامل مربع الجيب",
+      "question": "جد التكامل: \\(\\displaystyle\\int\\sin^2(8x)\\,dx\\).",
+      "answer": "نستخدم الهوية \\(\\sin^2(8x)=\\frac{1-\\cos(16x)}2\\). إذن\\n\\(\\int\\sin^2(8x)dx=\\frac12\\int dx-\\frac12\\int\\cos(16x)dx\\)\\n\\(=\\boxed{\\frac{x}{2}-\\frac{\\sin(16x)}{32}+C}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q3b2-sec-integral-definite",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — التعويض بـ tan x",
+      "question": "احسب: \\(\\displaystyle\\int_{-\\pi/4}^{\\pi/4}\\frac{\\sec^2x}{2+\\tan x}\\,dx\\).",
+      "answer": "نضع \\(u=2+\\tan x\\)، فيكون \\(du=\\sec^2x\\,dx\\). وعند \\(x=-\\pi/4\\) يكون \\(u=1\\)، وعند \\(x=\\pi/4\\) يكون \\(u=3\\).\\nإذن التكامل \\(=\\int_1^3\\frac{1}{u}\\,du=[\\ln|u|]_1^3=\\boxed{\\ln3}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q3b3-cuberoot-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — تكامل الجذر التكعيبي لمربع مقدار",
+      "question": "جد التكامل: \\(\\displaystyle\\int\\sqrt[3]{x^2+10x+25}\\,dx\\).",
+      "answer": "نكتب \\(x^2+10x+25=(x+5)^2\\)، وبالتالي \\(\\sqrt[3]{(x+5)^2}=|x+5|^{2/3}\\). لذلك\\n\\(\\displaystyle\\int |x+5|^{2/3}dx=\\boxed{\\frac35(x+5)|x+5|^{2/3}+C}\\).\\nوعلى المجال \\(x>-5\\) يمكن كتابته بالصورة \\(\\frac35(x+5)^{5/3}+C\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-6.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q4a-mvt-find-n",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنة القيمة المتوسطة — إيجاد طول الفترة",
+      "question": "إذا كانت \\(f:[0,n]\\to\\mathbb R\\)، و\\(f(x)=x^2-2x\\)، وتحقق مبرهنة القيمة المتوسطة عند \\(c=5\\)، فجد قيمة \\(n\\).",
+      "answer": "لدينا \\(f'(x)=2x-2\\)، ومنه \\(f'(5)=8\\). وبحسب مبرهنة القيمة المتوسطة\\n\\(8=\\frac{f(n)-f(0)}{n-0}=\\frac{n^2-2n}{n}=n-2\\).\\nإذن \\(n=10\\) (ونرفض \\(n=0\\) لأنه لا يمثل فترة صالحة)، كما أن \\(5\\in(0,10)\\). فالجواب \\(\\boxed{n=10}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-7.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-7.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q4b-verify-exponential-ode",
+      "subject": "math",
+      "chapter": "ch5",
+      "concept": "المعادلات التفاضلية — التحقق من حل أسي",
+      "question": "بيّن أن \\(y=ae^{-x}\\) حل للمعادلة التفاضلية \\(y'+y=0\\)، حيث \\(a\\in\\mathbb R\\).",
+      "answer": "نشتق: \\(y'= -ae^{-x}\\). بالتعويض في الطرف الأيسر\\n\\(y'+y=-ae^{-x}+ae^{-x}=0\\)، وهو يساوي الطرف الأيمن. إذن \\(\\boxed{y=ae^{-x}}\\) حل للمعادلة لكل \\(a\\in\\mathbb R\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-8.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-8.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q4c-volume-rotation-y-axis",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — حجم جسم دوراني حول محور الصادات",
+      "question": "المنطقة المحددة بالمنحنى \\(x=\\frac1{\\sqrt y}\\) والمستقيمين \\(y=1\\) و\\(y=4\\) دارت حول محور الصادات. جد الحجم الناتج.",
+      "answer": "باستخدام طريقة الأقراص حول محور الصادات: \\(V=\\pi\\int_1^4x^2\\,dy\\). وبما أن \\(x=1/\\sqrt y\\)، فإن \\(x^2=1/y\\).\\nإذن \\(V=\\pi\\int_1^4\\frac1y\\,dy=\\pi[\\ln y]_1^4=\\boxed{\\pi\\ln4=2\\pi\\ln2}\\) وحدة مكعبة.",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-8.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-8.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q5a-max-isosceles-triangle-area",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — أكبر مساحة لمثلث متساوي الساقين",
+      "question": "جد أكبر مساحة لمثلث متساوي الساقين طول كل من ساقيه \\(8\\sqrt2\\text{ cm}\\).",
+      "answer": "لنفرض أن نصف القاعدة \\(x\\) والارتفاع \\(h\\). من فيثاغورس \\(x^2+h^2=(8\\sqrt2)^2=128\\). مساحة المثلث \\(A=xh\\).\\nوباستخدام \\(2xh\\le x^2+h^2\\)، نحصل على \\(A\\le64\\)، وتتحقق المساواة عندما \\(x=h=8\\).\\nإذن أكبر مساحة هي \\(\\boxed{64\\text{ cm}^2}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-9.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-9.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q5c-projected-triangle-area",
+      "subject": "math",
+      "chapter": "ch6",
+      "concept": "الهندسة الفضائية — مساحة الإسقاط العمودي لمثلث",
+      "question": "المثلث \\(ABC\\) متساوي الساقين حيث \\(AB=AC=13\\text{ cm}\\) و\\(BC=10\\text{ cm}\\)، والزاوية بين مستوى المثلث والمستوى \\((x)\\) تساوي \\(60^\\circ\\)، مع \\(BC\\subset(x)\\). جد مساحة مسقط المثلث \\(ABC\\) على المستوى \\((x)\\).",
+      "answer": "نسقط الارتفاع من \\(A\\) على \\(BC\\)، فينصف القاعدة إلى جزأين طول كل منهما 5 cm. من فيثاغورس يكون الارتفاع \\(h=\\sqrt{13^2-5^2}=12\\text{ cm}\\).\\nمساحة المثلث الأصلي \\(=\\frac12(10)(12)=60\\text{ cm}^2\\). ومساحة الإسقاط تساوي مساحة المثلث مضروبة في جيب تمام الزاوية بين المستويين: \\(60\\cos60^\\circ=\\boxed{30\\text{ cm}^2}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-11.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-11.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q6a1-parabola-focus",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطع المكافئ — إيجاد المعادلة من البؤرة",
+      "question": "أكمل الفراغ: معادلة القطع المكافئ الذي بؤرته \\(F(0,-5)\\) هي ______.",
+      "answer": "الصورة القياسية لقطع مكافئ رأسه الأصل ومحوره محور الصادات هي \\(x^2=4py\\)، وبؤرته \\((0,p)\\). بما أن \\(p=-5\\)، فإن \\(\\boxed{x^2=-20y}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q6a2-factor-complex-8plus-i",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — تحليل عدد مركب إلى عاملين",
+      "question": "أكمل الفراغ: حلّل العدد المركب \\(8+i\\) إلى عاملين على الصورة \\((2-i)(\\,\\cdots\\,)\\).",
+      "answer": "نبحث عن العامل الثاني ونضرب: \\((2-i)(3+2i)=6+4i-3i-2i^2=8+i\\). إذن التحليل هو \\(\\boxed{8+i=(2-i)(3+2i)}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q6a3-complex-conjugate-sum",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — مجموع العدد ومرافقه",
+      "question": "أكمل الفراغ: إذا كان \\(z=3-2i\\)، فإن \\(z+\\overline z\\) يساوي ______.",
+      "answer": "مرافق \\(z=3-2i\\) هو \\(\\overline z=3+2i\\). إذن \\(z+\\overline z=(3-2i)+(3+2i)=\\boxed6\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q6a4-convex-quadratic-coefficient",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التفاضل — شرط تحدب دالة تربيعية",
+      "question": "أكمل الفراغ: إذا كانت \\(f(x)=ax^2-6x+b\\) دالة محدبة، فإن قيمة \\(a\\) تحقق ______.",
+      "answer": "لدينا \\(f''(x)=2a\\). ولكي تكون الدالة محدبة بالمعنى المعتاد يلزم \\(f''(x)\\ge0\\)، ومنه \\(\\boxed{a\\ge0}\\). وإذا استُخدم تعريف التحدب الصارم فيكون \\(a>0\\).",
+      "answerType": "حل مستقل؛ أُثبتت ملاحظة اصطلاح التحدب لأن بعض المراجع تميز بين المحدبة والمحدبة تماماً.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q6a5-log-derivative",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "التفاضل — مشتقة دالة لوغارتمية مثلثية",
+      "question": "أكمل الفراغ: إذا كانت \\(y=\\ln(2-\\cos x)\\)، فإن \\(\\frac{dy}{dx}=\\) ______.",
+      "answer": "باستخدام قاعدة مشتقة اللوغارتم: \\(y'=\\frac{1}{2-\\cos x}\\cdot\\sin x\\). إذن \\(\\boxed{\\frac{dy}{dx}=\\frac{\\sin x}{2-\\cos x}}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-12.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
+    },
+    {
+      "id": "math-2025-prelim-q6b-antiderivative-and-definite-integral",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — الدالة الأصلية والتكامل المحدد",
+      "question": "أثبت أن \\(F(x)=\\sin x+x\\) دالة أصلية للدالة \\(f(x)=1+\\cos x\\) على \\([0,\\frac\\pi6]\\)، ثم احسب \\(\\displaystyle\\int_0^{\\pi/6}f(x)\\,dx\\).",
+      "answer": "الدالة \\(F\\) مستمرة على الفترة المغلقة وقابلة للاشتقاق داخلها، ومشتقتها \\(F'(x)=\\cos x+1=f(x)\\)، لذلك فهي دالة أصلية لـ\\(f\\).\\nوبحسب النظرية الأساسية للتكامل: \\(\\int_0^{\\pi/6}f(x)dx=[\\sin x+x]_0^{\\pi/6}=\\frac12+\\frac\\pi6=\\boxed{\\frac{3+\\pi}{6}}\\).",
+      "answerType": "حل المدرس المنشور بملازمنا، وليس جواباً رسمياً من الوزارة.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "ورقة التمهيدي 2025 وحلول المدرس المنشورة",
+        "sourceUrl": "https://mlazemna.com/tm25mta6/",
+        "basis": "ظهور واحد موثق في التمهيدي 2025؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://mlazemna.com/tm25mta6/",
+      "questionSource": "https://mlazemna.com/tm25mta6/",
+      "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-13.jpg",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور التمهيدي",
+          "track": "العلمي",
+          "source": "https://mlazemna.com/tm25mta6/",
+          "answerSource": "https://mlazemna.com/wp-content/uploads/2025/06/%D8%A7%D8%AC%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-13.jpg",
+          "sourceType": "ورقة التمهيدي + حل المدرس المنشور؛ ليس جواباً رسمياً من الوزارة."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في التمهيدي 2025؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة التمهيدي 2025، ومراجعة الحل حسابياً. الحل المنشور من مدرس وليس جواباً رسمياً من الوزارة."
     }
   ],
   "syllabusUpdate": {
