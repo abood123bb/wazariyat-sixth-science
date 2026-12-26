@@ -10333,7 +10333,7 @@
           "sourceType": "ورقة السؤال + نموذج الإجابة المنشور على أنه صادر عن وزارة التربية — مركز الفحص"
         }
       ],
-      "frequencyNote": "ظهوران موثقان لنص السؤال نفسه: 2024 الدور الثالث و2025 الدور الثالث.",
+      "frequencyNote": "ظهور موثق في 2024 الدور الثالث و2025 الدور الثالث؛ سؤال مكرر مرتين ضمن الفترة.",
       "questionType": "problem",
       "verificationNote": " أضيف ظهور 2024 الدور الثالث بعد مطابقته مع ورقة السؤال ونموذج الإجابة المنشور."
     },
@@ -50887,6 +50887,138 @@
       "concept": "تطبيقات التفاضل — معدل انزلاق سلم على حائط",
       "question": "سلم يستند طرفه الأسفل على أرض أفقية وطرفه الأعلى على حائط رأسي. إذا انزلق الطرف الأسفل مبتعداً عن الحائط بمعدل \\(2\\,\\mathrm{m/s}\\)، جد معدل انزلاق الطرف العلوي عندما تكون الزاوية بين السلم والأرض \\(\\frac{\\pi}{4}\\).",
       "answer": "لنفرض أن \\(x\\) بُعد أسفل السلم عن الحائط و\\(y\\) ارتفاع أعلاه، وطول السلم ثابت. إذن \\(x^2+y^2=L^2\\).\\nبالتفاضل بالنسبة إلى الزمن: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\)، ومنه \\(\\frac{dy}{dt}=-\\frac{x}{y}\\frac{dx}{dt}\\).\\nوبما أن \\(\\tan\\theta=x/y\\)، وعند \\(\\theta=\\pi/4\\) تكون \\(x/y=1\\). ومع \\(dx/dt=2\\): \\(\\frac{dy}{dt}=-1\\times2=-2\\,\\mathrm{m/s}\\).\\nإذن الطرف العلوي ينزلق إلى الأسفل بمعدل \\(\\boxed{2\\,\\mathrm{m/s}}\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس مدرّسي لنسخة 2025 الدور الثالث. الحل أُعيد اشتقاقه والتحقق منه مستقلاً؛ لا يُنسب إلى نموذج مركز الفحص الرسمي.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q1a-complex-quadratic",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — حل معادلة تربيعية في C",
+      "question": "حل المعادلة في مجموعة الأعداد المركبة: \\(z^2+3zi=-4\\).",
+      "answer": "ننقل الحدود إلى طرف واحد: \\(z^2+3iz+4=0\\).\\nباستخدام القانون العام: \\(z=\\frac{-3i\\pm\\sqrt{(3i)^2-4(1)(4)}}{2}=\\frac{-3i\\pm\\sqrt{-25}}2\\).\\nوبما أن \\(\\sqrt{-25}=5i\\)، نحصل على \\(z=\\frac{-3i+5i}{2}=i\\)، أو \\(z=\\frac{-3i-5i}{2}=-4i\\).\\nإذن \\(\\boxed{z=i\\ أو\\ z=-4i}\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس مدرّسي لنسخة 2025 الدور الثالث. الحل أُعيد اشتقاقه والتحقق منه مستقلاً؛ لا يُنسب إلى نموذج مركز الفحص الرسمي.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q4c-upper-lower-sums",
+      "chapter": "ch4",
+      "concept": "التكامل — المجاميع العليا والسفلى",
+      "question": "جد \\(U(\\sigma,f)\\) و\\(L(\\sigma,f)\\) للدالة \\(f(x)=4x-x^2\\)، حيث \\(f:[0,4]\\to\\mathbb R\\)، و\\(\\sigma=(0,1,2,3,4)\\).",
+      "answer": "نحسب قيم الدالة عند نقاط التقسيم: \\(f(0)=0\\)، \\(f(1)=3\\)، \\(f(2)=4\\)، \\(f(3)=3\\)، \\(f(4)=0\\).\\nالدالة متزايدة على \\([0,2]\\) ومتناقصة على \\([2,4]\\). وبما أن طول كل فترة جزئية يساوي 1:\\nالمجاميع العليا: \\(U=3+4+4+3=\\boxed{14}\\).\\nالمجاميع السفلى: \\(L=0+3+3+0=\\boxed{6}\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس مدرّسي لنسخة 2025 الدور الثالث. الحل أُعيد اشتقاقه والتحقق منه مستقلاً؛ لا يُنسب إلى نموذج مركز الفحص الرسمي.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q5b-demoivre-expression",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — مبرهنة ديموافر",
+      "question": "باستخدام مبرهنة ديموافر أو تعميمها، جد بأبسط صورة: \\([\\omega^2+\\omega+\\sqrt{-3}\\,\\omega^3]^{-3}\\)، حيث \\(\\omega\\) جذر تكعيبي غير حقيقي للوحدة.",
+      "answer": "نعلم أن \\(\\omega^3=1\\) و\\(1+\\omega+\\omega^2=0\\)، لذلك \\(\\omega^2+\\omega=-1\\).\\nفيكون المقدار داخل القوس \\(-1+\\sqrt{-3}\\). وباعتبار \\(\\sqrt{-3}=i\\sqrt3\\) أو \\(-i\\sqrt3\\)، فإن المقدار له طول \\(2\\) وزاوية مقدارها \\(\\pm\\frac{2\\pi}{3}\\).\\nإذن \\((-1\\pm i\\sqrt3)^{-3}=2^{-3}\\,\\text{cis}(\\mp2\\pi)=\\boxed{\\frac18}\\)."
+    },
+    {
+      "subject": "math",
+      "verified": true,
+      "frequencyEligible": true,
+      "matchType": "verbatim",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+      "answerType": "حل مستقل مدقق رياضياً، وليس جواباً رسمياً من مركز الفحص.",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2025",
+        "sourceName": "مدرّسي / لغتي",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+        "basis": "ظهور واحد موثق في نسخة 2025 الدور الثالث."
+      },
+      "frequencyNote": "ظهور واحد موثق؛ لا يُصنّف كسؤال متكرر.",
+      "verificationNote": "نص السؤال مثبت في فهرس مدرّسي لنسخة 2025 الدور الثالث. الحل أُعيد اشتقاقه والتحقق منه مستقلاً؛ لا يُنسب إلى نموذج مركز الفحص الرسمي.",
+      "appearances": [
+        {
+          "year": 2025,
+          "round": "الدور الثالث",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2025",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق وليس جواباً رسمياً."
+        }
+      ],
+      "id": "math-2025-r3-q6-6-parabola-directrix",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — معادلة القطع المكافئ من الدليل",
+      "question": "جد معادلة القطع المكافئ الذي رأسه نقطة الأصل، ودليله يمر بالنقطة \\((-1,2)\\) ويوازي محور السينات.",
+      "answer": "بما أن الدليل يوازي محور السينات ويمر بالنقطة \\((-1,2)\\)، فمعادلته \\(y=2\\). ورأس القطع عند الأصل؛ لذا يكون محوره محور الصادات وبؤرته على المحور نفسه.\\nالصيغة القياسية \\(x^2=4py\\)، ودليلها \\(y=-p\\). من \\(-p=2\\) نحصل على \\(p=-2\\).\\nإذن المعادلة \\(\\boxed{x^2=-8y}\\)."
     }
   ],
   "syllabusUpdate": {
