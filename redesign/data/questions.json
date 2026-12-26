@@ -14371,12 +14371,12 @@
       "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 8,
+        "questionCount": 7,
         "yearsPresent": 6,
         "yearRange": "2014–2024",
         "sourceName": "Wahid.AI + مدرّسي",
         "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
-        "basis": "8 ظهورات موثقة عبر 6 سنوات؛ يتضمن ظهورين للدورين الأول والثاني التطبيقي وظهوراً للدور الثاني الأحيائي 2023."
+        "basis": "تم استبعاد ظهور 2023 الدور الثاني الأحيائي لأن نصه يخص معادلة تفاضلية مختلفة؛ بقيت الظهورات المطابقة فقط."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -14438,17 +14438,9 @@
           "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
           "answerSource": "https://wahid.ai/q/math/b95771f3",
           "sourceType": "مدرّسي — فهرس 2023 يؤكد تكرار الفرع؛ الحل من Wahid.AI ومراجع مستقلاً."
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س3/ب",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5",
-          "answerSource": "https://wahid.ai/q/math/b95771f3",
-          "sourceType": "مدرّسي — فهرس 2023 يثبت تكرار الفرع؛ الحل من Wahid.AI ومراجع مستقلاً."
         }
       ],
-      "frequencyNote": "8 ظهورات موثقة عبر 6 سنوات؛ يتضمن ظهورات 2023 للأحيائي والتطبيقي.",
+      "frequencyNote": "7 ظهورات موثقة بعد استبعاد الفرع غير المطابق.",
       "questionType": "problem",
       "verificationNote": "تمت مراجعة فصل المتغيرات والتكامل بالتعويض المباشر؛ الحل مستقل التحقق وليس جواباً رسمياً.",
       "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-5"
@@ -53699,181 +53691,6 @@
       "verificationNote": "الكتابة ln(1/x)^3 لا تحسم هل الأس 3 داخل اللوغاريتم أم على قيمة اللوغاريتم؛ التفسيرين يعطيان مشتقتين مختلفتين."
     },
     {
-      "id": "math-2023-r2-bio-q1a-complex-conjugates",
-      "subject": "math",
-      "chapter": "ch1",
-      "concept": "الأعداد المركبة — إيجاد عددين حقيقيين من شرط الترافق",
-      "question": "إذا كان \\(\\frac{3+i}{2-i}\\) و\\(\\frac{x+yi}{3+4i}\\) عددين مترافقين، جد \\(x,y\\in\\mathbb R\\).",
-      "answer": "نحسب \\(\\frac{3+i}{2-i}=\\frac{(3+i)(2+i)}5=1+i\\). إذن العدد الآخر هو مرافقه \\(1-i\\)، وبالتالي \\(\\frac{x+yi}{3+4i}=1-i\\). نضرب: \\(x+yi=(3+4i)(1-i)=7+i\\). إذن \\(\\boxed{x=7,\\ y=1}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س1/أ",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q1b-mvt-fifth-root",
-      "subject": "math",
-      "chapter": "ch3",
-      "concept": "مبرهنة القيمة المتوسطة — تقريب الجذر الخامس",
-      "question": "باستخدام نتيجة مبرهنة القيمة المتوسطة، جد القيمة التقريبية للعدد \\(\\sqrt[5]{\\frac1{33}}\\).",
-      "answer": "نأخذ \\(f(x)=x^{1/5}\\)، ونقرب حول \\(a=\\frac1{32}\\)، حيث \\(f(a)=\\frac12\\)، و\\(h=\\frac1{33}-\\frac1{32}=-\\frac1{1056}\\). مشتقة الدالة \\(f'(x)=\\frac15x^{-4/5}\\)، ومنه \\(f'(1/32)=\\frac{16}{5}\\). بالتقريب: \\(f(a+h)\\approx\\frac12-\\frac1{330}=\\boxed{\\frac{82}{165}\\approx0.49697}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س1/ب",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q2b1-log-cos-integral",
-      "subject": "math",
-      "chapter": "ch4",
-      "concept": "التكامل غير المحدد — تعويض اللوغارتم الطبيعي",
-      "question": "جد التكامل: \\(\\displaystyle\\int\\frac{\\cos(\\ln x)}x\\,dx\\).",
-      "answer": "نضع \\(u=\\ln x\\)، فيكون \\(du=\\frac1x dx\\). إذن \\(\\int\\cos u\\,du=\\boxed{\\sin(\\ln x)+C}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س2/ب/1",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q2b3-sin-integral-definite",
-      "subject": "math",
-      "chapter": "ch4",
-      "concept": "التكامل المحدد — حاصل ضرب دوال مثلثية",
-      "question": "احسب: \\(\\displaystyle\\int_0^{\\pi/6}\\sin2x\\,\\sin^2x\\,dx\\).",
-      "answer": "نستخدم \\(\\sin2x=2\\sin x\\cos x\\)، فيصبح التكامل \\(2\\int_0^{\\pi/6}\\sin^3x\\cos x\\,dx\\). نضع \\(u=\\sin x\\)، فنحصل على \\(2[\\frac{u^4}{4}]_0^{1/2}=\\boxed{\\frac1{32}}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س2/ب/3",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q3a-shadow-rate",
-      "subject": "math",
-      "chapter": "ch3",
-      "concept": "تطبيقات التفاضل — معدل تغير طول ظل رجل",
-      "question": "عمود طوله \\(7.2\\text{ m}\\) في نهايته مصباح، يتحرك رجل طوله \\(1.8\\text{ m}\\) مبتعداً عن العمود بسرعة \\(30\\text{ m/min}\\). جد معدل تغير طول ظل الرجل.",
-      "answer": "لنفرض بعد الرجل عن العمود \\(x\\)، وطول ظله \\(y\\). من تشابه المثلثات: \\(\\frac{7.2}{x+y}=\\frac{1.8}{y}\\)، ومنه \\(7.2y=1.8x+1.8y\\Rightarrow y=\\frac{x}{3}\\). بالتفاضل \\(\\frac{dy}{dt}=\\frac13\\frac{dx}{dt}=\\boxed{10\\text{ m/min}}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س3/أ",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
       "id": "math-2023-r2-bio-q3b-separable-trig-ode",
       "subject": "math",
       "chapter": "ch5",
@@ -53883,12 +53700,12 @@
       "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
       "matchType": "verbatim",
       "reportedStats": {
-        "questionCount": 1,
+        "questionCount": 2,
         "yearsPresent": 1,
         "yearRange": "2023",
         "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
         "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
+        "basis": "ظهوران موثقان في 2023: الدور الثاني الأحيائي والدور الثالث التطبيقي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -53902,44 +53719,16 @@
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q4a-de-moivre-negative-power",
-      "subject": "math",
-      "chapter": "ch1",
-      "concept": "الأعداد المركبة — ديموافر وقوة سالبة",
-      "question": "احسب باستخدام مبرهنة ديموافر: \\((1-\\sqrt3\\,i)^{-4}\\).",
-      "answer": "نكتب \\(1-\\sqrt3i=2\\operatorname{cis}(-\\frac\\pi3)\\). إذن \\((1-\\sqrt3i)^{-4}=2^{-4}\\operatorname{cis}(\\frac{4\\pi}{3})\\). وبالتالي \\(\\boxed{-\\frac1{32}-\\frac{\\sqrt3}{32}i}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
+        },
         {
           "year": 2023,
-          "round": "الدور الثاني — أحيائي · س4/أ",
+          "round": "الدور الثالث — التطبيقي · س5/أ",
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
+          "sourceType": "مدرّسي — نص السؤال مطابق؛ نفس المعادلة ظهرت في 2023 الدور الثاني الأحيائي والدور الثالث التطبيقي."
         }
       ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
+      "frequencyNote": "ظهوران موثقان في 2023: الدور الثاني الأحيائي، والدور الثالث التطبيقي.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
     },
@@ -53969,181 +53758,6 @@
         {
           "year": 2023,
           "round": "الدور الثاني — أحيائي · س4/ب",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q4c-cubic-tangent-inflection",
-      "subject": "math",
-      "chapter": "ch3",
-      "concept": "تطبيقات التفاضل — تماس منحنيين عند نقطة انقلاب",
-      "question": "إذا كانت \\(f(x)=ax^3+bx^2+cx\\) و\\(g(x)=1-12x\\)، وكان المنحنيان متماسين عند نقطة الانقلاب للدالة \\(f\\) وهي \\((1,-11)\\)، جد \\(a,b,c\\in\\mathbb R\\).",
-      "answer": "من نقطة الانقلاب: \\(f(1)=-11\\) و\\(f''(1)=0\\). ومن التماس: \\(f'(1)=g'(1)=-12\\). نحصل على \\(6a+2b=0\\Rightarrow b=-3a\\)، و\\(3a+2b+c=-12\\)، و\\(a+b+c=-11\\). بحل النظام: \\(\\boxed{a=1,\\ b=-3,\\ c=-9}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س4/ج",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q5b-hyperbola-ellipse-vertices",
-      "subject": "math",
-      "chapter": "ch2",
-      "concept": "القطع الزائد — إيجاد المعادلة من رأسي قطع ناقص ونسبة المحور",
-      "question": "جد معادلة القطع الزائد الذي مركزه نقطة الأصل وبؤرتاه رأسا القطع الناقص \\(x^2+9y^2=36\\)، والنسبة بين طول محوره الحقيقي والبعد بين بؤرتيه تساوي \\(\\frac12\\).",
-      "answer": "نكتب القطع الناقص \\(\\frac{x^2}{36}+\\frac{y^2}{4}=1\\)، فرأسا محوره الأكبر \\((\\pm6,0)\\)، وهما بؤرتا القطع الزائد؛ إذن \\(c=6\\). ومن \\(\\frac{2a}{2c}=\\frac12\\) نحصل على \\(a=3\\). ثم \\(b^2=c^2-a^2=36-9=27\\). المعادلة \\(\\boxed{\\frac{x^2}{9}-\\frac{y^2}{27}=1}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س5/ب",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q5c-integral-inflection-value",
-      "subject": "math",
-      "chapter": "ch4",
-      "concept": "التكامل المحدد — استخدام نقطة الانقلاب في تكامل المشتقة",
-      "question": "إذا كان \\(f(x)=(x-3)^3+1\\)، وكانت نقطة الانقلاب \\((a,b)\\)، جد قيمة \\(\\displaystyle\\int_0^b f'(x)dx-\\int_0^a f'(x)dx\\).",
-      "answer": "نقطة الانقلاب هي \\((a,b)=(3,1)\\). إذن التعبير يساوي \\([f(x)]_0^1-[f(x)]_0^3=f(1)-f(3)\\). وبما أن \\(f(1)=-7\\) و\\(f(3)=1\\)، فالنتيجة \\(\\boxed{-8}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س5/ج",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q6b-log-derivative",
-      "subject": "math",
-      "chapter": "ch3",
-      "concept": "التفاضل — مشتقة قوة اللوغارتم الطبيعي",
-      "question": "جد \\(\\frac{dy}{dx}\\) إذا كان \\(y=[\\ln(\\frac1x)]^3\\).",
-      "answer": "باستخدام قاعدة السلسلة: \\(y'=3[\\ln(1/x)]^2\\cdot(-1/x)\\). إذن \\(\\boxed{y'=-\\frac{3[\\ln(1/x)]^2}{x}}\\).",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س6/ب/1",
-          "track": "العلمي",
-          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
-        }
-      ],
-      "frequencyNote": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُسمّى متكرراً.",
-      "questionType": "problem",
-      "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2023 للدور الثاني الأحيائي، واشتقاق الحل والتحقق منه رياضياً."
-    },
-    {
-      "id": "math-2023-r2-bio-q6c-cos2x-area",
-      "subject": "math",
-      "chapter": "ch4",
-      "concept": "التكامل — مساحة المنطقة بين cos 2x ومحور السينات",
-      "question": "جد المساحة المحددة بالمنحنى \\(y=\\cos^2x-\\sin^2x\\) ومحور السينات على الفترة \\([0,\\frac\\pi2]\\).",
-      "answer": "نستخدم \\(\\cos^2x-\\sin^2x=\\cos2x\\)، ويقطع المحور عند \\(x=\\frac\\pi4\\). المساحة \\(=\\int_0^{\\pi/4}\\cos2x\\,dx-\\int_{\\pi/4}^{\\pi/2}\\cos2x\\,dx=\\frac12-(-\\frac12)=\\boxed1\\) وحدة مربعة.",
-      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ نص السؤال مطابق لفهرس مدرّسي، وليس جواباً رسمياً من مركز الفحص.",
-      "matchType": "verbatim",
-      "reportedStats": {
-        "questionCount": 1,
-        "yearsPresent": 1,
-        "yearRange": "2023",
-        "sourceName": "مدرّسي — فهرس رياضيات 2023، الدور الثاني الأحيائي",
-        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-        "basis": "ظهور واحد موثق في الدور الثاني الأحيائي 2023؛ لا يُعرض كتكرار."
-      },
-      "frequencyEligible": true,
-      "verified": true,
-      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
-      "answerSource": "",
-      "appearances": [
-        {
-          "year": 2023,
-          "round": "الدور الثاني — أحيائي · س6/ج",
           "track": "العلمي",
           "source": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
           "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع وليس جواباً رسمياً."
