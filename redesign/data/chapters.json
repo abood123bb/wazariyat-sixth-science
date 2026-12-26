@@ -1692,6 +1692,18 @@
     "math-2023-r2-bio-q5c-inflection-derivative-integral": "ch4",
     "math-2023-r2-bio-q6a-complex-square-roots": "ch1",
     "math-2023-r2-bio-q6c-area-cos2x": "ch4",
-    "math-2023-r2-bio-q6b1-log-derivative-ambiguous": "ch3"
+    "math-2023-r2-bio-q6b1-log-derivative-ambiguous": "ch3",
+    "math-2023-r3-bio-q1a-complex-ratio-proof": "ch1",
+    "math-2023-r3-bio-q4a-complex-square-xy": "ch1",
+    "math-2023-r3-bio-q5c-demoivre-sixth-power": "ch1",
+    "math-2023-r3-bio-q4b-hyperbola-focus-parabola": "ch2",
+    "math-2023-r3-bio-q6c-cone-radius-mvt": "ch3",
+    "math-2023-r3-bio-q2a-area-sin4x": "ch4",
+    "math-2023-r3-bio-q6b1-integral-substitution": "ch4",
+    "math-2023-r3-bio-q6b2-integral-cot-cube": "ch4",
+    "math-2023-r3-bio-q6b3-integral-exp-ln": "ch4",
+    "math-2023-r3-applied-q1a-complex-reciprocal-difference": "ch1",
+    "math-2023-r3-applied-q2b-complex-quadratic": "ch1",
+    "math-2023-r3-applied-q3c-cubic-area": "ch4"
   }
 }
