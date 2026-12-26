@@ -1653,6 +1653,12 @@
     "math-2025-r3-q1a-complex-quadratic": "ch1",
     "math-2025-r3-q4c-upper-lower-sums": "ch4",
     "math-2025-r3-q5b-demoivre-expression": "ch1",
-    "math-2025-r3-q6-6-parabola-directrix": "ch2"
+    "math-2025-r3-q6-6-parabola-directrix": "ch2",
+    "math-2024-r2-q4a-ellipse-from-parabola-focus-circle": "ch2",
+    "math-2024-r2-q4b2-integral-exponential-log": "ch4",
+    "math-2024-r2-q4c-max-isosceles-triangle-circle": "ch3",
+    "math-2024-r2-q5a-motion-distance-acceleration": "ch4",
+    "math-2024-r2-q5b-rolle-trig-function": "ch3",
+    "math-2024-r2-q5c-complex-unity-identity": "ch1"
   }
 }
