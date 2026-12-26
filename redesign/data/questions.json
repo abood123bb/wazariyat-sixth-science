@@ -12154,12 +12154,12 @@
       "questionType": "problem",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2014–2023",
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2014",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/9f13c078",
-        "basis": "ظهوران موثقان يمكن مطابقتهما؛ أزيلت ظهورات 2024 من هذه البطاقة لأنها لا تطابق أسئلة التكامل المنشورة في ورقتي 2024 الدور الأول والثاني."
+        "basis": "ظهور علمي واحد موثق؛ أزيل ظهور 2023 الدور الثالث لأنه يعود إلى السادس الأدبي وليس العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -12173,17 +12173,9 @@
           "source": "https://wahid.ai/q/math/9f13c078",
           "answerSource": "https://wahid.ai/q/math/9f13c078",
           "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/9f13c078",
-          "answerSource": "https://wahid.ai/q/math/9f13c078",
-          "sourceType": "Wahid.AI — سؤال متكرر مع سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "ظهوران موثقان: 2014 الدور الأول للنازحين و2023 الدور الثالث. استُبعدت نسب 2024 غير المطابقة للورقتين المنشورتين.",
+      "frequencyNote": "ظهور علمي واحد موثق؛ لا يُسمّى سؤالاً متكرراً.",
       "frequencyReviewNote": "تمت مطابقة نصوص 2024 المنشورة؛ لا يظهر هذا التكامل في ورقة الدور الأول أو الثاني، لذلك لا تُحسب ظهورات 2024 المنقولة من صفحة التجميع.",
       "verificationNote": "تم التحقق من الحل بالتعويض والتكامل. ظهورات 2024 في صفحة التجميع لا تطابق ورقتي 2024 المنشورتين لدى ملازمنا؛ أُبقيت الظهورات الأخرى فقط."
     },
@@ -14528,12 +14520,12 @@
       "answerType": "حل تعليمي من Wahid.AI تمت مراجعته جبرياً؛ ليس جواباً رسمياً من الوزارة.",
       "matchType": "near-verbatim",
       "reportedStats": {
-        "questionCount": 2,
-        "yearsPresent": 2,
-        "yearRange": "2017–2023",
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2017",
         "sourceName": "Wahid.AI",
         "sourceUrl": "https://wahid.ai/q/math/b5d5324b",
-        "basis": "احتُسبت الظهورات التفصيلية ضمن 2014–2026 فقط، واستُبعدت النسخ الأدبية/المتميّزين/التركماني والمسارات غير الداخلة في العلمي، وأزيل التكرار الحرفي للظهور."
+        "basis": "ظهور علمي واحد موثق؛ أزيل ظهور 2023 الدور الثالث لأنه يعود إلى السادس الأدبي وليس العلمي."
       },
       "frequencyEligible": true,
       "verified": true,
@@ -14547,17 +14539,9 @@
           "source": "https://wahid.ai/q/math/b5d5324b",
           "answerSource": "https://wahid.ai/q/math/b5d5324b",
           "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
-        },
-        {
-          "year": 2023,
-          "round": "الدور الثالث",
-          "track": "العلمي",
-          "source": "https://wahid.ai/q/math/b5d5324b",
-          "answerSource": "https://wahid.ai/q/math/b5d5324b",
-          "sourceType": "Wahid.AI — سؤال متكرر مع قائمة سنوات وأدوار الظهور"
         }
       ],
-      "frequencyNote": "تكرار موثق بصيغ متقاربة: 2 ظهورات ضمن 2014–2026.",
+      "frequencyNote": "ظهور علمي واحد موثق؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مراجعة قاعدة الضرب والتعويض الحسابي؛ الحل مستقل التحقق وليس جواباً رسمياً."
     },
@@ -27294,7 +27278,7 @@
       },
       "frequencyEligible": true,
       "verified": true,
-      "questionSource": "https://wahid.ai/q/math/8ee2eada",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
       "answerSource": "https://wahid.ai/q/math/8ee2eada",
       "appearances": [
         {
@@ -27307,16 +27291,17 @@
         },
         {
           "year": 2023,
-          "round": "الدور الثالث",
+          "round": "الدور الثالث — التطبيقي · س3/ب",
           "track": "العلمي",
-          "source": "https://wahid.ai/q/math/8ee2eada",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
           "answerSource": "https://wahid.ai/q/math/8ee2eada",
-          "sourceType": "Wahid.AI — صفحة السؤال تعرض سنة ودور الظهور"
+          "sourceType": "مدرّسي — نص السؤال مطابق؛ البطاقة الأصلية محفوظة مع ظهور 2020 التمهيدي."
         }
       ],
       "frequencyNote": "تكرار موثق: 2 ظهورات ضمن 2014–2026.",
       "questionType": "problem",
-      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة."
+      "verificationNote": "راجعت خطوات الحل جبرياً/بالتعويض أو الاشتقاق؛ المصدر تعليمي ثانوي وليس جواباً رسمياً من الوزارة.",
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1"
     },
     {
       "id": "wahid-math-a89d0923",
@@ -54250,6 +54235,414 @@
       "frequencyNote": "ظهور واحد موثق في نسخة ورقة ملازمنا للدور الثاني التطبيقي 2023؛ لا يُسمّى متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع صورة ورقة 2023 الدور الثاني التطبيقي من ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2023-r3-bio-q1a-complex-ratio-proof",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — مرافق العدد ونسبة مركبة",
+      "question": "أثبت أن \\(\\left(\\frac{\\sqrt3+i}{\\sqrt3-i}\\right)+\\left(\\frac{\\sqrt3-i}{\\sqrt3+i}\\right)=1\\).",
+      "answer": "نضرب بسط ومقام الكسر الأول في \\(\\sqrt3+i\\): \\(\\frac{(\\sqrt3+i)^2}{(\\sqrt3)^2+1}=\\frac{2+2\\sqrt3i}{4}=\\frac{1+\\sqrt3i}{2}\\).\\nوالكسر الثاني مرافقه، أي \\(\\frac{1-\\sqrt3i}{2}\\).\\nبجمعهما: \\(\\frac{1+\\sqrt3i+1-\\sqrt3i}{2}=\\boxed{1}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س1/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "حُسب كل كسر بضرب المقام في مرافقه، فظهر العددان المترافقان ومجموعهما 1."
+    },
+    {
+      "id": "math-2023-r3-bio-q4a-complex-square-xy",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — الجذر التربيعي وعدد مركب",
+      "question": "جد \\(x,y\\in\\mathbb R\\) إذا علمت أن \\((3x+2yi)^2=\\frac{200}{4+3i}\\).",
+      "answer": "نبسط الطرف الأيمن: \\(\\frac{200}{4+3i}=\\frac{200(4-3i)}{25}=32-24i\\).\\nبمقارنة الجزأين الحقيقي والتخيلي: \\(9x^2-4y^2=32\\)، و\\(12xy=-24\\) أي \\(xy=-2\\).\\nومن مقدار العدد المركب: \\((3x)^2+(2y)^2=|32-24i|=40\\)، أي \\(9x^2+4y^2=40\\).\\nبحل المعادلتين نحصل على \\(9x^2=36\\)، \\(4y^2=4\\)، ومع \\(xy=-2\\): \\(\\boxed{(x,y)=(2,-1)\\ أو\\ (-2,1)}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س4/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخدمت مساواة الجزأين الحقيقي والتخيلي ومقدار العدد المركب، ثم شرط xy لتحديد الإشارات."
+    },
+    {
+      "id": "math-2023-r3-bio-q5c-demoivre-sixth-power",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — مبرهنة ديموافر والقوى",
+      "question": "بسط باستخدام مبرهنة ديموافر: \\(\\sqrt2\\left(\\cos\\frac{5\\pi}{24}+i\\sin\\frac{5\\pi}{24}\\right)^6\\).",
+      "answer": "بتطبيق مبرهنة ديموافر على القوة السادسة: \\(\\sqrt2\\left(\\cos\\frac{30\\pi}{24}+i\\sin\\frac{30\\pi}{24}\\right)=\\sqrt2\\left(\\cos\\frac{5\\pi}{4}+i\\sin\\frac{5\\pi}{4}\\right)\\).\\nوبما أن \\(\\cos\\frac{5\\pi}{4}=\\sin\\frac{5\\pi}{4}=-\\frac{\\sqrt2}{2}\\)، تكون النتيجة \\(\\boxed{-1-i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س5/ج",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "ضُربت الزاوية في 6 ثم بُسّطت قيمتا الجيب وجيب التمام للزاوية 5π/4."
+    },
+    {
+      "id": "math-2023-r3-bio-q4b-hyperbola-focus-parabola",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — قطع زائد يمر ببؤرة قطع مكافئ",
+      "question": "قطع زائد معادلته \\(hx^2-9y^2=18\\) ومركزه نقطة الأصل، يمر ببؤرة القطع المكافئ \\(x=\\frac{1}{4\\sqrt3}y^2\\). جد \\(h\\in\\mathbb R\\).",
+      "answer": "نرتب معادلة القطع المكافئ: \\(y^2=4\\sqrt3 x\\)، وبمقارنتها مع \\(y^2=4px\\) نجد \\(p=\\sqrt3\\)، فتكون البؤرة \\((\\sqrt3,0)\\).\\nوبما أن القطع الزائد يمر بالبؤرة، نعوض \\(x=\\sqrt3,y=0\\) في \\(hx^2-9y^2=18\\): \\(3h=18\\).\\nإذن \\(\\boxed{h=6}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س4/ب",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخرجت بؤرة القطع المكافئ من الصورة القياسية ثم عُوضت في معادلة القطع الزائد."
+    },
+    {
+      "id": "math-2023-r3-bio-q6c-cone-radius-mvt",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنتا رول والقيمة المتوسطة — تقريب جذر تربيعي من حجم مخروط",
+      "question": "مخروط دائري قائم حجمه \\(52\\pi\\,\\mathrm{cm^3}\\) وارتفاعه \\(6\\,\\mathrm{cm}\\). جد طول نصف قطر قاعدته بصورة تقريبية باستخدام نتيجة مبرهنة القيمة المتوسطة.",
+      "answer": "من قانون الحجم \\(V=\\frac13\\pi r^2h\\): \\(52\\pi=\\frac13\\pi r^2(6)=2\\pi r^2\\)، إذن \\(r^2=26\\) و\\(r=\\sqrt{26}\\).\\nللتقريب نأخذ \\(f(x)=\\sqrt{x}\\) حول \\(25\\): \\(f(25)=5\\)، و\\(f'(x)=\\frac1{2\\sqrt{x}}\\)، لذلك \\(f'(25)=\\frac1{10}\\).\\nوبحسب التقريب الخطي عند زيادة مقدارها 1: \\(\\sqrt{26}\\approx5+\\frac1{10}(1)=\\boxed{5.1\\,\\mathrm{cm}}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س6/ج",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-3",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "حُسب نصف القطر بدقة أولاً ثم قُرّب √26 حول 25 باستخدام مشتقة الجذر."
+    },
+    {
+      "id": "math-2023-r3-bio-q2a-area-sin4x",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — المساحة المحصورة بمنحنى جيب أربعة x",
+      "question": "جد المساحة المحددة بالدالة \\(y=\\sin4x\\) ومحور السينات على الفترة \\([0,\\frac\\pi2]\\).",
+      "answer": "يتغير إشارة \\(\\sin4x\\) عند \\(x=\\frac\\pi4\\)، لذا المساحة هي \\(A=\\int_0^{\\pi/4}\\sin4x\\,dx-\\int_{\\pi/4}^{\\pi/2}\\sin4x\\,dx\\).\\nالدالة الأصلية \\(-\\frac14\\cos4x\\). مساحة الجزء الأول \\(=\\frac12\\)، ومساحة الجزء الثاني \\(=\\frac12\\).\\nإذن المساحة الكلية \\(\\boxed{1}\\) وحدة مربعة.",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س2/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "قُسمت الفترة عند نقطة تقاطع المنحنى مع المحور، ثم جُمعت المساحتان الموجبة والمطلقة."
+    },
+    {
+      "id": "math-2023-r3-bio-q6b1-integral-substitution",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — التعويض في قوة مركبة",
+      "question": "جد \\(\\displaystyle\\int x^5\\left(\\frac2x-3x\\right)^4dx\\).",
+      "answer": "نلاحظ أن \\(x^5(\\frac2x-3x)^4=x(2-3x^2)^4\\). نضع \\(u=2-3x^2\\)، فيكون \\(du=-6x\\,dx\\).\\nإذن التكامل \\(-\\frac16\\int u^4du=-\\frac{u^5}{30}+C\\).\\nفالنتيجة \\(\\boxed{-\\frac{(2-3x^2)^5}{30}+C}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س6/ب/1",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "اختُزل الكسر داخل القوة ثم استُخدم التعويض u=2−3x²."
+    },
+    {
+      "id": "math-2023-r3-bio-q6b2-integral-cot-cube",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل غير المحدد — تكامل cotangent تكعيب",
+      "question": "جد \\(\\displaystyle\\int\\cot^3x\\,dx\\).",
+      "answer": "نكتب \\(\\cot^3x=\\cot x(\\csc^2x-1)\\).\\nإذن التكامل \\(=\\int\\cot x\\csc^2x\\,dx-\\int\\cot x\\,dx\\).\\nالأول \\(-\\frac12\\cot^2x\\)، والثاني \\(\\ln|\\sin x|\\).\\nفالنتيجة \\(\\boxed{-\\frac12\\cot^2x-\\ln|\\sin x|+C}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س6/ب/2",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخدمت الهوية csc²x=1+cot²x وفُصل التكامل إلى حدين معروفين."
+    },
+    {
+      "id": "math-2023-r3-bio-q6b3-integral-exp-ln",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل المحدد — الأس الطبيعي واللوغارتم",
+      "question": "احسب \\(\\displaystyle\\int_1^2 2x^2e^{-\\ln x}\\,dx\\).",
+      "answer": "لأن \\(x>0\\)، فإن \\(e^{-\\ln x}=\\frac1x\\). لذلك يصبح التكامل \\(\\int_1^2 2x\\,dx=[x^2]_1^2\\).\\nإذن الناتج \\(\\boxed{4-1=3}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — الإحيائي · س6/ب/3",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخدمت خاصية e^{ln x}=x ثم حُسب التكامل المحدد."
+    },
+    {
+      "id": "math-2023-r3-applied-q1a-complex-reciprocal-difference",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — فرق مقلوبي عددين مترافقين",
+      "question": "أثبت أن \\(\\frac1{(2-i)^2}-\\frac1{(2+i)^2}=\\frac8{25}i\\).",
+      "answer": "نحسب \\((2-i)^2=3-4i\\)، ومنه \\(\\frac1{(2-i)^2}=\\frac{3+4i}{25}\\). وبالمثل \\(\\frac1{(2+i)^2}=\\frac{3-4i}{25}\\).\\nبطرح الكسرين: \\(\\frac{3+4i-(3-4i)}{25}=\\boxed{\\frac8{25}i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي · س1/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "حُسب مقلوب كل مربع بضرب البسط والمقام بالمرافق، ثم طُرح الناتجان."
+    },
+    {
+      "id": "math-2023-r3-applied-q2b-complex-quadratic",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — حل معادلة تربيعية في C",
+      "question": "حل المعادلة \\(z^2+2z+i(2-i)=0\\).",
+      "answer": "نوسع الحد المركب: \\(i(2-i)=2i-i^2=1+2i\\).\\nفتصبح المعادلة \\(z^2+2z+1+2i=0\\)، أي \\((z+1)^2=-2i\\). وبما أن \\((1-i)^2=-2i\\)، فإن \\(z+1=\\pm(1-i)\\).\\nإذن الجذران \\(\\boxed{z=-i,\\quad z=-2+i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي · س2/ب",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "أُكمل المربع ثم استُخرج الجذر التربيعي للعدد -2i."
+    },
+    {
+      "id": "math-2023-r3-applied-q3c-cubic-area",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — المساحة بين منحنى تكعيبي ومحور السينات",
+      "question": "جد المساحة المحددة بمنحنى الدالة \\(f(x)=x^3-3x^2+2x\\) ومحور السينات.",
+      "answer": "نحلل \\(f(x)=x(x-1)(x-2)\\)، فتقاطعاته مع محور السينات هي \\(0,1,2\\). تكون الدالة موجبة على \\([0,1]\\) وسالبة على \\([1,2]\\).\\nإذن المساحة \\(A=\\int_0^1f(x)dx-\\int_1^2f(x)dx\\). والدالة الأصلية \\(F(x)=\\frac{x^4}{4}-x^3+x^2\\).\\n\\(\\int_0^1f=\\frac14\\)، و\\(\\int_1^2f=-\\frac14\\)، لذلك \\(A=\\frac14+\\frac14=\\boxed{\\frac12}\\) وحدة مربعة.",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2023",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2023",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2023",
+        "basis": "ظهور واحد موثق في فهرس 2023 الدور الثالث مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+      "appearances": [
+        {
+          "year": 2023,
+          "round": "الدور الثالث — التطبيقي · س3/ج",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-4",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2023 الدور الثالث؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "حُددت الجذور الثلاثة وإشارة المنحنى على كل فترة، ثم جُمعت المساحتان."
     }
   ],
   "syllabusUpdate": {
