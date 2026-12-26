@@ -51276,6 +51276,212 @@
       "frequencyNote": "ظهور واحد موثق في 2025 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص السؤال مع فهرس مدرّسي، ثم اشتقاق الصيغة القطبية والجذور التكعيبية مباشرة. الحل ليس من نموذج إجابة رسمي."
+    },
+    {
+      "id": "math-2024-r2-q4a-ellipse-from-parabola-focus-circle",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — معادلة قطع ناقص من بؤرة قطع مكافئ ونقطة على محور السينات",
+      "question": "جد معادلة القطع الناقص الذي مركزه نقطة الأصل، وإحدى بؤرتيه هي بؤرة القطع المكافئ \\(x^2-24y=0\\)، ويمر بنقطة تقاطع المنحنى \\(x^2+y^2+16y-64=0\\) مع محور السينات.",
+      "answer": "من معادلة القطع المكافئ \\(x^2=24y=4(6)y\\)، تكون بؤرته \\((0,6)\\)، إذن بؤرة القطع الناقص على محور الصادات، و\\(c=6\\).\\nلإيجاد نقطة التقاطع مع محور السينات نضع \\(y=0\\) في معادلة الدائرة: \\(x^2=64\\)، فتكون النقطتان \\((8,0)\\) و\\((-8,0)\\).\\nإذن نصف المحور الصغير \\(b=8\\)، وبما أن \\(c^2=a^2-b^2\\)، فإن \\(a^2=36+64=100\\).\\nلذلك معادلة القطع الناقص هي \\(\\boxed{\\frac{x^2}{64}+\\frac{y^2}{100}=1}\\).",
+      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2024",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+        "basis": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س4/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق نص السؤال مع فهرس مدرّسي وورقة 2024 الدور الثاني. استُخرجت بؤرة القطع المكافئ (0,6)، ونقطتا تقاطع الدائرة مع محور السينات (±8,0)، ثم اشتُقت معادلة القطع الناقص. الحل مستقل وليس من مفتاح رسمي."
+    },
+    {
+      "id": "math-2024-r2-q4b2-integral-exponential-log",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "التكامل — تبسيط أسّي وتكامل محدد",
+      "question": "احسب قيمة التكامل المحدد \\(\\displaystyle\\int_1^3 3x^3e^{-\\ln x}\\,dx\\).",
+      "answer": "بما أن \\(x\\in[1,3]\\) فهو موجب، ولذلك \\(e^{-\\ln x}=\\frac1x\\).\\nإذن \\(\\displaystyle\\int_1^3 3x^3e^{-\\ln x}\\,dx=\\int_1^3 3x^2\\,dx\\).\\n\\(=\\left[x^3\\right]_1^3=27-1\\).\\nإذن الناتج \\(\\boxed{26}\\).",
+      "answerType": "حل مستقل مشتق ومراجع حسابياً؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2024",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+        "basis": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س4/ب/2",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق التكامل مع فهرس 2024 الدور الثاني. استُخدمت الهوية e^{-ln x}=1/x على المجال الموجب، ثم حُسب التكامل المحدد وكانت النتيجة 26. الحل مستقل."
+    },
+    {
+      "id": "math-2024-r2-q4c-max-isosceles-triangle-circle",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "تطبيقات التفاضل — أكبر مثلث متساوي الساقين داخل دائرة",
+      "question": "جد بُعدَي أكبر مثلث متساوي الساقين يمكن وضعه داخل دائرة نصف قطرها \\(12\\text{ cm}\\).",
+      "answer": "لنفرض ارتفاع المثلث \\(h\\)، ونصف قاعدته \\(x\\)، فيكون طول القاعدة \\(2x\\). من فيثاغورس في نصف المثلث: \\(x^2+(h-12)^2=144\\)، ومنه \\(x^2=24h-h^2\\).\\nمساحة المثلث \\(A=xh\\)، لذا \\(A^2=h^2(24h-h^2)=24h^3-h^4\\). باشتقاقها ومساواة المشتقة بالصفر نحصل على \\(4h^2(18-h)=0\\)، ومن القيمة الداخلية \\(h=18\\text{ cm}\\).\\nبالتعويض: \\(x=\\sqrt{24(18)-18^2}=6\\sqrt3\\)، فتكون القاعدة \\(2x=12\\sqrt3\\text{ cm}\\).\\nوالضلعان المتساويان \\(\\sqrt{18^2+(6\\sqrt3)^2}=12\\sqrt3\\text{ cm}\\).\\nإذن الارتفاع \\(\\boxed{18\\text{ cm}}\\)، والقاعدة والضلعان المتساويان \\(\\boxed{12\\sqrt3\\text{ cm}}\\).",
+      "answerType": "حل تعليمي مشتق من مثال كتاب الوزارة ومراجع رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2024 + كتاب الوزارة",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+        "basis": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "questionSource": "https://mlazemna.com/s24mt/",
+      "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=146",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س4/ج",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+          "answerSource": "https://durusy.com/wp-content/uploads/2025/01/كتاب-الرياضيات-السادس-العلمي.pdf#page=146",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مشتق من مثال كتاب الوزارة، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق السؤال مع فهرس 2024 الدور الثاني، وطوبق أسلوب الحل مع مثال كتاب الوزارة (الفصل الثالث، ص146). أعطى التعظيم h=18 وx=6√3، ومنه القاعدة والضلعان المتساويان 12√3 cm."
+    },
+    {
+      "id": "math-2024-r2-q5a-motion-distance-acceleration",
+      "subject": "math",
+      "chapter": "ch4",
+      "concept": "خواص التكامل المحدد — المسافة من السرعة والتعجيل",
+      "question": "جسم يتحرك على خط مستقيم بسرعة \\(V(t)=3t^2-12t+9\\text{ m/s}\\). جد المسافة المقطوعة في الفترة \\([0,2]\\)، ثم احسب الزمن الذي يصبح فيه التعجيل \\(18\\text{ m/s}^2\\).",
+      "answer": "نحدد إشارة السرعة: \\(v(t)=3(t-1)(t-3)\\)، فهي موجبة على \\([0,1]\\) وسالبة على \\([1,2]\\).\\nإذن المسافة \\(=\\int_0^1v(t)\\,dt-\\int_1^2v(t)\\,dt\\). ومكامل السرعة هو \\(F(t)=t^3-6t^2+9t\\).\\n\\(\\int_0^1v(t)dt=F(1)-F(0)=4\\)، و\\(\\int_1^2v(t)dt=F(2)-F(1)=2-4=-2\\).\\nإذن المسافة الكلية \\(=4-(-2)=\\boxed{6\\text{ m}}\\).\\nالتعجيل \\(a(t)=v'(t)=6t-12\\). وبوضع \\(a(t)=18\\): \\(6t-12=18\\Rightarrow\\boxed{t=5\\text{ s}}\\).",
+      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2024",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+        "basis": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "questionSource": "https://lughati.space/lessons/s6-math-sci/4-5",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س5/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/lessons/s6-math-sci/4-5",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق نص السؤال مع فهرس مدرّسي. قُسمت المسافة عند نقطة انقلاب السرعة t=1، ثم حُسبت المسافة 6 m، والتعجيل 18 يتحقق عند t=5 s."
+    },
+    {
+      "id": "math-2024-r2-q5b-rolle-trig-function",
+      "subject": "math",
+      "chapter": "ch3",
+      "concept": "مبرهنتا رول والقيمة المتوسطة — تطبيق مبرهنة رول على دالة مثلثية",
+      "question": "بيّن أن الدالة \\(f(x)=\\cos 2x+2\\cos x\\)، حيث \\(x\\in[0,2\\pi]\\)، تحقق مبرهنة رول، ثم جد قيم \\(c\\).",
+      "answer": "الدالة مستمرة على \\([0,2\\pi]\\) وقابلة للاشتقاق على \\((0,2\\pi)\\) لأنها مجموع دوال مثلثية. كما أن \\(f(0)=1+2=3\\) و\\(f(2\\pi)=1+2=3\\)، فتتحقق شروط مبرهنة رول.\\nنشتق: \\(f'(x)=-2\\sin2x-2\\sin x=-2\\sin x(2\\cos x+1)\\).\\nمن \\(f'(c)=0\\): إما \\(\\sin c=0\\) فيكون \\(c=\\pi\\)، أو \\(2\\cos c+1=0\\) أي \\(\\cos c=-\\frac12\\)، فتكون \\(c=\\frac{2\\pi}{3},\\frac{4\\pi}{3}\\).\\nإذن \\(\\boxed{c=\\frac{2\\pi}{3},\\ \\pi,\\ \\frac{4\\pi}{3}}\\).",
+      "answerType": "حل مستقل مشتق ومراجع رياضياً؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2024",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+        "basis": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س5/ب",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق نص السؤال مع فهرس 2024 الدور الثاني. فُحصت شروط رول، ثم حُلّت f'(c)=0 وأُدرجت القيم الثلاث داخل الفترة المفتوحة."
+    },
+    {
+      "id": "math-2024-r2-q5c-complex-unity-identity",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — إثبات هوية باستعمال الجذور التكعيبية للوحدة",
+      "question": "أثبت أن \\(\\displaystyle\\left(\\frac{1+i}{1-i}\\right)^5\\left[\\frac{5\\omega^2i-1}{5+\\omega i}\\right]^{12}=i\\)، حيث \\(\\omega\\) جذر تكعيبي غير حقيقي للوحدة.",
+      "answer": "أولاً \\(\\frac{1+i}{1-i}=i\\)، لذلك \\(\\left(\\frac{1+i}{1-i}\\right)^5=i^5=i\\).\\nولـ \\(\\omega=\\frac{-1+i\\sqrt3}{2}\\) نحصل على \\(\\frac{5\\omega^2i-1}{5+\\omega i}=\\frac{\\sqrt3-i}{2}=\\cos\\frac{\\pi}{6}-i\\sin\\frac{\\pi}{6}\\). وإذا أخذنا الجذر غير الحقيقي المرافق نحصل على مرافق هذه القيمة أيضاً.\\nإذن القوة الثانية عشرة تساوي \\(\\left(\\cos\\frac{\\pi}{6}\\mp i\\sin\\frac{\\pi}{6}\\right)^{12}=\\cos2\\pi\\mp i\\sin2\\pi=1\\).\\nوبالتالي حاصل الضرب كله \\(i\\cdot1=\\boxed{i}\\).",
+      "answerType": "حل مستقل مشتق ومراجع جبرياً؛ ليس جواباً رسمياً من وزارة التربية.",
+      "matchType": "verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2024",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2024",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+        "basis": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُعرض كتكرار."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+      "appearances": [
+        {
+          "year": 2024,
+          "round": "الدور الثاني · س5/ج",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/year/2024",
+          "sourceType": "مدرّسي — نص السؤال؛ الحل مستقل ومدقق جبرياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2024 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طوبق نص الهوية مع فهرس 2024 الدور الثاني. بُسّط العامل الأول إلى i، والثاني إلى (√3∓i)/2، وهو cis(∓π/6)، فتكون قوته 12 مساوية للواحد."
     }
   ],
   "syllabusUpdate": {
