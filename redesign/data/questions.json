@@ -55845,6 +55845,210 @@
       "frequencyNote": "ظهور واحد موثق في الدور الأول الأحيائي 2022؛ لا يُسمّى متكرراً.",
       "questionType": "problem",
       "verificationNote": "تمت مطابقة نص الفرع مع فهرس مدرّسي 2022 وصفحة ملازمنا، واشتقاق الحل والتحقق منه رياضياً."
+    },
+    {
+      "id": "math-2022-r2-bio-q1a-complex-conjugate-difference",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — طرح عددين مركبين",
+      "question": "ضع بالصيغة العادية: \\(\\frac{(1+i)^2}{(1+2i)^2}-\\frac{(1-i)^2}{(1-2i)^2}\\).",
+      "answer": "نحسب \\((1+i)^2=2i\\)، و\\((1+2i)^2=-3+4i\\). إذن \\(\\frac{(1+i)^2}{(1+2i)^2}=\\frac{2i}{-3+4i}=\\frac{2i(-3-4i)}{25}=\\frac{8-6i}{25}\\).\\nوالكسر الثاني مرافق الأول، أي \\(\\frac{8+6i}{25}\\). بالطرح: \\(\\frac{8-6i-(8+6i)}{25}=\\boxed{-\\frac{12}{25}i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2022",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الثاني مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — أحيائي · س1/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2022 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "بُسط كل كسر بضرب المقام في مرافقه؛ الكسر الثاني مرافق الأول والفرق تخيلي صرف."
+    },
+    {
+      "id": "math-2022-r2-bio-q4b1-demoivre-product",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — مبرهنة ديموافر وضرب الصور القطبية",
+      "question": "احسب باستخدام مبرهنة ديموافر: \\(\\left(\\cos\\frac{13\\pi}{8}+i\\sin\\frac{13\\pi}{8}\\right)\\left(\\cos\\frac{9\\pi}{8}-i\\sin\\frac{9\\pi}{8}\\right)\\).",
+      "answer": "الحد الأول \\(\\operatorname{cis}(13\\pi/8)\\)، والحد الثاني \\(\\operatorname{cis}(-9\\pi/8)\\). عند الضرب نجمع الزاويتين: \\(\\operatorname{cis}(13\\pi/8-9\\pi/8)=\\operatorname{cis}(\\pi/2)\\).\\nإذن الناتج \\(\\boxed{i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2022",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الثاني مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — أحيائي · س4/ب/1",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2022 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخدمت قاعدة ضرب الأعداد بالصورة القطبية: تُجمع الزوايا وتُضرب المقادير."
+    },
+    {
+      "id": "math-2022-r2-bio-q4b2-demoivre-negative-power",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — مبرهنة ديموافر والأس السالب",
+      "question": "احسب باستخدام مبرهنة ديموافر: \\(\\sqrt2\\left(\\cos\\frac{5\\pi}{24}-i\\sin\\frac{5\\pi}{24}\\right)^{-6}\\).",
+      "answer": "نكتب ما داخل القوس \\(\\operatorname{cis}(-5\\pi/24)\\). برفعه للأس \\(-6\\) تصبح الزاوية \\((-5\\pi/24)(-6)=30\\pi/24=5\\pi/4\\).\\nإذن التعبير \\(=\\sqrt2\\operatorname{cis}(5\\pi/4)=\\sqrt2(-\\frac{\\sqrt2}{2}-i\\frac{\\sqrt2}{2})\\).\\nفالنتيجة \\(\\boxed{-1-i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2022",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الثاني مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — أحيائي · س4/ب/2",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2022 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "طُبق الأس السالب على الزاوية ثم بُسّطت قيمتا الجيب وجيب التمام."
+    },
+    {
+      "id": "math-2022-r2-bio-q5b-biquadratic-complex-roots",
+      "subject": "math",
+      "chapter": "ch1",
+      "concept": "الأعداد المركبة — معادلة رباعية بالتعويض",
+      "question": "جد حل المعادلة في \\(\\mathbb C\\): \\(x^4+21x^2-100=0\\).",
+      "answer": "نضع \\(u=x^2\\)، فتصبح \\(u^2+21u-100=0\\).\\nنحلل: \\((u-4)(u+25)=0\\)، إذن \\(x^2=4\\) أو \\(x^2=-25\\).\\nومنها جميع الجذور \\(\\boxed{x=2,-2,5i,-5i}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2022",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الثاني مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — أحيائي · س5/ب",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-1",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2022 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخدم التعويض u=x² ثم حُلّت المعادلة التربيعية وأُخذت الجذور الأربعة في C."
+    },
+    {
+      "id": "math-2022-r2-applied-q1b-hyperbola-focus-distances",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — إيجاد قطع زائد من بعدي رأس عن بؤرتيه",
+      "question": "جد معادلة القطع الزائد الذي مركزه نقطة الأصل، إذا علمت أن أحد رأسيه يبعد عن بؤرتيه بالعددين \\(1\\) و\\(9\\) وحدات على الترتيب، وينطبق محوراه على المحورين الإحداثيين.",
+      "answer": "عند رأس القطع الزائد تكون المسافتان إلى البؤرتين \\(c-a\\) و\\(c+a\\). لذلك \\(c-a=1\\)، و\\(c+a=9\\). بالجمع والطرح: \\(c=5\\)، \\(a=4\\).\\nومن علاقة القطع الزائد \\(c^2=a^2+b^2\\): \\(b^2=25-16=9\\).\\nإذا كان المحور الحقيقي على السينات فالمعادلة \\(\\boxed{\\frac{x^2}{16}-\\frac{y^2}{9}=1}\\)، وإذا كان على الصادات فالمعادلة المناظرة \\(\\boxed{\\frac{y^2}{16}-\\frac{x^2}{9}=1}\\). النص المتاح لا يحدد اتجاه المحور الحقيقي، لذا نعرض الاحتمالين.",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2022",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الثاني مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي · س1/ب",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2022 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخرج a وc من مجموع وبعد المسافتين إلى البؤرتين؛ أُبقي اتجاه المحور مفتوحاً لأن النص لا يحدده."
+    },
+    {
+      "id": "math-2022-r2-applied-q4a-ellipse-parameters",
+      "subject": "math",
+      "chapter": "ch2",
+      "concept": "القطوع المخروطية — إيجاد ثوابت قطع ناقص من بؤرته ومحوره الصغير",
+      "question": "إذا كانت معادلة القطع الناقص ذي المركز عند الأصل وإحدى بؤرتيه \\((0,-3)\\)، وطول محوره الصغير \\(4\\) وحدات، هي \\(\\frac{x^2}{2h-6}+\\frac{y^2}{3k+1}=1\\)، جد \\(h,k\\).",
+      "answer": "البؤرتان على محور الصادات، إذن المحور الأكبر رأسي. طول المحور الصغير 4، لذلك \\(b=2\\) و\\(b^2=4\\). كما أن \\(c=3\\)، ومن علاقة القطع الناقص \\(a^2=b^2+c^2=4+9=13\\).\\nبمقارنة المقامات: \\(2h-6=4\\)، و\\(3k+1=13\\). إذن \\(\\boxed{h=5,\\ k=4}\\).",
+      "answerType": "حل مستقل مشتق ومدقق رياضياً؛ ليس جواباً رسمياً من مركز الفحص.",
+      "matchType": "near-verbatim",
+      "reportedStats": {
+        "questionCount": 1,
+        "yearsPresent": 1,
+        "yearRange": "2022",
+        "sourceName": "مدرّسي — فهرس رياضيات السادس العلمي 2022",
+        "sourceUrl": "https://lughati.space/ministerial/s6-scientific/math/year/2022",
+        "basis": "ظهور واحد موثق في 2022 الدور الثاني مع تحديد الفرع."
+      },
+      "frequencyEligible": true,
+      "verified": true,
+      "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+      "questionSource": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+      "appearances": [
+        {
+          "year": 2022,
+          "round": "الدور الثاني — التطبيقي · س4/أ",
+          "track": "العلمي",
+          "source": "https://lughati.space/ministerial/s6-scientific/math/chapter/s6-math-sci-2",
+          "sourceType": "مدرّسي — نص السؤال كما انطبع؛ الحل مستقل ومراجع رياضياً، وليس جواباً رسمياً من مركز الفحص."
+        }
+      ],
+      "frequencyNote": "ظهور واحد موثق في 2022 الدور الثاني؛ لا يُسمّى سؤالاً متكرراً.",
+      "questionType": "problem",
+      "verificationNote": "استُخدمت علاقة c²=a²−b²، ثم قورنت المقامات بالصورة القياسية ذات المحور الأكبر الرأسي."
     }
   ],
   "syllabusUpdate": {
